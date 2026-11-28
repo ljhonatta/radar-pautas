@@ -1,6 +1,247 @@
 [
  {
   "segmento": "vpr",
+  "titulo": "Black Friday revela o poder de vendas do e-commerce",
+  "resumo": "O Mercado Livre movimentou 170 mil pacotes durante a Black Friday, destacando a importância de um bom planejamento e estrutura logística para atender a demanda. Preparar-se para datas importantes é fundamental.",
+  "fatos": [
+   "Durante o pico da Black Friday, 170 mil pacotes estavam em circulação pelo Mercado Livre.",
+   "Os principais produtos vendidos em quantidade foram papel higiênico, amaciante e detergente, enquanto videogames e smart TVs lideraram em valor.",
+   "A empresa teve 54 milhões de produtos com desconto, 160% a mais que em 2025.",
+   "A rede de centros logísticos do Mercado Livre cresceu para 72 unidades, aumentando a agilidade nas entregas.",
+   "O número de funcionários aumentou em 40 mil, totalizando 105 mil no final de 2026."
+  ],
+  "explicacao": [
+   "A Black Friday se consolidou como um grande evento de vendas, atraindo consumidores que planejam compras e ainda permitem reabastecer itens essenciais.",
+   "Com a alta de preços e custos de frete, o e-commerce se torna uma opção mais acessível, dependendo de promoções atraentes.",
+   "A operação do Mercado Livre demonstra como a logística eficiente e o uso de tecnologia são cruciais para atender a demanda crescentemente exigente do consumidor."
+  ],
+  "materia": "A Consumidor Moderno acompanhou a operação em Cajamar (SP) e ouviu executivos do Mercado Livre e do Mercado Pago sobre o que entrou no carrinho e como o consumidor pagou. Na parcial até o meio-dia, itens como papel higiênico e amaciante se destacaram em unidades vendidas, enquanto eletrônicos e eletrodomésticos lideraram em valor. O frete nas compras do dia a dia ganhou força, a adesão ao parcelamento em 27 vezes surpreendeu e a pressão sobre as entregas deve seguir até o Natal. No horário de pico da Black Friday, 170 mil pacotes circulavam ao mesmo tempo pela rede de centros logísticos do Mercado Livre no Brasil . Em Cajamar (SP), a maior curiosidade era o que tinha dentro de tantas caixas. Uma das primeiras e mais curiosas respostas: papel higiênico. Entre a meia-noite e o meio-dia, além dele, amaciante, detergente e creme hidratante apareceram entre os produtos mais vendidos em quantidade. Em valor de vendas, os destaques foram videogames, smart TVs, celulares e máquinas lava e seca. No mesmo intervalo, a companhia registrou recordes próprios de volume de vendas, itens vendidos e compradores únicos. A edição teve 54 milhões de produtos com desconto , 160% a mais do que em 2025. Essa é a maior prova da expansão da Black Friday. Hoje, todo o tipo de produto faz parte dela. A data ainda concentra compras planejadas, mas também virou oportunidade para repor o que acabou em casa. No galpão, isso muda o estoque, as embalagens e os envios. No carrinho, muda a conta. O frete pode decidir se vale a pena pedir um fardo de papel higiênico ou caminhar até o mercado. Já para levar uma TV, o que pesa pode ser o valor da parcela. “É muito diferente de entregar um fardo de papel higiênico de 36 rolos e entregar uma TV de 72 polegadas”, disse André Castilho, diretor sênior de marketplace do Mercado Livre . Um ocupa espaço pelo volume. O outro precisa chegar inteiro, com a tela intacta. Para o cliente, os dois começaram do mesmo jeito, com um prazo de entrega na tela do celular. Segundo André, o aumento das compras de supermercado, beleza e moda mudou a forma como a empresa se prepara para a data. A variedade pesa na hora de decidir o que guardar em estoque, como apresentar as ofertas e como despachar os pedidos. Nos 30 centros de fulfillment , como o visitado em Cajamar, as mercadorias dos vendedores já ficam armazenadas no galpão. Quando a venda acontece, o produto pode ser separado e enviado dali com agilidade. Neste centro, por exemplo a operação processa cerca de 35 mil itens por dia . E boa parte dele é feita por robôs. Em 2026, a rede do Mercado Livre chegou a 72 centros logísticos de grande porte , 39% a mais do que em 2025. A operação aérea também ganhou reforço para a temporada e passou de nove para 12 voos diários durante a Black, com foco no Norte e no Nordeste. No balanço divulgado pela empresa, a previsão era de que cerca de 78% dos pedidos com entrega rápida feitos na Black Friday chegassem até segunda-feira. Parte do reforço veio bem antes de novembro. O quadro cresceu em 40 mil funcionários em 2026 , a maior parte na logística. A ampliação ao longo do ano reduziu a necessidade de contratações específicas para a Black Friday. Hoje, o Mercado Livre tem 4 mil vagas abertas e prevê encerrar o ano com 105 mil funcionários . Para André, o avanço dos itens de supermercado no e-commerce está, principalmente, no custo da entrega. São produtos que o consumidor compra com frequência e encontra perto de casa. Se o frete encarece um pedido pequeno, a promoção pode deixar de compensar. “Essas ocasiões de compra estavam fora do e-commerce, estão vindo pro e-commerce com força”, disse ele. “Uma das alavancas principais de fato é o valor do frete e as promoções, que tiram essa duvida entre comprar online e ir ao mercado. É o melhor custo-beneficio.” O Mercado Livre manteve na data a política de frete grátis a partir de R$ 19 para compras elegíveis . Também levou à Black Friday o Envios Agora, com entregas em até 60 minutos na Região Metropol",
+  "numeros": [
+   {
+    "valor": "170 mil",
+    "rotulo": "pacotes circulando durante a Black Friday"
+   },
+   {
+    "valor": "54 milhões",
+    "rotulo": "produtos com desconto"
+   },
+   {
+    "valor": "72",
+    "rotulo": "centros logísticos do Mercado Livre"
+   }
+  ],
+  "fonte": "Consumidor Moderno",
+  "categoria": "Leis e economia",
+  "publico": [
+   "Empresários",
+   "Comércio local",
+   "Prestadores de serviço",
+   "Indústria"
+  ],
+  "dor": "perda de clientes para grandes plataformas de e-commerce",
+  "angulo": "Entender a dinâmica do e-commerce pode ser essencial para que seu negócio se adapte às novas linhas de venda e marketing.",
+  "gancho": "Descubra *como o e-commerce muda o jogo*",
+  "ideias": [
+   "E-commerce: Por que acelerar suas vendas?",
+   "O impacto da Black Friday no varejo local",
+   "Como se preparar para as grandes datas comerciais"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "loja",
+  "potencial": 4,
+  "status": "nova",
+  "coletadoEm": "2026-11-28T14:50:44-03:00",
+  "url": "https://consumidormoderno.com.br/como-funciona-a-engrenagem-frenetica-da-black-friday-do-mercado-livre/",
+  "publicadoEm": "2026-11-27T18:47:24-03:00",
+  "data": "2026-11-27",
+  "id": "2026-11-28-vpr-07"
+ },
+ {
+  "segmento": "vpr",
+  "titulo": "Como a Black Friday afeta suas vendas agora",
+  "resumo": "As vendas na Black Friday deste ano cresceram 6,7%, com o e-commerce registrando alta de 11,1%. Esses números mostram a importância de adequar estratégias de venda e pagamento.",
+  "fatos": [
+   "Crescimento de 6,7% nas vendas até as 14h do dia 27.",
+   "Setor de e-commerce teve aumento de 11,1% em vendas.",
+   "Altas de 43% nos pagamentos via Pix em relação ao ano passado.",
+   "Segmento hobby registrou crescimento de 24% nas vendas.",
+   "Turismo e entretenimento tiveram alta de 16% nas vendas."
+  ],
+  "explicacao": [
+   "A Black Friday é uma das datas mais relevantes para o varejo brasileiro, oferecendo oportunidade para aumento de vendas.",
+   "O crescimento nas transações online e pagamentos via Pix reflete as novas preferências dos consumidores.",
+   "Empresas precisam se adaptar para oferecer diversas opções de pagamento e compra."
+  ],
+  "materia": "As vendas realizadas pelo setor de comércio e serviços no Brasil cresceram 6,7% até as 14h desta sexta-feira, 27, segundo balanço parcial da Black Friday realizado pelo Itaú Unibanco . O resultado considera as transações processadas desde a meia-noite, na comparação com o mesmo período da Black Friday de 2025. No recorte das compras realizadas no e-commerce, o crescimento foi de 11,1%. Já os pagamentos feitos via Pix registraram alta de 43% em relação ao ano passado. Entre os segmentos de destaque (considerando todos os meios de pagamento), hobby teve alta de 24%, seguido por turismo e entretenimento (16%) e saúde, com aumento de 11% nas vendas. Angelo Russomanno, diretor de Recebimentos e Adquirência do Itaú Unibanco, disse que a Black Friday é uma das datas mais importantes para o varejo e uma oportunidade para as empresas ampliarem suas vendas e fortalecerem o relacionamento com os consumidores. “O crescimento das transações no comércio eletrônico e dos pagamentos via Pix reforça a importância de oferecer diferentes opções de compra e pagamento, acompanhando os hábitos e as preferências dos brasileiros”, diz Russomanno. Os números consideram as vendas processadas via adquirência, pelas Laranjinhas (cartões de débito e crédito) e Pix QR Code para pessoas jurídicas (PJ), tanto no comércio eletrônico quanto no varejo físico. Matéria exclusiva para assinantes. Faça seu login Este usuário não possui direito de acesso neste conteúdo. Para mudar de conta, faça seu login *Acesso ilimitado ao site e edições digitais de todos os títulos Abril, ao acervo completo de Veja e Quatro Rodas e todas as edições dos últimos 7 anos de Claudia, Superinteressante, VC S/A, Você RH e Veja Saúde, incluindo edições especiais e históricas no app. *Pagamento único anual de R$23,88, equivalente a R$1,99/mês. Após esse período a renovação será de 118,80/ano (proporcional a R$ 9,90/mês).",
+  "numeros": [
+   {
+    "valor": "6,7%",
+    "rotulo": "crescimento nas vendas"
+   },
+   {
+    "valor": "11,1%",
+    "rotulo": "crescimento no e-commerce"
+   },
+   {
+    "valor": "43%",
+    "rotulo": "alta nos pagamentos via Pix"
+   },
+   {
+    "valor": "24%",
+    "rotulo": "crescimento no segmento hobby"
+   },
+   {
+    "valor": "16%",
+    "rotulo": "crescimento em turismo e entretenimento"
+   }
+  ],
+  "fonte": "VEJA",
+  "categoria": "Varejo",
+  "publico": [
+   "Empresários",
+   "Comércio local",
+   "Prestadores de serviço"
+  ],
+  "dor": "Temor de não aproveitar as vendas da Black Friday",
+  "angulo": "Entender a importância de adaptar sua estratégia de vendas pode levar você a descobrir novas formas de conquistar clientes.",
+  "gancho": "Seus lucros estão prontos para *aumentar nesta Black Friday*?",
+  "ideias": [
+   "Prepare-se para a Black Friday: dicas de vendas",
+   "Importância do Pix nas vendas de 2023",
+   "Como o e-commerce está transformando o varejo"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "alta",
+  "potencial": 4,
+  "status": "nova",
+  "coletadoEm": "2026-11-28T14:50:44-03:00",
+  "url": "https://veja.abril.com.br/economia/vendas-na-black-friday-tem-alta-parcial-de-67-diz-itau/",
+  "publicadoEm": "2026-11-28T12:27:52-03:00",
+  "data": "2026-11-28",
+  "id": "2026-11-28-vpr-06"
+ },
+ {
+  "segmento": "vpr",
+  "titulo": "Crescimento nas vendas da Black Friday evidencia oportunidades de marketing",
+  "resumo": "A Black Friday de 2025 teve um crescimento significativo em transações, destacando a importância do marketing digital eficaz. É hora dos empresários repensarem suas estratégias de vendas.",
+  "fatos": [
+   "Cielo registrou 6,4% de crescimento no volume de transações na Black Friday, atingindo 13,2 milhões de transações.",
+   "Itaú Unibanco teve um incremento de 6,7% no valor financeiro das transações até às 14h.",
+   "O pico de transações no comércio físico ocorreu às 11h, com 900 transações por segundo.",
+   "As transações via Pix cresceram 45% em relação ao ano anterior até a metade do dia.",
+   "No e-commerce, as vendas aumentaram 11,1%, levando à consolidação da Black Friday no calendário do varejo brasileiro."
+  ],
+  "explicacao": [
+   "O crescimento nas vendas durante a Black Friday mostra uma oportunidade clara para o marketing digital.",
+   "Com o aumento das transações, especialmente pelo Pix, os empresários devem estar preparados para aproveitar esses momentos.",
+   "As expectativas de vendas distribuídas ao longo do mês foram desafiadas, reforçando a importância de estratégias específicas para datas promocionais."
+  ],
+  "materia": "A Cielo registrou crescimento de 6,4% no volume de transações no comércio físico e eletrônico durante as primeiras 12 horas da Black Friday (de meia-noite às 14h), registrando um total de 13,2 milhões de transações. No mesmo período de 2025, a empresa tinha chegado a 12,4 milhões de transações. O Itaú Unibanco também fez uma parcial da data e registrou incremento semelhante, de 6,7% sobre o valor financeiro. De acordo com a empresa, o pico recorde para o comércio físico foi às 11h, com um volume de 900 transações por segundo. Os dados da Cielo também mostram o avanço do Pix. Até o meio-dia, a empresa contabilizou mais de 1,2 milhão de transações pelo sistema de pagamentos instantâneos, crescimento de 45% na comparação anual. A modalidade foi a que apresentou maior aumento entre os meios de pagamento monitorados pela companhia. Para a Cielo, o resultado das primeiras horas surpreendeu diante da expectativa de que as vendas da Black Friday fossem distribuídas ao longo do mês e em outras datas promocionais, como 9/9, 10/10 e 11/11. Segundo Gabriel Monchnacs, superintendente-executivo de Dados e Inteligência Artificial da companhia, o desempenho observado até o meio-dia indica a consolidação da data no calendário do varejo brasileiro. Como metodologia, a Cielo contabilizou as operações realizadas entre 0h e 14h em sua rede, e os percentuais divulgados refletem a variação na quantidade de transações, não no valor financeiro das vendas. O Itaú Unibanco também fez um balanço parcial e chegou a um incremento de 6,7% no valor financeiro das transações processadas até às 14h da Black Friday na comparação com o mesmo período de 2025. No e-commerce, a alta foi de 11,1%, enquanto os pagamentos via Pix avançaram 43%. O Itaú também identificou diferenças no desempenho por segmento. As vendas de produtos de hobby cresceram 24%, seguidas por turismo e entretenimento, com alta de 16%, e saúde, com aumento de 11%. Os números consideram todos os meios de pagamento. O Itaú considera transações processadas entre 0h e 14h pelas operações de adquirência, incluindo cartões de débito e crédito e Pix QR Code para pessoas jurídicas, no comércio físico e eletrônico Receba gratuitamente a newsletter do Mobile Time e fique bem informado sobre tecnologia móvel e negócios. Cadastre-se aqui! As ilustrações das matérias são produzidas por Mobile Time com IA Isabel Butcher é editora assistente do Mobile Time As principais notícias da indústria móvel, de segunda a sexta, no seu email. Para mais informações sobre a coleta e uso dos dados no Mobile Time, consulte nossa Política de Privacidade",
+  "numeros": [
+   {
+    "valor": "6,4%",
+    "rotulo": "crescimento em transações na Black Friday"
+   },
+   {
+    "valor": "45%",
+    "rotulo": "crescimento das transações via Pix"
+   }
+  ],
+  "fonte": "Mobile Time",
+  "categoria": "Varejo",
+  "publico": [
+   "Empresários",
+   "Comércio local",
+   "Prestadores de serviço"
+  ],
+  "dor": "perda de vendas e oportunidades durante períodos promocionais.",
+  "angulo": "Com o cenário competitivo da Black Friday, a preparação e adaptação no marketing são fundamentais para não perder espaço no mercado.",
+  "gancho": "Black Friday: *crescimento inesperado* nas vendas!",
+  "ideias": [
+   "Você está preparado para a Black Friday?",
+   "Como otimizar suas vendas no e-commerce?",
+   "A importância do marketing digital na Black Friday."
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels"
+  ],
+  "cena": "calendario",
+  "potencial": 4,
+  "status": "nova",
+  "coletadoEm": "2026-11-28T14:50:44-03:00",
+  "url": "https://www.mobiletime.com.br/noticias/27/11/2026/black-friday-cielo-itau/",
+  "publicadoEm": "2026-11-27T20:39:43-03:00",
+  "data": "2026-11-27",
+  "id": "2026-11-28-vpr-05"
+ },
+ {
+  "segmento": "vpr",
+  "titulo": "IA transforma a jornada de compra no varejo",
+  "resumo": "A inteligência artificial muda a dinâmica das compras, impactando varejistas e consumidores. Essa tendência destaca a necessidade de adaptação dos negócios ao novo comportamento do consumidor.",
+  "fatos": [
+   "Uma pesquisa mostrou que 55% dos consumidores no Brasil desistiram de compras após consultar opiniões da IA.",
+   "69% dos entrevistados disseram que a opinião da IA foi decisiva em suas escolhas.",
+   "A IA agora oferece recomendações personalizadas, mudando o comportamento de busca tradicional.",
+   "Consumidores não se baseiam mais apenas em resultados de busca, mas em opiniões de outros consumidores.",
+   "Imperativo para marcas otimizar conteúdos para serem encontrados pela inteligência artificial."
+  ],
+  "explicacao": [
+   "A crescente presença da inteligência artificial na jornada de compra altera significativamente o processo de decisão dos consumidores.",
+   "Um novo comportamento se estabelece, onde as opiniões geradas pela IA influenciam diretamente as compras.",
+   "As empresas precisam adaptar suas estratégias para garantir que suas ofertas sejam vistas e positivas à luz da nova dinâmica."
+  ],
+  "materia": "A inteligência artificial está cada vez mais presente na jornada de compra dos consumidores, especialmente no Brasil. Esse movimento cria uma nova dinâmica para o varejo, impactando lojas e empresas de todos os segmentos. Uma pesquisa realizada pela Conversion em parceria com a Opinion Box mostra o crescimento da IA na jornada de compra e evidencia como a tecnologia passou a influenciar as decisões dos consumidores. A inteligência artificial criou uma camada adicional no funil de vendas. Além de ser utilizada para validar informações, ela se tornou uma espécie de atalho em relação aos caminhos que os consumidores tradicionalmente percorriam na internet. Nos últimos anos, a etapa de descoberta de produtos foi dominada pelas redes sociais. TikTok e Instagram passaram a ter um papel importante na apresentação de novidades e na descoberta de marcas. Na sequência, os consumidores recorriam aos mecanismos de busca, especialmente ao Google, consultavam páginas, blogs especializados e vídeos no YouTube para obter mais informações. Agora, esse comportamento está mudando. A inteligência artificial deixou de ser utilizada apenas como uma ferramenta de busca e passou a oferecer recomendações personalizadas. Em vez de simplesmente procurar informações sobre determinado produto, o consumidor pode pedir à IA que compare todos os produtos de uma categoria, indique a melhor opção dentro de uma faixa de preço ou diga qual deles escolheria. Dessa forma, a tecnologia assume uma função semelhante à de um concierge pessoal. O impacto dessa mudança já aparece nos números. No Brasil, mais de 55% dos consumidores entrevistados pela pesquisa afirmaram já ter desistido de uma compra em função da opinião da inteligência artificial. Isso significa que consumidores que estavam convencidos a realizar uma compra mudaram de ideia depois de consultar a tecnologia. Para 69% dos entrevistados, a opinião da IA foi determinante. Esse cenário amplia a importância da inteligência artificial na jornada de compra e cria novos desafios para as marcas e os varejistas. Durante muito tempo, as empresas concentraram esforços na otimização de seus conteúdos para aparecer nos resultados dos mecanismos de busca. Agora, surge uma nova necessidade, a de otimização para ser encontrado pela inteligência artificial. Nesse contexto, existe uma particularidade importante sobre os critérios considerados pela tecnologia. Informações publicadas pelas próprias empresas podem apresentar algum grau de conflito de interesse. Por isso, conteúdos em que as marcas elogiam seus próprios produtos e serviços, divulgados em seus canais oficiais, não têm necessariamente a mesma relevância. A inteligência artificial também busca referências sobre a experiência real dos consumidores. Avaliações no Reclame Aqui, opiniões publicadas no Google, discussões em fóruns e comentários passam a ter importância nesse processo. Para as marcas, o envolvimento dos consumidores torna-se, portanto, essencial. Em um cenário no qual a inteligência artificial ganha cada vez mais protagonismo na jornada de compra, a opinião de outros consumidores passa a ter um papel ainda mais relevante na maneira como os produtos são avaliados e escolhidos. Sorveteiras e fones ultraleves: os lançamentos de produtos da semana Pornô gerado por IA: entenda os perigos por trás do DeepNude Cupom Sephora | Até 80% off - Novembro 2026 Claude Code: como fazer suas automações de IA continuarem funcionando mesmo com o notebook desligado Banco de dados desprotegido expõe quase 2 bilhões de senhas na internet",
+  "numeros": [
+   {
+    "valor": "55",
+    "rotulo": "por cento dos consumidores desistiram de compras"
+   },
+   {
+    "valor": "69",
+    "rotulo": "por cento afirmam que a opinião da IA foi decisiva"
+   }
+  ],
+  "fonte": "Estadão",
+  "categoria": "Consumo",
+  "publico": [
+   "Empresários",
+   "Comércio local",
+   "Prestadores de serviço",
+   "Indústria"
+  ],
+  "dor": "medo de perder vendas e relevância no mercado",
+  "angulo": "A mudança no comportamento do consumidor reforça a importância de marketing digital eficaz, destacando a necessidade de otimização para IA.",
+  "gancho": "Descubra como a *IA mudou o varejo*",
+  "ideias": [
+   "A nova era da compra: como se adaptar?",
+   "Impacto da IA nas decisões de compra",
+   "O que sua marca precisa saber sobre a IA"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "loja",
+  "potencial": 5,
+  "status": "nova",
+  "coletadoEm": "2026-11-28T14:50:44-03:00",
+  "url": "https://www.estadao.com.br/tecmundo/arthur-igreja/ia-ganha-protagonismo-na-jornada-de-compra-e-muda-a-dinamica-do-varejo/",
+  "publicadoEm": "2026-11-28T12:40:14-03:00",
+  "data": "2026-11-28",
+  "id": "2026-11-28-vpr-04"
+ },
+ {
+  "segmento": "vpr",
   "titulo": "Black Friday: descontos atraem, mas desconfiança é alta",
   "resumo": "Embora a Black Friday gere interesse, 75% dos consumidores acreditam que muitas ofertas são enganosas. Isso pode impactar as vendas do varejo.",
   "fatos": [
@@ -161,6 +402,341 @@
   "publicadoEm": "2026-11-27T17:33:26-03:00",
   "data": "2026-11-27",
   "id": "2026-11-28-vpr-01"
+ },
+ {
+  "segmento": "trader",
+  "titulo": "Dívida bilionária afeta o bolso dos brasileiros",
+  "resumo": "Trabuco assume o Ministério da Fazenda em meio a preocupações financeiras. O impacto nas finanças de cidadãos e empresários é evidente.",
+  "fatos": [
+   "Trabuco foi nomeado como novo ministro da Fazenda.",
+   "O novo ministro enfrenta uma dívida bilionária.",
+   "Existem preocupações crescentes sobre o impacto econômico no bolso dos brasileiros."
+  ],
+  "explicacao": [
+   "A nomeação de Trabuco ocorre em um contexto de crise financeira, onde a dívida pública preocupa tanto o governo quanto a população.",
+   "A situação fiscal pode resultar em maiores impostos ou cortes em serviços, que impactam diretamente o dia a dia de cidadãos e empresários.",
+   "Entender essa dinâmica é essencial para se adaptar às mudanças e buscar alternativas para aumentar a renda, como o aprendizado no mercado financeiro."
+  ],
+  "materia": "",
+  "numeros": [],
+  "fonte": "OCP News",
+  "categoria": "Custo de vida",
+  "publico": [
+   "Empresários",
+   "CLT",
+   "Profissionais liberais",
+   "Autônomos",
+   "Aposentados",
+   "Jovens"
+  ],
+  "dor": "aumento de impostos e custos no dia a dia",
+  "angulo": "Com as incertezas econômicas, aprender sobre o mercado financeiro se torna fundamental para garantir novas fontes de renda, longe das amarras da dependência do salário.",
+  "gancho": "Dívida pode impactar seu bolso *agora mesmo*",
+  "ideias": [
+   "Aprenda a lidar com sua renda na crise",
+   "O impacto da dívida no seu dia a dia",
+   "Como se proteger financeiramente agora"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Stories"
+  ],
+  "cena": "imposto",
+  "potencial": 3,
+  "status": "nova",
+  "coletadoEm": "2026-11-28T14:50:44-03:00",
+  "url": "https://ocp.news/politica/trabuco-assume-fazenda-em-meio-a-divida-bilionaria-e-preocupacao-com-o-bolso-dos-brasileiros",
+  "publicadoEm": "2026-11-28T09:49:25-03:00",
+  "data": "2026-11-28",
+  "id": "2026-11-28-trader-10"
+ },
+ {
+  "segmento": "trader",
+  "titulo": "Desafios econômicos e seus impactos no seu bolso",
+  "resumo": "Luiz Carlos Trabuco assume a Fazenda enfrentando contas públicas pressionadas e crescimento econômico reduzido. O resultado pode impactar sua renda e decisões de investimento.",
+  "fatos": [
+   "Luiz Carlos Trabuco Cappi foi escolhido para o Ministério da Fazenda, a partir de 26 de novembro de 2026.",
+   "A dívida bruta do governo chegou a R$ 11,1 trilhões, ou 82,9% do PIB.",
+   "Projeção de crescimento do PIB é de 1,7% para 2026 e apenas 1% em 2027.",
+   "81,7% das famílias estão endividadas, com queda no percentual em setembro.",
+   "O salário mínimo de setembro (R$ 1.621) cobre 1,76 cesta básica, o que é inferior ao pré-pandemia."
+  ],
+  "explicacao": [
+   "Trabuco enfrenta um cenário de alta endividamento e queda no crescimento econômico, desafios que podem restringir o orçamento familiar.",
+   "As contas públicas exigem equilíbrio entre gastos e iniciativas sociais, o que pode impactar a inflação e o custo de vida.",
+   "Menores perspectivas de crescimento e queda no poder de compra indicam que depender de um só salário se tornou arriscado."
+  ],
+  "materia": "Presidente do Conselho do Bradesco aceitou o convite de Lula na quinta-feira (26); mercado reagiu com alta de 6,07% do Ibovespa e queda do dólar, mas ele já enfrenta críticas dos dois lados do espectro político Julio Cezar Souza Publicado em 28/11/2026, às 09h56 Escolhido para assumir o Ministério da Fazenda no quarto mandato do presidente Luiz Inácio Lula da Silva (PT), Luiz Carlos Trabuco Cappi terá pela frente desafios que ocupam o centro do debate econômico nos últimos anos. A trajetória das contas públicas, a insatisfação dos brasileiros com o custo de vida e o endividamento recorde estão entre as questões que exigirão atenção da nova equipe desde os primeiros meses de governo. O cenário inclui uma economia que deve crescer menos em 2027 e o protagonismo dos campos políticos na pauta do ajuste fiscal. Trabuco já recebe críticas de ambos os lados, inclusive de dentro do PT. O executivo aceitou na quinta-feira (26) o convite para comandar a pasta. Presidente do Conselho de Administração do Bradesco, ele trabalha no banco desde os 17 anos, quando começou como escriturário, cargo inicial da carreira bancária. A escolha é vista com bons olhos pelo mercado financeiro, que pressiona o governo por medidas mais firmes para conter gastos. Antes mesmo da confirmação, os juros futuros caíram, o Ibovespa disparou 6,07%, aos 176.780 pontos, e o dólar recuou 1,25%, cotado a R$ 5,7441. Árbitro da final da Libertadores tem retrospecto favorável ao Palmeiras Rompimento de adutora da Sabesp alaga avenida e invade prédio na zona sul de São Paulo O futuro ministro vai lidar com a dívida pública no maior nível desde a pandemia. A dívida bruta do governo geral, que reúne governo federal, Previdência, estados e municípios, chegou a R$ 11,1 trilhões em agosto, o equivalente a 82,9% do Produto Interno Bruto (PIB), segundo o Banco Central. A dívida cresce quando o governo gasta mais do que arrecada. Sem dinheiro em caixa, ele precisa se endividar a juros mais altos, numa \"bola de neve\" fiscal. Sem perspectiva de estabilização em relação ao PIB nos próximos anos, a dívida gera dúvidas sobre a capacidade de o governo honrar suas obrigações, e o Banco Central diz ter dificuldade de reduzir os juros. Isso encarece investimentos e empréstimos e reduz o crescimento. Com o pacote eleitoral, Lula criou despesas com impacto de quase R$ 200 bilhões até 2030, segundo cálculo da Warren Investimentos, anterior à proposta de tarifa zero nos transportes aos fins de semana. O presidente também fez campanha dizendo que o crescimento e a arrecadação dele decorrente são o caminho para reduzir a dívida, sem se comprometer com cortes de despesas. O mais recente projeto de ajuste fiscal, aprovado pelo Congresso e já sancionado por Lula, não acalmou o mercado. Chamado de \"Plano Moretti\", em referência ao ministro do Planejamento e Orçamento, Bruno Moretti, tem impacto estimado de até R$ 56 bilhões. Entre outros pontos, limita o uso de créditos tributários por empresas, amplia a margem de contingenciamento e revisa parte dos incentivos fiscais, que somaram R$ 490 bilhões (4,5% do PIB) em 2024, segundo a Receita Federal. A desconfiança é um dos fatores que explicam a forte desvalorização do real, a moeda que mais perdeu valor no mundo nas últimas semanas, o que levou o dólar a R$ 6 na segunda-feira (23). Outro motivo de dúvida é a capacidade de o governo fazer o ajuste enquanto cumpre promessas de campanha, como reajustes no Bolsa Família, a extensão do Pé-de-Meia a universitários e o perdão a dívidas de Microempreendedores Individuais (MEIs). O segundo desafio é o crescimento menor, que, na visão de analistas, \"já está contratado\" para 2027. No boletim Focus de 23 de novembro, a mediana das expectativas era de alta de 1,7% do PIB neste ano e de apenas 1% no próximo. Há um mês, a projeção para este ano era de 1,80%, e a de 2027 foi reduzida de 1,02% para 1%. A perda de ritmo deve ser influenciada pela redução dos estímulos fiscais de governos federal e estaduais, depois da",
+  "numeros": [
+   {
+    "valor": "11,1 trilhões",
+    "rotulo": "dívida bruta do governo"
+   },
+   {
+    "valor": "1%",
+    "rotulo": "crescimento esperado do PIB em 2027"
+   },
+   {
+    "valor": "81,7%",
+    "rotulo": "percentual de famílias endividadas"
+   },
+   {
+    "valor": "R$ 1.621",
+    "rotulo": "salário mínimo em setembro"
+   },
+   {
+    "valor": "1,76",
+    "rotulo": "cestas básicas cobertas pelo salário mínimo"
+   }
+  ],
+  "fonte": "Diário de São Paulo",
+  "categoria": "Negócios",
+  "publico": [
+   "Empresários",
+   "CLT",
+   "Profissionais liberais",
+   "Autônomos",
+   "Aposentados",
+   "Jovens"
+  ],
+  "dor": "O que fazer quando o custo de vida aumenta?",
+  "angulo": "Aprender sobre investimentos pode ser a chave para se proteger da inflação e melhorar sua renda, permitindo uma maior autonomia financeira.",
+  "gancho": "Como *elevar sua renda nesse cenário*?",
+  "ideias": [
+   "O futuro econômico e sua renda",
+   "Trabalhar com investimentos: uma alternativa mais segura",
+   "Como o novo governo pode impactar seu bolso"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "funil",
+  "potencial": 3,
+  "status": "nova",
+  "coletadoEm": "2026-11-28T14:50:44-03:00",
+  "url": "https://spdiario.com.br/amp/noticias/economia/trabuco-assume-a-fazenda-com-contas-publicas-pressionadas-crescimento-menor-em-2027-e-endividamento-alto.html",
+  "publicadoEm": "2026-11-28T09:56:32-03:00",
+  "data": "2026-11-28",
+  "id": "2026-11-28-trader-09"
+ },
+ {
+  "segmento": "trader",
+  "titulo": "Lojistas de shopping enfrentam impasse com nova jornada",
+  "resumo": "Com o fim da escala 6×1, shoppings não conseguem flexibilizar horários. Isso pode aumentar os custos e impactar negativamente os lojistas.",
+  "fatos": [
+   "A nova jornada de trabalho entra em vigor em 16 de dezembro.",
+   "Shoppings devem manter horário de funcionamento fixo como exige o contrato.",
+   "Descumprir o horário pode resultar em multas para os lojistas.",
+   "Pequenos e médios lojistas podem sofrer aumentos significativos nos custos operacionais.",
+   "A redução de horário é uma alternativa viável apenas para o varejo de rua.",
+   "Diálogos entre a Ablos e a Abrasce sobre a flexibilização do horário não avançaram.",
+   "Contratar mais funcionários para cobrir a nova jornada pode ser um desafio financeiro para muitos.",
+   "Mudanças contratuais exigem acordos entre lojistas e administrações dos shoppings."
+  ],
+  "explicacao": [
+   "O fim da escala 6×1 impõe desafios para os lojistas de shoppings, que são obrigados a seguir horários contratuais.",
+   "A rigidez dos contratos impede que os lojistas ajustem seus horários de acordo com a demanda do fluxo de clientes.",
+   "Isso pode levar a um aumento nos custos operacionais, já que os lojistas precisarão manter equipes completas até em momentos de baixo movimento.",
+   "A falta de autonomia pode dificultar a gestão das escalas e aumentar a pressão sobre os pequenos negócios, especialmente neste período de festas.",
+   "Para muitos, essa nova situação poderá impactar diretamente a sustentabilidade financeira das operações durante a alta temporada."
+  ],
+  "materia": "Varejo de rua pode reduzir horário, mas lojas de shopping seguem presas a contrato; nova jornada chega em 16 de dezembro. Com o fim da escala 6×1, a principal saída para boa parte do comércio será reduzir o horário de funcionamento alguns dias por semana ou fechar as portas nos dias de vendas menores. Essa alternativa, porém, deve funcionar apenas para o varejo de rua. Nos shopping centers, o expediente vai de segunda a segunda, com horário definido em contrato, e o lojista que descumpre fica sujeito a multa. Até agora, as donas dos empreendimentos não toparam sentar à mesa para flexibilizar o horário, segundo as associações que representam os varejistas. A Associação Brasileira dos Lojistas Satélites (Ablos) diz buscar diálogo com a Associação Brasileira de Shopping Centers (Abrasce) desde antes da votação da mudança na escala, sem sucesso. A Abrasce foi procurada, mas recusou o pedido de entrevista e o envio de manifestação por escrito. “Manter equipes completas, com uma jornada reduzida e a necessidade de garantir a cobertura durante todo o funcionamento do shopping, pode gerar um aumento significativo dos custos e exigir novas contratações. Para muitos pequenos e médios lojistas, esse impacto pode ser bastante difícil de absorver”, afirmou o presidente da Ablos, Mauro Franco. Franco defendeu mais autonomia para o lojista definir o expediente. Segundo ele, o fluxo de pessoas pela manhã é muito baixo nos shoppings, o que permitiria reduzir o horário nesse período. Outra opção seria rever a obrigatoriedade de abrir aos domingos e feriados. “Tornar a abertura nesses dias facultativa ajudaria muito na organização das escalas e na redução dos custos”, disse. O presidente da Associação Comercial de São Paulo (ACSP), Alfredo Cotait Neto, considera a situação dos lojistas de shopping a mais complexa entre todos os setores. “O horário vem do contrato de locação e das normas do empreendimento, às quais o lojista adere, e quem fecha fora dele pode ser multado. Ou seja, o lojista não tem autonomia para decidir quando abre e quando fecha”, observou. Para mudar o horário, seria preciso alterar o contrato, por aditivo entre lojista e empreendedor ou, no shopping em condomínio, por assembleia. Na avaliação de Cotait Neto, o shopping tende a manter o horário, e o lojista ficará obrigado a ajustar a escala ou contratar, com equipe reduzida nos momentos de menor movimento e força de vendas concentrada nos picos, além da escala 12×36 onde o regime se aplica. “O fato é este: o horário é contratual, e a nova jornada chega às lojas em 16 de dezembro, no pico do Natal”, ressaltou, sinalizando pouca margem para negociação. Para a Ablos, o fim da escala 6×1 não pode ser tratado de forma isolada: “Lojistas e shopping centers dependem uns dos outros, e qualquer mudança que impacte a operação das lojas também terá reflexos na dinâmica e na sustentabilidade dos empreendimentos”, disse Franco. Conteúdo em Alta Maria Clara Pacheco é ouro no Grand Prix... Contas de luz: distribuidoras abrem renegociação de dívidas Explosão em escola no Afeganistão deixa 7 mortos... Vendas nos shoppings sobem 3% em fevereiro Idosos chefiam 21,6 milhões de lares no Brasil Sebrae/ES lança caderno de turismo regenerativo Dezembro marca início da escala 5×2; veja como... Fim da escala 6×1: decreto muda cálculo da... Domingo tem festival de dança, samba e cinema... União conjugal: 387 mil crianças e adolescentes no... Adicione nossa rádio na tela de início do seu aparelho para acessar em um toque! Para instalar o aplicativo no seu celular usando o Chrome, siga estes passos: Para instalar um app da Web no seu computador usando o Chrome, siga estes passos:",
+  "numeros": [
+   {
+    "valor": "16 de dezembro",
+    "rotulo": "início da nova jornada"
+   }
+  ],
+  "fonte": "ES Brasil",
+  "categoria": "Negócios",
+  "publico": [
+   "Empresários",
+   "CLT",
+   "Autônomos"
+  ],
+  "dor": "aumento nos custos e falta de flexibilidade",
+  "angulo": "Aprender sobre o mercado financeiro ajuda a diversificar a renda, aliviando a pressão das novas obrigações contratuais no varejo.",
+  "gancho": "O que *o novo contrato* pode significar para você?",
+  "ideias": [
+   "Impactos da nova jornada nos lojistas",
+   "Flexibilidade de horários: sonho ou realidade?",
+   "Como o mercado financeiro pode ajudar lojistas?"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Stories"
+  ],
+  "cena": "loja",
+  "potencial": 4,
+  "status": "nova",
+  "coletadoEm": "2026-11-28T14:50:44-03:00",
+  "url": "https://esbrasil.com.br/fim-escala-6x1-lojistas-shoppings-horario/",
+  "publicadoEm": "2026-11-28T12:00:44-03:00",
+  "data": "2026-11-28",
+  "id": "2026-11-28-trader-08"
+ },
+ {
+  "segmento": "trader",
+  "titulo": "Fim da Escala 6x1 traz desafios para lojistas",
+  "resumo": "O fim da escala 6x1 gera incertezas no varejo, especialmente em shoppings, onde normas rígidas limitam a flexibilidade dos lojistas. Essa mudança pode aumentar custos e dificultar a sustentabilidade dos negócios.",
+  "fatos": [
+   "Com o fim da escala 6x1, lojistas avaliarão reduzir horários de funcionamento.",
+   "Shoppings têm horários fixos contratualmente, multando quem descumprir.",
+   "A Abrasce não está aberta a negociações sobre horários.",
+   "Pequenos e médios lojistas podem enfrentar custos adicionais com novas contratações.",
+   "Mudança na escala começa em 16 de dezembro, coincidindo com o Natal.",
+   "Mudanças de horário exigem aditivos contratuais ou assembleias entre lojistas e shoppings.",
+   "O presidente da Ablos pede diálogos para alternativas que considerem todos os lados."
+  ],
+  "explicacao": [
+   "Com o fim da escala 6x1, lojistas têm buscado alternativas para manter a operação viável frente aos custos. No varejo de rua, alguns podem reduzir funcionamento, mas em shoppings, a rigidez contratual é um desafio.",
+   "Lojistas serão obrigados a manter a operação nos horários definidos em contrato, e isso pode levar a aumento de custos operacionais.",
+   "A mudança afeta a capacidade de ajuste dos lojistas durante períodos de baixo movimento, especialmente em dias como domingos e feriados.",
+   "Com o Natal se aproximando, a pressão para se adaptar pode se intensificar, e a falta de diálogo pode complicar ainda mais a situação."
+  ],
+  "materia": "O lojista que descumprir regras ficará sujeito a multa (Alexsander Ferraz/ AT) Com o fim da escala 6x1, a principal saída para boa parte do comércio será reduzir o horário de funcionamento alguns dias por semana, ou simplesmente fechar as portas nos dias de vendas menores. Essa saída, entretanto, deve funcionar apenas para o varejo de rua. Nos shopping centers, o expediente vai de segunda a segunda, com o horário definido em contrato. O lojista que descumpre, fica sujeito a multa. E até agora, as donas dos empreendimentos não toparam sentar na mesa para negociar uma flexibilização, segundo as associações que representam as varejistas. \"Manter equipes completas, com uma jornada reduzida e a necessidade de garantir a cobertura durante todo o funcionamento do shopping, pode gerar um aumento significativo dos custos e exigir novas contratações. Para muitos pequenos e médios lojistas, esse impacto pode ser bastante difícil de absorver\", afirmou Mauro Franco, presidente da Associação Brasileira dos Lojistas Satélites (Ablos). Franco contou que a Ablos vem buscando diálogo com as administradoras e proprietárias dos centros de compras, representadas pela a Associação Brasileira de Shopping Centers (Abrasce). Segundo ele, a procura ocorrece desde antes mesmo da votação da mudança na escala de trabalho, mas sem sucesso. \"Não temos como simplesmente reduzir os horários de abertura das lojas. A Ablos vem solicitando diálogo com os shoppings, mas, até agora, não houve abertura para essa discussão. Além disso, pelos comunicados encaminhados pela Abrasce aos seus associados, não há sinalização de intenção de reduzir os horários de funcionamento\", apontou Franco. A Abrasce foi procurada pela reportagem, mas recusou o pedido de entrevista ou envio de manifestação por escrito. O presidente da Ablos defendeu que haja mais flexibilidade para o lojista definir o expediente. \"Uma possibilidade seria permitir ajustes nos horários de abertura e fechamento das lojas, considerando o comportamento do consumidor e a realidade de cada operação\", argumentou. Como exemplo, apontou que o fluxo de pessoas no período da manhã é extremamente baixo nos shoppings, portanto, daria condições para redução do expediente aí. Outro opção, segundo ele, é rever a obrigatoriedade de funcionamento aos domingos e feriados. \"Tornar a abertura nesses dias facultativa ajudaria muito na organização das escalas e na redução dos custos\", comentou. O presidente da Associação Comercial de São Paulo (ACSP), Alfredo Cotait Neto, considerou a situação dos lojistas de shoppings a mais complexa entre todos os setores. \"O horário vem do contrato de locação e das normas do empreendimento, às quais o lojista adere, e quem fecha fora dele pode ser multado. Ou seja, o lojista não tem autonomia para decidir quando abre e quando fecha\", observou. Para haver uma mudança no horário de funcionamento, seria necessário alterar o contrato, por aditivo entre lojista e empreendedor ou, no shopping em condomínio, por assembleia. Na avaliação de Cotait Neto, o shopping tende a manter o horário, ficando o lojista obrigado a ajustar a escala ou a contratar, com equipe reduzida nos momentos de menor movimento, concentrando a força de vendas nos picos, e com a escala 12x36 onde o regime se aplica. \"O fato é este: o horário é contratual, e a nova jornada chega às lojas em 16 de dezembro, no pico do Natal\", ressaltou, sinalizando pouca margem para negociações. Já o representante dos lojistas cobra diálogo. \"Não podemos tratar essa adaptação de forma isolada. Precisamos sentar à mesa, compartilhar as dificuldades e construir alternativas que considerem a realidade de todos. Lojistas e shopping centers dependem uns dos outros, e qualquer mudança que impacte a operação das lojas também terá reflexos na dinâmica e na sustentabilidade dos empreendimentos\", emendou o presidente da Ablos.",
+  "numeros": [
+   {
+    "valor": "16 de dezembro",
+    "rotulo": "início da nova escala"
+   }
+  ],
+  "fonte": "A Tribuna",
+  "categoria": "Negócios",
+  "publico": [
+   "Empresários",
+   "CLT",
+   "Autônomos"
+  ],
+  "dor": "aumento de custos e insegurança no comércio",
+  "angulo": "Entender como o novo cenário do varejo pode impactar seus negócios é crucial para evitar prejuízos e buscar alternativas mais flexíveis.",
+  "gancho": "A nova regra pode *impactar seu negócio*",
+  "ideias": [
+   "O que muda com o fim da escala 6x1?",
+   "Como shoppings afetam lojistas após a nova lei",
+   "Aumentos de custos: o que esperar para seu negócio"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "loja",
+  "potencial": 4,
+  "status": "nova",
+  "coletadoEm": "2026-11-28T14:50:44-03:00",
+  "url": "https://www.atribuna.com.br/noticias/brasil-e-economia/fim-da-escala-6x1-lojistas-avaliam-reduzir-expediente-mas-donas-de-shoppings-n-o-querem-papo-1.538356",
+  "publicadoEm": "2026-11-28T12:43:00-03:00",
+  "data": "2026-11-28",
+  "id": "2026-11-28-trader-07"
+ },
+ {
+  "segmento": "trader",
+  "titulo": "Mudanças no comércio: impacto no bolso dos lojistas",
+  "resumo": "O fim da escala 6x1 leva lojistas a repensar horários, mas shopping centers se recusam a negociar. Isso pode apertar as finanças de pequenos e médios negócios.",
+  "fatos": [
+   "O fim da escala 6x1 força lojistas a considerar redução do horário de funcionamento ou fechamento em dias de vendas menores.",
+   "Shopping centers mantêm expediente de segunda a segunda, conforme contrato, e faltam negociações para flexibilização.",
+   "Descumprir contrato pode resultar em multas para os lojistas.",
+   "A Associação Brasileira dos Lojistas Satélites (Ablos) tenta há meses dialogar com a Abrasce, mas não obteve resposta.",
+   "A nova jornada entra em vigor em 16 de dezembro, durante o período crucial de vendas de Natal.",
+   "Alterações no horário de funcionamento exigem aditivos contratuais ou assembleias nos shoppings.",
+   "Presidente da Ablos defende que mais flexibilidade ajudaria na gestão dos custos e escalas dos trabalhadores."
+  ],
+  "explicacao": [
+   "A mudança na jornada de trabalho, prevista para 16 de dezembro, afeta a operação dos lojistas, especialmente em shoppings.",
+   "A recusa das donas de shoppings em dialogar limita as opções dos lojistas, que precisam se adaptar às novas exigências contratuais.",
+   "Sem flexibilidade, lojistas enfrentarão dificuldades para cobrir custos, potencialmente comprometendo suas margens e sustentabilidade."
+  ],
+  "materia": "Com o fim da escala 6×1, a principal saída para boa parte do comércio será reduzir o horário de funcionamento alguns dias por semana, ou simplesmente fechar as portas nos dias de vendas menores. Essa saída, entretanto, deve funcionar apenas para o varejo de rua. Nos shopping centers, o expediente vai de segunda a segunda, com o horário definido em contrato. O lojista que descumpre, fica sujeito a multa. E até agora, as donas dos empreendimentos não toparam sentar na mesa para negociar uma flexibilização, segundo as associações que representam as varejistas. “Manter equipes completas, com uma jornada reduzida e a necessidade de garantir a cobertura durante todo o funcionamento do shopping, pode gerar um aumento significativo dos custos e exigir novas contratações. Para muitos pequenos e médios lojistas, esse impacto pode ser bastante difícil de absorver”, afirmou Mauro Franco, presidente da Associação Brasileira dos Lojistas Satélites (Ablos). Franco contou que a Ablos vem buscando diálogo com as administradoras e proprietárias dos centros de compras, representadas pela a Associação Brasileira de Shopping Centers ( Abrasce ). Segundo ele, a procura ocorrece desde antes mesmo da votação da mudança na escala de trabalho, mas sem sucesso. “Não temos como simplesmente reduzir os horários de abertura das lojas. A Ablos vem solicitando diálogo com os shoppings , mas, até agora, não houve abertura para essa discussão. Além disso, pelos comunicados encaminhados pela Abrasce aos seus associados, não há sinalização de intenção de reduzir os horários de funcionamento”, apontou Franco. A Abrasce foi procurada pela reportagem, mas recusou o pedido de entrevista ou envio de manifestação por escrito. O presidente da Ablos defendeu que haja mais flexibilidade para o lojista definir o expediente. “Uma possibilidade seria permitir ajustes nos horários de abertura e fechamento das lojas, considerando o comportamento do consumidor e a realidade de cada operação”, argumentou. Como exemplo, apontou que o fluxo de pessoas no período da manhã é extremamente baixo nos shoppings, portanto, daria condições para redução do expediente aí. Outro opção, segundo ele, é rever a obrigatoriedade de funcionamento aos domingos e feriados. “Tornar a abertura nesses dias facultativa ajudaria muito na organização das escalas e na redução dos custos”, comentou. O presidente da Associação Comercial de São Paulo (ACSP), Alfredo Cotait Neto, considerou a situação dos lojistas de shoppings a mais complexa entre todos os setores. “O horário vem do contrato de locação e das normas do empreendimento, às quais o lojista adere, e quem fecha fora dele pode ser multado. Ou seja, o lojista não tem autonomia para decidir quando abre e quando fecha”, observou. Para haver uma mudança no horário de funcionamento, seria necessário alterar o contrato, por aditivo entre lojista e empreendedor ou, no shopping em condomínio, por assembleia. Na avaliação de Cotait Neto, o shopping tende a manter o horário, ficando o lojista obrigado a ajustar a escala ou a contratar, com equipe reduzida nos momentos de menor movimento, concentrando a força de vendas nos picos, e com a escala 12×36 onde o regime se aplica. “O fato é este: o horário é contratual, e a nova jornada chega às lojas em 16 de dezembro, no pico do Natal”, ressaltou, sinalizando pouca margem para negociações. Já o representante dos lojistas cobra diálogo. “Não podemos tratar essa adaptação de forma isolada. Precisamos sentar à mesa, compartilhar as dificuldades e construir alternativas que considerem a realidade de todos. Lojistas e shopping centers dependem uns dos outros, e qualquer mudança que impacte a operação das lojas também terá reflexos na dinâmica e na sustentabilidade dos empreendimentos”, emendou o presidente da Ablos. Receba gratuitamente as newsletters do Money Times Alckmin, Fonteles, Moretti ou Durigan: quem pode recuperar a confiança do mercado no governo Lula? Usamos cookies para guardar estatísticas de visitas, pe",
+  "numeros": [
+   {
+    "valor": "16 de dezembro",
+    "rotulo": "início da nova jornada de trabalho"
+   }
+  ],
+  "fonte": "Money Times",
+  "categoria": "Negócios",
+  "publico": [
+   "Empresários",
+   "CLT",
+   "Autônomos"
+  ],
+  "dor": "aumento de custos e pressão sobre a margem de lucro",
+  "angulo": "Entender o impacto das mudanças na escala de trabalho é essencial para quem deseja se preparar para o mercado financeiro independente e sem amarras.",
+  "gancho": "Lojistas sob pressão: *mudança e recusa de negociação*",
+  "ideias": [
+   "Como a nova jornada impacta o comércio?",
+   "Lojistas em dificuldade: o que esperar?",
+   "Mudanças no shopping: o que fazer?"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "loja",
+  "potencial": 4,
+  "status": "nova",
+  "coletadoEm": "2026-11-28T14:50:44-03:00",
+  "url": "https://www.moneytimes.com.br/lojistas-avaliam-reduzir-expediente-mas-donas-de-shoppings-nao-querem-papo-jcav/",
+  "publicadoEm": "2026-11-28T09:13:17-03:00",
+  "data": "2026-11-28",
+  "id": "2026-11-28-trader-06"
+ },
+ {
+  "segmento": "trader",
+  "titulo": "Fim da escala 6x1 e seu impacto no comércio",
+  "resumo": "O fim da escala 6x1 traz preocupações sobre custos adicionais para lojeiros, especialmente os de shopping. A mudança, prevista para entrar em vigor em 16 de dezembro, coincide com o período de festas.",
+  "fatos": [
+   "O fim da escala 6x1 altera a jornada de trabalho no comércio brasileiro.",
+   "Lojistas de shoppings não conseguem reduzir horários devido a contratos rigorosos.",
+   "O presidente da Ablos, Mauro Franco, alerta para aumento significativo nos custos operacionais.",
+   "Pequenos e médios lojistas podem ter dificuldades financeiras para absorver essas mudanças.",
+   "A possibilidade de flexibilizar horários de funcionamento ainda está em negociação com as administradoras dos shoppings."
+  ],
+  "explicacao": [
+   "A alteração na jornada de trabalho, que entra em vigor em 16 de dezembro, impacta especialmente lojas de shopping que têm horários rígidos estabelecidos em contrato.",
+   "Enquanto lojas de rua podem ajustar seus horários, os shoppings exigem que os lojistas mantenham as portas abertas, aumentando custos com equipes completas.",
+   "A situação é complexa, pois os lojistas precisam equilibrar as escalas de trabalho e as exigências contratuais ao mesmo tempo que tentam manter os lucros durante as vendas de fim de ano."
+  ],
+  "materia": "Sem poder baixar as portas, lojistas de shopping temem conta mais alta com fim da escala 6x1 A possível redução da jornada de trabalho com o fim da escala 6x1 deve provocar mudanças na operação do comércio brasileiro . Para lojas de rua, uma das alternativas é reduzir o horário de funcionamento em dias de menor movimento ou até fechar as portas em determinadas datas da semana. Nos shopping centers, porém, essa adaptação pode ser mais complicada. Isso porque os lojistas que operam nesses empreendimentos precisam cumprir horários de funcionamento estabelecidos em contrato. Quem descumpre as regras pode estar sujeito a multas, o que limita a possibilidade de reduzir o expediente para adequar as escalas dos funcionários. O impasse preocupa representantes do setor, especialmente pequenos e médios comerciantes. Segundo Mauro Franco , presidente da Associação Brasileira dos Lojistas Satélites (Ablos), manter as lojas abertas durante todo o funcionamento dos shoppings, com jornadas menores para os funcionários, pode elevar significativamente os custos operacionais. \"Manter equipes completas, com uma jornada reduzida e a necessidade de garantir a cobertura durante todo o funcionamento do shopping, pode gerar um aumento significativo dos custos e exigir novas contratações. Para muitos pequenos e médios lojistas, esse impacto pode ser bastante difícil de absorver\", afirmou à agência Estadão Conteúdo A Ablos afirma que tenta abrir um canal de negociação com as administradoras e proprietárias dos centros comerciais, representadas pela Associação Brasileira de Shopping Centers (Abrasce). De acordo com Franco, as conversas são buscadas desde antes da votação da mudança na jornada de trabalho, mas ainda não avançaram. O principal pedido é dar mais autonomia aos lojistas para definir os horários de funcionamento. A ideia é permitir ajustes conforme o fluxo de consumidores e as particularidades de cada negócio. França preocupa investidores com queda do PIB e perspectiva negativa das três maiores agências de risco Da Faria Lima a Wall Street: o que os bancos esperam de Trabuco no Ministério da Fazenda \"Não temos como simplesmente reduzir os horários de abertura das lojas. A Ablos vem solicitando diálogo com os shoppings, mas, até agora, não houve abertura para essa discussão\", disse. Uma das alternativas levantadas pela associação seria flexibilizar o expediente nos períodos de menor circulação de consumidores. Franco cita as primeiras horas da manhã como exemplo de um intervalo em que o movimento costuma ser reduzido. Outra possibilidade seria rever a obrigatoriedade de funcionamento aos domingos e feriados. Para o presidente da Ablos, tornar a abertura nesses dias facultativa ajudaria os comerciantes a organizar as escalas e controlar os custos. A Abrasce, porém, não aceitou conceder entrevista nem enviar um posicionamento por escrito. Alfredo Cotait Neto, presidente da Associação Comercial de São Paulo (ACSP), também vê dificuldades para os lojistas de shopping centers. Isso porque o horário de funcionamento não é uma decisão que cabe exclusivamente ao comerciante. Ele está previsto no contrato de locação e nas normas do empreendimento, às quais o lojista precisa aderir. Para alterar essas condições, seria necessário negociar um aditivo contratual entre o comerciante e o empreendedor. Nos shoppings organizados sob o regime de condomínio, a mudança também poderia depender de aprovação em assembleia. Diante desse cenário, Cotait avalia que a tendência é que os empreendimentos mantenham os horários atuais e transfiram aos lojistas a responsabilidade de reorganizar as equipes. Os lojistas podem concentrar mais funcionários nos horários de pico e reduzir as equipes nos períodos de menor movimento. Outra alternativa é adotar a escala 12x36, quando aplicável. \"O fato é este: o horário é contratual, e a nova jornada chega às lojas em 16 de dezembro, no pico do Natal\", ressaltou. O calendário também é um fator de preocupação. A adaptação da operação t",
+  "numeros": [
+   {
+    "valor": "R$ 35 milhões",
+    "rotulo": "custo adicional anual para empresa com 10 mil funcionários"
+   }
+  ],
+  "fonte": "Seu Dinheiro",
+  "categoria": "Emprego e renda",
+  "publico": [
+   "Empresários",
+   "CLT",
+   "Autônomos"
+  ],
+  "dor": "Aumento nos custos operacionais e incertezas financeiras.",
+  "angulo": "Aprender a operar no mercado financeiro pode ser uma solução para lidar com esses novos desafios, criando novas fontes de renda independentes das adaptações do comércio.",
+  "gancho": "*Fim da escala 6x1* e o que muda nos",
+  "ideias": [
+   "Como o fim da escala 6x1 afeta seu negócio?",
+   "Lojistas enfrentam nova realidade com mudanças na jornada",
+   "Entenda o impacto do fim da escala 6x1"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "loja",
+  "potencial": 5,
+  "status": "nova",
+  "coletadoEm": "2026-11-28T14:50:44-03:00",
+  "url": "https://www.seudinheiro.com/2026/economia/fim-da-escala-6x1-deve-afetar-lojas-de-shopping-de-forma-diferente-do-comercio-de-rua-entenda-sama/",
+  "publicadoEm": "2026-11-28T09:58:38-03:00",
+  "data": "2026-11-28",
+  "id": "2026-11-28-trader-05"
  },
  {
   "segmento": "trader",
