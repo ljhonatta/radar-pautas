@@ -1,13 +1,14 @@
 {
  "trader": {
-  "ultimaColeta": "2026-11-28T14:50:44-03:00",
-  "novas": 6,
+  "ultimaColeta": "2026-11-28T19:19:43-03:00",
+  "novas": 3,
   "atualizadas": 0,
   "status": "ok",
-  "mensagem": "6 pauta(s) nova(s): Fim da escala 6x1 e seu impacto no comércio; Mudanças no comércio: impacto no bolso dos lojistas; Fim da Escala 6x1 traz desafios para lojistas.",
+  "mensagem": "3 pauta(s) nova(s): Fim da escala 6x1: bares vão sentir impacto financeiro; Fim da escala 6x1 impacta supermercados do ES; Fim da escala 6x1: um alerta para trabalhadores.",
   "falhas": [],
   "manual": false,
   "historico": [
+   "2026-11-28T19:19:43-03:00",
    "2026-11-28T14:50:44-03:00",
    "2026-11-28T00:37:22-03:00",
    "2026-11-27T20:51:52-03:00",
@@ -18,19 +19,19 @@
    "2026-11-26T00:49:28-03:00",
    "2026-11-25T20:56:47-03:00",
    "2026-11-25T16:38:48-03:00",
-   "2026-11-25T01:38:51-03:00",
-   "2026-11-24T21:17:03-03:00"
+   "2026-11-25T01:38:51-03:00"
   ]
  },
  "vpr": {
-  "ultimaColeta": "2026-11-28T14:50:44-03:00",
-  "novas": 4,
+  "ultimaColeta": "2026-11-28T19:19:43-03:00",
+  "novas": 7,
   "atualizadas": 0,
   "status": "ok",
-  "mensagem": "4 pauta(s) nova(s): IA transforma a jornada de compra no varejo; Crescimento nas vendas da Black Friday evidencia oportunidades de marketing; Como a Black Friday afeta suas vendas agora.",
+  "mensagem": "7 pauta(s) nova(s): Mudanças no consumo afetam suas vendas online; Black Friday 2026: e-commerce fatura R$ 5,45 bilhões; Black Friday alcança R$ 5,45 bilhões em vendas.",
   "falhas": [],
   "manual": false,
   "historico": [
+   "2026-11-28T19:19:43-03:00",
    "2026-11-28T14:50:44-03:00",
    "2026-11-28T00:37:22-03:00",
    "2026-11-27T20:51:52-03:00",
@@ -41,8 +42,7 @@
    "2026-11-26T00:49:28-03:00",
    "2026-11-25T20:56:47-03:00",
    "2026-11-25T16:38:48-03:00",
-   "2026-11-25T01:38:51-03:00",
-   "2026-11-24T21:17:03-03:00"
+   "2026-11-25T01:38:51-03:00"
   ]
  }
 }
