@@ -1,38 +1,14 @@
 {
  "trader": {
-  "ultimaColeta": "2026-11-29T15:21:26-03:00",
+  "ultimaColeta": "2026-11-29T19:25:08-03:00",
   "novas": 7,
   "atualizadas": 0,
   "status": "ok",
-  "mensagem": "7 pauta(s) nova(s): Fim da escala 6x1: desafios para empresas; Bares e restaurantes enfrentam reajuste de preços após nova lei; Novas regras do rotativo do cartão de crédito.",
-  "falhas": [
-   "Google Notícias 'Senado aprova empresas' (HTTPError)"
-  ],
-  "manual": false,
-  "historico": [
-   "2026-11-29T15:21:26-03:00",
-   "2026-11-28T23:42:38-03:00",
-   "2026-11-28T19:19:43-03:00",
-   "2026-11-28T14:50:44-03:00",
-   "2026-11-28T00:37:22-03:00",
-   "2026-11-27T20:51:52-03:00",
-   "2026-11-27T16:12:37-03:00",
-   "2026-11-27T00:51:05-03:00",
-   "2026-11-26T21:14:28-03:00",
-   "2026-11-26T16:19:02-03:00",
-   "2026-11-26T00:49:28-03:00",
-   "2026-11-25T20:56:47-03:00"
-  ]
- },
- "vpr": {
-  "ultimaColeta": "2026-11-29T15:21:26-03:00",
-  "novas": 8,
-  "atualizadas": 0,
-  "status": "ok",
-  "mensagem": "8 pauta(s) nova(s): TikTok Shop e a nova era do consumo online; Black Friday 2026: R$ 5,45 bilhões em vendas!; Mudanças no comportamento do consumidor afetam vendas.",
+  "mensagem": "7 pauta(s) nova(s): Fim da escala 6x1: caminho para novas oportunidades; Cultura em crise: captação de R$ 19,7 bi até 2026; Novos data centers para reforma tributária: impacto e desafios.",
   "falhas": [],
   "manual": false,
   "historico": [
+   "2026-11-29T19:25:08-03:00",
    "2026-11-29T15:21:26-03:00",
    "2026-11-28T23:42:38-03:00",
    "2026-11-28T19:19:43-03:00",
@@ -43,8 +19,30 @@
    "2026-11-27T00:51:05-03:00",
    "2026-11-26T21:14:28-03:00",
    "2026-11-26T16:19:02-03:00",
-   "2026-11-26T00:49:28-03:00",
-   "2026-11-25T20:56:47-03:00"
+   "2026-11-26T00:49:28-03:00"
+  ]
+ },
+ "vpr": {
+  "ultimaColeta": "2026-11-29T19:25:08-03:00",
+  "novas": 6,
+  "atualizadas": 0,
+  "status": "ok",
+  "mensagem": "6 pauta(s) nova(s): Black Friday 2026: crescimento nas vendas online e desafios; Black Friday: crescemos com estratégias de marketing eficazes; Black Friday decepciona varejistas alemães neste ano.",
+  "falhas": [],
+  "manual": false,
+  "historico": [
+   "2026-11-29T19:25:08-03:00",
+   "2026-11-29T15:21:26-03:00",
+   "2026-11-28T23:42:38-03:00",
+   "2026-11-28T19:19:43-03:00",
+   "2026-11-28T14:50:44-03:00",
+   "2026-11-28T00:37:22-03:00",
+   "2026-11-27T20:51:52-03:00",
+   "2026-11-27T16:12:37-03:00",
+   "2026-11-27T00:51:05-03:00",
+   "2026-11-26T21:14:28-03:00",
+   "2026-11-26T16:19:02-03:00",
+   "2026-11-26T00:49:28-03:00"
   ]
  }
 }
