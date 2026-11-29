@@ -1,6 +1,340 @@
 [
  {
   "segmento": "vpr",
+  "titulo": "Black Friday: alta nas vendas, queda no tíquete médio",
+  "resumo": "O comércio eletrônico brasileiro faturou R$ 5,45 bilhões na Black Friday de 2026, com um aumento de 3% em relação ao ano anterior. No entanto, o tíquete médio caiu 5,5%.",
+  "fatos": [
+   "O faturamento foi de R$ 5,45 bilhões na Black Friday de 2026, alta de 3%.",
+   "O número de pedidos cresceu 10,5%, alcançando 10,49 milhões de transações.",
+   "O tíquete médio reduziu de R$ 549,83 para R$ 519,79, uma queda de 5,5%.",
+   "As vendas de quinta e sexta-feira somaram R$ 8,39 bilhões, com um crescimento de 7,2% anualmente.",
+   "O segmento de eletrodomésticos liderou as vendas com R$ 794,1 milhões."
+  ],
+  "explicacao": [
+   "O aumento no faturamento reflete a busca por preços melhores pelos consumidores, que compraram com mais frequência mas gastaram menos por transação.",
+   "A queda no tíquete médio indica uma mudança no comportamento, priorizando compras em promoções.",
+   "Os dados mostram que a concorrência está forte, e com as vendas se antecipando para todo o mês, o planejamento de marketing é essencial para o sucesso comercial."
+  ],
+  "materia": "O número de pedidos cresceu 10,5%, alcançando 10,49 milhões de transações O comércio eletrônico brasileiro registrou faturamento de R$ 5,45 bilhões na Black Friday de 2026, realizada na última sexta-feira (27), volume 3% superior ao da edição anterior. O resultado corresponde a aproximadamente 4,5 vezes a média diária de vendas do setor neste ano, segundo levantamento da Neotrust, plataforma de inteligência de mercado da Confi. O número de pedidos cresceu 10,5%, alcançando 10,49 milhões de transações. Em contrapartida, o tíquete médio apresentou redução de 5,5%, passando de R$ 549,83 para R$ 519,79. Na avaliação do CEO da Confi, Pedro Chiamulera, os indicadores sinalizam um comportamento de consumo mais orientado pela busca de preços atrativos, com maior frequência de compras e menor desembolso por pedido. Considerando as vendas de quinta e sexta-feira (26 e 27), o faturamento chegou a R$ 8,39 bilhões, crescimento de 7,2% na comparação anual, com 19 milhões de pedidos registrados, alta de 18,7%. Somente na véspera da Black Friday, as vendas movimentaram R$ 2,94 bilhões, avanço de 16,1% em relação a 2025. O desempenho reforça a tendência de antecipação das compras e de distribuição das campanhas promocionais ao longo de novembro. Os eletrodomésticos lideraram o faturamento da Black Friday, com R$ 794,1 milhões em vendas, seguidos pelos segmentos de telefonia (R$ 451,8 milhões) e moda e acessórios (R$ 414,8 milhões). Beleza e perfumaria foi a categoria que mais contribuiu para a expansão das vendas, com crescimento de 21,2% e faturamento de R$ 293,2 milhões. Por outro lado, eletrônicos (-18,4%), informática (-13,9%) e games (-1,2%) registraram retração. O período noturno concentrou 35,6% das vendas do dia, movimentando R$ 1,94 bilhão. O maior volume de faturamento por hora foi registrado entre 19h e 20h, quando as transações somaram R$ 357,7 milhões, alta de 12,7% na comparação anual.",
+  "numeros": [
+   {
+    "valor": "10,49 milhões",
+    "rotulo": "transações realizadas"
+   },
+   {
+    "valor": "R$ 5,45 bilhões",
+    "rotulo": "faturamento na Black Friday"
+   },
+   {
+    "valor": "R$ 519,79",
+    "rotulo": "tíquete médio"
+   }
+  ],
+  "fonte": "Portal IN - Pompeu Vasconcelos",
+  "categoria": "Varejo",
+  "publico": [
+   "Empresários",
+   "Comércio local",
+   "Prestadores de serviço",
+   "Indústria"
+  ],
+  "dor": "perder vendas e não acompanhar novas tendências do mercado",
+  "angulo": "Entender o comportamento do consumidor é vital para ajustar estratégias de vendas e marketing, como gestão de redes e tráfego pago.",
+  "gancho": "*A Black Friday pode mudar seu negócio!*",
+  "ideias": [
+   "Estratégias para aumentar seu tíquete médio",
+   "Dados sobre a Black Friday que você precisa conhecer",
+   "Como se destacar na próxima grande campanha"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels"
+  ],
+  "cena": "calendario",
+  "potencial": 3,
+  "status": "nova",
+  "coletadoEm": "2026-11-28T23:42:38-03:00",
+  "url": "https://www.portalin.com.br/business/black-friday-movimenta-r-545-bilhoes-no-comercio-eletronico-brasileiro-alta-de-3/",
+  "publicadoEm": "2026-11-28T23:36:00-03:00",
+  "data": "2026-11-28",
+  "id": "2026-11-28-vpr-20"
+ },
+ {
+  "segmento": "vpr",
+  "titulo": "Nova gestão pode fortalecer marcas no varejo e consumo",
+  "resumo": "Movimentações recentes em grandes empresas indicam a importância de liderança forte no cenário do varejo. Mudanças na diretoria podem impactar os negócios e as vendas.",
+  "fatos": [
+   "Pizza Prime anunciou Renata Ozório como nova CEO, com quase 20 anos de experiência.",
+   "Gabriel Concon, fundador da marca, agora atua como chairman e presidente do Conselho.",
+   "Grupo Mirassol e Market4u também trocaram seus líderes, cada um com vasta experiência no setor.",
+   "Mudanças na liderança são uma tendência no varejo e podem afetar estratégias de vendas.",
+   "Uma boa gestão pode modernizar e dar nova direção para as empresas, impactando o desempenho financeiro."
+  ],
+  "explicacao": [
+   "As mudanças na liderança foram motivadas pela busca de novas estratégias para crescimento em um mercado competitivo.",
+   "Os novos CEOs trazem experiências diversas que podem ajudar a inovar e melhorar as operações da empresa.",
+   "Para empresários, isso sinaliza a necessidade de adaptação às novas realidades do mercado e a importância de um marketing eficiente."
+  ],
+  "materia": "A Mercado&Consumo traz, semanalmente, as principais movimentações registradas no corpo diretivo de empresas relacionadas ao varejo e ao consumo no Brasil. Nesta semana, a Pizza Prime anunciou sua nova CEO, o Grupo Mirassol confirmou a chegada de um novo CEO e o Market4u apresentou o novo líder da área de customer success (CS) Confira, a seguir, as principais mudanças anunciadas por grandes empresas nesta semana: Pizza Prime A Pizza Prime anunciou Renata Ozório como sua nova CEO. A executiva tem quase duas décadas de experiência no setor corporativo. Com a mudança, o fundador da marca, Gabriel Concon, passa a atuar como chairman e presidente do primeiro Conselho da empresa. A executiva iniciou a carreira nos setores farmacêutico e oncológico, com passagens por empresas como Audifar e Oncomed. Posteriormente, ampliou sua atuação para companhias como Valmari e Hello Mídia. Há cinco anos na Pizza Prime, ingressou na empresa para estruturar a operação de franquias. Desde então, passou pelos cargos de head de Franquias e COO até assumir a posição de CEO. Mirassol O Grupo Mirassol, empresa brasileira do setor de transporte e logística, anunciou Douglas Tacla como seu novo CEO. Com a mudança, Celso Salgueiro Filho, que até então ocupava o cargo, passa a integrar o Conselho de Administração. Com 42 anos de experiência profissional, Tacla tem trajetória nas áreas de gestão de operações logísticas e liderança de negócios na América Latina. O executivo acumula passagens por empresas como Bunge, DHL, Kuehne+Nagel e Maersk. Sua carreira começou aos 18 anos, em atividades operacionais, e evoluiu até a gestão estratégica de negócios. Na formação acadêmica, é mestre e doutor pela Universidade de São Paulo (USP), além de ter desenvolvido pesquisas de pós-doutorado na Unicamp e na USP. Market4u Leandro Karam, novo líder CS da Market4u O Market4u, rede de mercados autônomos, contratou Leandro Karam para liderar a área de customer success (CS) da companhia. Karam foi diretor pedagógico da Escola de Medicina e Ciências da Vida da Pontifícia Universidade Católica do Paraná (PUCPR) e integra o corpo docente do Harvard Macy Institute, ligado à Harvard Medical School. Fisioterapeuta, mestre e doutor em engenharia, o executivo também possui MBA em gestão de empresas pela Fundação Getulio Vargas (FGV) e especialização em gestão executiva educacional. Sua trajetória inclui o desenvolvimento de modelos de aprendizagem aplicados ao ambiente corporativo. Grupo Superlógica O Grupo Superlógica, especializado em soluções tecnológicas e financeiras para os mercados condominial e imobiliário, anunciou Patrícia Batagello como nova diretora de Tecnologia. Com mais de 18 anos de experiência na área, Patrícia atuou em cargos de arquitetura e engenharia em empresas como Gupy, Natura, Creditas, Inmetrics e Itaú. Fbiz A Fbiz, agência de publicidade e comunicação integrada, anunciou Leandro Lourenção como seu novo diretor-executivo de Criação. Com mais de 25 anos de experiência no mercado publicitário, Lourenção iniciou a carreira como redator e passou por agências como Ogilvy, Fallon, Lew’Lara\\TBWA, Talent, Africa, Y&R, Publicis e BETC Havas. Ao longo da carreira, desenvolveu campanhas para marcas como Santander, Heineken, Vivo, Itaú, Brahma, Nissan, Itaipava, Ferrero e Ipiranga. Absolar A Associação Brasileira de Energia Solar Fotovoltaica (Absolar) anunciou Tiago Soares como novo diretor técnico-regulatório da entidade. Com 20 anos de experiência no setor elétrico, Soares atuou em empresas e associações nas áreas de regulação, infraestrutura, políticas públicas e questões econômico-financeiras. Antes de chegar à Absolar, integrou por quase sete anos a diretoria da Associação Brasileira das Empresas de Transmissão de Energia Elétrica (Abrate). Também passou pela Isa Energia e pela antiga Eletrobras, atual Axia Energia. O executivo tem formação acadêmica pela Universidade Federal Fluminense (UFF), Coppead e Ibmec. Imagem: Divulgação O post Pizza Prime tem nova CEO; conf",
+  "numeros": [],
+  "fonte": "Mercado & Consumo",
+  "categoria": "Varejo",
+  "publico": [
+   "Empresários",
+   "Comércio local",
+   "Prestadores de serviço"
+  ],
+  "dor": "perda de competitividade e novos clientes sem inovação",
+  "angulo": "As recentes mudanças nas lideranças das empresas reforçam a importância de ter uma estratégia clara de marketing, que se atualize com as tendências do varejo e do consumo.",
+  "gancho": "Novo estilo de gestão: *O que esperar nas vendas?*",
+  "ideias": [
+   "Mudanças na liderança e seu reflexo nas vendas",
+   "O impacto de uma CEO na estratégia de marketing",
+   "Inovações no varejo e a importância da gestão"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "loja",
+  "potencial": 3,
+  "status": "nova",
+  "coletadoEm": "2026-11-28T23:42:38-03:00",
+  "url": "https://mercadoeconsumo.com.br/28/11/2026/gestao/pizza-prime-tem-nova-ceo-confira-outras-movimentacoes/",
+  "publicadoEm": "2026-11-28T07:00:34-03:00",
+  "data": "2026-11-28",
+  "id": "2026-11-28-vpr-19"
+ },
+ {
+  "segmento": "vpr",
+  "titulo": "Desafios do varejo: *relacionamento e tecnologia* são essenciais",
+  "resumo": "Com a redução do poder de compra e endividamento das famílias, o varejo precisa se adaptar. A integração entre canais e a tecnologia emergem como soluções viáveis.",
+  "fatos": [
+   "52% dos consumidores gastaram até R$ 300 na Black Friday, evidenciando a cautela nas compras.",
+   "Concorrência com marketplaces aumenta a pressão sobre lojas físicas para oferecer preços competitivos.",
+   "O planejamento dos lojistas deve integrar Black Friday e Natal, considerando a distribuição de gastos dos consumidores.",
+   "Small e médias empresas podem usar tecnologia para entender o perfil dos clientes e tomar decisões eficientes.",
+   "A inteligência artificial pode automatizar tarefas repetitivas e melhorar a experiência do cliente."
+  ],
+  "explicacao": [
+   "Com a consciente redução do poder de compra, o consumidor se torna mais seletivo em suas aquisições. O varejo precisa se reinventar, utilizando tecnologia e personalização para se destacar.",
+   "As lojas físicas enfrentam maior concorrência das grandes plataformas digitais, sendo essencial oferecer experiências diferenciadas e atendimento de qualidade.",
+   "O uso de ferramentas de CRM e inteligência artificial torna-se crucial para otimizar a gestão das vendas e estabelecer um relacionamento mais próximo com o consumidor."
+  ],
+  "materia": "Por Mateus Souza - sábado, 28 de Novembro de 2026 às 15:31 Leia mais notícias do Grupo A Hora no Google! É rápido e você não perde nada importante. O comércio entra na reta final de 2026 com desafios que vão além das tradicionais campanhas de fim de ano. A redução do poder de compra, o endividamento das famílias e a concorrência com grandes plataformas digitais exigem mudanças na forma de administrar e se relacionar com os consumidores. Ao mesmo tempo, o avanço da tecnologia e o uso da inteligência artificial abrem novas possibilidades para os negócios. O cenário foi tema do programa Negócios em Pauta, da Rádio A Hora 102,9 FM deste sábado, 28. O debate reuniu Vanderlei Pohl, vice-presidente de Comércio da CDL Lajeado; Raquel Scheid, gerente executiva da CDL Arroio do Meio; Pedro Carlessi, vice-presidente Comercial e de Comunicação da Acil; e Leonardo Taufer, conselheiro empresarial em Gestão e Estratégia. A avaliação dos participantes é de que o consumidor está mais cauteloso nas compras e seletivo na hora de gastar. Para Carlessi, o cenário econômico tem exigido atenção dos lojistas. “A gente tem visto muita apreensão. Economicamente, nosso poder de compra está reduzido, a gente sente isso no dia a dia”, observa. Na avaliação dele, a Black Friday evidenciou esse comportamento, com consumidores mais concentrados em descontos e compras de menor valor. Segundo dados mencionados durante o programa, 52% das pessoas gastaram até R$ 300 na data. Apesar disso, Carlessi vê no Natal uma oportunidade de recuperação, por envolver não apenas preços, mas também o hábito de presentear e a relação afetiva com a data. Pohl também aponta resultados abaixo das expectativas na Black Friday, embora alguns segmentos apresentem desempenho mais estável. Setores ligados à saúde, como óticas, mantêm uma demanda mais constante, enquanto o segmento de moda enfrenta dificuldades. Para ele, a concorrência com os marketplaces amplia a pressão sobre as lojas físicas, que não conseguem acompanhar todos os preços praticados no ambiente digital. Nesse contexto, o diferencial precisa estar no atendimento. “Boa parte da população ainda valoriza muito tocar o produto, enxergar, poder provar antes de comprar. Ter um bom atendimento faz muita diferença”, afirma Pohl. O dirigente defende investimentos na capacitação das equipes e na construção de canais de relacionamento que aproximem o consumidor do comércio local. A valorização da proximidade também é apontada por Raquel como um dos caminhos para fortalecer as empresas da região. Em Arroio do Meio, a CDL mantém, em parceria com a administração municipal, a campanha “Comprar Aqui é Show”, que busca estimular as compras no município e fidelizar os clientes. A promoção contempla 95 ganhadores e R$ 95 mil em premiações. Para a dirigente, a experiência oferecida pelas lojas locais pode fazer diferença diante da concorrência digital. “Nós temos o diferencial do olho no olho, porque venda é vínculo. As pessoas estão carentes e querem conversar; muitas vezes o comércio acaba sendo um psicólogo para o cliente”, comenta. Taufer, por sua vez, destaca que o planejamento dos lojistas precisa considerar a integração entre Black Friday e Natal, já que o consumidor distribui seus gastos entre novembro e dezembro. Ele também chama atenção para as particularidades da economia gaúcha, que apresenta crescimento do PIB, mas ainda enfrenta restrições no consumo. Entre os fatores estão o endividamento das famílias, a concentração da recuperação econômica no setor agropecuário e os efeitos da taxa Selic sobre as compras de bens de consumo. Diante disso, o especialista defende que os empresários olhem para dentro das próprias operações, com atenção especial aos estoques, às despesas e ao fluxo de caixa. “O grande desafio é o equilíbrio do saldo de caixa. O caixa dá fôlego”, resume. Segundo ele, uma gestão mais assertiva das compras permite atravessar os primeiros meses de 2027 com maior capacidade de negociação com fornecedores e condiçõ",
+  "numeros": [
+   {
+    "valor": "52",
+    "rotulo": "percentual de consumidores que gastaram até R$ 300 na Black Friday"
+   }
+  ],
+  "fonte": "Grupo A Hora",
+  "categoria": "Varejo",
+  "publico": [
+   "Comércio local",
+   "Empresários",
+   "Prestadores de serviço"
+  ],
+  "dor": "Temor de perder vendas e clientes para a concorrência digital",
+  "angulo": "O cenário atual exige que você, empresário, adote ferramentas digitais e planeje seu relacionamento com os consumidores para não ficar para trás no mercado.",
+  "gancho": "Como *a tecnologia pode salvar seu negócio*?",
+  "ideias": [
+   "O impacto da tecnologia no varejo",
+   "Como personalizar o atendimento ao cliente",
+   "Dicas para integrar e-commerce e lojas físicas"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "calendario",
+  "potencial": 3,
+  "status": "nova",
+  "coletadoEm": "2026-11-28T23:42:38-03:00",
+  "url": "https://grupoahora.net.br/conteudos/2026/11/28/varejo-aposta-em-relacionamento-e-tecnologia-para-enfrentar-desafios-de-2027/",
+  "publicadoEm": "2026-11-28T15:31:00-03:00",
+  "data": "2026-11-28",
+  "id": "2026-11-28-vpr-18"
+ },
+ {
+  "segmento": "vpr",
+  "titulo": "Você está preparado para o futuro do áudio doméstico?",
+  "resumo": "A experiência sonora se torna cada vez mais crucial no entretenimento doméstico. Conheça como isso pode impactar seu negócio.",
+  "fatos": [
+   "O mercado global de equipamentos de áudio deve crescer de 133 bilhões de dólares em 2026 para 220 bilhões em 2033.",
+   "A taxa de crescimento anual é de 7,4%, segundo a Grand View Research.",
+   "A demanda por áudio de alta qualidade agora é uma expectativa comum entre consumidores.",
+   "Plataformas de streaming educaram o público sobre a importância do áudio.",
+   "Fones de ouvido se tornaram dispositivos inteligentes e integrados ao dia a dia."
+  ],
+  "explicacao": [
+   "A mudança na percepção de áudio se deve à popularização das plataformas de streaming e ao avanço da tecnologia.",
+   "Os consumidores buscam experiências sonoras de alta qualidade em todos os dispositivos, não apenas em home theaters.",
+   "Sistema de inteligência artificial melhora a experiência do usuário, adaptando o áudio ao ambiente e conteúdo consumido."
+  ],
+  "materia": "O futuro do áudio doméstico: experiência sonora ganha protagonismo no entretenimento Quando pensamos em uma experiência de entretenimento doméstico, geralmente associamos esse fato a imagens e telas de TV. Mas para um ambiente realmente imersivo, o áudio de alta qualidade também é essencial. Embora não seja novo o desejo de montar um home theater e preencher a sala com som surround , uma técnica de reprodução de áudio que utiliza múltiplos canais e caixas de som para fazer o som parecer vir de todas as direções, o mercado de áudio atravessa uma nova fase de expansão. O que mudou foi o perfil de quem busca essa experiência: ela deixou de ser um nicho de entusiastas e passou a ser uma expectativa do consumidor comum . Esse crescimento é impulsionado por três movimentos que se reforçam. O primeiro é pela popularização das plataformas de streaming, que levaram para dentro de casa conteúdos produzidos com tecnologias espaciais, como o Dolby Atmos, e educaram o ouvido do público sobre o que é um bom som. O segundo é a integração cada vez mais fluida com ecossistemas de casas inteligentes, que faz do áudio uma parte natural da rotina doméstica, e não mais um equipamento isolado. O terceiro é a ascensão da indústria de games, cujos títulos de última geração dependem do áudio tridimensional para oferecer realismo e vantagem competitiva. Esses movimentos devem fazer o mercado global de equipamentos de áudio saltar de 133 bilhões de dólares em 2026 para 220 bilhões em 2033 , uma taxa de crescimento anual de 7,4%, segundo um estudo da consultoria Grand View Research. TVs e soundbars Na área das TVs, com telas cada vez mais finas, sobra pouco espaço para os alto-falantes, mas isso não significa som de baixa qualidade. Há um desafio curioso nesse movimento: enquanto os televisores ficam mais compactos e discretos (apesar de suas telas cada vez maiores), o consumidor espera cada vez mais do som. A resposta da indústria tem sido criar transdutores mais eficientes, caixas acústicas melhor projetadas, amplificadores mais potentes e processamento digital de sinal capaz de realçar a clareza dos diálogos , ampliar a sensação de espacialidade e reduzir distorções mesmo em volumes elevados. O resultado é uma mudança de lógica: em vez de exigir uma sala repleta de equipamentos, a experiência de cinema passa a caber na casa de qualquer pessoa, sem complicação. Nesse contexto, formatos como o Dolby Atmos e o DTS Virtual:X são bons exemplos da evolução do setor. Eles foram além do tradicional som surround horizontal e criaram uma bolha sonora tridimensional, ao introduzir a dimensão de altura no áudio , e hoje já são nativos nas TVs mais modernas. Esses dois formatos de áudio digital foram desenvolvidos para proporcionar um áudio surround, que reproduz sons vindos ao seu redor. Além disso, possuem um sistema multicanal, o que os diferencia do áudio estéreo tradicional, pois usam mais de dois canais para distribuir o som. Entre os benefícios oferecidos por esses formatos destacam-se o áudio tridimensional, que possibilita distinguir direção e intensidade do que é reproduzido nos vídeos, a compatibilidade com diversos modelos de televisão e soundbar , e o suporte para dispositivos e reprodutores de mídia. Na prática, isso significa que o som deixa de vir apenas da frente ou dos lados e passa a envolver o espectador por cima, fazendo com que o barulho de uma chuva, o voo de um helicóptero ou o eco de um estádio pareçam acontecer exatamente onde a cena indica. Esse avanço é relevante porque transforma a sala em uma extensão do ambiente exibido na tela, entregando realismo e precisão espacial sem exigir, necessariamente, a instalação de dezenas de caixas acústicas espalhadas pelo teto. É a democratização de uma experiência que, até pouco tempo, era exclusiva de quem tinha espaço e orçamento para um home theater completo. Fones de ouvido inteligentes Outra transformação importante é que o consumo de áudio não está mais restrito à sala de estar. O consumidor c",
+  "numeros": [
+   {
+    "valor": "133 a 220",
+    "rotulo": "milhões de dólares no mercado de áudio"
+   }
+  ],
+  "fonte": "Canaltech",
+  "categoria": "Varejo",
+  "publico": [
+   "Empresários",
+   "Comércio local",
+   "Prestadores de serviço"
+  ],
+  "dor": "Perda de competitividade por falta de inovação em áudio.",
+  "angulo": "Compreender a importância do áudio de qualidade pode impulsionar a transformação e inovação comercial, atraindo mais clientes para seu negócio.",
+  "gancho": "*Áudio de qualidade* é mais que uma tendência!",
+  "ideias": [
+   "Transforme sua loja com tecnologia de áudio.",
+   "A evolução do áudio e o futuro do mercado.",
+   "Como a qualidade sonora impacta suas vendas."
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "loja",
+  "potencial": 3,
+  "status": "nova",
+  "coletadoEm": "2026-11-28T23:42:38-03:00",
+  "url": "https://canaltech.com.br/casa-conectada/o-futuro-do-audio-domestico-experiencia-sonora-ganha-protagonismo-no-entretenimento/",
+  "publicadoEm": "2026-11-28T20:00:00-03:00",
+  "data": "2026-11-28",
+  "id": "2026-11-28-vpr-17"
+ },
+ {
+  "segmento": "vpr",
+  "titulo": "Black Friday: leve alta, mas mudanças no consumo",
+  "resumo": "A Black Friday de 2026 movimentou R$ 5,45 bilhões, com leve alta e queda no tíquete médio. Mudanças no comportamento do consumidor indicam a necessidade de estratégias mais sofisticadas para o varejo.",
+  "fatos": [
+   "A Black Friday de 2026 faturou R$ 5,45 bilhões, alta de 3% em relação a 2025.",
+   "Foram registrados 10,49 milhões de pedidos, crescimento de 10,5%.",
+   "O tíquete médio caiu para R$ 519,79, redução de 5,5%.",
+   "Na véspera, o faturamento foi de R$ 2,94 bilhões, avanço de 16,1%.",
+   "Os dois dias juntos movimentaram R$ 8,39 bilhões, alta de 7,2% em vendas.",
+   "O pico de vendas ocorreu entre 19h e 19h59, com R$ 357,7 milhões.",
+   "Setores como Beleza e Perfumaria tiveram crescimento expressivo de 21,2%."
+  ],
+  "explicacao": [
+   "A leve alta no faturamento reflete uma mudança no comportamento de consumo, onde os consumidores fazem mais pedidos, mas gastam menos por compra.",
+   "O crescimento das vendas na véspera da Black Friday mostra a antecipação das compras, exigindo estratégias comerciais distribuídas para manter o interesse do consumidor.",
+   "As categorias e setores que se destacaram apontam para a necessidade de adaptação das estratégias de marketing para o varejo, considerando a atenção aos preços."
+  ],
+  "materia": "A Black Friday de 2026 movimentou R$ 5,45 bilhões no comércio eletrônico brasileiro, leve alta de 3% ante o ano anterior, segundo dados da Confi, da Neotrust. Em comparação à média diária de faturamento do setor, o dia de compras mostou alta de 4,5 vezes, Ao longo das 24 horas, foram realizados 10,49 milhões de pedidos, alta de 10,5%. Já o tíquete médio caiu 5,5%, passando de R$ 549,83 para R$ 519,79. Para Pedro Chiamulera, CEO da Confi, a diferença entre o ritmo de crescimento dos pedidos e o do faturamento indica uma mudança no comportamento de compra. “O consumidor aproveitou a data para fazer mais pedidos, mas gastou menos, em média, por compra. Esse movimento sugere maior atenção aos preços e às oportunidades, com decisões de consumo que não necessariamente envolvem produtos de maior valor”, analisa. A véspera da Black Friday também mostrou papel importante no resultado. Na quinta-feira (26), o comércio eletrônico faturou R$ 2,94 bilhões, crescimento de 16,1% em relação ao mesmo dia equivalente de 2025. Somados, os dois dias movimentaram R$ 8,39 bilhões, avanço de 7,2%, com 19 milhões de pedidos, alta de 18,7%. De acordo com Léo Bicalho, diretor de Inteligência de Mercado da Neotrust, os resultados reforçam a consolidação da Black Friday como um período de vendas que ultrapassa a sexta-feira. “A diferença nas taxas de crescimento entre quinta e sexta-feira mostra como as vendas vêm sendo antecipadas ao longo do mês. Para o varejo, isso exige uma estratégia comercial mais distribuída, capaz de sustentar o interesse do consumidor ao longo de vários dias”, avalia. A noite foi o período de maior movimento da sexta-feira, concentrando 35,6% do faturamento diário, com R$ 1,94 bilhão em vendas, segundo a pesquisa. Também foi a faixa horária que apresentou o maior crescimento em relação à Black Friday de 2025, com avanço de 7,1%. O pico de vendas ocorreu entre 19h e 19h59, quando o comércio eletrônico movimentou R$ 357,7 milhões em uma única hora, volume 12,7% superior ao registrado no mesmo intervalo do ano anterior. Em 2025, o maior movimento havia ocorrido entre 11h e 11h59. Eletrodomésticos e telefonia lideram Entre os setores com maior faturamento, Eletrodomésticos liderou, com R$ 794,1 milhões movimentados na sexta-feira, crescimento de 6,1% em relação a 2025. Telefonia registrou R$ 451,8 milhões, alta de 4,7%, enquanto Moda e Acessórios somou R$ 414,8 milhões, acréscimo de 2,4%. Algumas categorias tiveram avanços mais expressivos. Beleza e Perfumaria cresceu 21,2%, alcançando R$ 293,2 milhões em faturamento, e foi o departamento que mais contribuiu positivamente para o crescimento do mercado na sexta-feira. Esporte e Lazer registrou alta de 11,5%, enquanto Saúde avançou 10,4%. Ar e Ventilação também cresceu, com alta de 7,2%. O desempenho foi mais heterogêneo em outras categorias. Eletrônicos recuou 18,4%, enquanto Informática registrou queda de 13,9% e Games teve retração de 1,2%",
+  "numeros": [
+   {
+    "valor": "5,45 bilhões",
+    "rotulo": "faturamento da Black Friday"
+   },
+   {
+    "valor": "10,49 milhões",
+    "rotulo": "pedidos realizados"
+   },
+   {
+    "valor": "5,5%",
+    "rotulo": "queda no tíquete médio"
+   }
+  ],
+  "fonte": "CNN Brasil",
+  "categoria": "Varejo",
+  "publico": [
+   "Comércio local",
+   "Empresários",
+   "Prestadores de serviço"
+  ],
+  "dor": "perda de vendas e clientes pela falta de estratégia",
+  "angulo": "Entender o comportamento do consumidor atual é crucial para manter sua empresa relevante e competitiva. Conheça soluções que podem ajudar sua estratégia de marketing.",
+  "gancho": "Leve alta na Black Friday, mas *mudanças no consumo*",
+  "ideias": [
+   "Reflexões sobre o comportamento do consumidor na Black Friday",
+   "Estratégias para o varejo na era digital",
+   "A importância do planejamento para grandes datas"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "calendario",
+  "potencial": 4,
+  "status": "nova",
+  "coletadoEm": "2026-11-28T23:42:38-03:00",
+  "url": "https://www.cnnbrasil.com.br/economia/money/negocios/black-friday-tem-leve-alta-no-faturamento-e-soma-r-545-bi-diz-pesquisa/",
+  "publicadoEm": "2026-11-28T15:21:27-03:00",
+  "data": "2026-11-28",
+  "id": "2026-11-28-vpr-16"
+ },
+ {
+  "segmento": "vpr",
+  "titulo": "A Black Friday de 2026 traz desafios ao varejo",
+  "resumo": "Com compras concentradas em marcas conhecidas, reclamações aumentam e refletem um consumidor cauteloso. O cenário exige adaptação do varejo às necessidades atuais dos clientes.",
+  "fatos": [
+   "Entre 25 e 27 de novembro de 2026, foram registradas 9.395 reclamações na Black Friday.",
+   "Mercado Livre, Amazon e iFood lideraram o ranking de reclamações, seguidos por Magazine Luiza e McDonald’s.",
+   "Edu Neves, CEO do Reclame Aqui, destacou a mudança e a desconfiança do consumidor diante das ofertas.",
+   "A maioria dos descontos nesse ano ficou entre 15% a 20%.",
+   "O iFood, McDonald's e 99Food somaram 566 queixas, superando o líder do ranking.",
+   "Ocorreram problemas como atrasos nas entregas e falhas de pagamento, impactando as compras.",
+   "A ampliação de ofertas do iFood para supermercados e farmácias também alterou o comportamento de compra."
+  ],
+  "explicacao": [
+   "O comportamento dos consumidores na Black Friday de 2026 refletiu um momento de orçamento apertado e cautela em relação às compras.",
+   "As reclamações indicam uma falta de confiança em meio às ofertas, que de agressivas passaram a ser consideradas normais.",
+   "Além da insatisfação com os serviços, os consumidores ainda enfrentaram desafios para concretizar suas compras."
+  ],
+  "materia": "Com o orçamento apertado e mais cauteloso diante das ofertas, o consumidor brasileiro concentrou suas compras na Black Friday 2026 em empresas já conhecidas. Nesse cenário, Mercado Livre, Amazon e iFood lideraram o ranking das marcas com mais reclamações na plataforma Reclame Aqui, seguidos por Magazine Luiza e McDonald’s. Entre as 12h de 25 de novembro e as 22h de 27 de novembro, foram registradas 9.395 reclamações relacionadas à data. Em duas edições recentes, o volume ultrapassou 14 mil queixas em cada uma, indicando um movimento menos intenso neste ano. “Estamos vivendo uma Black Friday diferente. De um lado, um consumidor que chega com o bolso muito afetado, com pouco crédito e já pensando nas contas de começo de ano. De outro, um varejo que vem encolhendo em volume de transações há mais de um ano. O resultado é uma data com poucas ofertas agressivas: a maior parte dos descontos está na casa dos 15% a 20%, que eram descontos normais do varejo e hoje viraram desconto de data especial”, afirma Edu Neves, CEO e cofundador do Reclame Aqui. Apesar do volume de queixas, oito das dez empresas listadas têm reputação Boa, Ótima ou RA1000 na plataforma. O número de reclamações também reflete o tamanho das operações durante períodos de maior movimento, enquanto a reputação considera a capacidade de resposta e resolução dos problemas. A presença de grandes marketplaces no ranking reforça a preferência por plataformas já conhecidas. Em um cenário de desconfiança em relação às ofertas e medo de golpes, o histórico das empresas pode funcionar como um fator importante na decisão de compra. Delivery Três empresas de alimentação aparecem entre as dez mais reclamadas: iFood, McDonald’s e 99Food. Juntas, somaram 566 queixas, superando o volume registrado pelo líder do ranking. O movimento indica uma mudança no uso dos aplicativos de delivery durante a Black Friday. Além das refeições, os consumidores recorreram às plataformas para comprar itens de supermercado, mercearia e farmácia, aproveitando oportunidades em produtos do dia a dia. No caso do iFood, a ampliação das ofertas para mercado e farmácia contribuiu para esse comportamento. Já no McDonald’s, a maior parte das reclamações está relacionada a pedidos feitos pelo aplicativo próprio da rede, e não necessariamente a compras intermediadas pelo iFood. Entre os problemas mais relatados estão atrasos nas entregas, itens faltantes e falhas no resgate de cupons. Pagamento A redução no volume de reclamações não significa ausência de interesse pelas compras. Produtos de maior valor continuaram no radar, mas parte dos consumidores encontrou dificuldades na conclusão dos pedidos. No Mercado Livre, os relatos envolveram compras de TVs e consoles já pagos que acabaram cancelados, cupons promocionais que não eram aplicados no fechamento e alterações de preços no carrinho. O PlayStation 5 esteve entre os produtos mais citados, impulsionado pela expectativa em torno do lançamento de GTA. No segmento de beleza, a WePink apostou no live commerce, formato de vendas ao vivo pelas redes sociais. A marca permaneceu entre as dez mais reclamadas, com queixas sobre instabilidade no aplicativo durante transmissões realizadas na noite de quinta-feira (26) e na virada para a Black Friday, além de dificuldades para concluir pagamentos . Mesmo com o orçamento restrito e a desconfiança em relação aos descontos, o consumidor continuou buscando oportunidades. O comportamento mostra que a intenção de compra permanece, mas está cada vez mais condicionada à capacidade de encontrar ofertas que caibam no bolso e concluir a transação sem obstáculos. Imagem: Envato O post Mercado Livre, Amazon e iFood lideram ranking de reclamações na Black Friday 2026 apareceu primeiro em Mercado&Consumo .",
+  "numeros": [
+   {
+    "valor": "9.395",
+    "rotulo": "reclamações registradas na Black Friday 2026"
+   },
+   {
+    "valor": "15 a 20",
+    "rotulo": "percentual dos descontos oferecidos"
+   },
+   {
+    "valor": "566",
+    "rotulo": "queixas de iFood, McDonald's e 99Food"
+   }
+  ],
+  "fonte": "Mercado & Consumo",
+  "categoria": "Varejo",
+  "publico": [
+   "Empresários",
+   "Comércio local",
+   "Prestadores de serviço"
+  ],
+  "dor": "vendas caindo e clientes insatisfeitos",
+  "angulo": "Essa situação ressalta a importância de ter uma estratégia clara de marketing digital, com ações focadas em atendimento e construção de confiança.",
+  "gancho": "Black Friday: *o que você precisa saber*",
+  "ideias": [
+   "Como as reclamações afetam suas vendas?",
+   "A importância de um bom atendimento na Black Friday!",
+   "Estratégias para aumentar a confiança do consumidor"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels"
+  ],
+  "cena": "calendario",
+  "potencial": 5,
+  "status": "nova",
+  "coletadoEm": "2026-11-28T23:42:38-03:00",
+  "url": "https://mercadoeconsumo.com.br/28/11/2026/black-friday/mercado-livre-amazon-e-ifood-lideram-ranking-de-reclamacoes-na-black-friday-2026/",
+  "publicadoEm": "2026-11-28T14:13:22-03:00",
+  "data": "2026-11-28",
+  "id": "2026-11-28-vpr-15"
+ },
+ {
+  "segmento": "vpr",
   "titulo": "Participação em evento sobre marketing digital é essencial",
   "resumo": "O Digitalize 2026 promete trazer insights valiosos sobre a atenção dos consumidores. As oficinas abordam inteligência artificial e vendas pelo WhatsApp, fundamentais para a adaptação dos negócios.",
   "fatos": [
@@ -796,6 +1130,161 @@
   "publicadoEm": "2026-11-27T17:33:26-03:00",
   "data": "2026-11-27",
   "id": "2026-11-28-vpr-01"
+ },
+ {
+  "segmento": "trader",
+  "titulo": "Defesa de adiamento na Reforma Tributária",
+  "resumo": "A CACB pede que a reforma tributária possa ter sua implementação postergada em um ano. A medida busca proteger os empresários e suas margens.",
+  "fatos": [
+   "A CACB defende um adiamento de um ano na reforma tributária.",
+   "A proposta visa dar mais tempo aos empresários para se adaptarem às novas regras.",
+   "A medida é importante para evitar pressões excessivas sobre os negócios."
+  ],
+  "explicacao": [
+   "A reforma tributária é um tema relevante que pode impactar diretamente os custos dos empresários.",
+   "O adiamento proposto pode proporcionar um período adicional para que mudanças sejam implementadas de forma gradual.",
+   "Para os profissionais, entender essas mudanças é crucial, pois o aumento dos impostos pode afetar a rentabilidade e a estabilidade dos negócios."
+  ],
+  "materia": "",
+  "numeros": [],
+  "fonte": "Capital News",
+  "categoria": "Impostos",
+  "publico": [
+   "Empresários",
+   "CLT",
+   "Autônomos"
+  ],
+  "dor": "Aumento da carga tributária sem prazo para adaptação",
+  "angulo": "A espera por essa reforma pode ser a oportunidade para aprender a lidar com impostos e otimizar suas finanças sem depender apenas do salário.",
+  "gancho": "*Reforma Tributária* pode impactar seu negócio!",
+  "ideias": [
+   "Adiar a Reforma Tributária: O que significa?",
+   "Como a reforma tributária afeta sua renda?",
+   "Limite seu risco: Prepare-se para a Reforma Tributária"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "imposto",
+  "potencial": 3,
+  "status": "nova",
+  "coletadoEm": "2026-11-28T23:42:38-03:00",
+  "url": "https://www.capitalnews.com.br/nacional/cacb-defende-adiamento-de-um-ano-na-implantacao-da-reforma-tributaria/450798",
+  "publicadoEm": "2026-11-28T18:21:00-03:00",
+  "data": "2026-11-28",
+  "id": "2026-11-28-trader-16"
+ },
+ {
+  "segmento": "trader",
+  "titulo": "A prorrogação da subvenção ao diesel e seu impacto",
+  "resumo": "O governo prorrogou por 30 dias a subvenção de R$ 2,12 por litro de diesel, com custo estimado de até R$ 10,5 bi. Essa medida busca mitigar os impactos das oscilações internacionais nos preços dos",
+  "fatos": [
+   "O governo renovou a subvenção ao diesel por 30 dias a partir de 28 de outubro.",
+   "O custo da prorrogação deve variar entre R$ 8 bilhões e R$ 10,5 bilhões.",
+   "Mais de 25% do diesel consumido no Brasil é importado, aumentando a exposição às flutuações internacionais.",
+   "A desoneração de tributos sobre gasolina e etanol também foi prorrogada.",
+   "As políticas de contenção de preços dos combustíveis geraram um impacto de aproximadamente R$ 75 bilhões em 2026."
+  ],
+  "explicacao": [
+   "A prorrogação visa reduzir os efeitos das oscilações no mercado internacional sobre os preços internos do diesel.",
+   "O governo busca evitar o repasse total da alta que afetaria diretamente consumidores e empresas.",
+   "Com a nova prorrogação, a movimentação fiscal é complexa, já que envolve subvenções e desonerações significativas para o setor."
+  ],
+  "materia": "Gostaria de receber as principais notÃ­cias do Brasil e do mundo? Gostaria de receber as principais notÃ­cias do Brasil e do mundo? Acesse seus artigos salvos em Minha Folha , sua Ã¡rea personalizada Acesse os artigos do assunto seguido na Minha Folha , sua Ã¡rea personalizada Gostaria de receber as principais notÃ­cias do Brasil e do mundo? VocÃª tem 7 acessos por dia para dar de presente. Qualquer pessoa que nÃ£o Ã© assinante poderÃ¡ ler. Assinantes podem liberar 7 acessos por dia para conteÃºdos da Folha. O governo federal prorrogou por mais 30 dias a subvenÃ§Ã£o de R$ 2,12 paga por litro de diesel comercializado no paÃ­s. A medida foi publicada em portaria pelo MinistÃ©rio da Fazenda nesta sexta-feira (27) e deve ter um custo extra de R$ 8 bilhÃµes a R$ 10,5 bilhÃµes, como mostrou a Folha . O objetivo, segundo a pasta, Ã© reduzir os impactos das oscilaÃ§Ãµes do mercado internacional sobre os preÃ§os dos combustÃ­veis no Brasil. \"A prorrogaÃ§Ã£o Ã© justificada pela persistÃªncia de restriÃ§Ãµes no mercado internacional de combustÃ­veis e seus efeitos particularmente relevantes para o Ã³leo diesel. No Brasil, mais de 25% do consumo domÃ©stico de diesel Ã© atendido por importaÃ§Ãµes, o que eleva a exposiÃ§Ã£o do paÃ­s Ã s condiÃ§Ãµes externas\", afirma a Fazenda, em nota. A medida passa a valer a partir deste sÃ¡bado (28), quando termina a vigÃªncia da MP (medida provisÃ³ria) que estabeleceu parte do benefÃ­cio. Com a subvenÃ§Ã£o prorrogada, o governo busca atenuar a volatilidade dos preÃ§os internacionais sobre os domÃ©sticos, evitando o repasse integral da alta. No fim do mÃªs passado, o Executivo jÃ¡ havia renovado por mais 30 dias a subvenÃ§Ã£o de R$ 2,12 paga por litro de diesel comercializado no paÃ­s. Em meados deste mÃªs, a Fazenda tambÃ©m prorrogou por mais 30 dias a desoneraÃ§Ã£o de tributos federais sobre a gasolina e o etanol , bem como a subvenÃ§Ã£o adicional para os produtores de etanol. Em 13 de novembro, porÃ©m, o governo decidiu retirar a subvenÃ§Ã£o extra de R$ 1,40 por litro de diesel importado. \"A portaria que trata da subvenÃ§Ã£o de R$ 1,40 ao diesel importado venceu e nÃ£o serÃ¡ renovada, sem prejuÃ­zos de reavaliaÃ§Ãµes futuras conforme necessÃ¡rio, a partir da evoluÃ§Ã£o dos preÃ§os de petrÃ³leo \", informou a Fazenda na ocasiÃ£o. A desoneraÃ§Ã£o foi anunciada pelo governo em 9 de outubro, a 16 dias do segundo turno das eleiÃ§Ãµes, e representou uma correÃ§Ã£o de rota apÃ³s o Executivo ensaiar a retirada gradual dos benefÃ­cios aos combustÃ­veis. A decisÃ£o de retomar os incentivos foi tomada apÃ³s novo aumento nos preÃ§os do petrÃ³leo. A medida mantÃ©m zerados os tributos federais sobre a gasolina (R$ 0,89 por litro) e sobre o etanol (R$ 0,19 por litro). JÃ¡ a subvenÃ§Ã£o ao etanol estÃ¡ em R$ 0,428 por litro. Na Ã©poca do anÃºncio, em outubro, o governo justificou a medida pela necessidade de manter o diferencial competitivo do etanol em relaÃ§Ã£o Ã gasolina, vantagem assegurada pela aprovaÃ§Ã£o da lei complementar 235 de 2016. Receba no seu email o que de mais importante acontece na economia; aberta para nÃ£o assinantes. Ao todo, as polÃ­ticas de contenÃ§Ã£o de preÃ§os dos combustÃ­veis jÃ¡ geraram um impacto nas contas de aproximadamente R$ 75 bilhÃµes neste ano. O valor ainda pode subir, pois nÃ£o considera a nova prorrogaÃ§Ã£o. \"O custo era estimado em R$ 10,5 bilhÃµes [por mÃªs], mas a gente tem verificado na execuÃ§Ã£o que esses valores giram um pouco abaixo. Na prÃ¡tica, temos visto algo na faixa entre R$ 8 bilhÃµes e R$ 10,5 bilhÃµes\", afirmou o ministro Bruno Moretti (Planejamento e OrÃ§amento) na Ãºltima quarta-feira. Segundo ele, o governo jÃ¡ incorporou Ã s projeÃ§Ãµes uma despesa de R$ 64 bilhÃµes a R$ 65 bilhÃµes em subvenÃ§Ãµes ao diesel , Ã gasolina e ao etanol implementadas ao longo do ano. AlÃ©m disso, as desoneraÃ§Ãµes de tributos subtraÃ­ram R$ 10 bilhÃµes em receitas. A premissa do governo era compensar esses gastos com as receitas extras obtidas com a alta do petrÃ³leo, em decorrÃ",
+  "numeros": [
+   {
+    "valor": "2,12",
+    "rotulo": "subvenção por litro de diesel"
+   },
+   {
+    "valor": "10,5 bilhões",
+    "rotulo": "custo estimado da prorrogação"
+   },
+   {
+    "valor": "75 bilhões",
+    "rotulo": "impacto nas contas pela contenção de preços"
+   }
+  ],
+  "fonte": "Folha Mercado",
+  "categoria": "Impostos",
+  "publico": [
+   "Empresários",
+   "CLT",
+   "Profissionais liberais",
+   "Autônomos",
+   "Aposentados"
+  ],
+  "dor": "preços elevados de combustíveis e inflação",
+  "angulo": "A atual situação demonstra que depender apenas de salários fixos pode não ser suficiente. Conhecer o mercado financeiro pode oferecer alternativas e segurança financeira, sem as amarras tradicionais.",
+  "gancho": "O impacto dos *preços do diesel no seu bolso*",
+  "ideias": [
+   "Como a subvenção ao diesel afeta sua conta?",
+   "Os efeitos indiretos da subvenção no custo de vida.",
+   "Descubra como o mercado financeiro pode ser sua saída."
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "calendario",
+  "potencial": 3,
+  "status": "nova",
+  "coletadoEm": "2026-11-28T23:42:38-03:00",
+  "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/11/governo-federal-renova-subvencao-ao-diesel-por-mais-30-dias-com-custo-de-ate-r-105-bi.shtml",
+  "publicadoEm": "2026-11-28T11:14:00-03:00",
+  "data": "2026-11-28",
+  "id": "2026-11-28-trader-15"
+ },
+ {
+  "segmento": "trader",
+  "titulo": "Fim da escala 6x1 gera debates sobre emprego e renda",
+  "resumo": "O fim da escala 6x1 levanta preocupações sobre o impacto econômico e na jornada de trabalho. Essa mudança pode afetar a renda de muitos trabalhadores, principalmente na área do comércio.",
+  "fatos": [
+   "O programa Agenda da Semana debateu o fim da escala 6x1 em Roraima.",
+   "O presidente do Sistema Fecomércio-Sesc-Senac em Roraima, Ademir dos Santos, analisou os efeitos econômicos dessa proposta.",
+   "A alteração pode impactar diretamente a renda dos trabalhadores com a jornada de trabalho.",
+   "O programa foi transmitido ao vivo pela Rádio Folha FM 100.3.",
+   "Roraima já enfrenta desafios como o apagão de energia e os efeitos do fenômeno El Niño."
+  ],
+  "explicacao": [
+   "A proposta de fim da escala 6x1 pode mudar drasticamente a rotina de trabalho de muitos profissionais.",
+   "Essa mudança, embora pensada para melhorar a qualidade de vida, pode reduzir a renda de trabalhadores que dependem dessa jornada.",
+   "Com isso, muitos podem se ver em situações financeiras difíceis, onde depender apenas do salário se torna arriscado.",
+   "É uma realidade que exige adaptação e reavaliação das fontes de renda."
+  ],
+  "materia": "Veja nossas notícias com mais destaque nas suas buscas. Veja nossas notícias com mais destaque nas suas buscas. O programa Agenda da Semana , da Rádio Folha FM 100.3, debate neste domingo, 29, a crise no fornecimento de energia em Roraima, os reflexos climáticos no campo e as discussões sobre a jornada de trabalho. Abrindo a programação, das 9h às 10h, o engenheiro Frederick Lins e Silva analisa as causas e os impactos do apagão de energia elétrica no estado. Na segunda hora, das 10h às 11h, o presidente da Agência de Defesa Agropecuária de Roraima (Aderr), José Carlos Markus , detalha os impactos do fenômeno El Niño na agropecuária local. Encerrando os debates, das 11h às 12h, o presidente do Sistema Fecomércio-Sesc-Senac em Roraima, Ademir dos Santos , avalia os efeitos econômicos da proposta pelo fim da escala 6×1. O programa é transmitido ao vivo pela Rádio Folha FM 100.3, pelo canal da emissora no YouTube e pelas redes sociais da Folha de Boa Vista . Veja nossas notícias com mais destaque nas suas buscas. Veja nossas notícias com mais destaque nas suas buscas. Netflix recebe novos filmes nesta semana; confira três dicas para assistir no fim de semana De drama histórico a suspense e romance, catálogo ganhou novidades entre os dias 25 e 27 de novembro Grupo Locômbia leva circuito teatral gratuito a três municípios do Amapá Programação ocorre de 29 de novembro a 5 de dezembro, com espetáculos e intercâmbios artísticos em Macapá, Mazagão e Ferreira Gomes Dica de série: ‘Blade Runner 2099’: nova série expande universo da ficção científica no Prime Video Com Michelle Yeoh e Hunter Schafer no elenco, minissérie se passa 50 anos após os acontecimentos de ‘Blade Runner 2049’ e apresenta uma Los Angeles transformada pela presença dos replicantes Roraima registra aumento de 894 casos de trabalho infantil em 2025 Estado está entre as nove unidades da Federação que tiveram crescimento, enquanto o Brasil apresentou redução de 9,2% e atingiu a menor taxa da série histórica Nós usamos cookies e outras tecnologias semelhantes para melhorar a sua experiência em nossos serviços. Ao continuar navegando, você concorda com essa condição. Políticas de Privacidade",
+  "numeros": [],
+  "fonte": "Folha BV",
+  "categoria": "Emprego e renda",
+  "publico": [
+   "CLT",
+   "Autônomos",
+   "Aposentados"
+  ],
+  "dor": "A perda de estabilidade financeira por conta de mudanças na jornada de trabalho.",
+  "angulo": "Entender o impacto do fim da escala 6x1 pode levar você a buscar novas habilidades que garantam sua renda.",
+  "gancho": "*Impacto no bolso* com o fim da escala 6x1",
+  "ideias": [
+   "Escala de trabalho e seus impactos financeiros",
+   "O que muda com o fim da escala 6x1?",
+   "Aprenda a diversificar seus ganhos no mercado financeiro"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "calendario",
+  "potencial": 4,
+  "status": "nova",
+  "coletadoEm": "2026-11-28T23:42:38-03:00",
+  "url": "https://www.folhabv.com.br/cotidiano/apagao-em-roraima-impactos-do-el-nino-e-fim-da-escala-6x1-sao-temas-do-agenda-da-semana-deste-domingo-29/",
+  "publicadoEm": "2026-11-28T19:00:00-03:00",
+  "data": "2026-11-28",
+  "id": "2026-11-28-trader-14"
  },
  {
   "segmento": "trader",
