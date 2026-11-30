@@ -1,13 +1,14 @@
 {
  "trader": {
-  "ultimaColeta": "2026-11-29T23:59:59-03:00",
-  "novas": 3,
+  "ultimaColeta": "2026-11-30T19:58:08-03:00",
+  "novas": 5,
   "atualizadas": 0,
   "status": "ok",
-  "mensagem": "3 pauta(s) nova(s): Mudanças na jornada de trabalho: o que esperar?; Créditos direcionados afetam juros e sua renda mensal; Micropensões: uma saída para trabalhadores informais.",
+  "mensagem": "5 pauta(s) nova(s): Fim da escala 6x1 pode impactar sua renda; Fim da escala 6x1: novas regras em breve; Aumentar preços é a saída para 87% dos restaurantes.",
   "falhas": [],
   "manual": false,
   "historico": [
+   "2026-11-30T19:58:08-03:00",
    "2026-11-29T23:59:59-03:00",
    "2026-11-29T19:25:08-03:00",
    "2026-11-29T15:21:26-03:00",
@@ -18,21 +19,19 @@
    "2026-11-27T20:51:52-03:00",
    "2026-11-27T16:12:37-03:00",
    "2026-11-27T00:51:05-03:00",
-   "2026-11-26T21:14:28-03:00",
-   "2026-11-26T16:19:02-03:00"
+   "2026-11-26T21:14:28-03:00"
   ]
  },
  "vpr": {
-  "ultimaColeta": "2026-11-29T23:59:59-03:00",
-  "novas": 3,
+  "ultimaColeta": "2026-11-30T19:58:08-03:00",
+  "novas": 5,
   "atualizadas": 0,
   "status": "ok",
-  "mensagem": "3 pauta(s) nova(s): Natal 2026: 63 milhões vão fazer bicos; Black Friday 2026: e-commerce movimenta R$ 5,64 bilhões; Como a Black Friday 2026 impacta seu negócio?.",
-  "falhas": [
-   "Google Notícias 'inteligência artificial pequenas empresas' (HTTPError)"
-  ],
+  "mensagem": "5 pauta(s) nova(s): TikTok supera Google em compras online entre jovens; Descontos na renegociação de dívidas de energia; E-commerce em alta: Black Friday 2026 movimenta R$ 11,66 bilhões.",
+  "falhas": [],
   "manual": false,
   "historico": [
+   "2026-11-30T19:58:08-03:00",
    "2026-11-29T23:59:59-03:00",
    "2026-11-29T19:25:08-03:00",
    "2026-11-29T15:21:26-03:00",
@@ -43,8 +42,7 @@
    "2026-11-27T20:51:52-03:00",
    "2026-11-27T16:12:37-03:00",
    "2026-11-27T00:51:05-03:00",
-   "2026-11-26T21:14:28-03:00",
-   "2026-11-26T16:19:02-03:00"
+   "2026-11-26T21:14:28-03:00"
   ]
  }
 }
