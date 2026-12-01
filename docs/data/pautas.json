@@ -1,6 +1,277 @@
 [
  {
   "segmento": "vpr",
+  "titulo": "A necessidade de estratégias de marketing na indústria farmacêutica",
+  "resumo": "A nova caneta emagrecedora da Althaia destaca a necessidade de um marketing eficaz. O lançamento ocorrerá em um mercado em expansão, que exige agilidade na comunicação e estratégias de venda.",
+  "fatos": [
+   "A Althaia, farmacêutica em Atibaia (SP), recebeu aprovação da Anvisa para a caneta emagrecedora Moduclick.",
+   "A previsão de disponibilidade do produto nas farmácias é para 2026.",
+   "O mercado de fármacos GLP-1 cresceu 70% em um ano, movimentando R$ 14,8 bilhões.",
+   "O medicamento será oferecido em três concentrações diferentes, conforme prescrição médica.",
+   "A Anvisa também aprovou um medicamento oral da classe GLP-1, o Wegovy, que agora pode ser administrado em forma de comprimido."
+  ],
+  "explicacao": [
+   "O crescimento do mercado de fármacos para emagrecimento representa uma oportunidade para empresas como a Althaia. Com a chegada da caneta em 2026, a marca precisa se preparar para um marketing que comunique eficácia e inovação.",
+   "Com a alta competitividade no setor, é vital que a Althaia utilize estratégias robustas de marketing digital e promoção para garantir a visibilidade do produto.",
+   "A comunicação constante com os consumidores e a gestão eficiente das redes sociais e anúncios serão cruciais para maximizar o impacto do lançamento e acelerar as vendas no varejo."
+  ],
+  "materia": "A Althaia, indústria farmacêutica brasileira com sede em Atibaia (SP), obteve aprovação da Agência Nacional de Vigilância Sanitária ( Anvisa ) para o registro do Moduclick, caneta emagrecedora à base de semaglutida indicada para o tratamento da obesidade. O aval confirma os requisitos de segurança, eficácia e qualidade do medicamento. Com previsão de chegada às farmácias ainda em 2026, o medicamento marca a entrada da Althaia no mercado de fármacos da classe GLP-1. A companhia divulgará posteriormente informações sobre preços, apresentações comerciais e distribuição. Moduclick “Identificamos nesse mercado uma oportunidade de colocar nossa experiência e nossa capacidade de inovação a serviço de uma necessidade concreta da população”, afirma Jairo Yamamoto, CEO do Grupo Althaia. O medicamento estará disponível em três concentrações: 1,34 mg/mL, 2,27 mg/mL e 3,20 mg/mL, que contemplam diferentes etapas do tratamento, conforme prescrição médica. A entrada da Althaia nessa categoria ocorre em um momento de expansão do mercado brasileiro de GLP-1 . Nos 12 meses encerrados em outubro de 2026, o segmento movimentou R$ 14,8 bilhões no varejo farmacêutico, alta de aproximadamente 70% em relação ao mesmo período do ano anterior, segundo dados da IQVIA. Com 16 anos de atuação, mais de 200 produtos entre medicamentos e suplementos e presença em mais de 74 mil farmácias no Brasil, o Grupo Althaia pretende utilizar sua estrutura comercial e de distribuição para ampliar a disponibilidade do medicamento em diferentes regiões do País. Medicamento oral Em paralelo, a Anvisa aprovou o registro da versão oral do Wegovy (semaglutida) , medicamento da classe dos GLP-1. Até então, o produto estava disponível no Brasil apenas em solução injetável para administração subcutânea. O produto é indicado para o tratamento da obesidade e do sobrepeso (associado a comorbidades) em adultos, como complemento a uma dieta saudável e à prática de atividade física. O medicamento é o primeiro agonista do hormônio glucagon tipo 1 (GLP-1) em formato oral aprovado para uso no País. A nova apresentação prevê administração de comprimidos uma vez ao dia, com escalonamento progressivo de dosagem, iniciando com 1,5 miligramas (mg) e avançando para 4 mg e 9 mg, até atingir a dose diária de manutenção recomendada, fixada em 25 mg. Imagens: Divulgação O post Farmacêutica brasileira obtém aval da Anvisa para vender caneta emagrecedora apareceu primeiro em Mercado&Consumo .",
+  "numeros": [
+   {
+    "valor": "R$ 14,8 bilhões",
+    "rotulo": "movimentação do mercado GLP-1"
+   },
+   {
+    "valor": "70%",
+    "rotulo": "crescimento em relação ao ano anterior"
+   }
+  ],
+  "fonte": "Mercado & Consumo",
+  "categoria": "Varejo",
+  "publico": [
+   "Indústria",
+   "Comércio local"
+  ],
+  "dor": "perda de participação no emergente mercado de emagrecimento",
+  "angulo": "A crescente concorrência evidencia a necessidade de estratégias de marketing e gerenciamento de presença digital para captar a atenção do público-alvo.",
+  "gancho": "Prepare-se: *o mercado de emagrecimento* vem crescendo!",
+  "ideias": [
+   "Como o marketing pode garantir a presença no mercado?",
+   "A importância de estar visível no varejo farmacêutico",
+   "Prepare-se para a nova onda do emagrecimento!"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "funil",
+  "potencial": 3,
+  "status": "nova",
+  "coletadoEm": "2026-12-01T07:16:13-03:00",
+  "url": "https://mercadoeconsumo.com.br/30/11/2026/economia/farmaceutica-brasileira-obtem-aval-da-anvisa-para-vender-caneta-emagrecedora/",
+  "publicadoEm": "2026-11-30T16:44:22-03:00",
+  "data": "2026-11-30",
+  "id": "2026-12-01-vpr-11"
+ },
+ {
+  "segmento": "vpr",
+  "titulo": "A importância da IA no setor financeiro para negócios",
+  "resumo": "A adoção da inteligência artificial no setor financeiro vai além da experimentação, visando a eficiência operacional e resultados mensuráveis. Entender essa integração é crucial para a competitividade dos negócios.",
+  "fatos": [
+   "A evolução da IA no mercado financeiro transforma a experimentação em operação em escala.",
+   "Desafios como dados fragmentados e segurança cibernética são decisivos para essa integração.",
+   "Bancos precisam conectar IA a sistemas legados e dados proprietários para gerar eficiência.",
+   "A capacidade de integrar a IA aos processos define o sucesso do uso dessa tecnologia.",
+   "Mudanças na arquitetura de dados e uma abordagem colaborativa são essenciais para a modernização."
+  ],
+  "explicacao": [
+   "A integração da IA no setor financeiro demanda que instituições conectem suas operações a dados e processos existentes. Essa conexão garante que a tecnologia opere de maneira eficaz e segura.",
+   "A modernização não se limita a novas interfaces, mas implica a criação de um ambiente onde dados são organizados e acessíveis.",
+   "Com isso, a tecnologia pode não apenas responder a perguntas, mas também executar tarefas complexas, gerando valor real para os negócios."
+  ],
+  "materia": "A IA no setor financeiro entrou em uma nova fase. E, nos últimos meses, o mercado mostrou que a questão já não é apenas experimentar inteligência artificial, mas transformá-la em capacidade operacional com escala, segurança e retorno mensurável. Nesse sentido, é válido destacar que a evolução dos agentes transacionais, do Open Finance e do comércio agêntico amplia as possibilidades, mas também expõe desafios que vão muito além dos modelos de IA. Dados fragmentados, sistemas legados, governança, infraestrutura e segurança cibernética aparecem como pontos decisivos para essa transição. Ao mesmo tempo, a tecnologia impulsiona mudanças na estrutura organizacional, o que incentiva uma atuação mais integrada entre as áreas de negócio e produto. Nesse cenário, o verdadeiro diferencial está em criar as condições para que a IA generativa no setor financeiro opere com confiança, responsabilidade e impacto real no negócio. Para conhecer os insights do evento, leia até o final para preparar seu banco para o futuro. Bancos e instituições financeiras precisam conectar a tecnologia da inteligência artificial generativa a sistemas legados, dados proprietários, APIs e processos que envolvem risco, compliance e atendimento ao cliente. Sem essa integração completa, o protótipo pode até demonstrar potencial, mas não necessariamente gerar eficiência ou retorno financeiro. Dessa forma, um dos desafios é transformar os pilotos isolados em soluções integradas, com governança, segurança, capacidade transacional e impacto mensurável na operação. Afinal, testar um agente de IA em uma jornada controlada é muito diferente de colocá-lo para operar em escala. Outro desafio está na organização. Quando produto, negócio, tecnologia e risco trabalham de forma excessivamente sequencial, a inovação perde velocidade. Sem falar que a expansão também exige definir a identidade do agente, seus limites de atuação, regras de consentimento, registros de auditoria e responsáveis por eventuais erros. Ou seja, quanto maior a autonomia da IA no setor financeiro, maior a necessidade de supervisão proporcional ao risco . Por isso, a evolução dos agentes de IA em bancos depende menos de demonstrações isoladas e mais da capacidade de incorporá-los à operação e aos pagamentos. Isso porque o objetivo não é apenas responder a perguntas, mas executar tarefas, consultar informações confiáveis e, quando autorizado, realizar ações dentro de limites bem definidos. Para médias e grandes empresas, essa lógica é igualmente relevante. Uma infraestrutura financeira preparada para integrar dados, sistemas, meios de pagamento e agentes permite que a inteligência artificial deixe de ser apenas uma camada experimental e passe a apoiar processos críticos com mais eficiência, controle e escala. De toda forma, é indispensável saber como mensurar o sucesso de um projeto antes mesmo de colocá-lo em operação. Para avaliar, mensure o impacto dos agentes nos resultados do negócio, e não apenas o volume de interações ou o consumo de tokens. Indicadores como redução de tarefas manuais, tempo de resolução, produtividade, retenção e satisfação do cliente ajudam a identificar se a tecnologia produz valor real para a operação . Essa avaliação deve começar antes da implementação dos agentes de IA no setor financeiro. E os motivos são expressivos, como estabelecer uma linha de base para comparar o desempenho anterior com os resultados obtidos após a adoção da solução. Também é importante identificar quais foram as jornadas impactadas e separar o efeito do agente de outros fatores que influenciam o resultado, como: – mudanças nos processos; – sazonalidade da demanda; – campanhas comerciais; – alterações no perfil dos clientes. Dessa forma, a instituição consegue avaliar com mais precisão o que realmente melhorou, o valor gerado e se é possível ampliar o investimento em IA no setor financeiro com segurança. Essa experiência reforça um ponto essencial: expandir a IA em bancos exige acompanhar não apenas as funçõe",
+  "numeros": [
+   {
+    "valor": "segurança 100%",
+    "rotulo": "Necessidade de supervisão proporcional ao risco"
+   }
+  ],
+  "fonte": "E-Commerce Brasil",
+  "categoria": "Inteligência artificial",
+  "publico": [
+   "Empresários",
+   "Comércio local",
+   "Prestadores de serviço",
+   "Profissionais liberais",
+   "Indústria"
+  ],
+  "dor": "Temor de não otimizar investimentos em tecnologia",
+  "angulo": "A complexidade da integração da IA em finanças ressalta a importância de uma gestão estratégica eficiente. Conheça nossos serviços de automação e apoio técnico.",
+  "gancho": "Como *integrar IA* à sua operação financeira?",
+  "ideias": [
+   "Transforme sua operação com IA hoje",
+   "IA: O futuro das finanças está aqui",
+   "Desafios da IA em finanças para sua empresa"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels"
+  ],
+  "cena": "calendario",
+  "potencial": 3,
+  "status": "nova",
+  "coletadoEm": "2026-12-01T07:16:13-03:00",
+  "url": "https://www.ecommercebrasil.com.br/artigos/ia-no-setor-financeiro-da-experimentacao-a-escala",
+  "publicadoEm": "2026-12-01T06:00:00-03:00",
+  "data": "2026-12-01",
+  "id": "2026-12-01-vpr-10"
+ },
+ {
+  "segmento": "vpr",
+  "titulo": "Carrefour inova com compras *via IA*, mas e você?",
+  "resumo": "O Carrefour se tornou o primeiro varejista de alimentos do Brasil a integrar compras via inteligência artificial com o Google. Essa decisão pode impactar seu negócio.",
+  "fatos": [
+   "O Carrefour lançou o Modo IA do Google em 30 de novembro, permitindo compras via conversa.",
+   "Clientes descrevem o que desejam comprar e a IA monta o carrinho automaticamente.",
+   "A ferramenta oferece alternativas caso um item esteja indisponível.",
+   "A nova função está disponível apenas em regiões atendidas pelo e-commerce do Carrefour.",
+   "O Sam's Club e o Atacadão terão a função até início de 2027.",
+   "70% dos consumidores brasileiros já usam IA semanalmente ou diariamente para serviços."
+  ],
+  "explicacao": [
+   "A adoção da IA pelo Carrefour reflete uma tendência crescente no varejo que busca atender a demanda dos consumidores por experiências mais personalizadas.",
+   "A integração com ferramentas de IA pode otimizar as compras, facilitando o processo e tornando-o mais eficiente.",
+   "Se sua empresa não acompanhar essa tendência, corre o risco de perder clientes para concorrentes que oferecem inovação."
+  ],
+  "materia": "A integração com o Modo IA do Google permite montar o carrinho de compras só com uma conversa. O Carrefour passou a oferecer, na segunda-feira (30 de novembro), compras por inteligência artificial integradas ao Modo IA da Busca do Google. A rede se tornou a primeira varejista de alimentos do Brasil conectada à ferramenta, que monta o carrinho a partir de uma conversa. O Google tinha anunciado a parceria na quarta-feira (25 de novembro), durante o evento Casa Verão, em São Paulo. A integração usa o recurso Apps Conectados do Modo IA do Google no Brasil , que vincula serviços de empresas à conversa com a inteligência artificial. O cliente descreve o que precisa comprar, da lista do mês aos ingredientes de uma receita ou até o cardápio de uma festa. A ferramenta monta um carrinho com preços e estoque da loja que atende o endereço cadastrado. Antes de fechar o pedido, dá para ajustar quantidades, trocar marcas e excluir produtos que o cliente já tem em casa. Se um item estiver indisponível, o sistema sugere alternativas. A compra é concluída fora do Modo IA, no aplicativo ou no site do Carrefour, com escolha entre entrega e retirada em loja. No primeiro acesso, o cliente precisa fazer login e autorizar a conexão entre os serviços. \"Com essa nova integração, o cliente diz o que quer fazer e o carrinho se monta sozinho\", disse Aydes Marques, diretor de dados (CDO) do Grupo Carrefour Brasil, na segunda-feira (30 de novembro). A integração vale, por enquanto, só para as regiões já atendidas pelo e-commerce do Carrefour. A previsão é chegar ao Sam's Club e ao Atacadão no início de 2027. O Carrefour também aderiu ao Universal Commerce Protocol (UCP) , padrão aberto do Google para agentes de IA fazerem compras online. A Walmart já usa o mesmo sistema. O movimento faz parte de uma aposta maior do Google em tornar as respostas de IA um novo canal de vendas no Brasil , à medida que a busca tradicional perde espaço. \"A Busca faz o trabalho pesado de cruzar informações e preparar tudo para você\", diz Leonardo Marassi, gerente de parcerias estratégicas do Google. Segundo pesquisa do Google com a Netquest, 70% dos consumidores brasileiros de serviços já usam IA semanalmente ou todos os dias, mas a decisão final de compra continua sendo do usuário , não da máquina. Um levantamento anterior já mostrava que quase metade dos brasileiros usa IA para decidir compras online . O cliente descreve o que precisa no Modo IA do Google, e a ferramenta monta um carrinho com preços e estoque da loja que atende seu endereço. Fora do Modo IA, no aplicativo ou site do Carrefour, com escolha entre entrega e retirada em loja. Não. Vale só nas regiões já atendidas pelo e-commerce do Carrefour; Sam's Club e Atacadão devem ganhar a função no início de 2027. Sim. No primeiro acesso, o cliente faz login na conta do Carrefour e autoriza a conexão entre os serviços. Sim, a Walmart também aderiu ao Universal Commerce Protocol, o mesmo padrão adotado pelo Carrefour. Encontrou um erro nesta matéria? Avise a redação . Se você selecionar o trecho errado antes de clicar, ele vai junto. Mande sua pergunta sobre esta matéria. Nossa redação responde e você recebe um e-mail quando a resposta for publicada aqui. Acesse sua conta TV Sim e participe da conversa Projeto liga dutos de Goiás a Rondonópolis e cria rota reversa para etanol Comissão rejeitou o cabotegravir por 10 votos a 3 após impasse sobre preço Polícia Civil apura causa da morte de Verônica Rodrigues em Lagoa Santa BCM negocia financiamento do projeto Ema antes de regra americana de 2027 Regra, criada em 2025, vale para turismo, negócios e trânsito por até 30 dias Praia Grande, Santos e Guarujá concentram as maiores projeções da região para o verão 2026/2027. As importações saltaram de 176,1 mil para 1,007 milhão de toneladas entre 2023 e 2025, segundo a Secex. O texto amplia os poderes do Cade sobre Google, Meta, Amazon e outras gigantes da tecnologia.",
+  "numeros": [
+   {
+    "valor": "70",
+    "rotulo": "percentual de consumidores usando IA semanalmente"
+   }
+  ],
+  "fonte": "TV Sim Brasil",
+  "categoria": "Varejo",
+  "publico": [
+   "Empresários",
+   "Comércio local",
+   "Prestadores de serviço"
+  ],
+  "dor": "perder clientes para concorrentes mais inovadores",
+  "angulo": "Entender como a inovação em compras pode impactar suas vendas é fundamental para não ficar para trás no mercado.",
+  "gancho": "Você está preparado para essa *nova era de compras*?",
+  "ideias": [
+   "Você já pensou em automatizar suas vendas?",
+   "Como a IA pode transformar seu negócio?",
+   "O futuro das compras já chegou, e você?"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "celular",
+  "potencial": 4,
+  "status": "nova",
+  "coletadoEm": "2026-12-01T07:16:13-03:00",
+  "url": "https://tvsimbrasil.com.br/brasil/tecnologia/noticia/2026/11/30/carrefour-1o-varejista-alimentos-brasil-compras-ia",
+  "publicadoEm": "2026-11-30T20:22:47-03:00",
+  "data": "2026-11-30",
+  "id": "2026-12-01-vpr-09"
+ },
+ {
+  "segmento": "vpr",
+  "titulo": "Mudança na inflação irá afetar seu negócio",
+  "resumo": "Em 2027, o cálculo da inflação oficial mudará, impactando o perfil de consumo das famílias. Isso pode alterar sua estratégia de vendas e atender melhor aos novos hábitos dos consumidores.",
+  "fatos": [
+   "A partir de 2027, novas regras serão implementadas no cálculo da inflação oficial.",
+   "Serão incluídos produtos como vacinas, tablets e isotônicos neste cálculo.",
+   "O IBGE anunciou a mudança em 30 de outubro de 2023.",
+   "A pesquisa de orçamentos de 77 mil lares resultou nas alterações.",
+   "O grupo de transportes terá um peso maior, de 20,88% para 22,20% do total."
+  ],
+  "explicacao": [
+   "O objetivo das mudanças é refletir os novos padrões de consumo da população brasileira.",
+   "Com mais tecnologia no cálculo, o impacto no consumo de produtos eletrônicos e saúde será maior.",
+   "Empresas precisam adaptar suas estratégias de vendas para atender essa nova realidade de consumo."
+  ],
+  "materia": "A partir de 2027, a inflação oficial passará por mudanças no cálculo, de forma que reflita melhor o perfil de consumo das famílias brasileiras. Entrarão no índice as variações de preços de produtos de tecnologia, e sairão gastos com correios e armarinho, por exemplo. As mudanças foram anunciadas nesta segunda-feira, 30, pelo Instituto Brasileiro de Geografia e Estatística ( IBGE ), responsável pela divulgação mensal do Índice Nacional de Preços ao Consumidor Amplo (IPCA), conhecido como inflação oficial e usado pelo Banco Central para acompanhamento da meta de inflação. O Índice Nacional de Preços ao Consumidor ( INPC ), inflação de referência utilizada no cálculo do reajuste anual do salário mínimo e de diversas categorias, também passará por atualização. O IBGE explica que as mudanças ocorrem periodicamente “para adequar os índices de inflação às transformações nos padrões de consumo da população brasileira”. A última alteração aconteceu em janeiro de 2020. “A nova estrutura incorpora mudanças observadas nos gastos das famílias, refletindo as transformações do consumo da população que vão desde os hábitos alimentares até a popularização de novas tecnologias”, explica o IBGE. Orçamento das famílias Para chegar à conclusão de quais mudanças foram aplicadas no índice, o IBGE leva em consideração a Pesquisa de Orçamentos Familiares (POF), do próprio instituto, que entrevistou mais de 77 mil domicílios em todo o País, e foi divulgada na última sexta-feira (27). O levantamento revelou que as despesas com alimentação e assistência à saúde ganharam espaço no orçamento das famílias brasileiras, ou seja, passaram a representar uma parcela maior dos gastos. A POF, que tem como referência os anos 2024 e 2025, havia sido realizada pela última vez em 2017-2018. Menos produtos e serviços Com a nova metodologia, o IBGE alterou a quantidade de subitens que compõem os índices. Subitem é o grau mais detalhado de gasto do cidadão, isto é, corresponde aos produtos e serviços pesquisados. Por exemplo, no grupo “alimentação e bebidas” há o subgrupo “alimentação no domicílio”. Dentro desse subgrupo está o item “cereais, leguminosas e oleaginosas” que contém o subitem “arroz”. Com a alteração na virada do ano, o IPCA passará de 377 para 353 subitens. O número final é o saldo da movimentação na cesta de compras, uma vez que o IBGE incluiu 25 subitens, mas retirou 49. No INPC, o número de subitens passa de 367 para 360. Ao todo entraram 39 elementos, mas foram dispensados 46. Entra e sai Entre os produtos e serviços que passarão a ser incluídos no cálculo dos índices estão acessórios para telefone celular, tablets, vacinas, energéticos e isotônicos, motocicletas usadas, açaí e conserto de ar-condicionado. No sentido oposto, perderam relevância nos gastos das famílias e deixam de ser pesquisados os custos de correios, plano de telefonia fixa, artigos de armarinho, instrumento musical, material de caça e pesca, revistas e autoescola. Onde o bolso sente mais A atualização do IPCA com base na POF 2024-2025 faz com que o grupo transportes, o de maior peso no bolso do brasileiro, aumente sua relevância, passando de 20,88% para 22,20% da cesta de consumo mensal. Na sequência figura o grupo alimentação, que aumentou de 18,96% para 21,55%. Veja a lista completa de novos pesos por grupo no IPCA: Transportes: 22,20% Alimentação e Bebidas: 21,55% Habitação: 15,03% Saúde e Cuidados Pessoais: 14,96% Despesas Pessoais: 8,60% Educação: 5,98% Comunicação: 4,76% Vestuário: 3,48% Artigos de Residência: 3,44% Em relação aos subitens do IPCA, o plano de saúde passa a ter o maior peso entre os produtos e serviços pesquisados, com peso de 5,95%. Na metodologia anterior, ocupava a quinta posição, com 3,63%. A gasolina, que tinha o maior peso (5,08%), agora é o segundo subitem de maior representatividade, com 4,97%. Top 5 subitens (produtos e serviços) de maior peso no novo IPCA: Plano de saúde: 5,95% Gasolina: 4,97% Aluguel residencial: 4,64% Refeição: 4,30% Energia elétrica",
+  "numeros": [
+   {
+    "valor": "77 mil",
+    "rotulo": "domicílios pesquisados"
+   }
+  ],
+  "fonte": "Mercado & Consumo",
+  "categoria": "Consumo",
+  "publico": [
+   "Comércio local",
+   "Empresários",
+   "Prestadores de serviço",
+   "Profissionais liberais"
+  ],
+  "dor": "Perder relevância no mercado devido a mudanças de consumo",
+  "angulo": "Para se manter à frente, é vital que empresários compreendam e se adaptem às novas demandas do mercado.",
+  "gancho": "Seu negócio pronto para a *nova inflação*?",
+  "ideias": [
+   "Como se adaptar à nova inflação?",
+   "Mudanças no consumo: o que esperar?",
+   "Ajuste sua estratégia para 2027!"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels"
+  ],
+  "cena": "calendario",
+  "potencial": 4,
+  "status": "nova",
+  "coletadoEm": "2026-12-01T07:16:13-03:00",
+  "url": "https://mercadoeconsumo.com.br/30/11/2026/economia/inflacao-tera-vacinas-tablets-e-isotonicos-no-calculo-a-partir-de-2027/",
+  "publicadoEm": "2026-11-30T16:00:40-03:00",
+  "data": "2026-11-30",
+  "id": "2026-12-01-vpr-08"
+ },
+ {
+  "segmento": "vpr",
+  "titulo": "TikTok dobra sua participação como canal de compras no Brasil",
+  "resumo": "O TikTok alcançou 30% como canal de compras, dobrando sua participação em quatro anos. Isso destaca a importância do marketing digital para atender ao novo comportamento do consumidor.",
+  "fatos": [
+   "A participação do TikTok como canal de compras passou de 15% para 30% entre 2022 e 2026.",
+   "As redes sociais em geral aumentaram de 49% para 54% na participação de compras.",
+   "Os sites e aplicativos de lojas são utilizados por 96% dos consumidores.",
+   "O WhatsApp possui 32% de participação como canal de compra.",
+   "Compras realizadas através de redes sociais podem crescer até 20% em 2023."
+  ],
+  "explicacao": [
+   "O TikTok evoluiu de um aplicativo de entretenimento para um canal significativo de compras.",
+   "Essa mudança permite que os consumidores descubram produtos de maneira mais interativa, através de vídeos.",
+   "Para os varejistas, isso representa uma oportunidade de aumentar os pontos de contato com os clientes.",
+   "Entender o comportamento do consumidor é fundamental para ter sucesso nessa nova dinâmica de vendas.",
+   "A presença em redes sociais deve ser planejada, visando um conteúdo relevante e interativo."
+  ],
+  "materia": "Plataforma registra maior avanço entre os canais avaliados pela pesquisa CNDL/SPC Brasil, enquanto as redes sociais ampliam presença na jornada de compra dos consumidores De aplicativo de entretenimento a canal de compras cada vez mais presente na rotina dos brasileiros. O TikTok está ganhando espaço na jornada do consumidor e registrou o maior crescimento entre os canais de compra analisados pela pesquisa Multicanal e IA: a nova jornada do consumidor digital, realizada pela Confederação Nacional de Dirigentes Lojistas ( CNDL ) e pelo Serviço de Proteção ao Crédito (SPC Brasil), em parceria com a Offerwise Pesquisas. O levantamento mostra que a participação do TikTok como canal de compra passou de 15% para 30% em 2026, um avanço de 15 pontos percentuais em relação ao levantamento anterior. Na prática, o percentual dobrou, destacando a plataforma em um cenário no qual os consumidores utilizam diferentes ambientes para descobrir e adquirir produtos. O movimento acompanha a expansão das redes sociais como canais comerciais. Consideradas em conjunto, elas passaram de 49% para 54% de participação nas compras, um crescimento de cinco pontos percentuais. O entretenimento ganha espaço nas decisões de compra O avanço do TikTok reforça a importância dos conteúdos digitais na aproximação entre marcas e consumidores. Em plataformas nas quais os vídeos ocupam um espaço central, produtos podem ser apresentados em demonstrações, recomendações, avaliações e situações do cotidiano. Essa dinâmica permite que o contato com uma marca aconteça mesmo quando o consumidor não iniciou a navegação com o objetivo de comprar. Para o varejo, a mudança representa uma oportunidade de ampliar os pontos de contato com o público. A presença em redes sociais pode complementar vitrines físicas, lojas virtuais e aplicativos, especialmente quando os conteúdos ajudam a apresentar produtos de maneira prática e relevante. O desafio, porém, vai além de simplesmente publicar vídeos. É necessário compreender o comportamento da audiência, escolher formatos adequados e oferecer caminhos claros para que o consumidor encontre informações sobre os produtos e as condições de compra. Outro ponto importante é distinguir alcance de resultado comercial. A pesquisa mede a utilização do TikTok como canal de compra, mas não informa o volume de vendas ou o faturamento movimentado pela plataforma. Portanto, o crescimento da participação não significa, necessariamente, aumento equivalente na receita dos lojistas. Redes sociais ampliam as possibilidades do comércio Apesar do destaque do TikTok, a pesquisa mostra que o ecossistema comercial segue diversificado. Os sites e aplicativos de lojas são utilizados por 96% dos consumidores, enquanto os estabelecimentos físicos aparecem com 81%. Entre as redes sociais, o WhatsApp registra participação de 32% como canal de compra, e o TikTok alcança 30%. Os dados indicam que diferentes plataformas coexistem na jornada de consumo. A expansão de um canal não significa, necessariamente, o abandono dos demais, já que uma mesma pessoa pode utilizar vários ambientes para realizar suas compras. Para pequenos e médios negócios, esse cenário reforça a importância de avaliar onde seus clientes estão presentes e como preferem se relacionar com as marcas. Uma estratégia digital eficiente não depende de estar em todas as plataformas, mas de construir uma presença coerente com o público e com a capacidade de atendimento da empresa. O crescimento do TikTok mostra que o comércio está encontrando novos espaços dentro da rotina digital. Para o varejo, a oportunidade está em compreender esses ambientes e transformar conteúdo relevante em novas possibilidades de relacionamento e vendas. O que antes era apenas entretenimento hoje também funciona como descoberta de produtos Compras realizadas diretamente através de redes sociais podem ter um crescimento de até 20% neste ano de A chegada do TikTok Shop ao Brasil marca uma nova era no varejo digital",
+  "numeros": [
+   {
+    "valor": "30%",
+    "rotulo": "participação do TikTok como canal de compras"
+   },
+   {
+    "valor": "20%",
+    "rotulo": "crescimento esperado de compras via redes sociais em 2023"
+   }
+  ],
+  "fonte": "Confederação Nacional de Dirigentes Lojistas",
+  "categoria": "Varejo",
+  "publico": [
+   "Empresários",
+   "Comércio local",
+   "Prestadores de serviço"
+  ],
+  "dor": "perder vendas em um mercado cada vez mais digital",
+  "angulo": "O crescimento do TikTok como canal de compras destaca a necessidade de uma estratégia digital eficiente para alcançar consumidores nos novos ambientes digitais.",
+  "gancho": "por que o *TikTok é essencial* para suas vendas?",
+  "ideias": [
+   "O impacto do TikTok no seu negócio",
+   "Estratégias para maximizar vendas nas redes sociais",
+   "Como adaptar sua loja ao novo consumidor digital"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "celular",
+  "potencial": 5,
+  "status": "nova",
+  "coletadoEm": "2026-12-01T07:16:13-03:00",
+  "url": "https://cndl.org.br/varejosa/tiktok-dobra-participacao-e-chega-a-30-como-canal-de-compras-no-brasil/",
+  "publicadoEm": "2026-12-01T06:43:19-03:00",
+  "data": "2026-12-01",
+  "id": "2026-12-01-vpr-07"
+ },
+ {
+  "segmento": "vpr",
   "titulo": "13º salário: alívio de dívidas ou compras de Natal?",
   "resumo": "O 13º salário pode movimentar R$ 399,1 bilhões, mas a inadimplência recorde pressiona as escolhas dos consumidores entre quitar dívidas e gastar no varejo. Entenda o cenário atual.",
   "fatos": [
@@ -352,6 +623,223 @@
   "publicadoEm": "2026-11-30T20:46:38-03:00",
   "data": "2026-11-30",
   "id": "2026-12-01-vpr-01"
+ },
+ {
+  "segmento": "trader",
+  "titulo": "Mudanças no trabalho geram impacto no bolso do consumidor",
+  "resumo": "A nova legislação que acaba com a escala 6x1 traz mudanças nos horários de funcionamento dos supermercados. Isso pode afetar o custo de vida e as oportunidades de renda dos trabalhadores.",
+  "fatos": [
+   "A nova escala entra em vigor em 16 de dezembro.",
+   "Supermercados de Fortaleza já estão reduzindo o horário de funcionamento.",
+   "Cometa agora funciona das 7h às 22h, antes abria às 6h.",
+   "20,55% dos trabalhadores no Ceará ainda estão na escala 6x1.",
+   "Em dois meses, a carga horária máxima cairá para 42 horas semanais.",
+   "Após 14 meses, o novo limite será de 40 horas.",
+   "Serão necessárias novas contratações para adaptação, especialmente em empresas menores."
+  ],
+  "explicacao": [
+   "As mudanças na legislação trabalhista visam adaptar os horários e a carga de trabalho para beneficiar os trabalhadores. Com a adaptação, muitos supermercados terão que ajustar seus horários de funcionamento, o que impacta diretamente no acesso ao consumo.",
+   "A proposta é que os trabalhadores tenham mais folgas, saindo da jornada 6x1 para 5x2 ou 12x36, podendo até melhorar a qualidade de vida.",
+   "No entanto, a adequação dos horários pode causar um impacto imediato nos serviços prestados, trazendo desafios para pequenos empresários ajustarem suas operações.",
+   "A redução da jornada pode significar um aumento na necessidade de rendimentos adicionais para muitos trabalhadores, uma vez que a alteração pode afetar a estabilidade da renda com o custo de vida."
+  ],
+  "materia": "A nova escala entra em vigor no próximo dia 16 de dezembro. Os supermercados de Fortaleza começaram a colocar em prática mudanças necessárias para o fim da escala 6x1, que entra em vigor no próximo dia 16 . A rede cearense Cometa optou por reduzir o horário de funcionamento a partir desta terça-feira (1º). As lojas passam a funcionar das 7h às 22h. Antes, a maioria das lojas da rede abria às 6h, mas algumas funcionavam até meia-noite , diariamente ou de segunda a sábado. Segundo a Associação Cearense de Supermercados (Acesu), contudo, a mudança de horário no serviço não deverá ser adotada pela maioria das empresas, embora possam \" ocorrer ajustes em horários de unidades a depender da região, bairro, porte da loja e hábitos dos consumidores por região\". Conforme a entidade, há supermercados associados que já adotaram a escala 5x2 , enquanto outros podem implementar a escala 12x36, regime de trabalho em que o empregado cumpre 12 horas consecutivas de atividade seguidas por 36 horas ininterruptas de descanso. \"O importante é que qualquer alteração pontual de horário será comunicada antecipadamente para o consumidor individualmente por unidade que ocorrer a alteração\", observa o secretário executivo da Acesu, Antonio Sales. A emenda à Constituição que põe fim à escala 6x1 foi aprovada no Senado Federal em 16 de outubro e teve decreto assinado pelo presidente Luiz Inácio Lula da Silva (PT) em 19 de novembro. Setor de bares e restaurantes quer mudanças na legislação após o fim da escala 6x1; veja propostas Grande rede de farmácias já adota escala 5x2 no Ceará; setor avalia horas extras e contratações O Diário do Nordeste procurou outros supermercados para questionar quais adaptações serão adotadas para a nova jornada de trabalho. O Grupo Pão de Açúcar (GPA) orientou que a reportagem buscasse a Associação Brasileira de Supermercados (Abras), e esta, por sua vez, solicitou que a Acesu fosse procurada para informações regionais. O Assaí Atacadista, por sua vez, disse que não conseguiria participar da matéria. O Supermercado Pinheiro e o Centerbox informaram que ainda estão alinhando alguns pontos sobre a adaptação. Já o São Luiz não respondeu às perguntas enviadas até a publicação desta matéria. O Cometa informou que, além da redução de horário, fará mutirões de vagas para novas contratações . Não deverá ser o único. Sales afirma que, dependendo do porte do supermercado, pode haver necessidade de novas contratações para manter os mesmos serviços ao consumidor. Ele destaca que as empresas menores terão mais desafios nesse processo. \"É importante destacar que, para o consumidor, a mudança na escala não será percebida, pois as empresas farão adaptações buscando manter os mesmos serviços aos clientes\", ressalta. O Ceará é o segundo estado do Brasil com a menor proporção de trabalhadores na escala 6x1, com 20,55% da força de trabalho nesse regime, atrás apenas do Piauí (19,75%), conforme dados do Ministério do Trabalho e Emprego (MTE). Pesquisa mostra que 65% no Nordeste ainda acham que o homem deve ser o provedor da casa Caso de criador que perdeu 23 galinhas no calor acende alerta para produção de leite e ovos no Ceará Ao todo, são 254,7 mil cearenses que trabalham seis dias por semana , com apenas um dia de folga, por 44 horas semanais. Já 984,6 mil empregados, ou seja, 79,45% da força de trabalho, atuam na escala 5x2, com duas folgas. Ambos os modelos poderão ter a carga horária reduzida. Dois meses após a publicação da medida, o limite de jornada cairá para 42 horas semanais . Em 14 meses, deve chegar ao teto de 40 horas.",
+  "numeros": [
+   {
+    "valor": "254,7 mil",
+    "rotulo": "trabalhadores na escala 6x1 no Ceará"
+   },
+   {
+    "valor": "984,6 mil",
+    "rotulo": "trabalhadores na escala 5x2 no Ceará"
+   }
+  ],
+  "fonte": "Diário do Nordeste",
+  "categoria": "Emprego e renda",
+  "publico": [
+   "Empresários",
+   "CLT",
+   "Autônomos"
+  ],
+  "dor": "incertezas sobre a renda e mudanças no custo de vida",
+  "angulo": "Aprender sobre o mercado financeiro pode ajudar você a gerar renda sem depender de horários fixos e contrato de trabalho, especialmente em tempos de mudanças.",
+  "gancho": "Impacto da *nova escala* no seu bolso",
+  "ideias": [
+   "A nova escala de trabalho e você",
+   "Como a mudança no horário afeta seu dia a dia?",
+   "Segredos para aumentar sua renda sem amarras"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels"
+  ],
+  "cena": "calendario",
+  "potencial": 3,
+  "status": "nova",
+  "coletadoEm": "2026-12-01T07:16:13-03:00",
+  "url": "https://diariodonordeste.verdesmares.com.br/negocios/rede-de-supermercados-cearense-reduz-horario-de-funcionamento-com-fim-da-escala-6x1-1.3809091",
+  "publicadoEm": "2026-12-01T06:00:00-03:00",
+  "data": "2026-12-01",
+  "id": "2026-12-01-trader-07"
+ },
+ {
+  "segmento": "trader",
+  "titulo": "Fim da escala 6x1 e o impacto no descanso",
+  "resumo": "A mudança na escala de trabalho gera a necessidade de garantir descanso adequado. Essa transição afeta diretamente a produtividade e a qualidade de vida dos trabalhadores.",
+  "fatos": [
+   "A escala 6x1, que previa um dia de descanso após seis dias de trabalho, está em discussão.",
+   "A nova proposta visa melhorar a qualidade de vida e o descanso dos trabalhadores.",
+   "Especialistas alertam que a implementação deve ser feita com cuidado.",
+   "Mudanças na escala de trabalho têm impacto direto na saúde e produtividade.",
+   "Reuniões e debates sobre a nova proposta estão em andamento entre sindicatos e empresas."
+  ],
+  "explicacao": [
+   "A discussão sobre o fim da escala 6x1 surge da necessidade de melhores condições de trabalho.",
+   "Essa mudança promete proporcionar um descanso mais efetivo aos trabalhadores, impactando a saúde mental e física.",
+   "Empresários precisam estar atentos ao novo formato, pois isso pode afetar a gestão de recursos humanos."
+  ],
+  "materia": "As notícias que você não pode deixar de ler irão chegar cedinho no seu e-mail, para começar o dia bem informado! Prezado(a) assinante, ajude-nos a manter seus dados cadastrais atualizados. Leva poucos minutos. Se você encontrou algum erro nesta notícia, por favor preencha o formulário abaixo e clique em enviar. Este formulário destina-se somente à comunicação de erros. Ao utilizar nossos serviços, você aceita a política de monitoramento de cookies. Para mais informações, consulte nossa Política de privacidade. Publicada em 01 de Dezembro de 2026 às 00:25 Artigos de renomados juristas gaúchos e do Brasil",
+  "numeros": [],
+  "fonte": "Jornal do Comércio",
+  "categoria": "Trabalho",
+  "publico": [
+   "CLT",
+   "Profissionais liberais",
+   "Autônomos"
+  ],
+  "dor": "aumento da carga de trabalho sobre a saúde mental",
+  "angulo": "Com mudanças nas escalas de trabalho, aprender sobre o mercado financeiro pode oferecer novas opções de renda, reduzindo a dependência do emprego.",
+  "gancho": "A mudança no trabalho e *o descanso que você",
+  "ideias": [
+   "Descanso: uma nova oportunidade de renda?",
+   "Como a mudança na escala afeta seu bolso",
+   "Trabalho e descanso: equilibre sua vida"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels"
+  ],
+  "cena": "calendario",
+  "potencial": 4,
+  "status": "nova",
+  "coletadoEm": "2026-12-01T07:16:13-03:00",
+  "url": "https://www.jornaldocomercio.com/cadernos/jornal-da-lei/2026/12/1269947-fim-da-escala-6x1-o-desafio-agora-e-garantir-descanso-de-verdade.html",
+  "publicadoEm": "2026-12-01T00:32:25-03:00",
+  "data": "2026-12-01",
+  "id": "2026-12-01-trader-06"
+ },
+ {
+  "segmento": "trader",
+  "titulo": "Fim da escala 6x1 e o impacto no bolso",
+  "resumo": "Mudanças na escala de trabalho estão afetando o mercado. É hora de repensar como gerar renda sem depender de salários fixos.",
+  "fatos": [
+   "O fim da escala 6x1 traz implicações diretas para o setor imobiliário.",
+   "Profissionais podem buscar alternativas para aumentar sua renda.",
+   "Essa mudança faz com que o aprendizado de mercado financeiro se torne crucial."
+  ],
+  "explicacao": [
+   "Com a alteração nas escalas de trabalho, muitos profissionais enfrentam incertezas financeiras.",
+   "O aumento da flexibilidade obriga os trabalhadores a buscarem formas de complementar sua renda.",
+   "Investir em conhecimentos de mercado financeiro se torna uma habilidade vital para garantir um ganho extra."
+  ],
+  "materia": "",
+  "numeros": [],
+  "fonte": "Imobi Report",
+  "categoria": "Trabalho",
+  "publico": [
+   "Profissionais liberais",
+   "Autônomos"
+  ],
+  "dor": "Dependência de salário fixo pode ser arriscada.",
+  "angulo": "Essa mudança pode encorajar a busca por independência financeira no mercado financeiro, uma habilidade importante.",
+  "gancho": "Descubra como o *mercado financeiro* pode ajudar",
+  "ideias": [
+   "Como se preparar para o fim da escala 6x1",
+   "Independência financeira além do salário fixo",
+   "Alternativas para aumentar sua renda"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels"
+  ],
+  "cena": "calendario",
+  "potencial": 4,
+  "status": "nova",
+  "coletadoEm": "2026-12-01T07:16:13-03:00",
+  "url": "https://www.google.com/search?q=O+que+as+im+obili%C3%A1rias+n%C3%A3o+sabem+sobre+o+fim+da+escala+6x1+Imobi+Report",
+  "urlBusca": true,
+  "publicadoEm": "2026-12-01T07:00:00-03:00",
+  "data": "2026-12-01",
+  "id": "2026-12-01-trader-05"
+ },
+ {
+  "segmento": "trader",
+  "titulo": "Fim da escala 6x1: impacto no seu bolso",
+  "resumo": "A nova jornada 5x2, a partir de 16 de dezembro, aumenta o valor da hora extra para trabalhadores. Entenda como essa mudança impacta suas finanças e os custos para as empresas.",
+  "fatos": [
+   "A jornada de trabalho 5x2 entra em vigor em 16 de dezembro.",
+   "A portaria do MTE foi publicada na última segunda-feira (23).",
+   "O valor da hora extra aumentará por conta da nova jornada.",
+   "Quem ganha R$ 5.500 terá a hora normal avaliada em R$ 26,19 a partir de dezembro.",
+   "Em dezembro de 2027, o valor da hora chegará a R$ 27,50.",
+   "As empresas não podem exigir horas extras rotineiras além do limite diário de duas horas.",
+   "Os trabalhadores terão direito a dois dias de descanso consecutivos por semana.",
+   "Convenções coletivas com jornadas superiores ao novo teto perderão validade a partir do dia 16."
+  ],
+  "explicacao": [
+   "A mudança na jornada de trabalho foi definida pela PEC 221 e visa beneficiar os trabalhadores.",
+   "Com a redução da carga horária, o divisor utilizado para calcular a hora normal diminui, aumentando o valor das horas extras.",
+   "Essa alteração traz impacto direto para quem depende de trabalho extra para aumentar a renda.",
+   "As novas regras garantem dois dias de descanso, proporcionando melhor qualidade de vida, mas também implicam em custos mais altos para as empresas.",
+   "É importante que trabalhadores e empresários se atentem às novas normas para evitar conflitos e garantir seus direitos."
+  ],
+  "materia": "A transição para a jornada de trabalho 5x2, com cinco dias de serviço e dois de descanso, entra em vigor no próximo dia 16 de dezembro e traz impactos diretos Vagas são oferecidas no Posto de Atendimento ao Trabalhador (PAT) A transição para a jornada de trabalho 5x2 , com cinco dias de serviço e dois de descanso, entra em vigor no próximo dia 16 de dezembro e traz impactos diretos na remuneração dos trabalhadores brasileiros. As regras desta primeira etapa de implementação da nova jornada de trabalho foram detalhadas em uma portaria publicada pelo Ministério do Trabalho e Emprego (MTE) na última segunda-feira (23), após decreto assinado no dia 19 , e levantam uma dúvida central entre empregados e até algumas entre alguns empregadores: o valor da hora extra vai subir? A resposta é sim. Como o trabalhador continuará recebendo o mesmo salário mensal para cumprir uma carga horária menor, o valor de referência da sua hora de trabalho aumenta. Consequentemente, ficam mais caros os adicionais trabalhistas e as horas extras, que têm acréscimo mínimo de 50% sobre a hora normal. \"O valor das horas extras vai aumentar em razão da alteração do divisor. Os contratos que previam 44 horas tinham o divisor de 220. Para o cálculo da hora extra, a pessoa divide o salário por 220 para encontrar o valor da hora de trabalho e acrescenta o percentual mínimo de 50%\", explica o advogado trabalhista Ricardo Christophe da Rocha Freire, sócio do escritório Gasparini, Barbosa e Freire Advogados. A mudança no limite de horas semanais ocorrerá em duas etapas, sem redução salarial: Na prática, quem recebe um salário mensal de R$ 5.500, por exemplo, tem hoje a hora normal avaliada em R$ 25 (R$ 5.500 ÷ 220). Com a primeira etapa da transição em dezembro, esse valor sobe para R$ 26,19 (divisor 210) e chegará a R$ 27,50 em dezembro de 2027 (divisor 200). \"Com a PEC 221, a redução, no primeiro momento, para 42 horas semanais diminuiu o divisor de 220 para 210, aumentando o valor da hora de trabalho e, consequentemente, o valor da hora extra. No segundo momento, a jornada máxima de 40 horas representa um divisor de 200, elevando ainda mais o valor da hora\", detalha Freire. Para os trabalhadores horistas, a portaria estabelece que a remuneração dos dois dias de repouso poderá ser incorporada ao valor da hora efetivamente trabalhada, mediante um acréscimo de 16,667% sobre o salário-hora normal. Já para quem recebe por dia, tarefa, peça ou comissão, regras específicas asseguram a manutenção da remuneração mensal. Apesar da redução da carga semanal, as empresas não poderão exigir que o funcionário faça horas extras todos os dias para compensar o tempo reduzido na escala . Segundo a legislação trabalhista, o limite diário permanece restrito a, no máximo, duas horas extraordinárias. \"A princípio, não [é permitido fazer hora extra todos os dias], porque as horas extraordinárias têm uma natureza 'extraordinária', como o próprio nome propõe. Ou seja, ela não deveria ser rotineira ou habitual. A jurisprudência brasileira condena o que chamamos de horas extras 'pré-contratadas'\", alerta o advogado Ricardo Freire. Caso o empregador instrua o funcionário a trabalhar além do permitido, o profissional tem direito a receber por todo o período excedente. \"A PEC 221 não alterou os limites de duas horas extras por dia de trabalho, exceto nas hipóteses previstas no artigo 61 [da CLT, como necessidade imperiosa ou força maior]. Em caso de excesso de horas extras, o trabalhador deverá receber pela totalidade das horas trabalhadas\", reforça o especialista. Pela portaria do Ministério do Trabalho, todos os empregados passam a ter direito a dois dias de descanso por semana, cada um com 24 horas consecutivas, sem possibilidade de fracionamento em meios períodos. Um desses dias deve coincidir, preferencialmente, com o domingo, e ambos precisam ser concedidos dentro da mesma semana , respeitando o limite máximo de seis dias seguidos de trabalho. Convenções ou acordos coletivos podem defini",
+  "numeros": [
+   {
+    "valor": "5.500",
+    "rotulo": "salário mensal"
+   },
+   {
+    "valor": "220",
+    "rotulo": "divisor atual da carga horária"
+   },
+   {
+    "valor": "210",
+    "rotulo": "divisor após primeira etapa"
+   },
+   {
+    "valor": "200",
+    "rotulo": "divisor após segunda etapa em 2027"
+   }
+  ],
+  "fonte": "Band",
+  "categoria": "Emprego e renda",
+  "publico": [
+   "CLT",
+   "Autônomos",
+   "Profissionais liberais"
+  ],
+  "dor": "Aumentos inesperados nos custos de trabalho extra",
+  "angulo": "Entender as novas regras pode fazer a diferença nas suas finanças e na gestão de negócios, mostrando a importância de conhecer o mercado financeiro.",
+  "gancho": "*O que muda com o 5x2?* Descubra!",
+  "ideias": [
+   "Você está preparado para a nova jornada 5x2?",
+   "Como a jornada de trabalho impacta sua renda?",
+   "Hora extra: entenda seu novo valor a partir de dezembro"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "calendario",
+  "potencial": 5,
+  "status": "nova",
+  "coletadoEm": "2026-12-01T07:16:13-03:00",
+  "url": "https://www.band.com.br/economia/hora-extra-fica-mais-cara-com-o-fim-da-escala-6x1-entenda",
+  "publicadoEm": "2026-12-01T07:00:00-03:00",
+  "data": "2026-12-01",
+  "id": "2026-12-01-trader-04"
  },
  {
   "segmento": "trader",
