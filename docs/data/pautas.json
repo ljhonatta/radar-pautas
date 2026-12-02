@@ -1,6 +1,284 @@
 [
  {
   "segmento": "vpr",
+  "titulo": "Inteligência Artificial: A Nova Necessidade do Mercado",
+  "resumo": "Uma pesquisa recente revela que 53% dos brasileiros usam IA, com 72% iniciando o uso há menos de um ano. Isso mostra o crescente impacto da tecnologia nos negócios.",
+  "fatos": [
+   "53% dos brasileiros utilizam inteligência artificial, segundo pesquisa IA na Vida Real.",
+   "72% começaram a usar a ferramenta há um ano ou menos.",
+   "4 em cada 10 usuários avaliam seu domínio da IA como avançado.",
+   "84% dos entrevistados já usaram IA para pesquisar produtos.",
+   "56% dos usuários empregam a IA para tarefas profissionais."
+  ],
+  "explicacao": [
+   "O aumento do uso da IA entre os brasileiros reflete a transformação digital em curso. Muitos usuários a utilizam para funções rotineiras, como pesquisa e aprendizado. Para empresas, a adoção dessa tecnologia pode ser crucial para manter a competitividade e atender as novas demandas do consumidor."
+  ],
+  "materia": "Mais da metade (53%) dos brasileiros usa inteligência artificial, segundo a pesquisa IA na Vida Real , realizada pela Talk com apoio do inovabra , o braço de inovação do Bradesco. Entre os usuários, um em cada três recorre a ela diversas vezes ao dia e 72% começaram a utilizar a ferramenta há um ano ou menos. O estudo ouviu 2,4 mil pessoas em parceria com a Brazil Panels e complementado com uma etapa qualitativa com 40 participantes de perfis pessoa física e pessoa jurídica entre agosto e outubro de 2026. Quatro em cada dez brasileiros usuários avaliam seu domínio da IA como avançado, atribuindo notas de oito a dez em uma escala de um a dez. E 19% dos respondentes que usam a tecnologia escolheram a nota máxima. Apesar da percepção de familiaridade, esses usuários concentram boa parte do uso em atividades mais corriqueiras, como busca de informações, aprendizado, produção de textos e tarefas profissionais. Entre esses usuários, 73% deles recorrem semanalmente à IA para buscar informações e esclarecer dúvidas; 59% para estudar e aprender; e 51% para realizar tarefas de trabalho. Já entre as aplicações que envolvem interações mais pessoais, 29% do que consideram domínio avançado usam a ferramenta toda semana para desabafar e aprender, enquanto 28% conversam com a IA por companhia, sem um objetivo específico. O estudo também aponta que 84% dos entrevistados já usaram soluções de IA generativa para pesquisar produtos que desejavam comprar, e 46% fazem esse tipo de consulta pelo menos uma vez por semana. Recorrer à IA em busca de conselhos sobre a própria vida já faz parte da rotina de muitos usuários de inteligência artificial. Embora apenas 2%a 4% afirmem que deixariam a tecnologia tomar decisões e agir por eles, 34% já utilizaram a ferramenta como amiga ou conselheira. Além disso, 54% pediram à IA orientações sobre decisões pessoais, envolvendo temas como finanças, carreira e relacionamentos ao menos uma vez por mês. O uso profissional da inteligência artificial também cresceu: passou de 43% dos usuários em 2024 para 56% em 2026. Entre os que utilizam a tecnologia no trabalho, 48% recorrem a ela semanalmente. A adoção é maior entre funcionários públicos (61%), seguida por trabalhadores CLT, autônomos, MEIs, profissionais liberais e empresários (49%). Entre empregados sem carteira assinada, o índice é de 37%. A pesquisa também identificou a prática de Shadow AI, ou seja, o uso de ferramentas de inteligência artificial sem fornecimento ou supervisão formal da empresa. Entre os empregados que utilizam IA no trabalho, 86% recorrem a contas e ferramentas próprias, como ChatGPT e Gemini. Em 47% dos casos, a chefia desconhece ou tem conhecimento apenas parcial desse uso. Entre os motivos para utilizar soluções particulares estão o hábito (52%), a rapidez em comparação com os processos de autorização (28%) e a ausência de ferramentas oferecidas pela empresa (25%). Receba gratuitamente a newsletter do Mobile Time e fique bem informado sobre tecnologia móvel e negócios. Cadastre-se aqui! As ilustrações das matérias são produzidas por Mobile Time com IA Isabel Butcher é editora assistente do Mobile Time As principais notícias da indústria móvel, de segunda a sexta, no seu email. Para mais informações sobre a coleta e uso dos dados no Mobile Time, consulte nossa Política de Privacidade",
+  "numeros": [
+   {
+    "valor": "72%",
+    "rotulo": "usuários iniciaram o uso da IA há um ano"
+   },
+   {
+    "valor": "56%",
+    "rotulo": "uso profissional da IA em 2026"
+   }
+  ],
+  "fonte": "Mobile Time",
+  "categoria": "Inteligência artificial",
+  "publico": [
+   "Empresários",
+   "Comércio local",
+   "Prestadores de serviço",
+   "Profissionais liberais"
+  ],
+  "dor": "perder oportunidades ao não utilizar tecnologia moderna",
+  "angulo": "Com a crescente adoção da IA, é essencial que os empresários se adaptem. Conheça nossos serviços para otimizar seu negócio com essa nova tecnologia.",
+  "gancho": "*IA é a chave* para o sucesso",
+  "ideias": [
+   "Como a IA pode revolucionar seu negócio",
+   "A importância da IA no dia a dia",
+   "Empresas que usam IA e seus resultados"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "calendario",
+  "potencial": 3,
+  "status": "nova",
+  "coletadoEm": "2026-12-02T10:27:18-03:00",
+  "url": "https://www.mobiletime.com.br/noticias/01/12/2026/brasileiros-usa-ia-gen/",
+  "publicadoEm": "2026-12-01T21:50:25-03:00",
+  "data": "2026-12-01",
+  "id": "2026-12-02-vpr-11"
+ },
+ {
+  "segmento": "vpr",
+  "titulo": "Novos notebooks HP: IA e autonomia de até 33 horas",
+  "resumo": "A HP lançou no Brasil notebooks com chips Snapdragon que oferecem longo tempo de bateria e recursos de IA, focados no uso corporativo.",
+  "fatos": [
+   "A HP anunciou o lançamento de novos notebooks no Brasil em 1º de outubro.",
+   "Os modelos são o EliteBook X G2q e o EliteBook 6 G2q.",
+   "Os notebooks têm desempenho com processadores Snapdragon X2 e autonomia de até 33 horas.",
+   "O EliteBook X G2q custa a partir de R$ 20 mil e o EliteBook 6 G2q entre R$ 10 mil e R$ 12 mil.",
+   "O lançamento da versão focada em empresas está prevista para o primeiro trimestre de 2027."
+  ],
+  "explicacao": [
+   "A HP está introduzindo notebooks com chips avançados para atender às demandas do trabalho híbrido.",
+   "Os dispositivos visam fornecer autonomia e desempenho para profissionais em movimento, integrando IA local.",
+   "Isso representa uma evolução na experiência de trabalho, com mais segurança e conectividade."
+  ],
+  "materia": "A HP anunciou na terça-feira (1º) o lançamento no Brasil de dois novos notebooks com processadores Snapdragon X2 e unidade de processamento neural de até 85 TOPS para executar ferramentas de inteligência artificial localmente . Os portáteis também se destacam pela autonomia, trazendo bateria com até 33 horas de duração. Destinados ao uso corporativo, o HP EliteBook X G2q e o HP EliteBook 6 G2q fazem parte da nova geração de AI PCs da marca, ampliando as possibilidades para usar ferramentas inteligentes ao longo da jornada de trabalho. Eles também trazem segurança de nível empresarial, Wi-Fi 7 e 5G opcional , oferecendo conectividade em qualquer lugar. HP EliteBook X G2q: desempenho, autonomia e portabilidade Opção mais avançada entre os novos notebooks HP, o EliteBook X G2q tem versões com Snapdragon X2 Plus, NPU de 80 TOPS e 6 núcleos, e com Snapdragon X2 Elite, NPU de 85 TOPS e variantes de 12 e 18 núcleos . Na última configuração há a possibilidade de executar IA no próprio dispositivo , sem depender de soluções externas. A configuração também inclui: Tela de 14 polegadas com opção touchscreen; Até 64 GB de RAM LPDDR5x; SSD com até 2 TB de armazenamento; Wi-Fi 7 e 5G opcional com HP Go; Suporte para até três monitores externos com resolução 4K; Peso inicial de 1,1 kg. O EliteBook X G2q tem configurações com os chips Snapdragon X2 Plus e Snapdragon X2 Elite. Foto: HP/Divulgação Neste modelo, a autonomia chega a 31 horas , de acordo com a fabricante, e há suporte para carregamento rápido. Caso o usuário necessite de energia extra, pode recuperar 50% da carga da bateria com apenas 30 minutos na tomada. Disponível em pré-venda, o HP EliteBook X G2q custa a partir de R$ 20 mil , com o preço variando conforme a configuração escolhida. Ele pode ser encontrado na loja online da marca e tem como público-alvo líderes empresariais e profissionais que dependem da mobilidade. HP EliteBook 6 G2q: para quem precisa de mais bateria Projetada para ambientes de trabalho híbrido, a variante é alimentada pelo chip Snapdragon X2 Plus, com 6 núcleos e 80 TOPS para processamento local da IA. As demais características são: Tela de 14 polegadas com touchscreen opcional; Configurações com até 64 GB de RAM LPDDR5x; Até 2 TB de armazenamento via SSD; Câmera de 5 MP com infravermelho e leitor de impressão digital; Wi-Fi 7, 5G opcional e Bluetooth 6.0. O EliteBook 6 G2q tem a maior autonomia, chegando a 33 horas. Foto: HP/Divulgação Ele apresenta autonomia ligeiramente maior, chegando a 33 horas . Outro destaque é a tecla Microsoft Copilot para acesso rápido às ferramentas inteligentes, com os dois modelos fazendo parte da série Copilot+ PCs, combinando hardware dedicado à IA com recursos do Windows 11 Pro . O HP EliteBook 6 G2q terá preço variando entre R$ 10 mil e R$ 12 mil , conforme a configuração. A versão focada em empresas que buscam simplificar a implantação e o gerenciamento de dispositivos estará à venda a partir do primeiro trimestre de 2027. Siga no TecMundo e confira uma lista com sugestões de notebooks para presentear no Natal .",
+  "numeros": [
+   {
+    "valor": "33",
+    "rotulo": "horas de autonomia do EliteBook 6 G2q"
+   },
+   {
+    "valor": "20.000",
+    "rotulo": "custo mínimo do EliteBook X G2q"
+   },
+   {
+    "valor": "10.000 a 12.000",
+    "rotulo": "custo do EliteBook 6 G2q"
+   }
+  ],
+  "fonte": "TecMundo",
+  "categoria": "Inteligência artificial",
+  "publico": [
+   "Profissionais liberais",
+   "Empresários",
+   "Comércio local",
+   "Prestadores de serviço"
+  ],
+  "dor": "perder competitividade com tecnologia ultrapassada",
+  "angulo": "A chegada de notebooks potentes revela a importância de ter tecnologia atual para garantir eficiência no trabalho, levando você a considerar como atualizar seus recursos.",
+  "gancho": "Sua empresa *precisa de tecnologia atual*?",
+  "ideias": [
+   "Novidade: notebooks com IA da HP",
+   "A autonomia que sua equipe precisa",
+   "Transforme seu trabalho com tecnologia nova"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Stories"
+  ],
+  "cena": "funil",
+  "potencial": 3,
+  "status": "nova",
+  "coletadoEm": "2026-12-02T10:27:18-03:00",
+  "url": "https://www.estadao.com.br/tecmundo/produto-e-review/hp-lanca-no-brasil-notebooks-com-chips-snapdragon-e-bateria-de-ate-33-horas/",
+  "publicadoEm": "2026-12-02T07:00:00-03:00",
+  "data": "2026-12-02",
+  "id": "2026-12-02-vpr-10"
+ },
+ {
+  "segmento": "vpr",
+  "titulo": "Como turbinar seu faturamento com trocas de Natal",
+  "resumo": "Após o Natal, o comércio enfrenta oportunidades com as trocas de presentes. Com estratégias adequadas, é possível intensificar vendas e fortalecer laços com os clientes de forma eficaz.",
+  "fatos": [
+   "O período pós-Natal traz oportunidades de vendas com as trocas de presentes.",
+   "Muitos donos de negócios veem isso apenas como uma obrigação.",
+   "Um bom atendimento durante as trocas pode conquistar novos clientes.",
+   "A técnica de cross-selling pode aumentar as vendas durante as trocas.",
+   "Preparar o estoque é crucial para evitar frustrações aos consumidores."
+  ],
+  "explicacao": [
+   "Esse movimento surge do aumento de retornos às lojas após o Natal, onde as trocas são comuns.",
+   "A estratégia de cross-selling envolve oferecer produtos complementares aos que estão sendo trocados.",
+   "Um bom planejamento de estoque permite atender às diferentes demandas do consumidor.",
+   "O foco deve ser na experiência do cliente, criando laços que estimulem futuras compras.",
+   "A coleta de dados do cliente pode ampliar o potencial de marketing futuro da empresa."
+  ],
+  "materia": "Passada a temporada de compras de Natal, começa um novo movimento no comércio com as trocas de presentes. Embora muitos empreendedores enxerguem esse período apenas como uma obrigação do pós-venda, o retorno dos consumidores às lojas pode representar uma oportunidade de ampliar o faturamento, conquistar novos públicos e fortalecer o relacionamento com os clientes. Para os pequenos negócios, essa estratégia pode ajudar a movimentar as vendas em janeiro, mês tradicionalmente marcado pela desaceleração do consumo. Segundo o gerente de Relacionamento com o Cliente do Sebrae, Enio Pinto, o primeiro passo é investir na capacitação das equipes e oferecer um atendimento que surpreenda o consumidor . Afinal, quem chega ao estabelecimento para trocar um presente pode estar tendo o primeiro contato com a marca. “Para que você transforme os momentos de troca em oportunidade de vendas adicionais, é fundamental que você tenha um time muito bem capacitado. A gente vive na era da experiência”, destaca. Uma das estratégias recomendadas pelo especialista é o cross-selling, técnica de vendas cruzadas que consiste em oferecer produtos complementares àqueles de interesse do consumidor. Em uma loja de roupas, por exemplo, a troca de uma camisa pode resultar na venda de um acessório ou de outra peça que componha o visual. A ideia é identificar as necessidades do cliente e apresentar alternativas que agreguem valor à compra, sem tornar a abordagem invasiva. Tudo começa com um belo serviço, um belo sorriso, mas é fundamental que o teu time tenha uma visão do cross-selling. Que outros produtos eu tenho disponíveis no meu negócio que são complementares àquele produto que está sendo trocado naquele momento? Enio Pinto, gerente de Relacionamento com o Cliente do Sebrae O planejamento do estoque também é determinante para o sucesso da estratégia. Garantir a disponibilidade de diferentes tamanhos, cores e modelos ajuda a evitar frustrações e contribui para uma experiência positiva. Além disso, o empreendedor pode aproveitar o período para reorganizar a exposição das mercadorias e dar visibilidade a produtos complementares, estimulando novas compras. Mais do que gerar uma venda imediata, o momento da troca pode ser o início de um relacionamento duradouro com o consumidor. Com a autorização do cliente e respeitando as normas de proteção de dados, o empreendedor pode realizar cadastros e, posteriormente, compartilhar novidades, ofertas personalizadas e lançamentos. “O dado cadastral vale ouro, para que você, no futuro, volte a ativar esse cadastro, convidando o cliente a retornar ao teu negócio para novos consumos”, ressalta o gerente. Crédiro: Luis Tajes 5 dicas práticas do Sebrae para transformar as trocas de Natal em novas vendas Capacite sua equipe Oriente os vendedores a receberem os consumidores que chegam para realizar trocas com a mesma atenção dedicada àqueles que estão efetuando uma compra. Transforme a troca em uma experiência positiva Ofereça um atendimento ágil, cordial e sem burocracias desnecessárias. Lembre-se de que quem recebeu um presente pode estar conhecendo sua loja pela primeira vez. Aposte nas vendas cruzadas Identifique produtos complementares ao item que está sendo trocado. Sugira combinações, acessórios e outras mercadorias que façam sentido para o consumidor, sem pressioná-lo a comprar. Prepare o estoque e a exposição dos produtos Garanta a disponibilidade de diferentes cores, tamanhos e modelos. Organize as vitrines e prateleiras de forma estratégica para despertar o interesse por novas mercadorias. Aproveite para conquistar e fidelizar novos clientes Utilize o momento da troca para ampliar sua base de clientes, respeitando as normas de proteção de dados. Invista no relacionamento pós-venda, com ofertas personalizadas, novidades e ações que incentivem o retorno à loja. Qualidade no atendimento ao cliente (3 horas) Curso que ensina técnicas para aprimorar a experiência do consumidor e lidar com situações desafiadoras no atendimento.",
+  "numeros": [],
+  "fonte": "Agência Sebrae",
+  "categoria": "Varejo",
+  "publico": [
+   "Comércio local",
+   "Prestadores de serviço",
+   "Restaurantes"
+  ],
+  "dor": "perder vendas e relacionamentos com clientes",
+  "angulo": "Com as trocas, sua loja pode não apenas receber os cliente, mas fidelizá-los e gerar novas vendas. Descubra como a gestão e o marketing podem ajudar nesse processo.",
+  "gancho": "Transforme as trocas em *oportunidade de vendas*!",
+  "ideias": [
+   "5 dicas para vendas no pós-Natal",
+   "Aumente suas vendas com trocas!",
+   "Como atender bem no retorno de presentes"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels"
+  ],
+  "cena": "loja",
+  "potencial": 3,
+  "status": "nova",
+  "coletadoEm": "2026-12-02T10:27:18-03:00",
+  "url": "https://agenciasebrae.com.br/cultura-empreendedora/trocas-de-natal-5-dicas-para-transformar-o-pos-venda-em-uma-mina-de-ouro/",
+  "publicadoEm": "2026-12-02T09:56:08-03:00",
+  "data": "2026-12-02",
+  "id": "2026-12-02-vpr-09"
+ },
+ {
+  "segmento": "vpr",
+  "titulo": "Como farmácias podem lucrar no fim de ano",
+  "resumo": "Farmácias estão se expandindo além de medicamentos, aproveitando novas oportunidades de consumo. O CEO da Cimed destaca a importância do planejamento para atender as demandas específicas do fim do ano.",
+  "fatos": [
+   "João Adibe, CEO da Cimed, afirma que farmácias se expandem além de medicamentos.",
+   "Demanda por produtos de higiene, beleza e cuidados pessoais cresce durante a Black Friday e festas de fim de ano.",
+   "Setor deve movimentar cerca de R$ 182 bilhões em 2025.",
+   "Cimed investiu mais de R$ 20 milhões na ação 'Tudo por R$ 20', com projeção de R$ 500 milhões em vendas em apenas 15 dias.",
+   "Expectativa de crescimento de 4,55% até dezembro de 2026 no varejo farmacêutico."
+  ],
+  "explicacao": [
+   "O movimento de expansão das farmácias é impulsionado pelo comportamento do consumidor que busca praticidade.",
+   "A Black Friday e o fim de ano são períodos estratégicos, onde a demanda muda de produtos de higiene para itens de verão.",
+   "As farmácias precisam planejar bem sua cadeia de suprimentos para garantir a disponibilidade dos produtos.",
+   "Ofertas competitivas, disponibilidade e uma experiência de compra eficaz se tornam essenciais para o sucesso.",
+   "Adotar um portfólio amplo e promoções certas é chave para atender os consumidores nesse período."
+  ],
+  "materia": "A expansão das farmácias para além da venda de medicamentos abre novas oportunidades para a indústria, especialmente em períodos de maior movimentação do comércio. Para João Adibe, CEO da Cimed, a busca dos consumidores por praticidade e pela possibilidade de encontrar diferentes categorias em um só lugar tem ampliado o espaço desses estabelecimentos na rotina de compras. Em entrevista à Mercado&Consumo , Adibe afirma que, na Black Friday e nas festas de fim de ano, esse movimento ganha força, impulsionado pela procura por ofertas e por produtos de higiene, beleza, vitaminas e cuidados pessoais. As farmácias, antes associadas principalmente à compra de medicamentos, passaram a integrar também a rotina de cuidados e bem-estar dos consumidores. Essa mudança se reflete nas demandas do varejo farmacêutico, que variam conforme o calendário comercial. Na Black Friday, produtos de higiene, beleza e cuidados pessoais ganham espaço, principalmente quando associados a boas ofertas. Já em dezembro, com a chegada do verão e das férias, entram com mais força itens como protetores solares, repelentes e vitaminas. Os últimos meses do ano apresentam diferentes demandas para o varejo farmacêutico, com categorias que ganham destaque de acordo com cada período. Adibe explica que o comportamento de consumo muda entre a Black Friday e as festas de fim de ano. “Na Black Friday, produtos de higiene, beleza e cuidados pessoais têm bastante espaço, principalmente quando estão associados a boas ofertas. Já em dezembro, com a chegada do verão e das férias, entram com mais força itens como protetores solares, repelentes, vitaminas e produtos ligados ao cuidado diário e ao verão”, diz. O executivo também destaca mudanças no comportamento de compra dos consumidores, que estão mais atentos às oportunidades, comparam preços e aproveitam as promoções tanto para abastecer a casa quanto para experimentar novos produtos. “Acredito que as marcas precisam ter um portfólio amplo, mas também saber apresentar as ofertas certas na hora certa. Não adianta ter um bom produto se ele não chega ao consumidor quando ele precisa”, explica. O aumento da demanda no fim do ano também exige planejamento da cadeia de abastecimento, com organização dos estoques, antecipação da produção e garantia de disponibilidade dos produtos nos pontos de venda. Segundo Adibe, a Cimed conta com um complexo fabril em Minas Gerais e mais de 26 centros de distribuição, além de atender diretamente mais de 90 mil pontos de venda. “Isso exige planejamento e integração entre todas as áreas da companhia. O consumidor não pode chegar à farmácia, encontrar uma oferta e não ter o produto disponível. A experiência de compra também depende de uma operação eficiente”, explica o executivo. Para aproveitar esse movimento, a empresa aposta na ação “Tudo por R$ 20” para impulsionar as vendas. A iniciativa recebeu investimento superior a R$ 20 milhões e tem projeção de alcançar R$ 500 milhões em sell-out em 15 dias. Expectativas e perspectivas Na avaliação de Adibe, o varejo farmacêutico brasileiro ainda tem potencial de expansão. O setor movimentou cerca de R$ 182 bilhões em 2025, segundo dados apresentados pela Cimed, e vem ampliando sua participação na rotina de consumo dos brasileiros. “Para este fim de ano, vejo boas oportunidades, principalmente para quem conseguir combinar preço competitivo, disponibilidade de produtos e uma experiência de compra cada vez melhor. Olhando para os próximos anos, acredito que a farmácia vai ocupar um espaço ainda maior na vida das pessoas”, conclui o CEO. As perspectivas de expansão do setor são de alta de 4,55% no acumulado de 12 meses até dezembro de 2026, segundo estudo do Ibevar em parceria com a FIA Business School. Imagem: Divulgação O post Cimed vê farmácias além dos medicamentos como oportunidade de consumo no fim do ano apareceu primeiro em Mercado&Consumo .",
+  "numeros": [
+   {
+    "valor": "R$ 182 bilhões",
+    "rotulo": "movimentação do setor em 2025"
+   },
+   {
+    "valor": "R$ 500 milhões",
+    "rotulo": "projeção de vendas da ação 'Tudo por R$ 20'"
+   },
+   {
+    "valor": "4,55%",
+    "rotulo": "crescimento do setor até 2026"
+   }
+  ],
+  "fonte": "Mercado & Consumo",
+  "categoria": "Varejo",
+  "publico": [
+   "Comércio local",
+   "Prestadores de serviço",
+   "Indústria"
+  ],
+  "dor": "perda de vendas por falta de planejamento",
+  "angulo": "Entender a mudança de comportamento do consumidor é crucial. Uma agência de marketing pode ajudar seu negócio a se destacar com planejamento eficaz e gestão de redes.",
+  "gancho": "Como *farmácias podem ampliar vendas*?",
+  "ideias": [
+   "Expansão das farmácias para novos produtos",
+   "Como se preparar para o fim do ano",
+   "A importância do planejamento no varejo"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels"
+  ],
+  "cena": "loja",
+  "potencial": 4,
+  "status": "nova",
+  "coletadoEm": "2026-12-02T10:27:18-03:00",
+  "url": "https://mercadoeconsumo.com.br/02/12/2026/noticias-varejo/cimed-ve-farmacias-alem-dos-medicamentos-como-oportunidade-de-consumo-no-fim-do-ano/",
+  "publicadoEm": "2026-12-02T03:02:01-03:00",
+  "data": "2026-12-02",
+  "id": "2026-12-02-vpr-08"
+ },
+ {
+  "segmento": "vpr",
+  "titulo": "Mudanças no SAC e atendimento: é hora de se adaptar?",
+  "resumo": "As alterações no Decreto do SAC e o fim da escala 6x1 colocam empresas diante do desafio de aprimorar o atendimento com jornadas menores, pressionando custos e a experiência do consumidor.",
+  "fatos": [
+   "O novo Decreto do SAC aumenta o tempo obrigatório de atendimento humano.",
+   "O fim da escala 6x1 reduz as jornadas de trabalho dos agentes.",
+   "Executivos debateram os desafios no CM Insights sobre essas mudanças.",
+   "Custos operacionais e dimensionamento de equipes são preocupações centrais.",
+   "A Inteligência Artificial é vista como uma ferramenta estratégica para otimizar atendimento."
+  ],
+  "explicacao": [
+   "As recentes mudanças nas regras de atendimento afetam diretamente a capacidade das empresas de oferecer um suporte eficaz ao consumidor.",
+   "Com profissionais trabalhando menos, é preciso repensar a gestão de equipes e aumentar a eficiência com tecnologia, como IA.",
+   "Os empresários devem se adaptar para não perder competitividade e melhorar a experiência do cliente, que tende a esperar cada vez mais agilidade e qualidade no atendimento."
+  ],
+  "materia": "O novo Decreto do SAC e o fim da escala 6x1 colocam as empresas diante de uma complexa equação: ampliar a capacidade de atendimento com jornadas de trabalho menores, sem comprometer a experiência do consumidor. Durante o CM Insights, executivos de diferentes setores discutiram caminhos para conciliar eficiência operacional, controle de custos e qualidade do atendimento. Entre as prioridades estão o uso estratégico da Inteligência Artificial, a revisão de processos, a valorização dos profissionais e a preparação das operações para situações críticas. Como garantir que o consumidor consiga falar com um atendente quando precisa, mesmo com jornadas de trabalho menores? A pergunta orientou o CM Insights , evento idealizado pela Consumidor Moderno e pelo Grupo Padrão, que reuniu executivos de empresas de diferentes setores para debater os desafios do novo decreto do Serviço de Atendimento ao Consumidor (SAC) e do fim da escala 6×1. Enquanto o primeiro aumenta o tempo obrigatório de atendimento humano, exigindo mais pessoas nas operações, a mudança da jornada reduz o tempo de trabalho dos agentes. E fechar essa conta é uma tarefa complexa. “Além da Reforma Tributária, quem atua na área de atendimento, relacionamento, experiência do cliente tem agora um outro evento do apocalipse, com a escala 5×1 e o novo SAC. É a tempestade perfeita para quem trabalha com orçamentos cada vez mais restritivos. E a nossa missão é trazer o que há de melhor para debater e achar soluções que representam um resultado melhor para todo mundo”, disse Roberto Meir, CEO do Grupo Padrão , durante a abertura do evento. Entre as preocupações da empresas diante desse cenário, estão a capacidade de resposta em situações críticas, o dimensionamento das equipes, os custos operacionais e a disponibilidade de profissionais qualificados. As provocações de Jacques Meir, diretor-executivo de Conhecimento do Grupo Padrão , conduziram a discussão para quatro frentes: tecnologia, processos, scripts e pessoas. A questão central ultrapassa a adequação regulatória. Afinal, como ampliar a capacidade de atendimento sem comprometer a qualidade da experiência do consumidor? Roberto Meir destacou a importância de incluir as áreas de relacionamento nas decisões estratégicas das empresas. Segundo ele, os profissionais que conhecem as dificuldades dos consumidores precisam ter espaço para questionar iniciativas que possam comprometer a experiência do cliente. “É olhar do ponto de vista do cliente, e dizer ‘isso aqui está errado’, ‘isso aqui não vai funcionar'”, exemplificou, ao defender uma atuação mais participativa dos gestores de relacionamento. Roberto também chamou a atenção para os custos associados à digitalização do atendimento. Entre as preocupações estão a cobrança por serviços de comunicação digital e a dependência crescente de aplicativos. A concentração do suporte nesses canais pode dificultar o acesso de consumidores com conexão limitada à internet. Para Jacques Meir, a combinação das mudanças regulatórias pressiona os custos e exige uma revisão do planejamento das empresas. “De um lado, a redução da jornada diminui as horas disponíveis por trabalhador. De outro, as novas exigências de atendimento demandam maior capacidade operacional”, disse ele. Entretanto, os desafios variam conforme o setor. Nos bancos, por exemplo, uma das preocupações envolve suspeitas de fraude e pedidos de bloqueio de cartões durante a madrugada. No setor elétrico, o desafio é reforçar as equipes quando eventos climáticos interrompem o fornecimento de energia. Já na aviação, atrasos e cancelamentos podem concentrar pedidos de ajuda em poucas horas. Além disso, os participantes discutiram a necessidade de analisar os volumes de atendimento com maior precisão. As médias por hora, por exemplo, podem esconder picos relevantes de demanda. Nesse contexto, dimensionar equipes exige conhecer não apenas o volume de contatos, mas também a complexidade e a urgência das solicitações. Jacques Meir também quest",
+  "numeros": [
+   {
+    "valor": "32%",
+    "rotulo": "dos acionamentos evitáveis por falhas internas"
+   }
+  ],
+  "fonte": "Consumidor Moderno",
+  "categoria": "Atendimento",
+  "publico": [
+   "Empresários",
+   "Comércio local",
+   "Prestadores de serviço",
+   "Profissionais liberais",
+   "Indústria"
+  ],
+  "dor": "dificuldades em atender bem com menos pessoas",
+  "angulo": "A adaptação às novas regras é essencial para garantir a satisfação do consumidor e evitar custos elevados com reativações e contratações. Investir em estratégias de gestão e automação pode ser o caminho.",
+  "gancho": "desafios do novo SAC: *atenda mais com menos*!",
+  "ideias": [
+   "Como atender melhor com menos?",
+   "O impacto do novo SAC no seu negócio",
+   "Inteligência Artificial: a chave para um SAC eficiente"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "funil",
+  "potencial": 4,
+  "status": "nova",
+  "coletadoEm": "2026-12-02T10:27:18-03:00",
+  "url": "https://consumidormoderno.com.br/novo-sac-fim-escala-6x1-desafios/",
+  "publicadoEm": "2026-12-01T18:28:27-03:00",
+  "data": "2026-12-01",
+  "id": "2026-12-02-vpr-07"
+ },
+ {
+  "segmento": "vpr",
   "titulo": "A Geração Z muda o jogo das compras",
   "resumo": "Um novo relatório revela que a relação com esportes influencia diretamente as decisões de compra da Geração Z, impactando estratégias de marketing das marcas.",
   "fatos": [
@@ -350,6 +628,259 @@
   "publicadoEm": "2026-12-01T19:48:13-03:00",
   "data": "2026-12-01",
   "id": "2026-12-02-vpr-01"
+ },
+ {
+  "segmento": "trader",
+  "titulo": "Aumento da CBS: impacto direto no seu bolso",
+  "resumo": "O aumento das alíquotas da CBS sobre combustíveis, a partir de março de 2027, pode pesar no orçamento de empresas e consumidores. Entenda como isso afeta seu dia a dia.",
+  "fatos": [
+   "A Portaria MF nº 3.543/2026 aumenta as alíquotas da CBS sobre combustíveis a partir de 1º de março de 2027.",
+   "A alíquota da gasolina passará de R$ 0,7925 para R$ 0,8404 por litro, um aumento de cerca de 6%.",
+   "No diesel, a tributação sobe de R$ 0,3515 para R$ 0,3771 por litro.",
+   "Além do aumento, a norma altera as regras para biodiesel e gás de cozinha.",
+   "A cobrança da nova alíquota começa em 8 de janeiro de 2027, com efeito a partir de março."
+  ],
+  "explicacao": [
+   "As alterações foram implementadas para integrar a Reforma Tributária do Consumo.",
+   "Empresas que dependem de combustíveis ou têm custos elevados de transporte devem se preparar para mudanças no planejamento financeiro.",
+   "A atualização das alíquotas terá um impacto direto na formação do preço final dos produtos e serviços."
+  ],
+  "materia": "Foto: rawpixel.com / Magnific (Freepik) O Ministério da Fazenda aumentou as alíquotas da Contribuição sobre Bens e Serviços ( CBS ) que incidirão sobre as operações com combustíveis a partir de 1º de março de 2027. A medida foi oficializada pela Portaria MF nº 3.543/2026 , publicada em edição extra do Diário Oficial da União (DOU) na última segunda-feira (30). A norma substitui a tabela de alíquotas divulgada em outubro deste ano e estabelece valores mais elevados para gasolina, diesel, etanol, gás liquefeito de petróleo (GLP), querosene de aviação e óleo combustível. A cobrança da CBS sobre a gasolina, por exemplo, passará de R$ 0,7925 para R$ 0,8404 por litro, o equivalente a um aumento de aproximadamente 6%. No caso do diesel, a tributação subirá de R$ 0,3515 para R$ 0,3771 por litro. A mudança integra o processo de implementação da Reforma Tributária do Consumo e deverá ser considerada no planejamento tributário e financeiro das empresas para 2027, especialmente daquelas que atuam na cadeia de combustíveis ou possuem despesas relevantes com transporte e logística. Confira as novas alíquotas da CBS sobre combustíveis Os valores estabelecidos pelo Ministério da Fazenda são específicos para cada produto e calculados por litro ou quilograma, conforme a unidade de medida aplicável. Veja a comparação entre as alíquotas previstas para o período de 8 de janeiro a 28 de fevereiro de 2027 e aquelas que serão aplicadas a partir de 1º de março. Combustível Unidade Alíquota anterior Nova alíquota Aumento Gasolina e suas correntes Litro R$ 0,7925 R$ 0,8404 6,04% Etanol anidro (EAC) Litro R$ 0,1922 R$ 0,2097 9,11% Óleo diesel e suas correntes Litro R$ 0,3515 R$ 0,3771 7,28% Biodiesel (B100) Litro R$ 0,1480 R$ 0,1480 0% GLP e GLGN Quilograma R$ 0,1677 R$ 0,1840 9,72% Etanol hidratado (EHC) Litro R$ 0,1922 R$ 0,2097 9,11% Querosene de aviação (QAV) Litro R$ 0,0712 R$ 0,0826 16,01% Óleo combustível Quilograma R$ 0,3403 R$ 0,3590 5,50% Entre os combustíveis relacionados na portaria, o querosene de aviação apresenta o maior aumento percentual da alíquota, seguido pelo GLP e pelos dois tipos de etanol. O biodiesel é o único produto que mantém o valor nominal anteriormente estabelecido, embora também tenha sido afetado por uma alteração na abrangência da tabela. Fazenda retira exceções para biodiesel e gás de cozinha Além do aumento das alíquotas, a nova portaria modifica a descrição de dois grupos de combustíveis que possuíam ressalvas na regulamentação publicada em outubro. No caso do biodiesel (B100), a tabela anterior excluía da alíquota de R$ 0,1480 por litro o produto fabricado com matéria-prima adquirida da agricultura familiar. Com a atualização, essa ressalva deixa de constar no anexo, que passa a indicar a alíquota de R$ 0,1480 por litro para o biodiesel sem apresentar a mesma distinção. Alteração semelhante ocorre com o gás liquefeito de petróleo (GLP), incluindo o gás liquefeito derivado de gás natural (GLGN). Anteriormente, a tabela excluía da alíquota estabelecida o produto destinado ao uso doméstico e acondicionado em recipientes de até 13 quilogramas, caso dos tradicionais botijões de gás de cozinha. Na nova redação, essa exceção não aparece, e o valor indicado passa a ser de R$ 0,1840 por quilograma. As mudanças exigem atenção das empresas que comercializam esses produtos, especialmente quanto à identificação de eventuais benefícios fiscais e tratamentos tributários previstos nas demais normas aplicáveis. Cobrança da CBS sobre combustíveis terá início em janeiro Embora a nova tabela produza efeitos somente em março, a cobrança da CBS sobre as operações abrangidas pela portaria está prevista para começar em 8 de janeiro de 2027. A primeira tabela de alíquotas foi divulgada pela Portaria MF nº 3.074, de 9 de outubro de 2026, que estabeleceu a produção de efeitos a partir do 91º dia contado da publicação. O intervalo está relacionado ao princípio da anterioridade nonagesimal, também conhecido como noventena, que impede a cobrança ",
+  "numeros": [
+   {
+    "valor": "6%",
+    "rotulo": "aumento na alíquota da gasolina"
+   },
+   {
+    "valor": "R$ 0,8404",
+    "rotulo": "nova alíquota da gasolina por litro"
+   },
+   {
+    "valor": "R$ 0,3771",
+    "rotulo": "nova alíquota do diesel por litro"
+   }
+  ],
+  "fonte": "Contábeis",
+  "categoria": "Impostos",
+  "publico": [
+   "Empresários",
+   "CLT",
+   "Profissionais liberais",
+   "Autônomos",
+   "Aposentados"
+  ],
+  "dor": "o aumento de impostos pode elevar o custo de vida",
+  "angulo": "Investir em conhecimento sobre o mercado financeiro pode ajudar a diversificar sua renda, reduzindo a dependência de salários e impostos altos.",
+  "gancho": "Nova alíquota da *CBS* impacts sua vida?",
+  "ideias": [
+   "Como o aumento da CBS afeta seu negócio?",
+   "Prepare-se para o aumento da CBS e proteja seu bolso",
+   "Entenda o impacto da Reforma Tributária no seu dia a dia"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "funil",
+  "potencial": 3,
+  "status": "nova",
+  "coletadoEm": "2026-12-02T10:27:18-03:00",
+  "url": "https://www.contabeis.com.br/noticias/81387/governo-eleva-aliquotas-da-cbs-sobre-combustiveis-a-partir-de-marco-de-2027/",
+  "publicadoEm": "2026-12-02T10:15:02-03:00",
+  "data": "2026-12-02",
+  "id": "2026-12-02-trader-10"
+ },
+ {
+  "segmento": "trader",
+  "titulo": "Fim da escala 6x1: novas incertezas no emprego",
+  "resumo": "A nova jornada de trabalho pode frear vagas fixas e aumentar a automação no varejo. Contratações temporárias de fim de ano não devem ser afetadas, mas a informalidade pode crescer.",
+  "fatos": [
+   "O fim da escala 6x1 entra em vigor em 16 de dezembro de 2023.",
+   "O comércio de Piracicaba espera até 700 contratações temporárias nesta temporada.",
+   "Ano passado, 800 vagas temporárias foram criadas, com 30% se tornando permanentes.",
+   "Mudanças na jornada podem acelerar a automação e aumentar a informalidade.",
+   "As empresas enfrentam dificuldades financeiras e a mudança ocorre antes do Natal.",
+   "A jornada passará de 44 para 42 horas semanais em 2023 e 40 horas em 2027.",
+   "O setor precisa reorganizar as escalas de trabalho para se adaptar às novas regras."
+  ],
+  "explicacao": [
+   "A nova jornada de trabalho foi estabelecida para atender às necessidades de descanso dos trabalhadores, mas pode resultar em menos contratações fixas no varejo.",
+   "Os empresários estão cautelosos com as novas regras, que entram em vigor em um momento crítico, perto das vendas de Natal.",
+   "Além disso, existe preocupação com o aumento da automação e redução de empregos diretos, uma vez que o custo da mão de obra pode aumentar.",
+   "Vagas temporárias ainda devem ser criadas para a demanda do Natal, mas existem riscos de maior informalidade e trabalho por contrato.",
+   "A reestruturação necessária devido à nova jornada pode dificultar a operação das empresas, levando a ajustes que podem impactar o consumidor."
+  ],
+  "materia": "O fim da escala 6x1 pode frear novas vagas fixas no comércio, acelerar a automação e ampliar a informalidade, aponta presidente do Sincomércio Piracicaba, Itacir Nozella. Mesmo assim, vagas temporárias de fim de ano devem chegar a 700 postos No ano passado, o comércio de Piracicaba criou 800 oportunidades temporárias, das quais 30% foram revertidas em contratos definitivos (Divulgação) O fim da escala de trabalho 6x1, que entra em vigor neste final de ano, pode representar uma ameaça para a geração de novos empregos no comércio, uma vez que os empresários tendem a ser mais cautelosos na abertura de vagas. A exceção deve ficar por conta das tradicionais contratações temporárias de final de ano, estimadas em até 700 postos. As consequências não se resumem à redução das vagas de trabalho. As novas regras em debate e o temido aumento dos custos operacionais podem acelerar processos de automação no varejo. Há preocupação com o possível crescimento da informalidade e a ampliação das contratações por meio de pessoas jurídicas. Na prática, deve cair ao longo do tempo o número de empregos fixos no setor. A postura um tanto pessimista é compartilhada pelo presidente do Sincomércio Piracicaba, Itacir Nozella. Ele destaca que as mudanças na jornada de trabalho chegam em um momento delicado para o segmento, especialmente diante das dificuldades financeiras das empresas e da expectativa de vendas no período natalino. “As empresas já enfrentam dificuldades financeiras e, infelizmente, essa mudança chega em meados de dezembro, justamente quando o empresário espera melhorar seu faturamento. É uma situação extremamente difícil, inclusive pela falta de mão de obra para suprir as necessidades do comércio”, avaliou. Na tentativa de amenizar a situação, Nozella reforça que o Sincomércio Piracicaba e a FecomercioSP (a federação estadual do setor) colocam suas equipes especializadas para oferecer suporte aos empresários. Além disso, ele afirma que o setor segue atuando junto à esfera política, apresentando propostas de adequação que considerem a realidade das empresas. Os desafios jurídicos, econômicos e operacionais relacionados às mudanças na jornada de trabalho estiveram em pauta durante evento promovido pelo Sincomércio, que reuniu 140 pessoas no auditório do Senac Piracicaba. O objetivo do evento foi prestar orientações para auxiliar as empresas na redução da jornada semanal, na reorganização das escalas de trabalho e nos possíveis reflexos das mudanças sobre os custos e a dinâmica dos estabelecimentos comerciais. O encontro contou com a participação de especialistas da FecomercioSP e evidenciou o papel do sindicato patronal na condução das negociações coletivas. A assessora técnica da FecomercioSP, Kelly Carvalho, destacou que, com o estabelecimento da jornada 5x2, isto é, dois descansos semanais remunerados, o impacto será significativo para as empresas no custo da hora trabalhada. “Diante do atual cenário econômico de juros elevados, crédito caro e o consumidor bastante endividado, vai piorar a situação financeira das empresas. A emenda constitucional foi implementada em um período extremamente delicado para as empresas, passa a vigorar uma semana antes do Natal e isso vai onerar significativamente”, explica. Para a economista, as empresas terão dificuldades para absorver integralmente o aumento do custo da hora trabalhada, o que poderá resultar no repasse desses custos ao consumidor, seja por meio da elevação dos preços ou da redução da oferta de produtos. A Emenda Constitucional nº 141/2026 estabelece um cronograma de implementação gradual da redução da jornada de trabalho. A partir de 16 de dezembro deste ano, a carga horária semanal máxima será reduzida de 44 para 42 horas, com dois dias de descanso semanal remunerado. Em 16 de dezembro de 2027, a jornada passará para 40 horas semanais, sem redução salarial. Às vésperas da implementação da primeira etapa, as empresas precisam avaliar suas estruturas operacionais, reorganizar as escalas de",
+  "numeros": [
+   {
+    "valor": "700",
+    "rotulo": "vagas temporárias esperadas"
+   },
+   {
+    "valor": "800",
+    "rotulo": "vagas temporárias criadas no ano passado"
+   },
+   {
+    "valor": "30",
+    "rotulo": "por cento de efetivação de temporários no ano passado"
+   },
+   {
+    "valor": "44",
+    "rotulo": "horas semanais atuais"
+   },
+   {
+    "valor": "42",
+    "rotulo": "horas semanais a partir de 16/12/2023"
+   },
+   {
+    "valor": "40",
+    "rotulo": "horas semanais a partir de 16/12/2027"
+   }
+  ],
+  "fonte": "Gazeta de Piracicaba",
+  "categoria": "Emprego e renda",
+  "publico": [
+   "Empresários",
+   "CLT",
+   "Profissionais liberais",
+   "Autônomos"
+  ],
+  "dor": "medo da incerteza no emprego e renda",
+  "angulo": "A transformação no cenário do trabalho demanda adaptação. Aprender sobre o mercado financeiro pode ser a chave para diversificar a renda e lidar com as instabilidades do emprego formal.",
+  "gancho": "O *novo cenário do emprego* e suas implicações",
+  "ideias": [
+   "6x1 acabou: o que isso significa?",
+   "Como o novo trabalho impacta seu bolso?",
+   "Emprego fixo em risco? Veja opções."
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels"
+  ],
+  "cena": "calendario",
+  "potencial": 3,
+  "status": "nova",
+  "coletadoEm": "2026-12-02T10:27:18-03:00",
+  "url": "https://gazetadepiracicaba.rac.com.br/piracicabaeregiao/escala-6x1-pode-reduzir-o-emprego-fixo-no-varejo-1.1884937",
+  "publicadoEm": "2026-12-02T06:38:00-03:00",
+  "data": "2026-12-02",
+  "id": "2026-12-02-trader-09"
+ },
+ {
+  "segmento": "trader",
+  "titulo": "Mudanças na jornada de trabalho: fim da escala 6x1",
+  "resumo": "O fim da escala 6x1 afeta milhões de trabalhadores e traz mudanças na legislação trabalhista. Essas alterações podem impactar diretamente a renda e o dia a dia da força de trabalho.",
+  "fatos": [
+   "Aprovada a PEC 221/2019, que reduz a jornada máxima de trabalho para 42 horas semanais.",
+   "A nova emenda entra em vigor em 15 de dezembro de 2026, com redução para 40 horas um ano depois.",
+   "14,9 milhões de trabalhadores com carteira assinada serão beneficiados por essas mudanças.",
+   "Cláusulas contratuais incompatíveis com a nova jornada perderão validade.",
+   "A nova legislação pode trazer incertezas jurídicas e aumento na judicialização trabalhista."
+  ],
+  "explicacao": [
+   "As alterações na jornada de trabalho refletem uma tendência na legislação trabalhista brasileira.",
+   "A mudança permite um dia a mais de descanso, mas pode elevar custos para os empregadores.",
+   "Essa nova organização pode impactar a saúde pública e a produtividade dos trabalhadores.",
+   "O efetivo impacto dependerá de como a nova legislação será implementada e adaptada por empresas."
+  ],
+  "materia": "*Reportagem publicada no Anuário da Justiça do Trabalho 2026 , lançado no último sábado . A edição está à venda na Livraria ConJur (clique aqui) . O fim da escala 6×1 coloca, mais uma vez, a jornada de trabalho no centro das alterações da legislação trabalhista brasileira. E as mudanças na carga laboral não foram poucas nas últimas décadas. Banco de horas, trabalho intermitente, teletrabalho, parcelamento das férias anuais e o regime 12×36 são exemplos de mudanças promovidas no país nos últimos 25 anos. O foco no tema não ocorre por acaso. Ao contrário de questões específicas ou de categoria, a jornada atinge a totalidade do mercado de trabalho, aponta Marcos Fantinato, sócio da área trabalhista do Machado Meyer. “A jornada é um tema central da vida do trabalho e não um tema lateral. A gente não está falando de um stock option , que é para um executivo. Não estamos falando de pacto de não concorrência. A jornada de trabalho é o arroz com feijão do Direito do Trabalho. Quer dizer, todos sofrem os impactos de mudanças nessa área.” A aprovação da PEC 221/2019 vai mudar o cotidiano produtivo. Promulgada em 16 de outubro de 2026, a mais nova emenda à Carta de 1988, a EC 141 reduz a jornada máxima de trabalho para 42 horas semanais e garante dois dias de descanso remunerado, com folgas preferencialmente aos domingos. Entra em vigor em 15 de dezembro de 2026 e, um ano mais tarde, a jornada semanal cairá para 40 horas. Segundo o Ministério do Trabalho e Emprego, a mudança beneficiará ao menos 14,9 milhões de trabalhadores com carteira assinada. Cláusulas contratuais incompatíveis perdem validade, e uma futura lei complementar poderá fixar regras de adaptação para setores específicos. Historicamente, a regulação do tempo de trabalho passou por mudanças importantes no Brasil. A Constituição de 1988, por exemplo, reduziu a jornada semanal de 48 para 44 horas e elevou o adicional mínimo de horas extras de 25% para 50%. Foram conquistas relevantes para os trabalhadores, embora a redução da jornada não tenha significado uma diminuição do número de dias trabalhados, lembra Carla Teresa Martins Romar, professora de Direito do Trabalho da Pontifícia Universidade Católica de São Paulo (PUC-SP). Para a professora, os debates sobre a jornada diária e semanal são complexos e envolvem interesses muitas vezes contraditórios. A adoção da escala 5×2 pode ser vantajosa para o empregado, que passa a ter um dia a mais de descanso, mas representa um custo maior para o empregador. No caso do banco de horas, instituído em 1998, a situação se inverte: o trabalhador tende a preferir o pagamento das horas extras em dinheiro à compensação com folgas, enquanto o empregador prefere conceder o descanso. “É um tema muito sensível no dia a dia, tanto para os trabalhadores como para as empresas”, afirma. Apesar das divergências econômicas, a ampliação do tempo de descanso traz repercussões diretas para a saúde pública e a produtividade. Para o ministro Vieira de Mello Filho, presidente do Tribunal Superior do Trabalho, essa extensão da pausa pode contribuir diretamente para a qualidade de vida do trabalhador e ajudar a reduzir os impactos econômicos do adoecimento no ambiente laboral. Segundo dados do TST, foram registrados 104 milhões de dias de afastamento por doenças entre 2015 e 2025. “A iniciativa representa, assim, um passo importante para a proteção da saúde dos trabalhadores e o bem-estar social”, diz. Por outro lado, o novo regramento traz apreensões quanto à seguran-ça jurídica e à sua aplicação prática. O advogado Marcos Fantinato entende que o fim da escala 6×1 traz incertezas como a forma de cálculo do Descanso Semanal Remunerado (DSR), seja por média mensal ou apuração semanal. O advogado cita ainda a figura do “ultra suficiente” (trabalhador que ganha duas vezes e meia o teto do INSS), categoria para a qual deixa de existir o limite de horas extras. “Da forma como foi desenhada, tem o potencial de aumentar os litígios. Há muitos pontos obscuros, no mín",
+  "numeros": [
+   {
+    "valor": "14,9 milhões",
+    "rotulo": "trabalhadores beneficiados"
+   },
+   {
+    "valor": "42 horas",
+    "rotulo": "nova jornada máxima"
+   }
+  ],
+  "fonte": "Consultor Jurídico",
+  "categoria": "Emprego e renda",
+  "publico": [
+   "CLT",
+   "Autônomos",
+   "Profissionais liberais",
+   "Aposentados"
+  ],
+  "dor": "perda de segurança e estabilidade no emprego",
+  "angulo": "Com as mudanças na jornada, aprender sobre o mercado financeiro pode ser uma alternativa para garantir renda independente das novas regras. Conheça nossos métodos.",
+  "gancho": "Mudanças que podem *impactar seu trabalho*",
+  "ideias": [
+   "Como a nova jornada de trabalho afetará seus ganhos?",
+   "O que muda com o fim da escala 6x1?",
+   "A importância de diversificar fontes de renda"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "calendario",
+  "potencial": 5,
+  "status": "nova",
+  "coletadoEm": "2026-12-02T10:27:18-03:00",
+  "url": "https://conjur.com.br/2026-dez-02/fim-da-escala-6x1-inaugura-nova-fase-de-mudancas-na-jornada-de-trabalho/",
+  "publicadoEm": "2026-12-02T08:30:35-03:00",
+  "data": "2026-12-02",
+  "id": "2026-12-02-trader-08"
+ },
+ {
+  "segmento": "trader",
+  "titulo": "Fim da escala 6x1: novas regras impactam trabalhadores",
+  "resumo": "A partir de 16 de dezembro de 2026, trabalhadores terão mudanças significativas em suas jornadas, garantindo mais descanso e menor carga horária. O mercado precisará se adaptar às novas exigências.",
+  "fatos": [
+   "Nova regra começa em 16 de dezembro de 2026, com direito a dois dias de descanso semanal.",
+   "A carga horária máxima será reduzida de 44 para 42 horas por semana.",
+   "Empresas precisam atualizar registros no eSocial até 15 de janeiro de 2027.",
+   "A medida foi aprovada pelo Senado com 75 votos a favor e um contrário.",
+   "Cerca de 26,8 milhões de trabalhadores poderão ser beneficiados pela nova regra."
+  ],
+  "explicacao": [
+   "A Emenda Constitucional nº 141/2026 foi promulgada, garantindo descanso remunerado e redução de horas trabalhadas.",
+   "Com a nova legislação, os empregadores devem reorganizar escalas de trabalho para cumprir os novos limites.",
+   "A atualização do eSocial é necessária para que os trabalhadores tenham seus direitos assegurados sem redução salarial."
+  ],
+  "materia": "O fim da escala de trabalho 6×1 no Brasil já tem data para começar a valer. A partir de 16 de dezembro de 2026 , trabalhadores abrangidos pela nova regra constitucional passarão a ter direito a dois dias de descanso remunerado por semana, enquanto a jornada máxima será reduzida de 44 para 42 horas semanais. A mudança foi estabelecida pela Emenda Constitucional nº 141/2026 , promulgada pelo Congresso Nacional em 16 de outubro, e regulamentada posteriormente pelo governo federal. Além de reorganizar os horários de trabalho, as empresas precisarão atualizar os registros de seus funcionários no Sistema de Escrituração Digital das Obrigações Fiscais, Previdenciárias e Trabalhistas, o eSocial. O prazo para informar as alterações termina em 15 de janeiro de 2027 , mas isso não significa que os empregadores possam esperar até essa data para cumprir as novas jornadas. As regras de descanso e duração do trabalho entram em vigor em 16 de dezembro. Sim. A mudança deixou de ser apenas uma proposta legislativa após a aprovação da emenda constitucional pelo Congresso Nacional. O texto foi aprovado pelo Senado em dois turnos, em 14 de outubro, com 75 votos favoráveis e um contrário em cada votação, e promulgado em 16 de outubro de 2026. A medida teve origem em propostas de emenda à Constituição discutidas na Câmara dos Deputados, entre elas a PEC 221/2019 e a PEC 8/2025. O presidente Luiz Inácio Lula da Silva assinou, em 19 de novembro, um decreto para regulamentar a implementação da nova jornada. É importante distinguir as etapas: a alteração constitucional já foi aprovada, mas a aplicação das novas jornadas seguirá um calendário de transição . Portanto, em 2 de dezembro de 2026, a regra ainda não está produzindo todos os seus efeitos práticos. A principal alteração é a garantia de dois dias de repouso semanal remunerado. Na escala 6×1, o trabalhador normalmente exerce suas atividades durante seis dias e descansa um. Com a nova regra, a organização da jornada passa a considerar, como padrão, cinco dias de trabalho e dois de descanso. A legislação também estabelece uma redução gradual da carga horária semanal. A partir de 16 de dezembro de 2026, o limite será de 42 horas semanais . Em 16 de dezembro de 2027, a jornada máxima será reduzida novamente, chegando a 40 horas semanais . A diminuição do tempo de trabalho não poderá resultar em redução salarial. A norma também protege os pisos salariais aplicáveis às categorias profissionais. A nova regra estabelece dois dias de descanso remunerado por semana, preferencialmente com um deles aos domingos. Isso significa que empresas que funcionam aos sábados, domingos e feriados poderão organizar escalas de revezamento, respeitando os direitos dos trabalhadores. O comércio, os serviços e outras atividades que precisam manter atendimento contínuo poderão adotar sistemas de organização das folgas compatíveis com a legislação. A emenda também admite mecanismos de compensação, respeitando os limites constitucionais e a média de dois dias de descanso por semana no mês. A distribuição dos períodos de descanso poderá considerar acordos e convenções coletivas. A Emenda Constitucional nº 141/2026 determina que a redução da jornada de trabalho não poderá provocar diminuição dos salários. Isso significa que o trabalhador abrangido pela mudança deverá receber sua remuneração normalmente, mesmo com a redução da carga horária semanal. A proteção também se aplica aos pisos salariais das categorias. A medida busca ampliar o tempo de descanso sem transferir ao empregado o custo da diminuição das horas de trabalho. As empresas precisarão reorganizar suas escalas e avaliar as necessidades operacionais para cumprir os novos limites. A implementação da nova jornada também exigirá mudanças nos registros trabalhistas. Segundo orientações oficiais do eSocial, os empregadores deverão atualizar as informações contratuais dos trabalhadores abrangidos pelas novas regras. O prazo para informar as alterações referentes a dezembro t",
+  "numeros": [
+   {
+    "valor": "14,8 milhões",
+    "rotulo": "trabalhadores atuais na escala 6x1"
+   },
+   {
+    "valor": "26,8 milhões",
+    "rotulo": "trabalhadores beneficiados pela nova regra"
+   }
+  ],
+  "fonte": "ISTOÉ Independente",
+  "categoria": "Emprego e renda",
+  "publico": [
+   "CLT",
+   "Profissionais liberais",
+   "Autônomos",
+   "Aposentados"
+  ],
+  "dor": "perda de renda e insegurança na jornada de trabalho",
+  "angulo": "Aprender sobre o mercado financeiro pode ajudar a garantir uma renda estável, minimizando as incertezas trazidas por mudanças nas leis trabalhistas.",
+  "gancho": "Nova jornada de trabalho *muda a vida dos trabalhadores*",
+  "ideias": [
+   "Mudanças nas jornadas de trabalho impactam sua renda",
+   "Como o mercado financeiro pode te ajudar?",
+   "A nova legislação e seus efeitos práticos"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "calendario",
+  "potencial": 5,
+  "status": "nova",
+  "coletadoEm": "2026-12-02T10:27:18-03:00",
+  "url": "https://istoe.com.br/fim-escala-6x1-dezembro-2026-prazo-esocial",
+  "publicadoEm": "2026-12-02T10:00:54-03:00",
+  "data": "2026-12-02",
+  "id": "2026-12-02-trader-07"
  },
  {
   "segmento": "trader",

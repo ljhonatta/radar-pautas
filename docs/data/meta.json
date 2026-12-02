@@ -1,38 +1,16 @@
 {
  "trader": {
-  "ultimaColeta": "2026-12-02T04:20:31-03:00",
-  "novas": 6,
+  "ultimaColeta": "2026-12-02T10:27:18-03:00",
+  "novas": 4,
   "atualizadas": 0,
   "status": "ok",
-  "mensagem": "6 pauta(s) nova(s): Fim da escala 6x1: impactos nos supermercados; Mudanças na jornada de trabalho impactam empresas e trabalhadores; O impacto do fim da escala 6x1 no mercado.",
-  "falhas": [],
-  "manual": false,
-  "historico": [
-   "2026-12-02T04:20:31-03:00",
-   "2026-12-01T07:16:13-03:00",
-   "2026-12-01T03:22:05-03:00",
-   "2026-11-30T19:58:08-03:00",
-   "2026-11-29T23:59:59-03:00",
-   "2026-11-29T19:25:08-03:00",
-   "2026-11-29T15:21:26-03:00",
-   "2026-11-28T23:42:38-03:00",
-   "2026-11-28T19:19:43-03:00",
-   "2026-11-28T14:50:44-03:00",
-   "2026-11-28T00:37:22-03:00",
-   "2026-11-27T20:51:52-03:00"
-  ]
- },
- "vpr": {
-  "ultimaColeta": "2026-12-02T04:20:31-03:00",
-  "novas": 6,
-  "atualizadas": 0,
-  "status": "ok",
-  "mensagem": "6 pauta(s) nova(s): Crescimento de 59% em transações de e-commerce até 2031; Entenda as novas exigências do consumidor brasileiro; Desafios econômicos exigem ação imediata das empresas.",
+  "mensagem": "4 pauta(s) nova(s): Fim da escala 6x1: novas regras impactam trabalhadores; Mudanças na jornada de trabalho: fim da escala 6x1; Fim da escala 6x1: novas incertezas no emprego.",
   "falhas": [
-   "Google Notícias 'comportamento do consumidor pesquisa' (HTTPError)"
+   "Agência Câmara (ConnectTimeout)"
   ],
   "manual": false,
   "historico": [
+   "2026-12-02T10:27:18-03:00",
    "2026-12-02T04:20:31-03:00",
    "2026-12-01T07:16:13-03:00",
    "2026-12-01T03:22:05-03:00",
@@ -43,8 +21,34 @@
    "2026-11-28T23:42:38-03:00",
    "2026-11-28T19:19:43-03:00",
    "2026-11-28T14:50:44-03:00",
-   "2026-11-28T00:37:22-03:00",
-   "2026-11-27T20:51:52-03:00"
+   "2026-11-28T00:37:22-03:00"
+  ]
+ },
+ "vpr": {
+  "ultimaColeta": "2026-12-02T10:27:18-03:00",
+  "novas": 5,
+  "atualizadas": 0,
+  "status": "ok",
+  "mensagem": "5 pauta(s) nova(s): Mudanças no SAC e atendimento: é hora de se adaptar?; Como farmácias podem lucrar no fim de ano; Como turbinar seu faturamento com trocas de Natal.",
+  "falhas": [
+   "Google Notícias 'inteligência artificial pequenas empresas' (HTTPError)",
+   "Google Notícias 'e-commerce Brasil' (HTTPError)",
+   "Google Notícias 'Sebrae pequenos negócios' (HTTPError)"
+  ],
+  "manual": false,
+  "historico": [
+   "2026-12-02T10:27:18-03:00",
+   "2026-12-02T04:20:31-03:00",
+   "2026-12-01T07:16:13-03:00",
+   "2026-12-01T03:22:05-03:00",
+   "2026-11-30T19:58:08-03:00",
+   "2026-11-29T23:59:59-03:00",
+   "2026-11-29T19:25:08-03:00",
+   "2026-11-29T15:21:26-03:00",
+   "2026-11-28T23:42:38-03:00",
+   "2026-11-28T19:19:43-03:00",
+   "2026-11-28T14:50:44-03:00",
+   "2026-11-28T00:37:22-03:00"
   ]
  }
 }
