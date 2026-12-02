@@ -1,13 +1,14 @@
 {
  "trader": {
-  "ultimaColeta": "2026-12-01T07:16:13-03:00",
-  "novas": 4,
+  "ultimaColeta": "2026-12-02T04:20:31-03:00",
+  "novas": 6,
   "atualizadas": 0,
   "status": "ok",
-  "mensagem": "4 pauta(s) nova(s): Fim da escala 6x1: impacto no seu bolso; Fim da escala 6x1 e o impacto no bolso; Fim da escala 6x1 e o impacto no descanso.",
+  "mensagem": "6 pauta(s) nova(s): Fim da escala 6x1: impactos nos supermercados; Mudanças na jornada de trabalho impactam empresas e trabalhadores; O impacto do fim da escala 6x1 no mercado.",
   "falhas": [],
   "manual": false,
   "historico": [
+   "2026-12-02T04:20:31-03:00",
    "2026-12-01T07:16:13-03:00",
    "2026-12-01T03:22:05-03:00",
    "2026-11-30T19:58:08-03:00",
@@ -18,19 +19,21 @@
    "2026-11-28T19:19:43-03:00",
    "2026-11-28T14:50:44-03:00",
    "2026-11-28T00:37:22-03:00",
-   "2026-11-27T20:51:52-03:00",
-   "2026-11-27T16:12:37-03:00"
+   "2026-11-27T20:51:52-03:00"
   ]
  },
  "vpr": {
-  "ultimaColeta": "2026-12-01T07:16:13-03:00",
-  "novas": 5,
+  "ultimaColeta": "2026-12-02T04:20:31-03:00",
+  "novas": 6,
   "atualizadas": 0,
   "status": "ok",
-  "mensagem": "5 pauta(s) nova(s): TikTok dobra sua participação como canal de compras no Brasil; Mudança na inflação irá afetar seu negócio; Carrefour inova com compras *via IA*, mas e você?.",
-  "falhas": [],
+  "mensagem": "6 pauta(s) nova(s): Crescimento de 59% em transações de e-commerce até 2031; Entenda as novas exigências do consumidor brasileiro; Desafios econômicos exigem ação imediata das empresas.",
+  "falhas": [
+   "Google Notícias 'comportamento do consumidor pesquisa' (HTTPError)"
+  ],
   "manual": false,
   "historico": [
+   "2026-12-02T04:20:31-03:00",
    "2026-12-01T07:16:13-03:00",
    "2026-12-01T03:22:05-03:00",
    "2026-11-30T19:58:08-03:00",
@@ -41,8 +44,7 @@
    "2026-11-28T19:19:43-03:00",
    "2026-11-28T14:50:44-03:00",
    "2026-11-28T00:37:22-03:00",
-   "2026-11-27T20:51:52-03:00",
-   "2026-11-27T16:12:37-03:00"
+   "2026-11-27T20:51:52-03:00"
   ]
  }
 }
