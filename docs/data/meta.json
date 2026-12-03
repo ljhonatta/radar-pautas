@@ -1,13 +1,16 @@
 {
  "trader": {
-  "ultimaColeta": "2026-12-03T14:43:41-03:00",
-  "novas": 8,
+  "ultimaColeta": "2026-12-03T18:14:30-03:00",
+  "novas": 7,
   "atualizadas": 0,
   "status": "ok",
-  "mensagem": "8 pauta(s) nova(s): Corte de gastos com saúde e educação pode afetar todo o Brasil; Novo pacote fiscal traz incertezas para seu bolso; Nova tributação pode afetar seu bolso.",
-  "falhas": [],
+  "mensagem": "7 pauta(s) nova(s): Fim da 6x1: jornada cai para 42h em dezembro; Impacto do fim da escala 6×1 no bolso; Selic alta impacta o bolso e negócios em 2027.",
+  "falhas": [
+   "Agência Senado (ConnectTimeout)"
+  ],
   "manual": false,
   "historico": [
+   "2026-12-03T18:14:30-03:00",
    "2026-12-03T14:43:41-03:00",
    "2026-12-03T09:05:49-03:00",
    "2026-12-02T14:05:02-03:00",
@@ -18,19 +21,21 @@
    "2026-11-30T19:58:08-03:00",
    "2026-11-29T23:59:59-03:00",
    "2026-11-29T19:25:08-03:00",
-   "2026-11-29T15:21:26-03:00",
-   "2026-11-28T23:42:38-03:00"
+   "2026-11-29T15:21:26-03:00"
   ]
  },
  "vpr": {
-  "ultimaColeta": "2026-12-03T14:43:41-03:00",
-  "novas": 6,
+  "ultimaColeta": "2026-12-03T18:14:30-03:00",
+  "novas": 7,
   "atualizadas": 0,
   "status": "ok",
-  "mensagem": "6 pauta(s) nova(s): Black Friday mostrou a importância de um bom marketing; Crédito para pequenos negócios cresce e chega a R$ 668,4 bilhões; Varejo abrirá 103,3 mil vagas temporárias para o Natal.",
-  "falhas": [],
+  "mensagem": "7 pauta(s) nova(s): PL das Big Techs pode impactar seu negócio; Impacto no mercado: vendas de eletrônicos em queda; Reforma tributária: erros sem multa até 2027.",
+  "falhas": [
+   "Google Notícias 'comportamento do consumidor pesquisa' (HTTPError)"
+  ],
   "manual": false,
   "historico": [
+   "2026-12-03T18:14:30-03:00",
    "2026-12-03T14:43:41-03:00",
    "2026-12-03T09:05:49-03:00",
    "2026-12-02T14:05:02-03:00",
@@ -41,8 +46,7 @@
    "2026-11-30T19:58:08-03:00",
    "2026-11-29T23:59:59-03:00",
    "2026-11-29T19:25:08-03:00",
-   "2026-11-29T15:21:26-03:00",
-   "2026-11-28T23:42:38-03:00"
+   "2026-11-29T15:21:26-03:00"
   ]
  }
 }
