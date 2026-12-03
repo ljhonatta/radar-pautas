@@ -1,6 +1,374 @@
 [
  {
   "segmento": "vpr",
+  "titulo": "Previsões econômicas em queda afetam os negócios",
+  "resumo": "O governo manteve a previsão de crescimento do PIB, mas com riscos de queda, impactando diretamente setores como comércio e serviços. Isso exige atenção e estratégia dos empresários.",
+  "fatos": [
+   "O PIB brasileiro poderá crescer 1,9% em 2026, segundo o Ministério da Fazenda.",
+   "A previsão agora tem um viés de baixa devido à retração de 0,4% no terceiro trimestre de 2026.",
+   "Este resultado representa o primeiro negativo desde o segundo trimestre de 2021.",
+   "Os juros elevados, atualmente a 13,75%, pressionam o custo de crédito para empresas e consumidores.",
+   "O endividamento das famílias atingiu o maior nível histórico, comprometendo a renda disponível para consumo."
+  ],
+  "explicacao": [
+   "A queda no PIB indica um enfraquecimento da atividade econômica, afetando setores como comércio e indústria.",
+   "O cenário atual exige que empresários reavaliem suas estratégias de marketing, especialmente em tempos de instabilidade financeira.",
+   "Um bom planejamento voltado ao digital, incluindo gestão de redes sociais e automação, pode ser essencial para enfrentar a crise."
+  ],
+  "materia": "O desempenho da economia no terceiro trimestre fez o governo adaptar as expectativas. A Secretaria de Política Econômica (SPE) do Ministério da Fazenda manteve em 1,9% a previsão de crescimento do Produto Interno Bruto (PIB) brasileiro em 2026, mas passou a considerar um viés de baixa para a estimativa. A mudança ocorre após a economia registrar retração de 0,4% no terceiro trimestre , resultado divulgado nesta quarta-feira, 2, pelo Instituto Brasileiro de Geografia e Estatística ( IBGE ). O desempenho ficou abaixo das expectativas do governo, que projetava estabilidade no período. Também foi inferior à mediana das estimativas do mercado financeiro, que apontava queda de 0,3%. A retração interrompeu uma sequência de 20 trimestres consecutivos de crescimento e representa o primeiro resultado negativo da economia brasileira desde o segundo trimestre de 2021, durante a pandemia de covid-19. Segundo a Fazenda, o resultado mais fraco reduz o espaço para alcançar a projeção anual. Para que o PIB cresça 1,9% em 2026, será necessária uma aceleração da atividade econômica no último trimestre superior à inicialmente esperada. Cenário para 2027 A projeção de crescimento do PIB em 2027 também foi mantida, em 1,8%, mas com viés de baixa. De acordo com a SPE, a perspectiva considera a continuidade dos juros elevados, que pressionam principalmente os setores mais sensíveis ao crédito, como indústria, comércio e investimentos. Outro fator de preocupação é o desempenho da agropecuária, que poderá contribuir negativamente para o resultado econômico, dependendo das estimativas para a próxima safra. Apesar das incertezas, o governo identifica fatores que podem sustentar a atividade: Resiliência do mercado de trabalho; Ampliação da renda disponível das famílias; Efeitos dos cortes de juros sobre o crédito e os investimentos; Continuidade da expansão da indústria extrativa; Crescimento das exportações. Juros pressionam economia Na avaliação da Fazenda, o resultado do terceiro trimestre reflete os efeitos da política monetária restritiva, adotada para controlar a inflação . A taxa básica de juros (Selic), que chegou a 15% ao ano, foi reduzida para 13,75% , mas permanece em patamar considerado elevado. Com isso, o custo dos empréstimos continua pressionando empresas e consumidores. O endividamento das famílias também preocupa. Segundo a SPE, o comprometimento da renda com o pagamento de dívidas atingiu, em agosto, o maior nível da série histórica. Na prática, isso significa que uma parcela maior do dinheiro recebido pelas famílias está sendo destinada ao pagamento de empréstimos e financiamentos, limitando o consumo. Consumo e investimentos O desempenho dos principais componentes da economia mostra sinais de desaceleração. Entre os destaques apontados pela Secretaria de Política Econômica estão: Consumo das famílias: perdeu força, passando de crescimento de 1,1% no segundo trimestre para 0,6% no terceiro. Investimentos: a Formação Bruta de Capital Fixo (FBCF), indicador que mede os investimentos em máquinas, equipamentos, construções e outros bens produtivos, recuou 0,7%. Indústria: permanece pressionada pelo custo elevado do crédito. Serviços: apresentou desaceleração, com destaque para atividades ligadas ao comércio, transporte e armazenagem. O enfraquecimento dos investimentos é considerado um sinal de atenção porque pode comprometer a capacidade de expansão da economia nos próximos períodos. Expectativa de recuperação Mesmo diante do resultado negativo, a Fazenda trabalha com a possibilidade de recuperação da atividade econômica no quarto trimestre de 2026. A expectativa está apoiada na continuidade da geração de empregos , no aumento da renda das famílias e nos efeitos de medidas de estímulo ao consumo. Para 2027, a SPE avalia que uma eventual retomada dos cortes da Selic poderá favorecer a economia, especialmente no segundo semestre, quando os efeitos da redução dos juros tendem a alcançar com mais intensidade o crédito, o consumo e os investim",
+  "numeros": [
+   {
+    "valor": "13,75%",
+    "rotulo": "taxa Selic atual"
+   },
+   {
+    "valor": "0,4%",
+    "rotulo": "retração do PIB no terceiro trimestre"
+   }
+  ],
+  "fonte": "Mercado & Consumo",
+  "categoria": "Leis e economia",
+  "publico": [
+   "Empresários",
+   "Comércio local",
+   "Prestadores de serviço"
+  ],
+  "dor": "vendas diminuindo e consumidores cada vez mais endividados",
+  "angulo": "Não deixe que a instabilidade econômica comprometa seu negócio. Entenda como um marketing eficaz e tecnologia podem ser aliados em tempos difíceis.",
+  "gancho": "*Previsões de crescimento sob risco* para o seu negócio",
+  "ideias": [
+   "Como a economia influencia suas vendas",
+   "Dicas de marketing para tempos desafiadores",
+   "A importância de um site em tempos de crise"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "calendario",
+  "potencial": 3,
+  "status": "nova",
+  "coletadoEm": "2026-12-03T14:43:41-03:00",
+  "url": "https://mercadoeconsumo.com.br/03/12/2026/economia/fazenda-mantem-previsao-de-pib-em-19-mas-ve-risco-de-queda/",
+  "publicadoEm": "2026-12-03T09:42:34-03:00",
+  "data": "2026-12-03",
+  "id": "2026-12-03-vpr-15"
+ },
+ {
+  "segmento": "vpr",
+  "titulo": "Queda na produção industrial: o que isso significa para você?",
+  "resumo": "A produção industrial caiu 0,2% em outubro, acumulando perdas desde maio. Este cenário impacta negativamente as decisões de investimento e consumo das empresas.",
+  "fatos": [
+   "A produção industrial registrou queda de 0,2% em outubro em relação ao mês anterior.",
+   "Desde maio, a produção acumula perda de 4,5%.",
+   "Em comparação a outubro de 2025, o recuo foi de 2,8%.",
+   "O setor industrial teve recuo de 0,1% no acumulado de 2026.",
+   "Três das quatro grandes categorias econômicas apresentaram queda na produção.",
+   "O aumento da inadimplência e a redução da renda disponível pressionam decisões de investimento."
+  ],
+  "explicacao": [
+   "A queda na produção industrial é reflexo da política monetária restritiva que encarece o crédito e aumenta o endividamento.",
+   "Com menos recursos, empresas e famílias ajustam seus investimentos e consomem menos.",
+   "Isso afeta diretamente o mercado e a estabilidade financeira dos negócios, exigindo uma gestão mais estratégica."
+  ],
+  "materia": "A produção industrial registrou queda de 0,2% em outubro em relação ao mês anterior. Com o resultado, o setor mantém trajetória negativa desde maio. Os dados são da Pesquisa Industrial Mensal (PIM), divulgada nesta quinta-feira, 3, pelo Instituto Brasileiro de Geografia e Estatística ( IBGE ). Conforme o gerente da pesquisa, André Macedo, neste período a produção industrial acumulou perda de 4,5% e eliminou o ganho acumulado nos quatro primeiros meses de 2026. Se comparado a outubro de 2025, o recuo é de 2,8%, percentual acima das taxas negativas registradas em setembro (-2,6%), agosto (-1,2%) e julho de 2026 (-0,5%). “A evolução do índice de média móvel trimestral para o total da indústria mostrou queda de 0,6% no trimestre encerrado em outubro de 2026 frente ao nível do mês anterior e permaneceu com a trajetória descendente iniciada em maio de 2026”, informou o IBGE. No acumulado do ano de 2026, a indústria teve recuo de 0,1%, mas reduziu a magnitude de crescimento na comparação aos meses anteriores, além de apresentar predomínio de taxas negativas entre as atividades industriais investigadas. O comportamento da indústria em outubro ficou ainda abaixo do patamar pré-pandemia em fevereiro de 2020, o que não se notava desde maio de 2024. “Este menor dinamismo também se evidencia no maior número de atividades industriais com taxas negativas, movimento que ocorre pelo terceiro mês consecutivo”, disse André Macedo,em comunicado do IBGE. Para Macedo, o menor dinamismo ao longo do ano pode ser explicado especialmente pelos efeitos da política monetária restritiva que vem provocando o encarecimento do crédito, o aumento do nível de endividamento , a elevação da inadimplência e a redução da renda disponível, pressionando negativamente as decisões de investimento e consumo de empresas e famílias. Três das quatro grandes categorias econômicas e 15 dos 25 ramos industriais pesquisados apresentaram queda na produção, de setembro para outubro de 2026. A metalurgia (-3,4%) e veículos automotores, reboques e carrocerias (-2,0%) foram os destaques das influências negativas entre as atividades. Também contribuíram negativamente sobre o total da indústria produtos químicos (-1,2%), equipamentos de informática, produtos eletrônicos e ópticos (-3,7%), artefatos de couro, artigos para viagem e calçados (-4,7%), produtos do fumo (-12,2%), indústrias extrativas (-0,3%), máquinas e equipamentos (-1,7%) e confecção de artigos do vestuário e acessórios (-2,8%). Em movimento contrário, entre as nove atividades que tiveram crescimento na produção em outubro de 2026, estão a de coque, produtos derivados do petróleo e biocombustíveis (2,4%). Além de exercer a principal influência na média da indústria, essa atividade interrompeu dois meses consecutivos de queda, período em que acumulou redução de 3,6%. Os setores de produtos alimentícios (0,7%), de impressão e reprodução de gravações (12,4%) e de outros equipamentos de transporte (4,5%) também contribuíram positivamente. Já entre as grandes categorias econômicas, na mesma comparação com o mês anterior, bens de consumo duráveis apontou a queda mais elevada (-2,6%) em outubro de 2026. Com isso, eliminou a alta de 0,5% verificada em setembro. Na mesma direção de taxas negativas, ficaram os setores produtores de bens de capital (-0,8%) e de bens intermediários (-0,2%). Com melhor desempenho, o segmento de bens de consumo semi e não duráveis registrou avanço de 0,4% e foi o único resultado positivo em outubro de 2026. Com o resultado, interrompeu dois meses consecutivos de recuo, período em que acumulou perda de 3,1%. Com informações de Agência Brasil. Imagem: Shutterstock Leia diariamente as notícias mais impactantes sobre varejo, consumo, franquias, shopping center e foodservice, entre outros temas, no Brasil e no mundo.",
+  "numeros": [
+   {
+    "valor": "0,2",
+    "rotulo": "queda da produção em outubro"
+   },
+   {
+    "valor": "4,5",
+    "rotulo": "perda acumulada desde maio"
+   },
+   {
+    "valor": "2,8",
+    "rotulo": "recuo em relação a outubro de 2025"
+   }
+  ],
+  "fonte": "Mercado & Consumo",
+  "categoria": "Varejo",
+  "publico": [
+   "Empresários",
+   "Comércio local",
+   "Prestadores de serviço",
+   "Profissionais liberais",
+   "Indústria"
+  ],
+  "dor": "perda de vendas e aumento de custos",
+  "angulo": "A situação atual pode fazer você repensar suas estratégias de marketing e gestão digital para não ficar para trás.",
+  "gancho": "*Seu negócio precisa se adaptar* às novas realidades do",
+  "ideias": [
+   "Como a queda da produção afeta seu negócio?",
+   "Estratégias para driblar a crise no varejo.",
+   "Você está preparado para a nova era do consumo?"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "queda",
+  "potencial": 3,
+  "status": "nova",
+  "coletadoEm": "2026-12-03T14:43:41-03:00",
+  "url": "https://mercadoeconsumo.com.br/03/12/2026/economia/producao-industrial-cai-02-em-outubro-e-acumula-perdas-desde-maio/",
+  "publicadoEm": "2026-12-03T11:10:41-03:00",
+  "data": "2026-12-03",
+  "id": "2026-12-03-vpr-14"
+ },
+ {
+  "segmento": "vpr",
+  "titulo": "Impostos altos aumentam mercado ilegal no Brasil",
+  "resumo": "Uma pesquisa revela que 73% dos brasileiros acreditam que os altos impostos incentivam o consumo de produtos ilegais. Isso pode impactar seriamente os negócios locais.",
+  "fatos": [
+   "73% dos brasileiros consideram que impostos altos empurram consumidores para o mercado ilegal.",
+   "69% destacam a facilidade de acesso a produtos contrabandeados.",
+   "63% apontam a falta de fiscalização nas fronteiras como um problema.",
+   "53% acreditam que a redução de impostos pode diminuir a compra de produtos ilegais.",
+   "67% se preocupam com o prejuízo que o mercado ilegal causa às empresas."
+  ],
+  "explicacao": [
+   "A pesquisa mostra como a pressão econômica faz com que os consumidores busquem alternativas ilegais mais acessíveis.",
+   "A falta de fiscalização e os altos preços de produtos legais aumentam a adesão ao mercado ilegal.",
+   "Isso resulta em danos diretos para as empresas e perda de postos de trabalho, o que afeta a economia como um todo."
+  ],
+  "materia": "Pesquisa do Fórum Nacional Contra a Pirataria e a Ilegalidade (FNCP) em parceria com a Nexus, divulgada nesta quinta-feira, 3, mostra que 73% dos brasileiros consideram que os impostos altos no Brasil empurram o consumidor para o mercado ilegal. Os dados estão sendo divulgados nesta quinta, no Dia Nacional de Combate à Pirataria. Além do preço alto, 69% dos brasileiros também destacaram a facilidade no acesso a produtos contrabandeados e ilegais e 63% a falta de uma fiscalização mais contundente nas fronteiras e no comércio para impedir a venda desses produtos. Na avaliação do presidente do FNCP, Edson Vismona, o brasileiro encontra no mercado ilegal um produto muito mais barato do que o original e ainda tem a facilidade de vê-lo ser vendido na rua ou na internet, a um clique de distância. “Numa realidade em que, para boa parte das famílias, é difícil fechar as contas no fim do mês, essa pode ser a diferença entre adquirir um produto legal, seguro, e optar pela versão falsificada”, analisa. O valor é, inclusive, o que faz os brasileiros escolherem por produtos não originais ou contrabandeados. Para mais da metade da população (53%), a falta de dinheiro é um argumento plausível para a compra no mercado ilegal. Outros 18% discordam da afirmação e 23% não concordam nem discordam e 8% não quiseram responder. Por outro lado, o prejuízo às empresas é uma preocupação para 67% dos entrevistados – sendo que 44% concordam totalmente e 23% concordam em parte que o mercado ilegal tira empregos formais dos brasileiros. Apenas 10% discordam da afirmação, 15% não concordam nem discordam e 8% não souberam responder. A pesquisa do FNCP e da Nexus aponta que 53% dos brasileiros apostam na redução dos impostos como principal medida para diminuir a compra de produtos contrabandeados e falsificados no País. A opção ficou 25 pontos porcentuais acima da segunda colocada, que trata do aumento na fiscalização de fronteiras, portos e estradas (28%). Em seguida, aparecem cobrar e punir sites e redes sociais que tenham anúncios ilegais (22%), aumentar a fiscalização e fechar lojas de produtos não originais (21%), fazer campanha sobre riscos à saúde e segurança (20%) e punir com multas os consumidores que compram ou usam produtos ilegais (9%). O entrevistado podia escolher quantas opções quisesse. Na hora de escolher o que comprar, 40% dos brasileiros consideram a qualidade e a durabilidade do produto e 31% disseram que o preço baixo influencia na decisão. Apesar de ocuparem as duas primeiras posições, outros quesitos como procedência legal do produto (28%), marca conhecida (24%), segurança à saúde (22%) e facilidade de encontrar (13%) também contam na preferência. “A pesquisa deixa claro que o brasileiro quer a união de qualidade, que inclui reputação de marca e procedência do produto, com preço acessível. Não é justo que ele precise recorrer ao mercado ilegal para garantir que ele possa comprar o que deseja”, argumenta o presidente do Fórum Nacional Contra a Pirataria. A pesquisa foi feita com 2.500 brasileiros entre os dias 19 e 25 de novembro e procurou entender o mercado de produtos ilegais no Brasil. A coleta foi feita por meio de painel online certificado com ISO em questionário estruturado de até 15 minutos. A margem de erro estimada é de 2,0 pontos porcentuais, com nível de confiança de 95%. Com informação do Estadão de Conteúdo (Flávia Said). Imagem: Agência Brasil Leia diariamente as notícias mais impactantes sobre varejo, consumo, franquias, shopping center e foodservice, entre outros temas, no Brasil e no mundo.",
+  "numeros": [
+   {
+    "valor": "2.500",
+    "rotulo": "entrevistas realizadas na pesquisa"
+   },
+   {
+    "valor": "2,0",
+    "rotulo": "margem de erro da pesquisa em pontos porcentuais"
+   },
+   {
+    "valor": "95",
+    "rotulo": "nível de confiança da pesquisa em porcentagem"
+   }
+  ],
+  "fonte": "Mercado & Consumo",
+  "categoria": "Varejo",
+  "publico": [
+   "Comércio local",
+   "Restaurantes",
+   "Prestadores de serviço"
+  ],
+  "dor": "Perda de receitas com o crescimento do mercado ilegal",
+  "angulo": "Diante da concorrência da ilegalidade, é vital investir em marketing digital e melhoria de atendimento para se destacar.",
+  "gancho": "Como *impostos altos* afetam suas vendas?",
+  "ideias": [
+   "O impacto dos impostos no seu negócio",
+   "Como combater o mercado ilegal?",
+   "Estratégias para melhorar suas vendas"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "loja",
+  "potencial": 4,
+  "status": "nova",
+  "coletadoEm": "2026-12-03T14:43:41-03:00",
+  "url": "https://mercadoeconsumo.com.br/03/12/2026/economia/para-73-dos-brasileiros-imposto-alto-impulsiona-mercado-ilegal-no-brasil/",
+  "publicadoEm": "2026-12-03T10:23:15-03:00",
+  "data": "2026-12-03",
+  "id": "2026-12-03-vpr-13"
+ },
+ {
+  "segmento": "vpr",
+  "titulo": "Varejo abrirá 103,3 mil vagas temporárias para o Natal",
+  "resumo": "As contratações temporárias refletem desafios no varejo brasileiro, com baixa taxa de efetivação e aumento de custos operacionais. Esse cenário pode impactar as vendas e a contratação de pessoal.",
+  "fatos": [
+   "O varejo deve contratar 103,3 mil trabalhadores temporários para as vendas de Natal.",
+   "A projeção de efetivação é de apenas 3,2%, o menor percentual em sete anos.",
+   "As vendas de Natal devem crescer 0,4% e movimentar R$ 103,7 bilhões.",
+   "Hipermercados lideram contratações com 47,18 mil vagas, seguidos por vestuário (18,99 mil).",
+   "A escala 5×2 começará em 16 de dezembro, impactando custos operacionais.",
+   "O Tribunal de Contas da União estima que a nova carga tributária pode aumentar em 54,3%."
+  ],
+  "explicacao": [
+   "O aumento dos custos e a mudança na escala de trabalho refletem desafios para o varejo.",
+   "Com a efetivação baixa, as empresas podem ter dificuldades em manter a equipe após o período festivo.",
+   "A nova carga tributária que se aproxima pode aumentar os custos e impactar futuras contratações e investimentos no setor."
+  ],
+  "materia": "O varejo brasileiro deve contratar 103,3 mil trabalhadores temporários para as vendas de Natal , mas a projeção de efetivação é de apenas 3,2%, o menor percentual dos últimos sete anos. Segundo levantamento da Confederação Nacional do Comércio de Bens, Serviços e Turismo ( CNC ), o recuo reflete o aumento dos custos operacionais na reta final do calendário do lojista, com o início da escala 5×2. As vendas de Natal devem registrar crescimento real de 0,4% e movimentar R$ 103,7 bilhões. Depois de hipermercados (47,18 mil vagas) e vestuário (18,99 mil), os segmentos com maior previsão de contratações neste fim de ano são utilidades domésticas e eletroeletrônicos (15,15 mil vagas), outros segmentos (12,4 mil) e farmácias e perfumarias (9,57 mil). No total, a previsão é de 103,3 mil contratações, 1,5 mil postos a menos que os 104,8 mil abertos no mesmo período de 2025. A transição para a escala 5×2 começa em 16 de dezembro, a nove dias do Natal e no auge do movimento nas lojas físicas. Nesta primeira etapa, a jornada semanal será reduzida de 44 para 42 horas. A mudança eleva o custo da hora trabalhada e, para evitar a falta de funcionários e reduzir o impacto financeiro sobre as empresas, a CNC obteve, por meio de uma Ação Direta de Inconstitucionalidade (ADI) no Supremo Tribunal Federal (STF), a flexibilização das datas de concessão das folgas semanais durante o período festivo. Reforma tributária ameaça elevar carga tributária Além da pressão sobre os custos trabalhistas no fim de 2026, o planejamento de investimentos e contratações para o próximo ano também enfrenta o risco de aumento da carga tributária a partir de janeiro. Os cálculos do Tribunal de Contas da União (TCU) apontam que a alíquota da nova Contribuição sobre Bens e Serviços ( CBS ) pode chegar a 11,3% , o que representaria uma alta de 54,3% na carga tributária das empresas de serviços enquadradas no regime de lucro presumido. Diante desse risco, a CNC ingressou com outra Ação Direta de Inconstitucionalidade (ADI) no STF para pedir o adiamento do início da cobrança dos novos tributos da reforma tributária. Imagem: Envato O post Varejo deve abrir 103,3 mil vagas temporárias no Natal, mas 5×2 pode dificultar efetivação apareceu primeiro em Mercado&Consumo .",
+  "numeros": [
+   {
+    "valor": "103,3 mil",
+    "rotulo": "vagas temporárias no varejo"
+   },
+   {
+    "valor": "3,2%",
+    "rotulo": "taxa de efetivação projetada"
+   },
+   {
+    "valor": "11,3%",
+    "rotulo": "nova alíquota da Contribuição sobre Bens e Serviços"
+   },
+   {
+    "valor": "54,3%",
+    "rotulo": "aumento da carga tributária"
+   }
+  ],
+  "fonte": "Mercado & Consumo",
+  "categoria": "Varejo",
+  "publico": [
+   "Empresários",
+   "Comércio local",
+   "Indústria",
+   "Prestadores de serviço"
+  ],
+  "dor": "dificuldade em efetivar contratações e aumento de custos",
+  "angulo": "Entender esses desafios é essencial para planejar estratégias de marketing que minimizem perdas e maximizem resultados. O uso de inteligência no marketing pode ser a chave.",
+  "gancho": "Como a *novidade na carga tributária* afeta seu negócio?",
+  "ideias": [
+   "Efetivação no Varejo: O que esperar?",
+   "Natal 2023: Desafios e Oportunidades no Varejo",
+   "Como o 5x2 impacta seu planejamento?"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "calendario",
+  "potencial": 4,
+  "status": "nova",
+  "coletadoEm": "2026-12-03T14:43:41-03:00",
+  "url": "https://mercadoeconsumo.com.br/03/12/2026/noticias-varejo/varejo-deve-abrir-1033-mil-vagas-temporarias-no-natal-mas-5x2-pode-dificultar-efetivacao/",
+  "publicadoEm": "2026-12-03T13:00:41-03:00",
+  "data": "2026-12-03",
+  "id": "2026-12-03-vpr-12"
+ },
+ {
+  "segmento": "vpr",
+  "titulo": "Crédito para pequenos negócios cresce e chega a R$ 668,4 bilhões",
+  "resumo": "O crédito para pequenos negócios atingiu R$ 668,4 bilhões, um recorde histórico, refletindo a expansão no financiamento produtivo. Isso é vital para o crescimento do setor.",
+  "fatos": [
+   "No segundo trimestre de 2026, a carteira de crédito de MEIs e MPEs chegou a R$ 668,4 bilhões.",
+   "A carteira ativa dos microempreendedores individuais atingiu R$ 81,3 bilhões, com aumento de 3,4% em relação ao trimestre anterior.",
+   "O crescimento de crédito para MEIs foi de 18,4% em 12 meses e 111,6% desde o primeiro trimestre de 2022.",
+   "A carteira de crédito das Micro e Pequenas Empresas encerrou em R$ 587,1 bilhões, com crescimento de 5,2% trimestral.",
+   "A demanda por crédito aumentou 4,1% entre as MPEs nessa comparação anual, conforme dados da Serasa Experian."
+  ],
+  "explicacao": [
+   "Os dados mostram o impacto positivo de programas governamentais e garantias que facilitam o acesso ao crédito.",
+   "A expansão reflete um aumento na procura por recursos para modernização, ampliação de estoques e capital de giro.",
+   "Para os empresários, isso representa mais oportunidades de investimento e aumento nas vendas."
+  ],
+  "materia": "O acesso dos donos de pequenos negócios a empréstimos junto a agentes financeiros atingiu um patamar inédito no país. No segundo trimestre de 2026, a carteira de crédito ativa conjunta de microempreendedores individuais (MEI) e micro e pequenas empresas (MPE) alcançou a marca recorde de R$ 668,4 bilhões. O resultado reflete uma forte expansão no financiamento produtivo, impulsionada pelo protagonismo de programas governamentais e pela atuação de instrumentos de garantia que têm facilitado o crédito para quem mais movimenta a economia real. Os dados constam da 4ª edição do Panorama Econômico Trimestral dos Pequenos Negócios, elaborado pelo Sebrae com base em informações do Sistema de Informações de Créditos (SCR) do Banco Central do Brasil. O levantamento mostra que a carteira atingiu recordes históricos tanto no segmento dos microempreendedores individuais quanto no das micro e pequenas empresas. Foto: Divulgação A carteira ativa dos MEI registrou o valor histórico de R$ 81,3 bilhões, o que representa um avanço de 3,4% em relação ao trimestre anterior e um crescimento de 18,4% em 12 meses. No recorte de longo prazo, a evolução é ainda mais significativa: desde o primeiro trimestre de 2022, o volume de crédito concedido aos microempreendedores individuais teve uma expansão acumulada de 111,6%, mais que dobrando de tamanho no período. Já a carteira de crédito voltada às Micro e Pequenas Empresas (MPE) encerrou o período em R$ 587,1 bilhões, igualmente o maior patamar já registrado pela série histórica. O segmento anotou uma expansão de 5,2% na margem trimestral e de 17,7% na comparação com o mesmo trimestre do ano anterior, acumulando uma alta de 58,7% desde o início de 2022. A procura por recursos para investir na ampliação de estoques, modernização e capital de giro também segue aquecida. Segundo o Indicador de Demanda das Empresas por Crédito da Serasa Experian, incluído no documento do Sebrae, a busca por crédito pelas MPE no segundo trimestre cresceu 4,1% na comparação com o mesmo período do ano anterior, consolidando a trajetória positiva de expansão produtiva.",
+  "numeros": [
+   {
+    "valor": "111,6%",
+    "rotulo": "crescimento do crédito para MEIs desde 2022"
+   },
+   {
+    "valor": "4,1%",
+    "rotulo": "aumento da demanda por crédito pelas MPEs"
+   }
+  ],
+  "fonte": "Agência Sebrae",
+  "categoria": "Leis e economia",
+  "publico": [
+   "Empresários",
+   "Comércio local",
+   "Prestadores de serviço"
+  ],
+  "dor": "deixar de aproveitar oportunidades de investimento e crescimento",
+  "angulo": "A crescente carteira de crédito destaca a importância de uma presença digital robusta, com gestão de tráfego e assessoria para maximizar vendas.",
+  "gancho": "Crescimento do crédito: *oportunidade ou apelo ao sucesso?*",
+  "ideias": [
+   "Como o crédito pode transformar seu negócio?",
+   "Aproveite o crescimento do crédito em sua estratégia!",
+   "Investindo em crédito: o primeiro passo para o sucesso!"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "funil",
+  "potencial": 4,
+  "status": "nova",
+  "coletadoEm": "2026-12-03T14:43:41-03:00",
+  "url": "https://agenciasebrae.com.br/dados/carteira-de-credito-para-pequenos-negocios-bate-recorde-e-soma-r-6684-bilhoes/",
+  "publicadoEm": "2026-12-03T09:49:07-03:00",
+  "data": "2026-12-03",
+  "id": "2026-12-03-vpr-11"
+ },
+ {
+  "segmento": "vpr",
+  "titulo": "Black Friday mostrou a importância de um bom marketing",
+  "resumo": "Com vendas aquém do esperado, marketplaces se destacam na Black Friday de 2026, mostrando a necessidade de estratégias de marketing eficazes para empresários e comerciantes locais.",
+  "fatos": [
+   "Vendas do e-commerce totalizaram R$ 11,7 bilhões entre 26 e 29 de novembro, alta de 4,4% em relação ao ano anterior.",
+   "R$ 1,6 bilhão abaixo da previsão inicial para o período.",
+   "Mercado Livre vendeu 54 milhões de itens, sendo sua melhor Black Friday histórica.",
+   "A Shopee teve recordes, com crescimento expressivo em vendas via transmissões ao vivo.",
+   "No TikTok Shop, vendas aumentaram entre 107% e 347%, evidenciando o avanço do social commerce."
+  ],
+  "explicacao": [
+   "A Black Friday de 2026 enfrentou um cenário desafiador, com consumidores cautelosos e previsão de vendas não cumpridas.",
+   "Marketplace como o Mercado Livre e Shopee se destacaram por oferecer condições de crédito, aumentando seu volume de vendas.",
+   "As estratégias de vendas alternativas, como transmissões ao vivo, também foram cruciais para o desempenho positivo dessas plataformas.",
+   "O tíquete médio caiu, refletindo a busca por preços mais acessíveis e a sensibilidade dos consumidores.",
+   "Isso demonstra que um planejamento de marketing alinhado às tendências pode fazer a diferença nas vendas."
+  ],
+  "materia": "Enquanto o e-commerce frustrou as projeções e o tíquete médio caiu, plataformas apostaram em financiamento, transmissões ao vivo e eletrodomésticos para capturar a demanda Vendas do comércio eletrônico somaram R$ 11,7 bilhões entre os dias 26 e 29 de novembro Na Black Friday de 2026, os marketplaces se destacaram em um cenário de vendas abaixo das expectativas, com o Mercado Livre e a Shopee sendo os principais vencedores, segundo a XP. As vendas do comércio eletrônico totalizaram R$ 11,7 bilhões, um aumento de 4,4% em relação ao ano anterior, mas R$ 1,6 bilhão abaixo do esperado. O Mercado Livre teve seu melhor desempenho histórico, com 54 milhões de itens vendidos e um aumento significativo nas vendas parceladas. A Shopee também registrou recordes, especialmente em vendas via transmissões ao vivo. O TikTok Shop apresentou crescimento expressivo, com vendas aumentando entre 107% e 347%. O Magazine Luiza se destacou entre as varejistas brasileiras, beneficiando-se de parcerias e do crescimento nas vendas de eletrodomésticos, apesar de quedas em outras categorias. A Netshoes, parte do Magalu, teve um desempenho positivo, vendendo 408 mil pares de tênis. * Resumo gerado por inteligência artificial e revisado pelos jornalistas do NeoFeed Em uma Black Friday marcada por vendas abaixo das expectativas e por um consumidor com poder de compra pressionado, os marketplaces conseguiram se sobressair, aproveitando a capacidade de oferecer crédito, a variedade de produtos e a expansão de novos canais de vendas. Mercado Livre e Shopee foram os grandes vencedores da Black Friday de 2026, segundo relatório da XP , que também identifica sinais positivos para o Magazine Luiza e destaca o avanço do TikTok Shop no comércio eletrônico brasileiro. O desempenho dessas plataformas contrasta com os números gerais do evento. Segundo dados da Neotrust utilizados pela XP , as vendas do comércio eletrônico somaram R$ 11,7 bilhões entre os dias 26 e 29 de novembro, alta de 4,4% em relação ao mesmo período do ano passado, mas R$ 1,6 bilhão abaixo da projeção inicial. Na sexta-feira, 27 de novembro, as vendas cresceram apenas 3%, para R$ 5,5 bilhões, abaixo da previsão inicial de R$ 6,2 bilhões. Embora o número de pedidos tenha aumentado 10,5%, o tíquete médio caiu 5,5%, para aproximadamente R$ 520, refletindo a maior sensibilidade dos consumidores aos preços. Nesse cenário, a capacidade de oferecer condições mais atrativas de financiamento se tornou uma vantagem competitiva para os marketplaces, situação perfeita para o Mercado Livre . “O Mercado Livre reportou sua melhor Black Friday de todos os tempos entre meia-noite e meio-dia em vendas, itens vendidos e compradores únicos, com 54 milhões de itens com desconto (alta de 160% na comparação anual)”, diz trecho do relatório assinado pelos analistas Pedro Caravina e Laryssa Sumer. Eles destacam que o crédito foi uma importante alavanca de crescimento para a empresa. O Mercado Pago respondeu por 26% dos pagamentos realizados na plataforma até o meio-dia. As compras parceladas em até 27 vezes sem juros representaram 28% do valor transacionado com o cartão do Mercado Pago durante o evento. “Acreditamos que o crédito limitado e caro restringiu as compras de alto valor, favorecendo as plataformas com crédito próprio”, diz trecho do relatório. A Shopee também registrou a maior Black Friday de sua história. Um dos destaques foi o crescimento das vendas realizadas por meio de transmissões ao vivo , com o número de pedidos por esse canal quadruplicando. A plataforma de comércio eletrônico do grupo Sea também colheu os frutos da estratégia de antecipar as promoções. Na campanha realizada em 11 de novembro, conhecida como 11.11, a Shopee registrou vendas que mais do que dobraram em relação às da Black Friday de 2025. O avanço do chamado social commerce , modelo que combina entretenimento, produção de conteúdo e comércio eletrônico, também ficou evidente no desempenho do TikTok Shop. Segundo os analistas da XP, nas pla",
+  "numeros": [
+   {
+    "valor": "11,7 bilhões",
+    "rotulo": "vendas do e-commerce na Black Friday"
+   },
+   {
+    "valor": "54 milhões",
+    "rotulo": "itens vendidos pelo Mercado Livre"
+   },
+   {
+    "valor": "4,4",
+    "rotulo": "aumento percentual das vendas em relação ao ano anterior"
+   },
+   {
+    "valor": "107 a 347",
+    "rotulo": "crescimento de vendas no TikTok Shop"
+   }
+  ],
+  "fonte": "NeoFeed",
+  "categoria": "Varejo",
+  "publico": [
+   "Empresários",
+   "Comércio local",
+   "Prestadores de serviço",
+   "Profissionais liberais"
+  ],
+  "dor": "vendas em queda e dificuldade de se destacar frente à concorrência",
+  "angulo": "Com o mercado tão dinâmico, é essencial que empresários compreendam a importância de um site otimizado e estratégias em redes sociais para não ficarem para trás.",
+  "gancho": "*Black Friday* e a necessidade de marketing eficaz",
+  "ideias": [
+   "Por que seu negócio precisa de um site?",
+   "A importância do tráfego pago na sua estratégia",
+   "Como automatizar seu atendimento com IA"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "calendario",
+  "potencial": 5,
+  "status": "nova",
+  "coletadoEm": "2026-12-03T14:43:41-03:00",
+  "url": "https://neofeed.com.br/negocios/mercado-livre-shopee-e-magalu-os-vencedores-da-black-friday-segundo-a-xp/",
+  "publicadoEm": "2026-12-03T12:04:48-03:00",
+  "data": "2026-12-03",
+  "id": "2026-12-03-vpr-10"
+ },
+ {
+  "segmento": "vpr",
   "titulo": "Bauducco inova com loja e cafeteria em Santo André",
   "resumo": "Bauducco une loja e cafeteria em um espaço de 256 m² em Santo André, focando na experiência do consumidor. A estratégia visa expandir a presença da marca no mercado.",
   "fatos": [
@@ -512,6 +880,476 @@
   "publicadoEm": "2026-12-03T07:57:52-03:00",
   "data": "2026-12-03",
   "id": "2026-12-03-vpr-01"
+ },
+ {
+  "segmento": "trader",
+  "titulo": "Fim da escala 6x1: impacto no mercado de trabalho",
+  "resumo": "O ministro Flávio Dino questiona mudanças na jornada de trabalho e no descanso semanal. O ajuste pode impactar empresários e profissionais autônomos.",
+  "fatos": [
+   "Flávio Dino deu 5 dias para o Congresso responder sobre a Emenda Constitucional 141/2026.",
+   "A emenda estabelece a redução progressiva da jornada de trabalho, que vai de 42 horas em 2026 para 40 horas em 2027.",
+   "A mudança garante dois dias de descanso remunerado por semana.",
+   "As ADIs foram apresentadas pela CNI e pela CACB.",
+   "A jornada de 42 horas poderá ser distribuída em cinco dias, com limite de 8 horas e 24 minutos por dia.",
+   "Empregadores terão 90 dias para renegociar contrapartidas com sindicatos após a nova emenda.",
+   "Setores específicos, como caminhoneiros e indústrias, terão regras adaptadas conforme as particularidades."
+  ],
+  "explicacao": [
+   "A emenda que propõe o fim da escala 6x1 tem consequências diretas no mercado de trabalho, especialmente para empresas que operam em regimes de jornada rígidos.",
+   "Essas mudanças buscam assegurar direitos aos trabalhadores, mas geram incertezas para empregadores em termos de adaptação e renegociação de acordos.",
+   "Profissionais autônomos e empresários podem precisar se reinventar, uma vez que depender de modelos tradicionais de trabalho pode se tornar mais arriscado."
+  ],
+  "materia": "O ministro Flávio Dino, do Supremo Tribunal Federal (STF), deu prazo de cinco dias para a Câmara dos Deputados e o Senado Federal apresentarem informações sobre dispositivos da Emenda Constitucional 141/2026, que prevê o fim da escala 6×1, a redução da jornada de trabalho e a garantia de dois dias de repouso remunerado por semana. A determinação foi feita nesta quarta-feira (2), no âmbito das Ações Diretas de Inconstitucionalidade (ADIs) 8.051 e 8.052, apresentadas pela Confederação Nacional da Indústria (CNI) e pela Confederação das Associações Comerciais e Empresariais do Brasil (CACB). LEIA: Centrais sindicais lançam ferramenta para esclarecer dúvidas sobre o fim da 6×1 O texto da emenda estabelece uma redução progressiva da jornada semanal, sem diminuição salarial. A partir de 16 de dezembro de 2026, o limite será de 42 horas semanais. Em 16 de dezembro de 2027, passará a ser de 40 horas, mantendo a garantia de dois dias de descanso remunerado. Além de solicitar esclarecimentos ao Congresso, Dino determinou que o presidente da República e o ministro do Trabalho e Emprego apresentem, também em cinco dias, informações sobre o Decreto 13.173/2026 e a Portaria 2.041/2026, questionados em uma das ações. O ministro pediu dados sobre convenções e acordos coletivos firmados nos últimos 30 dias, especialmente aqueles relacionados à adoção da escala 5×2. Também solicitou informações sobre setores econômicos cujas particularidades ainda precisam de regulamentação. Negociação coletiva e participação dos sindicatos Dino determinou que as quatro ações que discutem as mudanças na jornada de trabalho sejam analisadas conjuntamente pelo plenário do STF. O despacho, porém, não representa uma decisão sobre o mérito dos questionamentos nem suspende a validade da emenda constitucional. O ministro também ressaltou que as medidas cautelares concedidas em 12 de novembro, nas ADIs 8.041 e 8.042, permanecem em vigor e têm efeito geral. Uma das determinações prevê que, durante a transição, a jornada de 42 horas semanais poderá ser distribuída em cinco dias, com limite de 8 horas e 24 minutos por dia, caso não haja acordo ou convenção coletiva até 15 de dezembro de 2026. Também foi estabelecido um prazo de 90 dias, contado a partir do início da aplicação da emenda, para que empregadores e sindicatos renegociem eventuais contrapartidas previstas nos instrumentos coletivos. O relator destacou que as adaptações ao novo regime devem ocorrer por meio da negociação coletiva, com participação das entidades sindicais. Entre as atividades que podem demandar regras específicas estão as escalas 12×36, os turnos ininterruptos em siderúrgicas e indústrias petroquímicas, o trabalho em atividades no mar e as viagens de longa duração realizadas por caminhoneiros. Após o recebimento das informações solicitadas, Flávio Dino deverá encaminhar as quatro ADIs para julgamento conjunto pelo plenário do Supremo Tribunal Federal.",
+  "numeros": [
+   {
+    "valor": "5",
+    "rotulo": "dias para resposta do Congresso"
+   },
+   {
+    "valor": "42",
+    "rotulo": "horas semanais em 2026"
+   },
+   {
+    "valor": "40",
+    "rotulo": "horas semanais em 2027"
+   },
+   {
+    "valor": "90",
+    "rotulo": "dias para renegociar com sindicatos"
+   }
+  ],
+  "fonte": "CSB Central dos Sindicatos Brasileiros",
+  "categoria": "Emprego e renda",
+  "publico": [
+   "Empresários",
+   "CLT",
+   "Profissionais liberais",
+   "Autônomos"
+  ],
+  "dor": "mudanças inesperadas nos contratos de trabalho e custos adicionais",
+  "angulo": "Com a instabilidade das leis trabalhistas, aprender sobre o mercado financeiro se torna essencial para garantir renda independente e flexível.",
+  "gancho": "Nova jornada de trabalho *afeta o bolso*",
+  "ideias": [
+   "Escala 6x1: o que muda para você?",
+   "A nova emenda e seu impacto no trabalho",
+   "Como sobreviver a mudanças na lei trabalhista"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "calendario",
+  "potencial": 3,
+  "status": "nova",
+  "coletadoEm": "2026-12-03T14:43:41-03:00",
+  "url": "https://csb.org.br/noticias/dino-explicacoes-congresso-governo-fim-escala-6x1",
+  "publicadoEm": "2026-12-03T14:10:28-03:00",
+  "data": "2026-12-03",
+  "id": "2026-12-03-trader-14"
+ },
+ {
+  "segmento": "trader",
+  "titulo": "Aumento de preços em bares do RN: 87% prevêem mudanças",
+  "resumo": "Com o fim da escala 6x1, 87% dos bares e restaurantes do RN devem aumentar preços. Empresários enfrentam incertezas sobre estratégias e impacto nos negócios.",
+  "fatos": [
+   "87% dos bares e restaurantes do RN preveem aumentar preços devido à mudança na jornada de trabalho.",
+   "72% dos que planejam aumento estimam reajustes de 5% a 15%.",
+   "A primeira etapa da mudança ocorre em 16 de dezembro, reduzindo a jornada de trabalho de 44 para 42 horas.",
+   "70% dos empresários demonstram incerteza sobre a sustentabilidade dos negócios após as mudanças.",
+   "51% dos empresários ainda avaliam como atender às novas exigências, enquanto 15% não começaram a analisar.",
+   "37% das empresas enfrentam pagamentos em atraso, com impostos federais sendo a maior pendência."
+  ],
+  "explicacao": [
+   "A mudança na legislação trabalhista impacta diretamente os custos operacionais dos empresários do setor.",
+   "A expectativa é de que os estabelecimentos tenham que aumentar os preços dos produtos para cobrir as novas despesas com mão de obra.",
+   "Além disso, a insegurança gerada pela mudança faz com que 70% dos empresários sintam dificuldades em planejar o futuro."
+  ],
+  "materia": "Publicado em 03/12/2026, às 11h37 Tomaz Silva/Agência Brasil Giovana Gurgel A mudança na jornada de trabalho deve provocar reajustes nos cardápios de 87% dos bares e restaurantes do Rio Grande do Norte, segundo pesquisa da Associação Brasileira de Bares e Restaurantes (Abrasel), realizada entre 18 e 25 de novembro. O levantamento aponta que a maioria dos empresários ainda não definiu como vai se adaptar às novas regras: apenas 29% já estabeleceram estratégias, enquanto 70% demonstram algum grau de incerteza sobre o futuro dos negócios. Entre os estabelecimentos que pretendem aumentar os preços, 72% estimam reajustes de 5% a 15%. O percentual supera a média nacional, na qual 68% dos empresários que planejam repassar os custos preveem aumentos nessa faixa. Além da possibilidade de encarecimento dos produtos, 29% dos empresários potiguares consideram reduzir os dias ou horários de funcionamento. A medida seria uma alternativa para equilibrar as despesas diante da necessidade de reorganizar as equipes e garantir os períodos de descanso dos trabalhadores. Segundo o presidente da Abrasel no RN, Thiago Haddad, os principais impactos financeiros estão relacionados aos custos com mão de obra, encargos trabalhistas e contratação de funcionários para cobrir os horários de maior movimento. A pesquisa revela que 51% dos empresários ainda estão avaliando quais medidas adotar para atender às novas exigências. Outros 15% sequer começaram a analisar as mudanças, enquanto 5% acreditam que não precisarão fazer alterações na operação dos estabelecimentos. O conhecimento sobre a nova legislação também é limitado. Apenas 31% dos entrevistados afirmaram conhecer bem as regras que entrarão em vigor. Entre as estratégias consideradas, 71% pretendem reorganizar escalas e turnos, 41% apontam o reajuste de preços e 32% planejam investir em tecnologia e automação. Haddad avalia que os estabelecimentos poderão precisar ampliar o número de funcionários para garantir a cobertura das folgas e dos horários de pico. A redução do funcionamento em períodos de menor movimento também aparece entre as alternativas, assim como o repasse de parte dos custos adicionais aos consumidores. Em relação à geração de empregos, 42% dos empresários esperam aumentar o quadro de funcionários após as mudanças. Outros 39% pretendem manter o número atual de trabalhadores, enquanto 5% projetam demissões. Os 14% restantes ainda não sabem avaliar os efeitos da nova jornada sobre as contratações. A perspectiva de mudanças na legislação trabalhista também provoca insegurança entre os empresários do setor. No RN, 70% dos entrevistados demonstraram algum nível de incerteza sobre a continuidade e a sustentabilidade dos negócios. Desse total, 53% afirmaram ter dúvidas sobre o futuro, mas continuam tentando manter as atividades. Outros 17% disseram estar desanimados e considerar a possibilidade de deixar o setor. Por outro lado, 26% dos empresários permanecem otimistas em relação ao cenário. Para 2%, as mudanças não devem fazer diferença significativa no funcionamento dos estabelecimentos. Outros 2% afirmaram que pretendem encerrar as atividades. A primeira etapa da alteração na jornada está prevista para 16 de dezembro, quando o limite semanal de trabalho deverá passar de 44 para 42 horas, com garantia de dois dias de descanso remunerado por semana e sem redução salarial. Em dezembro de 2027, a previsão é que o limite seja reduzido para 40 horas semanais. A perspectiva de mudanças ocorre em um momento de recuperação parcial dos indicadores financeiros dos bares e restaurantes potiguares. Em outubro, 37% dos estabelecimentos registraram lucro, seis pontos percentuais acima do resultado de setembro. Outros 34% alcançaram equilíbrio financeiro, enquanto 28% fecharam o mês no prejuízo. O desempenho das vendas também apresentou melhora. Na comparação com setembro, 45% dos estabelecimentos registraram aumento no faturamento em outubro. Para 30%, as vendas permaneceram estáveis, enquanto 23% tivera",
+  "numeros": [
+   {
+    "valor": "87%",
+    "rotulo": "bares que preveem aumento de preços"
+   },
+   {
+    "valor": "5% a 15%",
+    "rotulo": "percentual de aumento estimado"
+   },
+   {
+    "valor": "70%",
+    "rotulo": "empresários com incertezas sobre os negócios"
+   },
+   {
+    "valor": "42 horas",
+    "rotulo": "nova jornada semanal a partir de dezembro"
+   }
+  ],
+  "fonte": "BNews RN",
+  "categoria": "Negócios",
+  "publico": [
+   "Empresários",
+   "CLT",
+   "Autônomos"
+  ],
+  "dor": "preocupação com o aumento dos custos e diminuição da clientela",
+  "angulo": "Conhecer o mercado financeiro pode oferecer alternativas de renda, mesmo em tempos de incerteza, permitindo maior flexibilidade e autonomia.",
+  "gancho": "A *nova legislação* e seu impacto nos preços",
+  "ideias": [
+   "Como a nova legislação afeta seu bolso?",
+   "Aumento de preços: como se preparar?",
+   "Mudanças no trabalho e o impacto nos negócios"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels"
+  ],
+  "cena": "loja",
+  "potencial": 3,
+  "status": "nova",
+  "coletadoEm": "2026-12-03T14:43:41-03:00",
+  "url": "https://www.bnewsrn.com.br/amp/noticias/negocios/fim-da-escala-6x1-87-dos-bares-e-restaurantes-do-rn-preveem-aumentar-precos.html",
+  "publicadoEm": "2026-12-03T11:37:23-03:00",
+  "data": "2026-12-03",
+  "id": "2026-12-03-trader-13"
+ },
+ {
+  "segmento": "trader",
+  "titulo": "Impactos do fim da escala 6x1 para empresários",
+  "resumo": "O fim da escala 6x1 pode impactar custos e a rotina das empresas. Evento em Criciúma discutirá as mudanças e cuidados necessários.",
+  "fatos": [
+   "A palestra sobre o fim da escala 6x1 será realizada em Criciúma nesta quinta-feira (3) das 19h às 21h.",
+   "O evento é promovido pela Acic e contará com a advogada Tairine Miguel Gomes como palestrante.",
+   "Serão abordados contratos de trabalho, organização de escalas, custos operacionais e gestão de funcionários.",
+   "A discussão vai considerar a realidade regional e as negociações entre sindicatos e empresas.",
+   "A participação é gratuita e as inscrições podem ser realizadas pelo site da Acic."
+  ],
+  "explicacao": [
+   "O fim da escala 6x1 pode trazer mudanças significativas para a organização do trabalho nas empresas.",
+   "As empresas precisarão se adaptar às novas legislações para evitar problemas legais e operacionais.",
+   "É crucial entender os impactos financeiros que veem junto com a redução da jornada de trabalho."
+  ],
+  "materia": "Os impactos do possível fim da escala 6x1 e da redução da jornada de trabalho serão discutidos nesta quinta-feira (3), em Criciúma. A palestra será realizada das 19h às 21h, na Associação Empresarial de Criciúma (Acic), e é voltada principalmente a empresários e gestores interessados em entender como as mudanças podem afetar a rotina e os custos das empresas. O encontro é promovido pelo escritório Camilo Dagostin Advogados Associados e terá como palestrante a advogada e sócia do escritório, Tairine Miguel Gomes. Entre os assuntos abordados estão os contratos de trabalho, a organização das escalas, os custos operacionais e a gestão de funcionários, além dos acordos firmados entre empresas e sindicatos na região. A proposta é esclarecer dúvidas sobre os possíveis reflexos das mudanças na legislação trabalhista e os cuidados que as empresas precisam ter para evitar problemas futuros. A discussão também deve considerar a realidade regional e as negociações que vêm sendo realizadas entre representantes de trabalhadores e empregadores. A participação é gratuita e as inscrições podem ser feitas pelo site da Acic. O evento será presencial, na sede da entidade, em Criciúma. Receba as principais informações do portal em nosso grupo de leitores do WhatsApp. Entre aqui . Hora Hiper © 2026. Todos os direitos reservados. Utilizamos cookies essenciais de acordo com a nossa Política de Privacidade . Ok, entendi!",
+  "numeros": [],
+  "fonte": "Hora Hiper",
+  "categoria": "Trabalho",
+  "publico": [
+   "Empresários"
+  ],
+  "dor": "Perda de controle sobre custos operacionais.",
+  "angulo": "Entender essa mudança é essencial para empresários que desejam se adaptar e evitar surpresas. Aprender sobre o mercado financeiro pode oferecer flexibilidade e alternativas para a gestão de custos.",
+  "gancho": "O que *o fim da escala 6x1* pode afetar?",
+  "ideias": [
+   "Mudanças na jornada de trabalho: o que esperar?",
+   "Como o fim da escala 6x1 impacta seu negócio?",
+   "Gratuita: palestra sobre jornada de trabalho em Criciúma"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels"
+  ],
+  "cena": "calendario",
+  "potencial": 3,
+  "status": "nova",
+  "coletadoEm": "2026-12-03T14:43:41-03:00",
+  "url": "https://horahiper.com.br/geral/o-que-muda-para-as-empresas-com-o-fim-da-escala-6x1-tema-sera-discutido-hoje-em-criciuma-199364",
+  "publicadoEm": "2026-12-03T12:30:00-03:00",
+  "data": "2026-12-03",
+  "id": "2026-12-03-trader-12"
+ },
+ {
+  "segmento": "trader",
+  "titulo": "Reforma tributária: perdão de multas para empreendedores até 2027",
+  "resumo": "Mudanças na reforma tributária trarão alívio para empreendedores que cometerem erros honestos. Medidas visam facilitar a adaptação às novas obrigações fiscais.",
+  "fatos": [
+   "A reforma tributária começa em 2027, com a cobrança da CBS, substituindo PIS e Cofins.",
+   "Entre 1º de janeiro e 31 de dezembro de 2027, empresas poderão se isentar de multas se provarem boa-fé.",
+   "Os critérios incluem apresentar informações completas e demonstrar erros de interpretação sem indícios de fraude.",
+   "O perdão se aplica apenas às multas, não às diferenças de impostos a pagar.",
+   "Foi criado o Programa Nacional de Conformidade Tributária (PNCT) para esclarecer dúvidas durante a transição.",
+   "O Decreto nº 13.194 regulamenta a emissão de documentos fiscais e outras pendências durante a transição."
+  ],
+  "explicacao": [
+   "A reforma tributária altera diversas obrigações fiscais, e muitos empreendedores estão inseguros quanto às novas regras.",
+   "O governo criou uma medida que isenta multas para erros que não sejam intencionais, buscando facilitar a adaptação ao novo cenário.",
+   "Essas mudanças visam minimizar a pressão sobre os negócios e incentivá-los a regularizar sua situação tributária sem medo de penalizações."
+  ],
+  "materia": "O perdão da penalidade será concedido a empresas que provarem que agiram de boa-fé; entenda quais serão os critérios A reforma tributária começa a ganhar mais forma em 2027 e empreendedores seguem de cabelo em pé com as mudanças. Seja a padaria do bairro até as grandes empresas, os negócios ainda se adaptam aos novos impostos, às regras de crédito, à emissão de notas fiscais e uma série de outras obrigações. Em meio às mudanças, o governo decidiu dar uma colher de chá por um período. Na quarta-feira (2), a Receita Federal e o Comitê Gestor do Imposto sobre Bens e Serviços (CGIBS) regulamentaram o Programa Nacional de Conformidade Tributária (PNCT) . Na prática, ele perdoa empresas que cometerem erros de boa-fé na transição da reforma tributária no ano que vem. A medida começa no dia 1º de janeiro e vai até 31 de dezembro de 2027. Cabe destacar que é justamente quando inicia a cobrança efetiva da Contribuição sobre Bens e Serviços (CBS) , tributo federal que substituirá o Programa de Integração Social (PIS) e a Contribuição para o Financiamento da Seguridade Social (Cofins). No ano que vem também continua o período de transição do Imposto sobre Bens e Serviços (IBS), que aos poucos tomará o lugar do Imposto sobre Circulação de Mercadorias e Serviços (ICMS) e do Imposto Sobre Serviços (ISS). Como o tema ainda gera bastante dúvida entre os empreendedores, a ideia do programa da Receita é perdoar multas que seriam cobradas por falta de informação . Mas é claro que a iniciativa não é um passe livre para sonegar e descumprir as regras da reforma. Setor de franquias fatura R$ 83,3 bilhões no 3º trimestre, alta de 8,8%; veja os setores que mais cresceram ‘Conta não fecha’: 87% dos bares e restaurantes podem aumentar preços do cardápio com o fim da escala 6×1 Para que a penalidade seja perdoada, é preciso que a empresa demonstre que o erro foi de boa-fé. Segundo as regras publicadas pela Receita Federal, o perdão será dado somente quando o contribuinte provar que foi um erro sem querer, demonstrar que apresentou informações completas ao Fisco e teve uma interpretação tecnicamente baseada na lei. Além disso, não pode ter indícios de fraude ou tentativa de reduzir o pagamento de tributos. Outro ponto é que o benefício vale somente para as multas. Ou seja, se a interpretação da empresa resultar em um imposto menor do que deveria ter pagado, a diferença ainda será cobrada . As regras exigem que, para a empresa ser perdoada da penalidade, siga cinco critérios: O programa também criou a Manifestação Técnica de Conformidade, que serve como um canal para que empreendedores e contadores questionem a Receita sobre determinados pontos da reforma. Por exemplo, se surgir uma dúvida sobre como aplicar algum trecho da lei, será possível enviar oficialmente com a explicação de qual foi a interpretação feita. Se for considerado um ponto pertinente, a Receita diz que poderá publicar orientações ou até criar novas regras. Além do programa de perdão de multas, a Receita Federal divulgou uma nova versão do regulamento da reforma com o Decreto nº 13.194. Ele dá detalhes, por exemplo, da emissão de documentos fiscais e outras pendências que eram aguardadas pelos negócios nessa fase de transição. O decreto diz que será possível substituir notas fiscais emitidas com erro, um ponto que vinha gerando preocupação entre empreendedores. Outra mudança envolve os pagamentos antecipados, como sinais e encomendas de produtos. As novas regras detalham quando esses valores devem ser registrados em nota fiscal. De modo geral, deve ser em até cinco dias após o pagamento. A Receita também esclareceu como funcionará o aproveitamento de créditos tributários em algumas operações e traz regras específicas para programas de fidelidade, como os de pontos e milhas. Repórter do Seu Dinheiro com cobertura focada em mercado imobiliário, pequenas e médias empresas e temas ESG. Formada em Jornalismo pela Universidade de São Paulo (ECA‑USP). De golpe de Natal da Cacau Show a tramoias na",
+  "numeros": [
+   {
+    "valor": "5",
+    "rotulo": "critérios para perdão de multas"
+   },
+   {
+    "valor": "4",
+    "rotulo": "anos de transição até 2027"
+   }
+  ],
+  "fonte": "Seu Dinheiro",
+  "categoria": "Impostos",
+  "publico": [
+   "Empresários",
+   "CLT",
+   "Profissionais liberais",
+   "Autônomos"
+  ],
+  "dor": "medo de multas e erros na nova legislação fiscal",
+  "angulo": "Entender a reforma tributária é essencial para não ser penalizado e para manter as finanças em dia; a educação financeira é uma habilidade valiosa.",
+  "gancho": "A reforma pode *afetar seu bolso* em 2027",
+  "ideias": [
+   "Como a reforma tributária pode impactar seu negócio?",
+   "Erros honestos na reforma tributária: o que você precisa saber",
+   "Prepare-se: guias para a nova legislação fiscal em 2027"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "calendario",
+  "potencial": 3,
+  "status": "nova",
+  "coletadoEm": "2026-12-03T14:43:41-03:00",
+  "url": "https://www.seudinheiro.com/2026/seu-negocio/reforma-tributaria-empreendedores-que-errarem-sem-querer-nao-serao-multados-em-2027-quem-vai-escapar-giov/",
+  "publicadoEm": "2026-12-03T13:29:00-03:00",
+  "data": "2026-12-03",
+  "id": "2026-12-03-trader-11"
+ },
+ {
+  "segmento": "trader",
+  "titulo": "Reforma tributária: perdão de multas para empresários em 2027",
+  "resumo": "Empresas que errarem de boa-fé durante a transição da reforma tributária não serão multadas até 2027. Entenda como funciona o programa de conformidade tributária da Receita Federal.",
+  "fatos": [
+   "A reforma tributária começa a vigorar em 2027.",
+   "O perdão de multas será válido de 1º de janeiro a 31 de dezembro de 2027.",
+   "As empresas precisam comprovar que os erros foram cometidos de boa-fé.",
+   "O programa foi regulamentado pela Receita Federal e o CGIBS.",
+   "A nova tributação inclui a Contribuição sobre Bens e Serviços (CBS).",
+   "As multas podem ser perdoadas se não houver indícios de fraude.",
+   "Empresas devem seguir cinco critérios para obter o perdão.",
+   "O novo regulamento também permite substituição de notas fiscais com erro."
+  ],
+  "explicacao": [
+   "As mudanças tributárias e o novo sistema de impostos podem gerar confusão entre os empresários, principalmente pequenos negócios.",
+   "Com o programa de conformidade tributária, as empresas têm a chance de se adequar às novas regras sem sofrer penalidades severas por erros não intencionais.",
+   "A medida visa incentivar a conformidade fiscal ao oferecer um 'perdão' para erros de boa-fé durante o processo de adaptação.",
+   "Embora as multas possam ser perdoadas, os tributos devidos ainda poderão ser cobrados se a interpretação resultar em valores inferiores.",
+   "A Receita Federal também criou canais de comunicação para esclarecer dúvidas e orientar sobre a nova legislação."
+  ],
+  "materia": "O perdão da penalidade será concedido a empresas que provarem que agiram de boa-fé; entenda quais serão os critérios A reforma tributária começa a ganhar mais forma em 2027 e empreendedores seguem de cabelo em pé com as mudanças. Seja a padaria do bairro até as grandes empresas, os negócios ainda se adaptam aos novos impostos, às regras de crédito, à emissão de notas fiscais e uma série de outras obrigações. Em meio às mudanças, o governo decidiu dar uma colher de chá por um período. Na quarta-feira (2), a Receita Federal e o Comitê Gestor do Imposto sobre Bens e Serviços (CGIBS) regulamentaram o Programa Nacional de Conformidade Tributária (PNCT) . Na prática, ele perdoa empresas que cometerem erros de boa-fé na transição da reforma tributária no ano que vem. A medida começa no dia 1º de janeiro e vai até 31 de dezembro de 2027. Cabe destacar que é justamente quando inicia a cobrança efetiva da Contribuição sobre Bens e Serviços (CBS) , tributo federal que substituirá o Programa de Integração Social (PIS) e a Contribuição para o Financiamento da Seguridade Social (Cofins). No ano que vem também continua o período de transição do Imposto sobre Bens e Serviços (IBS), que aos poucos tomará o lugar do Imposto sobre Circulação de Mercadorias e Serviços (ICMS) e do Imposto Sobre Serviços (ISS). Como o tema ainda gera bastante dúvida entre os empreendedores, a ideia do programa da Receita é perdoar multas que seriam cobradas por falta de informação . Mas é claro que a iniciativa não é um passe livre para sonegar e descumprir as regras da reforma. Setor de franquias fatura R$ 83,3 bilhões no 3º trimestre, alta de 8,8%; veja os setores que mais cresceram ‘Conta não fecha’: 87% dos bares e restaurantes podem aumentar preços do cardápio com o fim da escala 6×1 Para que a penalidade seja perdoada, é preciso que a empresa demonstre que o erro foi de boa-fé. Segundo as regras publicadas pela Receita Federal, o perdão será dado somente quando o contribuinte provar que foi um erro sem querer, demonstrar que apresentou informações completas ao Fisco e teve uma interpretação tecnicamente baseada na lei. Além disso, não pode ter indícios de fraude ou tentativa de reduzir o pagamento de tributos. Outro ponto é que o benefício vale somente para as multas. Ou seja, se a interpretação da empresa resultar em um imposto menor do que deveria ter pagado, a diferença ainda será cobrada . As regras exigem que, para a empresa ser perdoada da penalidade, siga cinco critérios: O programa também criou a Manifestação Técnica de Conformidade, que serve como um canal para que empreendedores e contadores questionem a Receita sobre determinados pontos da reforma. Por exemplo, se surgir uma dúvida sobre como aplicar algum trecho da lei, será possível enviar oficialmente com a explicação de qual foi a interpretação feita. Se for considerado um ponto pertinente, a Receita diz que poderá publicar orientações ou até criar novas regras. Além do programa de perdão de multas, a Receita Federal divulgou uma nova versão do regulamento da reforma com o Decreto nº 13.194. Ele dá detalhes, por exemplo, da emissão de documentos fiscais e outras pendências que eram aguardadas pelos negócios nessa fase de transição. O decreto diz que será possível substituir notas fiscais emitidas com erro, um ponto que vinha gerando preocupação entre empreendedores. Outra mudança envolve os pagamentos antecipados, como sinais e encomendas de produtos. As novas regras detalham quando esses valores devem ser registrados em nota fiscal. De modo geral, deve ser em até cinco dias após o pagamento. A Receita também esclareceu como funcionará o aproveitamento de créditos tributários em algumas operações e traz regras específicas para programas de fidelidade, como os de pontos e milhas. Repórter do Seu Dinheiro com cobertura focada em mercado imobiliário, pequenas e médias empresas e temas ESG. Formada em Jornalismo pela Universidade de São Paulo (ECA‑USP). De golpe de Natal da Cacau Show a tramoias na",
+  "numeros": [
+   {
+    "valor": "5",
+    "rotulo": "critérios para perdão de multas"
+   },
+   {
+    "valor": "2027",
+    "rotulo": "ano de implementação da reforma"
+   }
+  ],
+  "fonte": "Seu Dinheiro",
+  "categoria": "Impostos",
+  "publico": [
+   "Empresários",
+   "Autônomos"
+  ],
+  "dor": "medo de multas e complicações fiscais",
+  "angulo": "Dominar o mercado financeiro pode ajudar empresários a se adaptar a mudanças tributárias sem prejuízos, tornando-se mais competitivos.",
+  "gancho": "Conheça os *perigos das multas* na reforma tributária!",
+  "ideias": [
+   "Como a reforma tributária pode te beneficiar!",
+   "Perdão de multas: o que os empresários precisam saber",
+   "Prepare-se: mudanças tributárias a caminho!"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels"
+  ],
+  "cena": "imposto",
+  "potencial": 3,
+  "status": "nova",
+  "coletadoEm": "2026-12-03T14:43:41-03:00",
+  "url": "https://www.seudinheiro.com/2026/seu-negocio/reforma-tributaria-empreendedores-que-errarem-sem-querer-nao-serao-multados-em-2027-quem-vai-escapar-giov/",
+  "publicadoEm": "2026-12-03T13:29:00-03:00",
+  "data": "2026-12-03",
+  "id": "2026-12-03-trader-10"
+ },
+ {
+  "segmento": "trader",
+  "titulo": "Nova tributação pode afetar seu bolso",
+  "resumo": "O governo Lula pretende incluir a tributação de big techs como parte do ajuste fiscal. A medida pode impactar diretamente o orçamento e a carga tributária no país.",
+  "fatos": [
+   "O governo Lula incluirá a tributação das big techs no ajuste fiscal em discussão.",
+   "As big techs são empresas de tecnologia com forte domínio nas plataformas digitais.",
+   "A previsão é que a votação ocorra na próxima semana no Congresso Nacional.",
+   "Essa receita ainda não está prevista no Orçamento de 2027.",
+   "O pacote de ajuste deve conter limitações no crescimento das despesas e previsão de contenção de gastos com a Previdência."
+  ],
+  "explicacao": [
+   "Essa decisão surge em meio a um cenário fiscal desafiador, onde o governo busca fiscalizar novas fontes de receita.",
+   "A inclusão das big techs tem como objetivo aumentar a arrecadação, que já cresceu R$ 37 bilhões, mas ainda é insuficiente.",
+   "Além disso, a proposta visa conter crescimento excessivo de despesas, impactando, potencialmente, todos os cidadãos que dependem de benefícios públicos."
+  ],
+  "materia": "Gostaria de receber as principais notÃ­cias do Brasil e do mundo? Gostaria de receber as principais notÃ­cias do Brasil e do mundo? Acesse seus artigos salvos em Minha Folha , sua Ã¡rea personalizada Acesse os artigos do assunto seguido na Minha Folha , sua Ã¡rea personalizada Gostaria de receber as principais notÃ­cias do Brasil e do mundo? VocÃª tem 7 acessos por dia para dar de presente. Qualquer pessoa que nÃ£o Ã© assinante poderÃ¡ ler. Assinantes podem liberar 7 acessos por dia para conteÃºdos da Folha. O governo Lula (PT) incluirÃ¡ a arrecadaÃ§Ã£o com a tributaÃ§Ã£o das chamadas big techs , empresas de tecnologia com forte domÃ­nio sobre plataformas digitais, nas medidas de ajuste fiscal em discussÃ£o. Segundo o relator do pacote de ajuste fiscal aprovado em novembro pela CÃ¢mara dos Deputados , deputado Mauro Benevides ( UniÃ£o Brasil -CE), essa receita ainda nÃ£o estÃ¡ prevista no OrÃ§amento de 2027. Ele informou que a votaÃ§Ã£o de um projeto sobre o tema, que jÃ¡ tramita no Congresso Nacional , ficou acertada para a prÃ³xima semana em reuniÃ£o de lÃ­deres. Sob condiÃ§Ã£o de anonimato, um ministro do governo Lula tambÃ©m confirmou o plano Ã reportagem. \"Ele [o projeto] pode ajudar o OrÃ§amento de 2027. Apesar de ter aumentado a receita em R$ 37 bilhÃµes, essa receita nÃ£o estÃ¡ dentro\", disse Benevides. O deputado disse ainda que a PEC (Proposta de Emenda Constitucional) de ajuste fiscal, que deverÃ¡ ser apresentada em breve pelo governo, conterÃ¡ dispositivo para limitar o crescimento das despesas. \"Ela deve atingir mais as emendas de comissÃ£o, e nÃ£o devem atingir as emendas RP6 [emendas parlamentares impositivas], RP7 [emendas de bancada] nÃ£o\", disse. Receba no seu email o que de mais importante acontece na economia; aberta para nÃ£o assinantes. O deputado tambÃ©m informou que o pacote terÃ¡ medidas de contenÃ§Ã£o de despesas administrativa e regras para limitar o crescimento de precatÃ³rios. \"E quem sabe alguma coisa sobre PrevidÃªncia\", afirmou, sem dar detalhes. O deputado cearense disse ainda que a expectativa Ã© a de que os detalhes da PEC sejam apresentados em reuniÃ£o do presidente Lula (PT) com o presidente da CÃ¢mara, Hugo Motta ( Republicanos -PB), e do Senado , Davi Alcolumbre (UniÃ£o Brasil-AP). Como mostrou a Folha , o governo trabalha no texto da PEC com um corte de 30% nas emendas parlamentares obrigatÃ³rias e uma meta de contenÃ§Ã£o de gastos com benefÃ­cios previdenciÃ¡rios e BPC (BenefÃ­cio de PrestaÃ§Ã£o Continuada) caso o governo observe aumento na dÃ­vida pÃºblica do paÃ­s. As iniciativas foram sinalizadas pela equipe econÃ´mica a integrantes do mercado financeiro. O futuro ministro da Fazenda, Luiz Carlos Trabuco , tambÃ©m participa das discussÃµes finais sobre a proposta . Segundo Benevides, tambÃ©m ficou acertado no Congresso que Alcolumbre vai definir nesta quinta-feira (3) a criaÃ§Ã£o da comissÃ£o especial para analisar a Medida ProvisÃ³ria que proÃ­be o funcionamento das bets. VocÃª tem 7 acessos por dia para dar de presente. Qualquer pessoa que nÃ£o Ã© assinante poderÃ¡ ler. Assinantes podem liberar 7 acessos por dia para conteÃºdos da Folha. VocÃª jÃ¡ conhece as vantagens de ser assinante da Folha? AlÃ©m de ter acesso a reportagens e colunas, vocÃª conta com newsletters exclusivas ( conheÃ§a aqui ). TambÃ©m pode baixar nosso aplicativo gratuito na Apple Store ou na Google Play para receber alertas das principais notÃ­cias do dia. A sua assinatura nos ajuda a fazer um jornalismo independente e de qualidade. Obrigado! Mais de 180 reportagens e anÃ¡lises publicadas a cada dia. Um time com mais de 200 colunistas e blogueiros. Um jornalismo profissional que fiscaliza o poder pÃºblico, veicula notÃ­cias proveitosas e inspiradoras, faz contraponto Ã intolerÃ¢ncia das redes sociais e traÃ§a uma linha clara entre verdade e mentira. Quanto custa ajudar a produzir esse conteÃºdo? De 2Âª a 6Âª pela manhÃ£, receba o boletim gratuito com notÃ­cias e anÃ¡lises de economia Presidente deu prazo de dez ",
+  "numeros": [
+   {
+    "valor": "30%",
+    "rotulo": "corte nas emendas parlamentares obrigatórias"
+   },
+   {
+    "valor": "R$ 37 bilhões",
+    "rotulo": "aumento da receita"
+   }
+  ],
+  "fonte": "Folha Mercado",
+  "categoria": "Impostos",
+  "publico": [
+   "Empresários",
+   "CLT",
+   "Profissionais liberais",
+   "Autônomos",
+   "Aposentados",
+   "Jovens"
+  ],
+  "dor": "custo de vida em alta e mais impostos",
+  "angulo": "Com a mudança na tributação, depender de salários pode se tornar ainda mais arriscado. Aprender sobre o mercado financeiro é uma opção para diversificar fontes de renda.",
+  "gancho": "*Mudanças na tributação* vão afetar o seu bolso",
+  "ideias": [
+   "Entenda a nova tributação das big techs",
+   "Como a arrecadação pode afetar seu bolso",
+   "Prepare-se para as mudanças fiscais de 2027"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "imposto",
+  "potencial": 4,
+  "status": "nova",
+  "coletadoEm": "2026-12-03T14:43:41-03:00",
+  "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/governo-lula-incluira-tributacao-de-big-techs-em-novo-ajuste-diz-relator-do-plano-moretti.shtml",
+  "publicadoEm": "2026-12-03T11:36:00-03:00",
+  "data": "2026-12-03",
+  "id": "2026-12-03-trader-09"
+ },
+ {
+  "segmento": "trader",
+  "titulo": "Novo pacote fiscal traz incertezas para seu bolso",
+  "resumo": "O novo pacote fiscal do governo Lula apresenta soluções paliativas, impactando a economia e o custo de vida. A falta de urgência pode afetar a recuperação financeira de muitos trabalhadores.",
+  "fatos": [
+   "A ARX Investimentos critica o novo pacote fiscal do governo por ser apenas paliativo.",
+   "Dentre as medidas discutidas, estão cortes nas emendas parlamentares e limites a benefícios assistenciais.",
+   "A proposta de redução de 30% nas emendas parlamentares depende da aprovação do Congresso.",
+   "Previsão de ajustes pode levar a filas e postergamento de concessões de benefícios previdenciários.",
+   "Medidas propostas podem gerar custos adicionais e incertezas para empresas e contribuintes.",
+   "O novo pacote fiscal ainda precisa de aprovação do presidente Lula antes de ser encaminhado ao Congresso."
+  ],
+  "explicacao": [
+   "O governo busca aprovar um novo pacote fiscal para enfrentar a crise das contas públicas.",
+   "A crítica da ARX revela que as propostas podem não resolver problemas estruturais, mas apenas adiar despesas.",
+   "Isso gera incerteza para trabalhadores e empresários que podem sofrer com aumentos de impostos e custos.",
+   "As decisões ainda dependem de um consenso político que pode demorar a ser alcançado.",
+   "Esse cenário aponta para a necessidade de diversificação de fontes de renda, como o aprendizado de ferramentas financeiras."
+  ],
+  "materia": "Troca de chips, relacionamento extraconjugal e conversas com Trump: veja o que disse o CEO da Nvidia (NVDA) no Congresso >> Ibovespa acelera perdas e apenas 5 ações operam em alta >> Dólar à vista tem máxima a R$ 5,6604, com alta de 1,31% As medidas em discussão pelo governo do presidente Luiz Inácio Lula da Silva (PT) para uma nova rodada de ajuste fiscal apresentam soluções paliativas e falta de senso de urgência diante do desequilíbrio das contas públicas brasileiras, na avaliação da ARX Investimentos. Embora o texto definitivo da Proposta de Emenda à Constituição (PEC) ainda não tenha sido divulgado, a gestora elaborou uma análise preliminar com base nas informações veiculadas pela imprensa nos últimos dias, principalmente pela Folha de S.Paulo. Em levantamento encaminhado ao Money Times, a ARX avaliou oito medidas que estão no radar da equipe econômica, entre elas o corte de emendas parlamentares, a limitação de benefícios previdenciários e assistenciais e a criação de gatilhos fiscais vinculados ao nível da dívida pública . Na avaliação da gestora, parte das propostas esbarra em dificuldades de execução política, enquanto outras apenas postergam despesas ou reproduzem mecanismos já existentes, sem enfrentar os problemas estruturais das contas públicas. Uma das medidas em discussão é a redução de 30% das emendas parlamentares obrigatórias caso haja uma deterioração da trajetória da dívida pública. A ARX destaca a baixa viabilidade política da proposta, uma vez que o Congresso precisaria aprovar uma redução do próprio poder sobre o Orçamento, em meio ao impasse com o Supremo Tribunal Federal (STF) sobre as emendas. Na avaliação da gestora, a frente com alguma possibilidade de avanço seria a das chamadas emendas Pix, cujo montante para 2027 pode ficar entre R$ 8 bilhões e R$ 12 bilhões. Ainda assim, a ARX considera o valor insuficiente para alterar a dinâmica fiscal. 2- Limitação de benefícios previdenciários e assistenciais A criação de metas para conter despesas com benefícios previdenciários e assistenciais também é alvo de ressalvas da gestora, por se tratar de gastos obrigatórios vinculados a direitos legais. Segundo a ARX, o represamento dessas despesas pode gerar filas, postergar concessões e acumular passivos que precisarão ser pagos futuramente, com correção monetária e eventual judicialização. Nesse sentido, a gestora entende que a medida não gera economia estrutural, mas apenas transfere despesas para o futuro. 3-Gatilhos acionados pelo nível da dívida pública A utilização da trajetória da dívida pública como parâmetro para acionar mecanismos de contenção de despesas é considerada excessivamente passiva pela ARX. Isso porque, segundo a gestora, o endividamento é consequência das decisões fiscais, enquanto as despesas são a variável sobre a qual o governo exerce controle mais direto. Na prática, a crítica é que os mecanismos de ajuste entrariam em funcionamento somente após a deterioração das contas públicas. 4- Divisão dos ganhos entre resultado primário e investimentos Outra possibilidade em discussão é a destinação de parte dos recursos economizados com o pacote fiscal para novos investimentos públicos, em vez de direcionar integralmente os ganhos à melhora do resultado primário. Para a ARX, a medida revela uma preferência pelo gradualismo fiscal, uma vez que parte do esforço de ajuste seria redirecionada para novas despesas antes da estabilização das contas públicas. A gestora identifica, nesse ponto, uma ausência de senso de urgência diante do desequilíbrio fiscal. 5- Economia de gastos fora do limite, especialmente precatórios A contenção de despesas que estão fora dos limites do arcabouço fiscal , especialmente os precatórios, também está entre as iniciativas analisadas. Na leitura da ARX, o parcelamento dessas dívidas judiciais representa uma reedição de mecanismos já utilizados, que transferem obrigações financeiras para os exercícios seguintes. O efeito, segundo a gestora, seria um alívio temporário no f",
+  "numeros": [
+   {
+    "valor": "30%",
+    "rotulo": "corte nas emendas obrigatórias"
+   },
+   {
+    "valor": "R$ 8 a 12 bilhões",
+    "rotulo": "emendas Pix para 2027"
+   }
+  ],
+  "fonte": "Money Times",
+  "categoria": "Impostos",
+  "publico": [
+   "Empresários",
+   "CLT",
+   "Profissionais liberais",
+   "Autônomos",
+   "Aposentados"
+  ],
+  "dor": "aumento de impostos gera insegurança e incerteza financeira",
+  "angulo": "Isso reforça a importância de aprender a negociar e lidar com o mercado financeiro para garantir renda extra.",
+  "gancho": "*Cortes e incertezas* no novo pacote fiscal",
+  "ideias": [
+   "Como o novo pacote fiscal afeta seu bolso?",
+   "Impostos: o reflexo nas finanças pessoais",
+   "Descubra como se proteger da carga fiscal"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "imposto",
+  "potencial": 5,
+  "status": "nova",
+  "coletadoEm": "2026-12-03T14:43:41-03:00",
+  "url": "https://www.moneytimes.com.br/novo-pacote-fiscal-de-lula-tem-falta-de-urgencia-e-solucoes-paliativas-avalia-arx-jcav/",
+  "publicadoEm": "2026-12-03T12:44:58-03:00",
+  "data": "2026-12-03",
+  "id": "2026-12-03-trader-08"
+ },
+ {
+  "segmento": "trader",
+  "titulo": "Corte de gastos com saúde e educação pode afetar todo o Brasil",
+  "resumo": "O governo planeja endurecer regras para crescimento dos gastos com saúde e educação, pressionando o orçamento federal e criando incertezas para a população e negócios.",
+  "fatos": [
+   "O governo estuda uma proposta para limitar o crescimento de gastos com saúde e educação.",
+   "Essa proposta deve ser apresentada em um novo pacote fiscal ainda este ano.",
+   "A PEC em discussão impõe aumentos menores que as regras atuais de 15% para saúde e 18% para educação.",
+   "As despesas obrigatórias podem representar até 91,7% dos gastos totais até 2027.",
+   "A dívida pública bruta aumentou 12 pontos percentuais desde que Lula assumiu, subindo para 83,7% do PIB."
+  ],
+  "explicacao": [
+   "As novas regras visam conter o crescimento das despesas obrigatórias, que têm pressionado o orçamento.",
+   "Com menos recursos disponíveis, pode haver impacto em serviços essenciais e investimento público.",
+   "Essa medida gera incerteza, especialmente para quem depende do Estado e para os negócios que atuam nessas áreas."
+  ],
+  "materia": "Troca de chips, relacionamento extraconjugal e conversas com Trump: veja o que disse o CEO da Nvidia (NVDA) no Congresso >> Ibovespa acelera perdas e apenas 5 ações operam em alta >> Dólar à vista tem máxima a R$ 5,6604, com alta de 1,31% As novas medidas fiscais que serão apresentadas pelo governo do presidente Luiz Inácio Lula da Silva devem incluir proposta para endurecer as regras que determinam o crescimento dos gastos com saúde e educação, em uma iniciativa politicamente sensível para conter despesas obrigatórias que têm pressionado cada vez mais o Orçamento federal, disse uma fonte com conhecimento direto do assunto. A proposta de emenda à Constituição (PEC) em discussão adota uma fórmula intermediária para essas despesas que impõe altas menores do que as estabelecidas pelas regras em vigor atualmente, sem, no entanto, submetê-las integralmente ao arcabouço fiscal, que limita o crescimento dos gastos a até 2,5% acima da inflação, segundo a fonte. A proposta deve integrar um pacote fiscal mais amplo, depois que Lula foi convencido a tratar do assunto durante uma reunião na quarta-feira com o futuro ministro da Fazenda, Luiz Carlos Trabuco, e integrantes da atual equipe econômica, de acordo com a fonte, que pediu anonimato porque as discussões ainda estão em andamento. A proposta foi noticiada inicialmente pelo jornal O Estado de S. Paulo nesta quinta-feira. O atual ministro da Fazenda, Dario Durigan, reuniu-se com Lula e outros ministros mais cedo nesta quinta-feira para uma nova rodada de discussões sobre a PEC, depois de afirmar que o governo pretende encaminhá-la em breve ao Congresso e garantir sua aprovação ainda neste ano. Investidores aguardam detalhes do pacote para avaliar se Lula dará espaço a Trabuco para adotar medidas que desacelerem o crescimento das despesas obrigatórias. O aumento dessas despesas tem contribuído para a elevação dos prêmios de risco exigidos pelos investidores para financiar o Brasil, acrescentando pressão sobre a dívida pública bruta, que subiu cerca de 12 pontos percentuais desde que Lula assumiu o cargo, em 2023, a 83.7% do PIB. Pelas regras atuais, os gastos com saúde e educação estão vinculados à receita do governo por meio de pisos constitucionais — 15% da receita líquida total no caso da saúde, e 18% da receita líquida de impostos na educação. Com isso, as despesas nessas duas áreas crescem à medida que a arrecadação avança, uma dinâmica reforçada pela estratégia de Lula de melhorar as contas públicas principalmente pelo aumento das receitas. Como o crescimento das despesas totais é limitado pelo arcabouço fiscal, esses gastos obrigatórios têm comprimido cada vez mais o espaço para despesas discricionárias, incluindo investimentos públicos. Projeções do governo mostram que as despesas obrigatórias representarão 91,7% dos gastos totais em 2027. Receba gratuitamente as newsletters do Money Times Trabuco na Fazenda: Lula venceu a queda de braço com a Faria Lima ou cedeu à pressão? Usamos cookies para guardar estatísticas de visitas, personalizar anúncios e melhorar sua experiência de navegação. Ao continuar, você concorda com nossas políticas de cookies .",
+  "numeros": [
+   {
+    "valor": "12",
+    "rotulo": "pontos percentuais da dívida pública"
+   },
+   {
+    "valor": "91,7%",
+    "rotulo": "gastos obrigatórios em 2027"
+   }
+  ],
+  "fonte": "Money Times",
+  "categoria": "Impostos",
+  "publico": [
+   "Empresários",
+   "CLT",
+   "Profissionais liberais",
+   "Autônomos",
+   "Aposentados"
+  ],
+  "dor": "aumento no custo de vida e incertezas nos serviços públicos",
+  "angulo": "Com as medidas fiscais, depender de empregos formais se torna mais arriscado, tornando essencial aprender sobre o mercado financeiro.",
+  "gancho": "ainda *depende do seu salário*?",
+  "ideias": [
+   "Salário fixo não é mais seguro?",
+   "Entenda como as novas leis impactam seu bolso!",
+   "Prepare-se: mudanças fiscais à vista!"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "calendario",
+  "potencial": 5,
+  "status": "nova",
+  "coletadoEm": "2026-12-03T14:43:41-03:00",
+  "url": "https://www.moneytimes.com.br/brasil-estuda-limitar-crescimento-de-gastos-com-saude-e-educacao-em-pacote-fiscal-diz-fonte/",
+  "publicadoEm": "2026-12-03T13:40:20-03:00",
+  "data": "2026-12-03",
+  "id": "2026-12-03-trader-07"
  },
  {
   "segmento": "trader",

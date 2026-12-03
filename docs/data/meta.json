@@ -1,40 +1,14 @@
 {
  "trader": {
-  "ultimaColeta": "2026-12-03T09:05:49-03:00",
-  "novas": 6,
+  "ultimaColeta": "2026-12-03T14:43:41-03:00",
+  "novas": 8,
   "atualizadas": 0,
   "status": "ok",
-  "mensagem": "6 pauta(s) nova(s): Fim da escala 6x1 impacta o mercado de trabalho; Fim da escala 6x1 muda horários e fecha comércios; Ajuste fiscal pode limitar seus ganhos em 2024.",
-  "falhas": [
-   "Google Notícias 'INSS aposentadoria' (HTTPError)",
-   "Google Notícias 'MEI Simples Nacional' (HTTPError)",
-   "Google Notícias 'custo de vida' (HTTPError)"
-  ],
-  "manual": false,
-  "historico": [
-   "2026-12-03T09:05:49-03:00",
-   "2026-12-02T14:05:02-03:00",
-   "2026-12-02T10:27:18-03:00",
-   "2026-12-02T04:20:31-03:00",
-   "2026-12-01T07:16:13-03:00",
-   "2026-12-01T03:22:05-03:00",
-   "2026-11-30T19:58:08-03:00",
-   "2026-11-29T23:59:59-03:00",
-   "2026-11-29T19:25:08-03:00",
-   "2026-11-29T15:21:26-03:00",
-   "2026-11-28T23:42:38-03:00",
-   "2026-11-28T19:19:43-03:00"
-  ]
- },
- "vpr": {
-  "ultimaColeta": "2026-12-03T09:05:49-03:00",
-  "novas": 9,
-  "atualizadas": 0,
-  "status": "ok",
-  "mensagem": "9 pauta(s) nova(s): Aumento da tributação: um alerta para empresários; PIB em queda: como isso impacta seu negócio?; A importância da IA no e-commerce para seu negócio.",
+  "mensagem": "8 pauta(s) nova(s): Corte de gastos com saúde e educação pode afetar todo o Brasil; Novo pacote fiscal traz incertezas para seu bolso; Nova tributação pode afetar seu bolso.",
   "falhas": [],
   "manual": false,
   "historico": [
+   "2026-12-03T14:43:41-03:00",
    "2026-12-03T09:05:49-03:00",
    "2026-12-02T14:05:02-03:00",
    "2026-12-02T10:27:18-03:00",
@@ -45,8 +19,30 @@
    "2026-11-29T23:59:59-03:00",
    "2026-11-29T19:25:08-03:00",
    "2026-11-29T15:21:26-03:00",
-   "2026-11-28T23:42:38-03:00",
-   "2026-11-28T19:19:43-03:00"
+   "2026-11-28T23:42:38-03:00"
+  ]
+ },
+ "vpr": {
+  "ultimaColeta": "2026-12-03T14:43:41-03:00",
+  "novas": 6,
+  "atualizadas": 0,
+  "status": "ok",
+  "mensagem": "6 pauta(s) nova(s): Black Friday mostrou a importância de um bom marketing; Crédito para pequenos negócios cresce e chega a R$ 668,4 bilhões; Varejo abrirá 103,3 mil vagas temporárias para o Natal.",
+  "falhas": [],
+  "manual": false,
+  "historico": [
+   "2026-12-03T14:43:41-03:00",
+   "2026-12-03T09:05:49-03:00",
+   "2026-12-02T14:05:02-03:00",
+   "2026-12-02T10:27:18-03:00",
+   "2026-12-02T04:20:31-03:00",
+   "2026-12-01T07:16:13-03:00",
+   "2026-12-01T03:22:05-03:00",
+   "2026-11-30T19:58:08-03:00",
+   "2026-11-29T23:59:59-03:00",
+   "2026-11-29T19:25:08-03:00",
+   "2026-11-29T15:21:26-03:00",
+   "2026-11-28T23:42:38-03:00"
   ]
  }
 }
