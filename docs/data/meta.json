@@ -1,38 +1,18 @@
 {
  "trader": {
-  "ultimaColeta": "2026-12-02T14:05:02-03:00",
-  "novas": 4,
+  "ultimaColeta": "2026-12-03T09:05:49-03:00",
+  "novas": 6,
   "atualizadas": 0,
   "status": "ok",
-  "mensagem": "4 pauta(s) nova(s): Mudanças na jornada de trabalho: a nova regra impacta seu bolso; Governo precisa explicar fim da escala 6x1 em 5 dias; Fim da escala 6x1 pode impactar seu bolso.",
-  "falhas": [],
-  "manual": false,
-  "historico": [
-   "2026-12-02T14:05:02-03:00",
-   "2026-12-02T10:27:18-03:00",
-   "2026-12-02T04:20:31-03:00",
-   "2026-12-01T07:16:13-03:00",
-   "2026-12-01T03:22:05-03:00",
-   "2026-11-30T19:58:08-03:00",
-   "2026-11-29T23:59:59-03:00",
-   "2026-11-29T19:25:08-03:00",
-   "2026-11-29T15:21:26-03:00",
-   "2026-11-28T23:42:38-03:00",
-   "2026-11-28T19:19:43-03:00",
-   "2026-11-28T14:50:44-03:00"
-  ]
- },
- "vpr": {
-  "ultimaColeta": "2026-12-02T14:05:02-03:00",
-  "novas": 5,
-  "atualizadas": 0,
-  "status": "ok",
-  "mensagem": "5 pauta(s) nova(s): El Niño pode afetar gravemente seu negócio; PIB negativo impacta diretamente seus negócios; Cenário desafiador para o comércio até 2028.",
+  "mensagem": "6 pauta(s) nova(s): Fim da escala 6x1 impacta o mercado de trabalho; Fim da escala 6x1 muda horários e fecha comércios; Ajuste fiscal pode limitar seus ganhos em 2024.",
   "falhas": [
-   "Google Notícias 'PEGN empreendedor' (HTTPError)"
+   "Google Notícias 'INSS aposentadoria' (HTTPError)",
+   "Google Notícias 'MEI Simples Nacional' (HTTPError)",
+   "Google Notícias 'custo de vida' (HTTPError)"
   ],
   "manual": false,
   "historico": [
+   "2026-12-03T09:05:49-03:00",
    "2026-12-02T14:05:02-03:00",
    "2026-12-02T10:27:18-03:00",
    "2026-12-02T04:20:31-03:00",
@@ -43,8 +23,30 @@
    "2026-11-29T19:25:08-03:00",
    "2026-11-29T15:21:26-03:00",
    "2026-11-28T23:42:38-03:00",
-   "2026-11-28T19:19:43-03:00",
-   "2026-11-28T14:50:44-03:00"
+   "2026-11-28T19:19:43-03:00"
+  ]
+ },
+ "vpr": {
+  "ultimaColeta": "2026-12-03T09:05:49-03:00",
+  "novas": 9,
+  "atualizadas": 0,
+  "status": "ok",
+  "mensagem": "9 pauta(s) nova(s): Aumento da tributação: um alerta para empresários; PIB em queda: como isso impacta seu negócio?; A importância da IA no e-commerce para seu negócio.",
+  "falhas": [],
+  "manual": false,
+  "historico": [
+   "2026-12-03T09:05:49-03:00",
+   "2026-12-02T14:05:02-03:00",
+   "2026-12-02T10:27:18-03:00",
+   "2026-12-02T04:20:31-03:00",
+   "2026-12-01T07:16:13-03:00",
+   "2026-12-01T03:22:05-03:00",
+   "2026-11-30T19:58:08-03:00",
+   "2026-11-29T23:59:59-03:00",
+   "2026-11-29T19:25:08-03:00",
+   "2026-11-29T15:21:26-03:00",
+   "2026-11-28T23:42:38-03:00",
+   "2026-11-28T19:19:43-03:00"
   ]
  }
 }
