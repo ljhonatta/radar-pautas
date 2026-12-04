@@ -1,13 +1,14 @@
 {
  "trader": {
-  "ultimaColeta": "2026-12-04T15:29:21-03:00",
-  "novas": 4,
+  "ultimaColeta": "2026-12-04T19:56:25-03:00",
+  "novas": 8,
   "atualizadas": 0,
   "status": "ok",
-  "mensagem": "4 pauta(s) nova(s): Fim da escala 6x1: mudanças para várias profissões; Nova portaria altera jornada de trabalho no Brasil; Novas regras de jornada após fim da escala 6x1.",
+  "mensagem": "8 pauta(s) nova(s): O Fim da escala 6x1 e suas implicações; Fim da escala 6x1: novas regras impactam trabalhadores; Mudanças na jornada de trabalho e no bolso.",
   "falhas": [],
   "manual": false,
   "historico": [
+   "2026-12-04T19:56:25-03:00",
    "2026-12-04T15:29:21-03:00",
    "2026-12-04T07:50:57-03:00",
    "2026-12-03T18:14:30-03:00",
@@ -18,19 +19,19 @@
    "2026-12-02T04:20:31-03:00",
    "2026-12-01T07:16:13-03:00",
    "2026-12-01T03:22:05-03:00",
-   "2026-11-30T19:58:08-03:00",
-   "2026-11-29T23:59:59-03:00"
+   "2026-11-30T19:58:08-03:00"
   ]
  },
  "vpr": {
-  "ultimaColeta": "2026-12-04T15:29:21-03:00",
-  "novas": 5,
+  "ultimaColeta": "2026-12-04T19:56:25-03:00",
+  "novas": 7,
   "atualizadas": 0,
   "status": "ok",
-  "mensagem": "5 pauta(s) nova(s): Crescimento de 612% nas reclamações sobre crédito pessoal; A recessão e o impacto em seu negócio; Desafios econômicos exigem planejamento estratégico para PMEs.",
+  "mensagem": "7 pauta(s) nova(s): Cibercrime pode prejudicar empresas e empregos no Brasil; Cibercrime reduziu R$ 46 bilhões do setor produtivo brasileiro; Novo pacote fiscal pode afetar suas vendas.",
   "falhas": [],
   "manual": false,
   "historico": [
+   "2026-12-04T19:56:25-03:00",
    "2026-12-04T15:29:21-03:00",
    "2026-12-04T07:50:57-03:00",
    "2026-12-03T18:14:30-03:00",
@@ -41,8 +42,7 @@
    "2026-12-02T04:20:31-03:00",
    "2026-12-01T07:16:13-03:00",
    "2026-12-01T03:22:05-03:00",
-   "2026-11-30T19:58:08-03:00",
-   "2026-11-29T23:59:59-03:00"
+   "2026-11-30T19:58:08-03:00"
   ]
  }
 }
