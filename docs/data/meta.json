@@ -1,13 +1,14 @@
 {
  "trader": {
-  "ultimaColeta": "2026-12-04T07:50:57-03:00",
+  "ultimaColeta": "2026-12-04T15:29:21-03:00",
   "novas": 4,
   "atualizadas": 0,
   "status": "ok",
-  "mensagem": "4 pauta(s) nova(s): Fim da escala 6x1 traz mudanças nas fazendas de MT; Aumento de preços: 87% dos bares do RN vão reajustar; Fim da escala 6x1 impacta negócios em restaurantes.",
+  "mensagem": "4 pauta(s) nova(s): Fim da escala 6x1: mudanças para várias profissões; Nova portaria altera jornada de trabalho no Brasil; Novas regras de jornada após fim da escala 6x1.",
   "falhas": [],
   "manual": false,
   "historico": [
+   "2026-12-04T15:29:21-03:00",
    "2026-12-04T07:50:57-03:00",
    "2026-12-03T18:14:30-03:00",
    "2026-12-03T14:43:41-03:00",
@@ -18,19 +19,19 @@
    "2026-12-01T07:16:13-03:00",
    "2026-12-01T03:22:05-03:00",
    "2026-11-30T19:58:08-03:00",
-   "2026-11-29T23:59:59-03:00",
-   "2026-11-29T19:25:08-03:00"
+   "2026-11-29T23:59:59-03:00"
   ]
  },
  "vpr": {
-  "ultimaColeta": "2026-12-04T07:50:57-03:00",
-  "novas": 7,
+  "ultimaColeta": "2026-12-04T15:29:21-03:00",
+  "novas": 5,
   "atualizadas": 0,
   "status": "ok",
-  "mensagem": "7 pauta(s) nova(s): A confiança do consumidor em IA supera anúncios pagos; Kopenhagen investe em mídia para o Natal e cresce 15%; O varejo deve se adaptar às novas realidades de consumo.",
+  "mensagem": "5 pauta(s) nova(s): Crescimento de 612% nas reclamações sobre crédito pessoal; A recessão e o impacto em seu negócio; Desafios econômicos exigem planejamento estratégico para PMEs.",
   "falhas": [],
   "manual": false,
   "historico": [
+   "2026-12-04T15:29:21-03:00",
    "2026-12-04T07:50:57-03:00",
    "2026-12-03T18:14:30-03:00",
    "2026-12-03T14:43:41-03:00",
@@ -41,8 +42,7 @@
    "2026-12-01T07:16:13-03:00",
    "2026-12-01T03:22:05-03:00",
    "2026-11-30T19:58:08-03:00",
-   "2026-11-29T23:59:59-03:00",
-   "2026-11-29T19:25:08-03:00"
+   "2026-11-29T23:59:59-03:00"
   ]
  }
 }

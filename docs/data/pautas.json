@@ -1,6 +1,303 @@
 [
  {
   "segmento": "vpr",
+  "titulo": "Crescimento do TikTok Shop mostra importância do marketing digital",
+  "resumo": "Durante a Black Friday, o TikTok Shop teve um crescimento impressionante de 520% nas vendas. Isso evidencia a necessidade de estratégias de marketing digital eficazes para empresas que buscam expandir suas operações.",
+  "fatos": [
+   "O TikTok Shop cresceu 520% nas vendas diárias durante a Black Friday 2026.",
+   "A Social Digital Commerce também teve aumento de 324% no faturamento médio diário.",
+   "O volume médio de pedidos aumentou 220% em comparação à última semana de outubro.",
+   "As vendas médias diárias pela Amazon subiram 1.000%, e no Mercado Livre, 260%.",
+   "Seis marcas do portfólio viu suas vendas diárias triplicarem durante a Black Friday.",
+   "95% dos pedidos foram faturados no mesmo dia, com prazo médio de entrega de 3,9 dias."
+  ],
+  "explicacao": [
+   "O crescimento expressivo no TikTok Shop e em outras plataformas evidencia a eficácia de estratégias de marketing e vendas bem estruturadas.",
+   "As marcas que atingiram esses resultados estão aplicando técnicas adaptadas ao comportamento do consumidor e às características do mercado.",
+   "Esse evento reforça a importância da automação e da gestão integrada de canais do comercio digital.",
+   "Empresas que não se adaptam às novas tendências correm o risco de perder vendas para concorrentes que utilizam essas estratégias."
+  ],
+  "materia": "O TikTok Shop registrou crescimento de 520% nas vendas médias diárias durante a Black Friday 2026 na operação da Social Digital Commerce . Especializada em soluções integradas para o comércio digital, a empresa também ampliou as vendas em marketplaces tradicionais, como Amazon e Mercado Livre. Entre 22 e 30 de novembro, a Social Digital Commerce registrou alta de 324% no faturamento médio diário e de 220% no volume médio diário de pedidos, em comparação com a última semana de outubro. Em apenas nove dias, a companhia concentrou 50% de todo o faturamento do mês. Sob o conceito “Black To Scale”, a estratégia integrou inteligência comercial, tecnologia, gestão de canais de venda e eficiência logística. Segundo Ricardo Onofre, CEO da Social Digital Commerce, o desempenho reflete a capacidade de combinar geração de demanda e estrutura operacional para ampliar os negócios das marcas. Além do avanço no TikTok Shop, a empresa registrou crescimento expressivo em plataformas de comércio eletrônico já consolidadas. As vendas médias diárias pela Amazon aumentaram 1.000%, enquanto no Mercado Livre a alta foi de 260%, considerando a mesma base de comparação. Seis marcas mais que triplicam o ritmo de vendas A estratégia comercial também impulsionou negócios de diferentes segmentos do varejo, com destaque para maquiagem, beleza e perfumaria, brinquedos, alimentos e cuidados capilares. Seis marcas do portfólio da Social Digital Commerce , juntas, mais que triplicaram o ritmo de vendas diárias durante a Black Friday. Individualmente, os crescimentos chegaram a 320%. A performance, segundo a companhia, reflete a aplicação de estratégias comerciais adaptadas às particularidades de cada segmento, ao comportamento dos consumidores e às oportunidades de expansão nos diferentes canais de venda. O crescimento das vendas veio acompanhado de uma operação logística preparada para absorver o aumento no volume de pedidos. Na área de Digital Fulfillment, 95% dos pedidos foram faturados no mesmo dia, enquanto o prazo médio entre a realização da compra e a entrega ao consumidor ficou em 3,9 dias. Imagem gerada por Inteligência Artificial (ChatGPT) O post TikTok Shop cresce 520% na Black Friday da Social Digital Commerce apareceu primeiro em Mercado&Consumo .",
+  "numeros": [
+   {
+    "valor": "520%",
+    "rotulo": "crescimento do TikTok Shop"
+   },
+   {
+    "valor": "324%",
+    "rotulo": "crescimento no faturamento diário"
+   },
+   {
+    "valor": "220%",
+    "rotulo": "crescimento no volume de pedidos"
+   },
+   {
+    "valor": "1.000%",
+    "rotulo": "crescimento das vendas na Amazon"
+   },
+   {
+    "valor": "260%",
+    "rotulo": "crescimento das vendas no Mercado Livre"
+   },
+   {
+    "valor": "95%",
+    "rotulo": "pedidos faturados no mesmo dia"
+   }
+  ],
+  "fonte": "Mercado & Consumo",
+  "categoria": "Varejo",
+  "publico": [
+   "Empresários",
+   "Comércio local",
+   "Prestadores de serviço"
+  ],
+  "dor": "perder vendas para concorrentes que se adaptam rapidamente",
+  "angulo": "Essa notícia demonstra a necessidade urgente de investir em marketing digital e estratégias de vendas modernas para não ficar para trás no mercado.",
+  "gancho": "O crescimento do TikTok Shop: *um alerta para empresas*",
+  "ideias": [
+   "Porque investir em marketing digital é essencial hoje?",
+   "A importância de se adaptar ao comportamento do consumidor",
+   "Como a automação pode aumentar suas vendas"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "alta",
+  "potencial": 3,
+  "status": "nova",
+  "coletadoEm": "2026-12-04T15:29:21-03:00",
+  "url": "https://mercadoeconsumo.com.br/04/12/2026/ecommerce/tiktok-shop-cresce-520-na-black-friday-da-social-digital-commerce/",
+  "publicadoEm": "2026-12-04T13:44:40-03:00",
+  "data": "2026-12-04",
+  "id": "2026-12-04-vpr-12"
+ },
+ {
+  "segmento": "vpr",
+  "titulo": "Experiências de varejo que impulsionam o consumo",
+  "resumo": "A NRF apresenta 20 lojas inspiradoras em Nova York, mostrando a importância da experiência no varejo. Destaques incluem interação humana, tecnologia e a estimulação dos sentidos.",
+  "fatos": [
+   "O estudo Intelligent Engagement Index mapeou fatores que influenciam vendas e engajamento.",
+   "Sete fatores determinantes foram identificados: interação humana, tecnologia, design, narrativa, treinamento, adaptação e proposta de valor.",
+   "Experiências de varejo que estimulam os cinco sentidos fortalecem a conexão do consumidor.",
+   "As lojas listadas são exemplos de inovação no varejo experiencial.",
+   "Daniel Hodges, CEO da Retail Store Tours, trouxe a seleção para inspirar outros negócios."
+  ],
+  "explicacao": [
+   "O crescente interesse por experiências únicas no varejo reflete mudanças no comportamento do consumidor.",
+   "Lojas que integram interação humana e tecnologia têm mais chances de engajar e fidelizar clientes.",
+   "Auferir essas práticas pode estar diretamente ligado à competitividade dos negócios."
+  ],
+  "materia": "Às vésperas de mais uma NRF Retail’s Big Show, a federação que representa o varejo nos Estados Unidos lista 20 lojas que não devem deixar de ser vistas em Nova York. Elas são selecionadas por Daniel Hodges, CEO da Retail Store Tours, responsável por visitas guiadas na cidade durante o evento, em janeiro. O estudo Intelligent Engagement Index, desenvolvido pela Retail Store Tours a partir de pesquisas de campo, mostra os fatores que mais influenciam as vendas e o engajamento dos consumidores. O levantamento identifica sete fatores determinantes: interação humana, tecnologia, design da loja, narrativa da marca, treinamento dos funcionários, capacidade de adaptação e uma proposta de valor clara que diferencie o varejista dos concorrentes. O estudo também aponta que o estímulo aos cinco sentidos — tato, visão, audição, olfato e paladar — fortalece a conexão dos consumidores com a experiência dentro das lojas. Diante dessas constatações, Daniel Hodge cita 20 experiências de varejo na região de Nova York que podem inspirar outros negócios. 20 lojas para conhecer em Nova York 1. Bloomingdale’s Flagship Endereço: 1000 Third Avenue (esquina da 59th Street com a Lexington Avenue) A principal loja da Bloomingdale’s em Nova York é um exemplo de inovação no varejo experiencial. A operação combina vendedores bem treinados, tecnologia, uma narrativa de marca envolvente e uma proposta de valor diferenciada. 2. Hermès Williamsburg Endereço: 130 Berry Street, Brooklyn A loja apresenta os 16 métiers da Hermès em dois andares, em um espaço que combina estética industrial e artesanato refinado, em referência à cultura do bairro. A equipe se destaca pela atenção e pelo foco em criar uma experiência diferenciada para o cliente. 3. Paragon Sports Endereço: 867 Broadway Localizada em Union Square, a Paragon Sports é uma tradicional loja de artigos esportivos, de propriedade familiar, em operação desde 1908. A empresa utiliza tecnologia computadorizada de análise da marcha para avaliar a passada, o tipo de pisada e os movimentos biomecânicos de corredores. 4. Nespresso Endereço: 85 5th Avenue A maior boutique global da marca ocupa aproximadamente 14 mil pés quadrados, distribuídos em vários níveis. A equipe utiliza estímulos aos cinco sentidos para ampliar a experiência e proporcionar aos consumidores uma jornada completa em torno do café. 5. Arc’teryx Endereço: 580 Broadway A loja tem dois andares e design urbano, moderno e minimalista. Oferece roupas de alto desempenho para atividades ao ar livre e conta com vendedores que também praticam esportes outdoor. Vídeos exibem as modalidades esportivas apoiadas pela marca. 6. Sézane Endereço: 254 Elizabeth Street A boutique de inspiração parisiense oferece roupas femininas, peças de tricô e acessórios. 7. Lucid Endereço: 2 9th Avenue A marca de veículos elétricos de luxo apresenta os modelos Lucid Air e Lucid Gravity, que combinam design, desempenho, autonomia e conveniência. A proposta é mostrar o futuro da mobilidade sustentável por meio de uma experiência que une estética e tecnologia. 8. Strand Bookstore Endereço: 12th Street com Broadway Fundada em 1927 por Ben Bass, na histórica região de livrarias de Nova York conhecida como Book Row, a Strand permanece sob propriedade e gestão familiar, atualmente conduzida pela neta do fundador. O espaço, que leva o nome de uma rua histórica de Londres, conta com especialistas em livros e literatura e preserva uma atmosfera característica da Nova York tradicional. 9. Kendra Scott Endereço: 26 Spring Street A loja é uma boutique moderna e iluminada especializada em joias de moda e alta joalheria, peças personalizáveis, decoração para casa e produtos de beleza. A marca é reconhecida pela interação humana no processo de escolha das joias. 10. Louis Vuitton Endereço: 116 Greene Street Projetada pelo arquiteto Peter Marino, a boutique tem um ambiente amplo, inspirado em galerias de arte, para apresentar coleções de roupas, artigos de couro, calçados e acessórios. 11. Te",
+  "numeros": [],
+  "fonte": "Mercado & Consumo",
+  "categoria": "Varejo",
+  "publico": [
+   "Empresários",
+   "Comércio local",
+   "Prestadores de serviço"
+  ],
+  "dor": "perda de clientes para concorrentes mais inovadores",
+  "angulo": "Compreender o que atrai os consumidores é essencial. Invista em estratégias de marketing e inovação para não ficar atrás.",
+  "gancho": "descubra *como encantar seus clientes*",
+  "ideias": [
+   "Transforme sua loja com experiências únicas",
+   "Aposte na interação humana e na tecnologia",
+   "Experiências sensoriais: o futuro do varejo"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels"
+  ],
+  "cena": "loja",
+  "potencial": 4,
+  "status": "nova",
+  "coletadoEm": "2026-12-04T15:29:21-03:00",
+  "url": "https://mercadoeconsumo.com.br/04/12/2026/nrf-retails-big-show/nrf-indica-20-experiencias-de-varejo-para-conhecer-em-nova-york/",
+  "publicadoEm": "2026-12-04T14:41:36-03:00",
+  "data": "2026-12-04",
+  "id": "2026-12-04-vpr-11"
+ },
+ {
+  "segmento": "vpr",
+  "titulo": "Desafios econômicos exigem planejamento estratégico para PMEs",
+  "resumo": "Com juros altos e a reforma tributária à vista, PMEs precisam se preparar para 2027. Planejamento é essencial para garantir a saúde financeira e competitividade no mercado.",
+  "fatos": [
+   "A Selic deve ficar em 13,75% no próximo ano, enquanto o PIB cresce quase a zero.",
+   "A reforma tributária começará a ser aplicada em janeiro, mudando a forma como as empresas pagam impostos.",
+   "Seis em cada dez empresas não sobrevivem aos cinco anos, muitas vezes devido à má gestão do fluxo de caixa.",
+   "A nova estrutura tributária inclui a criação da CBS em substituição ao PIS e Cofins.",
+   "O Split Payment automatiza o recolhimento de tributos, mas é essencial que as empresas se preparem agora."
+  ],
+  "explicacao": [
+   "O cenário econômico atual, com altas taxas de juros e incertezas, reduz a margem de manobra das PMEs.",
+   "A reforma tributária mudará a dinâmica de recebimento e pagamentos, impactando diretamente o fluxo de caixa das empresas.",
+   "As empresas precisam se adaptar a essa nova realidade para garantir competitividade e sustentabilidade financeira."
+  ],
+  "materia": "Com a Selic projetada em 13,75% durante todo o ano que vem e o PIB perto de zero, a margem de erro das pequenas e médias empresas (PMEs) encolheu . E 2027 chega com uma mudança estrutural já marcada. A partir de janeiro, a reforma tributária começa a alterar a forma como as empresas pagam, recebem e recolhem impostos. No Próximo , encontro do Itaú Empresas , um painel com especialistas do banco e da Prudential tentou traduzir esse cenário em decisões práticas. A conversa, mediada por Davi Avellar, superintendente de Investimentos e Advisor do Itaú , passou por câmbio, gestão de caixa, reforma tributária e proteção patrimonial. O fio condutor foi o mesmo: em um ano de pouca folga, previsibilidade vale mais do que tentar adivinhar o mercado. Câmbio vira gestão de risco para PMEs Segundo Cassia Melo, superintendente de Câmbio e Financiamentos Especializados do banco, o câmbio deve sair da lógica pontual, de conferir a cotação no dia de fechar a operação, e entrar no planejamento estratégico. “O câmbio deve ser visto como uma gestão de risco”, diz. A oscilação recente, com o dólar subindo e caindo ao longo do mesmo dia, afeta custos, competitividade e, sobretudo, fluxo de caixa. Uma variação cambial inesperada pode obrigar a empresa a tomar dívida no pior momento, com os juros atuais. O ponto de partida, segundo ela, é conhecer a própria exposição. Quem importa precisa saber até que patamar de dólar a PME aguenta sem perder margem. Quem exporta precisa saber o quanto a receita cai se a moeda recuar . A partir daí, a proteção não precisa ser total. “Você pode fazer 30%. Começar fazendo um teste”, sugere. Uma das ferramentas mais simples é o câmbio futuro, que permite travar hoje a taxa de um pagamento que só sairá em 30 ou 60 dias. A palavra-chave para 2027, resume ela, é previsibilidade . Caixa é rei, mas com estratégia Wellerson Sobral , superintendente de Meios de Pagamento do Itaú , trouxe à discussão um dado do IBGE: seis em cada dez empresas não sobrevivem antes de completarem cinco anos. Segundo ele, o motivo muitas vezes não é falta de competência ou concorrência, mas a má gestão do fluxo financeiro. “O caixa realmente é rei, mas não adianta nada se você não souber o que fazer com ele, como fazer e quando fazer.” Por isso, ele propõe olhar os meios de pagamento como fonte de informação para a gestão, e não como uma prateleira de produtos. “Como o nome diz, ele é meio, não é fim”, afirma. O que entra e sai pela conta ajuda a antecipar movimentos de clientes e fornecedores e impacta compras, área comercial e operação. Sobre a melhor forma de receber, a resposta dele é simples: é a forma que o cliente quer usar. Duas camadas de caixa Davi Avellar também trouxe uma regra prática. A primeira camada é o caixa mínimo , reservado para a operação e para emergências. Ele recomenda que cubra de três a seis meses de custos, conforme a previsibilidade do negócio. Empresas que dependem de poucos clientes, de contratos que podem ser renegociados ou de sazonalidade devem ficar mais perto dos seis meses. A segunda camada é o caixa estratégico , o que excede esse mínimo. É ele que permite comprar um equipamento, aproveitar um imóvel ou ganhar poder de barganha em uma negociação com fornecedor. Para a dúvida entre investir no negócio ou deixar o dinheiro aplicado, Avellar sugere uma pergunta: quanto rende o próximo real investido na empresa? Se uma nova loja ou um novo equipamento retorna mais do que o custo do capital, até os juros atuais podem fazer sentido. Se retorna menos, talvez não seja hora de investir. Ele também aponta um erro clássico: usar antecipação de recebíveis, útil para capital de giro, para financiar projetos de longo prazo, como uma nova planta. O desafio da reforma tributária para as PMEs A reforma tributária começa a valer em janeiro, e a principal dúvida dos empresários de PMEs é o que muda no próprio negócio. Hagner Ferreira , superintendente de Produtos de Meios de Pagamento do Itaú , resume a transformação em cinco p",
+  "numeros": [
+   {
+    "valor": "6 a 10",
+    "rotulo": "empresas que sobrevivem cinco anos"
+   }
+  ],
+  "fonte": "Consumidor Moderno",
+  "categoria": "Leis e economia",
+  "publico": [
+   "Comércio local",
+   "Indústria"
+  ],
+  "dor": "perda de competitividade e dificuldade financeira.",
+  "angulo": "A necessidade de adaptação ao novo cenário econômico destaca a importância de serviços de marketing e planejamento estratégico.",
+  "gancho": "Prepare-se para *os desafios de 2027* e melhore seu",
+  "ideias": [
+   "Como a reforma tributária impacta seu negócio?",
+   "Juros altos: o que fazer para sobreviver?",
+   "Estratégias para PMEs em tempos de crise"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels"
+  ],
+  "cena": "calendario",
+  "potencial": 4,
+  "status": "nova",
+  "coletadoEm": "2026-12-04T15:29:21-03:00",
+  "url": "https://consumidormoderno.com.br/cambio-caixa-reforma-tributaria-pmes/",
+  "publicadoEm": "2026-12-04T11:07:03-03:00",
+  "data": "2026-12-04",
+  "id": "2026-12-04-vpr-10"
+ },
+ {
+  "segmento": "vpr",
+  "titulo": "A recessão e o impacto em seu negócio",
+  "resumo": "A queda de 0,4% do PIB pode afetar suas vendas. Empresários precisam se preparar com estratégias de marketing eficazes.",
+  "fatos": [
+   "O PIB brasileiro caiu 0,4% no terceiro trimestre de 2026, marcando a primeira queda em cinco anos.",
+   "A proposta de ajuste fiscal tem um impacto estimado de R$ 80 bilhões, mas é vista como insuficiente pelo mercado.",
+   "A confiança no comércio e nos serviços despencou, refletindo preocupações com a saúde financeira de consumidores e empresários.",
+   "A taxa Selic deve permanecer em 13,75%, com ausência de alívio imediato para o cenário econômico.",
+   "A confiança do empresário do comércio caiu para 95,7 pontos, o menor índice desde maio de 2021."
+  ],
+  "explicacao": [
+   "A queda do PIB e a urgência de um ajuste fiscal refletem uma economia fragilizada que impacta diretamente as empresas.",
+   "Com a confiança nas finanças em baixa, consumidores tendem a reduzir gastos, afetando as vendas.",
+   "Manter-se competitivo exige ações robustas em marketing digital e presença online, pois as decisões de compra estão sendo aceleradas.",
+   "A gestão das redes sociais e o tráfego pago tornam-se essenciais para alcançar e engajar uma audiência cada vez mais cautelosa.",
+   "Empresários que não reagirem a essa dinâmica correm o risco de ver seus negócios estagnarem ou encolherem."
+  ],
+  "materia": "PEC focada em despesas na “fase 2” do plano Moretti não traz alívio ao mercado, mas Trabuco deverá ir além, inclusive, para restaurar a confiança de consumidores e empresários O PIB caiu 0,4% no terceiro trimestre de 2026 Luiz Carlos Trabuco, novo ministro da Fazenda, trouxe otimismo ao mercado, mas a queda de 0,4% do PIB no terceiro trimestre e a expectativa de um quarto trimestre difícil aumentaram a urgência do governo em implementar um ajuste fiscal. A PEC, que visa conter despesas e tem impacto estimado de R$ 80 bilhões, pode enfrentar resistência ao abordar emendas parlamentares. Apesar das expectativas de aprovação até o fim do ano, o mercado considera as medidas insuficientes, especialmente diante do cenário externo de aumento de juros nos EUA. O Banco Central deve manter a Selic em 13,75%, mas pode sinalizar uma futura redução em resposta ao esforço fiscal do governo. . As pesquisas de confiança revelam um cenário negativo, com consumidores e empresários preocupados com suas finanças. A confiança do comércio e dos serviços caiu significativamente, refletindo um ambiente econômico desafiador e a pressão dos juros sobre o endividamento das famílias e empresas. * Resumo gerado por inteligência artificial e revisado pelos jornalistas do NeoFeed Luiz Carlos Trabuco no Ministério da Fazenda entusiasmou o mercado, provocou o rebalanceamento de preços dos ativos com a redução de prêmios de risco e elevou apostas em um 2027 melhor ou menos pior ante a perspectiva de um ajuste fiscal crível tendo, como derivada, a redução da taxa de juro pelo Banco Central (BC). Mas é improvável que a queda do PIB em 0,4% no terceiro trimestre – a primeira em cinco anos e antessala de um quarto trimestre desolador – incentive o BC de Gabriel Galípolo a reduzir a Selic de bate pronto. Porém, a confirmação do enfraquecimento da economia além do esperado deu um resultado de relevância inegável: impôs urgência ao governo para colocar em marcha o ajuste fiscal complementar ao plano Moretti já aprovado no Congresso e sancionado pelo presidente Luiz Inácio Lula da Silva. A PEC – composta inclusive por gatilhos para conter despesas e com impacto estimado em R$ 80 bilhões – deverá mexer num vespeiro se avançar, de fato, sobre emendas parlamentares. A ver no que isso vai dar. Mas para o mercado parece pouco, apesar da possibilidade de a PEC ser aprovada durante o esforço concentrado do Congresso até o fim do ano. Por outro lado, a “fase 2” do ajuste - que, até a publicação da coluna, ainda não havia sido anunciado oficialmente - pode ser um contrapeso à piora do cenário externo agravada pela perspectiva de aumento do juro pelo Federal Reserve em 0,25 ponto para 4% a 4,25% em meio à firme alta da remuneração dos títulos do Tesouro americano acima de 5% em 10 anos e o dólar mais elevado desde o início de 2025. O BC dos EUA discute política de juros na terça e quarta-feira 8 e 9 de dezembro, data coincidente à reunião do Comitê de Política Monetária (Copom), que deverá manter a Selic inalterada em 13,75%, como projetam bancos, consultorias e o mercado de derivativos. Não dá para descartar, porém, que a estabilidade da Selic poderá vir acompanhada de um comunicado mais favorável a uma futura redução da taxa – como contrapartida do BC à iniciativa do Executivo de avançar no ajuste fiscal. No comunicado do Copom, o comando do BC poderá reconhecer o esforço do governo para colocar em prática alguma harmonia entre as políticas fiscal e monetária. Harmonia defendida lá atrás dia sim, e no outro também, pelo ex-ministro Fernando Haddad e, agora, por Trabuco em pronunciamento no almoço de confraternização da Febraban na terça-feira, 1º de dezembro. Do futuro ministro da Fazenda, já inserido nas negociações da equipe econômica sobre a “fase 2” do ajuste, o mercado espera, contudo, medidas mais robustas de aperto em gastos e providências que restaurem a confiança de consumidores e empresas que segue em retrocesso. É fato que as pesquisas mais recentes divulgadas pelo",
+  "numeros": [
+   {
+    "valor": "0,4%",
+    "rotulo": "queda do PIB"
+   },
+   {
+    "valor": "13,75%",
+    "rotulo": "taxa Selic"
+   },
+   {
+    "valor": "95,7",
+    "rotulo": "índice de confiança do empresário"
+   }
+  ],
+  "fonte": "NeoFeed",
+  "categoria": "Leis e economia",
+  "publico": [
+   "Empresários",
+   "Comércio local",
+   "Prestadores de serviço",
+   "Profissionais liberais",
+   "Indústria",
+   "Restaurantes"
+  ],
+  "dor": "a perda de vendas e clientes no cenário econômico atual",
+  "angulo": "A instabilidade econômica torna imprescindível ter uma estratégia de marketing digital bem estruturada para enfrentar os desafios e se destacar no mercado.",
+  "gancho": "Você está preparado para *os impactos da recessão*?",
+  "ideias": [
+   "Como o PIB em queda afeta seu negócio",
+   "Estratégias de marketing em tempos de crise",
+   "Por que investir em marketing digital agora"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "queda",
+  "potencial": 5,
+  "status": "nova",
+  "coletadoEm": "2026-12-04T15:29:21-03:00",
+  "url": "https://neofeed.com.br/experts/economia-a-beira-da-recessao-desperta-governo-e-impoe-urgencia-ao-ajuste-fiscal/",
+  "publicadoEm": "2026-12-04T11:12:54-03:00",
+  "data": "2026-12-04",
+  "id": "2026-12-04-vpr-09"
+ },
+ {
+  "segmento": "vpr",
+  "titulo": "Crescimento de 612% nas reclamações sobre crédito pessoal",
+  "resumo": "Entre 2021 e 2025, as queixas sobre crédito pessoal cresceram significativamente, refletindo mudanças no comportamento do consumidor. Isso mostra a necessidade de atenção ao atendimento e comunicação clara das instituições financeiras.",
+  "fatos": [
+   "Em 2025, o setor financeiro registrou quase 1 milhão de reclamações, com aumento de 612% nas queixas sobre crédito pessoal.",
+   "As reclamações sobre cartões aumentaram 229% de 2021 a 2025.",
+   "O índice de solução das instituições financeiras recuou de 84,03% em 2024 para 82,21% em 2025.",
+   "Em 2021, 29% das reclamações eram do setor financeiro; esse número subiu para 42,84% em 2025.",
+   "O crescimento das reclamações mostra a importância da transparência nas operações de crédito e no atendimento ao cliente."
+  ],
+  "explicacao": [
+   "O aumento nas reclamações reflete uma mudança nos interesses e preocupações dos consumidores, que buscam mais informações sobre juros e renegociação de dívidas.",
+   "Os dados mostram que os consumidores estão mais atentos a questões financeiras, como clareza nas taxas e condições de pagamento.",
+   "As instituições financeiras precisam se adaptar e melhorar sua comunicação para evitar mais queixas e oferecer soluções eficazes para seus clientes."
+  ],
+  "materia": "Um levantamento da Consumidor Moderno, com base em dados do Consumidor.gov.br, revela mudanças no perfil das reclamações contra bancos, financeiras e administradoras de cartão. Em 2025, o segmento concentrou quase 1 milhão de queixas, com destaque para problemas relacionados a juros, saldo devedor e renegociação de dívidas. O estudo também aponta um crescimento de 612% nas reclamações sobre crédito pessoal em cinco anos. Já as queixas envolvendo cartões avançaram 229% no período, enquanto o índice de solução das instituições financeiras recuou em 2025, após atingir seu melhor resultado no ano anterior O consumidor abre o aplicativo do banco para consultar o saldo devedor de um empréstimo. Apesar das parcelas pagas, a dívida permanece acima do que ele esperava. Surgem dúvidas sobre os juros, os encargos e as condições para renegociar o contrato. Situações como essa ajudam a ilustrar uma mudança no perfil das reclamações que chegam ao Consumidor.gov.br . Nos últimos anos, questões relacionadas à administração das dívidas ganharam espaço entre os conflitos registrados na plataforma. Um levantamento da Consumidor Moderno , com base em cinco boletins anuais da Secretaria Nacional do Consumidor (Senacon) , revela essa transformação. Em 2021 , as cobranças por produtos ou serviços não contratados lideravam as reclamações contra instituições financeiras. Em 2025 , os questionamentos sobre juros e saldo devedor assumiram a primeira posição. Além disso, bancos, financeiras e administradoras de cartão passaram a concentrar uma parcela ainda maior das demandas registradas na plataforma. Bancos, financeiras e administradoras de cartão lideraram o ranking de segmentos mais reclamados no Consumidor.gov.br durante os cinco anos analisados. Entretanto, a participação dessas instituições no conjunto das reclamações aumentou significativamente, sobretudo nos dois últimos anos da série histórica. Em 2021, o segmento respondia por 29% das demandas. Em 2025, esse percentual alcançou 42,84%. Entre 2021 e 2025, a participação do segmento avançou 13,84 pontos percentuais. Desse aumento, 9,94 pontos percentuais ocorreram somente entre 2024 e 2025. Cabe esclarecer que os boletins da Senacon consideram as reclamações finalizadas no Consumidor.gov.br. Portanto, esse universo não corresponde necessariamente à totalidade das demandas registradas na plataforma. Para dimensionar o volume de reclamações financeiras, a Consumidor Moderno aplicou o percentual de participação do segmento ao total de reclamações finalizadas em cada ano. Em 2025, por exemplo, a plataforma contabilizou 2.328.863 reclamações finalizadas . Desse total, 42,84% correspondiam ao segmento de bancos, financeiras e administradoras de cartão. O cálculo resulta em aproximadamente 998 mil reclamações. Como os percentuais divulgados pela Senacon são arredondados, os números apresentados a seguir constituem estimativas. Assim, somente em 2025, o segmento financeiro concentrou quase 1 milhão de reclamações finalizadas . O volume estimado mais que dobrou em relação ao ano anterior. Em síntese, além do crescimento das demandas, os documentos revelam mudanças nos principais motivos que levam os consumidores a reclamar das instituições financeiras. Em 2021 e 2022, por exemplo, as cobranças por serviços ou produtos não contratados, reconhecidos ou solicitados lideravam as queixas. Já em 2023, a renegociação e o parcelamento de dívidas assumiram a primeira posição. No ano seguinte, o principal problema envolveu a negativação indevida relacionada a pagamentos já efetuados. Por fim, em 2025, os questionamentos sobre juros e saldo devedor passaram a liderar as reclamações. Entre os indicadores de 2025, um dos maiores destaques envolve o cálculo de juros e saldo devedor . Essa categoria reúne contestações, solicitações de histórico e dúvidas relacionadas aos valores das dívidas. Na prática, essas demandas podem envolver diferentes situações: Nesse contexto, o Código de Defesa do Consumidor (CDC) estabelece",
+  "numeros": [
+   {
+    "valor": "612%",
+    "rotulo": "crescimento das reclamações sobre crédito pessoal"
+   },
+   {
+    "valor": "42,84%",
+    "rotulo": "participação do setor financeiro nas reclamações"
+   },
+   {
+    "valor": "1.000.000",
+    "rotulo": "número de reclamações em 2025"
+   }
+  ],
+  "fonte": "Consumidor Moderno",
+  "categoria": "Atendimento",
+  "publico": [
+   "Empresários",
+   "Comércio local",
+   "Prestadores de serviço",
+   "Profissionais liberais",
+   "Indústria"
+  ],
+  "dor": "medo de perder clientes para concorrentes mais transparentes",
+  "angulo": "Com a crescente insatisfação dos consumidores, investir em comunicação e gestão de redes sociais pode ser essencial para melhorar a imagem da sua empresa e conquistar mais clientes.",
+  "gancho": "*Crescimento alarmante* nas queixas financeiras!",
+  "ideias": [
+   "Como melhorar o atendimento ao cliente financeiro?",
+   "Táticas para reduzir queixas sobre crédito pessoal",
+   "A importância da transparência nas finanças"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "calendario",
+  "potencial": 5,
+  "status": "nova",
+  "coletadoEm": "2026-12-04T15:29:21-03:00",
+  "url": "https://consumidormoderno.com.br/reclamacoes-consumidor-gov-bancos/",
+  "publicadoEm": "2026-12-04T14:22:28-03:00",
+  "data": "2026-12-04",
+  "id": "2026-12-04-vpr-08"
+ },
+ {
+  "segmento": "vpr",
   "titulo": "Nova unidade de Pólvora traz mudanças no mercado",
   "resumo": "Cláudio Bessa assume como CRO na Pólvora Comunicação e lidera a nova unidade focada em crescimento de receitas. Ele tem vasta experiência em vendas e marketing em diferentes mercados.",
   "fatos": [
@@ -397,6 +694,249 @@
   "publicadoEm": "2026-12-04T06:06:16-03:00",
   "data": "2026-12-04",
   "id": "2026-12-04-vpr-01"
+ },
+ {
+  "segmento": "trader",
+  "titulo": "Fim da escala 6x1: mudanças no mercado de trabalho",
+  "resumo": "Com o fim da escala 6x1, muitos trabalhadores podem ter que repensar seus planos financeiros. Entenda como essa mudança impacta o seu bolso.",
+  "fatos": [
+   "A escala 6x1, que regulamentava a jornada de trabalho, será descontinuada.",
+   "A mudança pode afetar como as horas extras são remuneradas.",
+   "Trabalhadores que dependem do emprego CLT poderão enfrentar incertezas financeiras."
+  ],
+  "explicacao": [
+   "O fim da escala 6x1 busca uma maior flexibilização no mercado de trabalho, permitindo jornadas mais adaptáveis.",
+   "Isso pode levar a um aumento na necessidade de horas extras, que podem ser pagas de maneira diferente.",
+   "Essa mudança significa que muitos profissionais CLT precisam se adaptar e buscar alternativas de renda, como o mercado financeiro."
+  ],
+  "materia": "",
+  "numeros": [],
+  "fonte": "UOL Economia",
+  "categoria": "Emprego e renda",
+  "publico": [
+   "CLT",
+   "Autônomos",
+   "Profissionais liberais",
+   "Aposentados",
+   "Jovens"
+  ],
+  "dor": "A insegurança financeira com mudanças no emprego",
+  "angulo": "Com a nova realidade, aprender sobre o mercado financeiro pode oferecer segurança e novas oportunidades de renda.",
+  "gancho": "Como o *fim da escala 6x1* afeta você?",
+  "ideias": [
+   "Impactos do fim da escala 6x1",
+   "Como se adaptar às mudanças no trabalho",
+   "Renda extra: a solução para novos desafios"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "calendario",
+  "potencial": 4,
+  "status": "nova",
+  "coletadoEm": "2026-12-04T15:29:21-03:00",
+  "url": "https://economia.uol.com.br/noticias/redacao/2026/12/04/fim-da-escala-6x1-o-valor-da-hora-extra-vai-aumentar-entenda.ghtm",
+  "publicadoEm": "2026-12-04T14:52:34-03:00",
+  "data": "2026-12-04",
+  "id": "2026-12-04-trader-08"
+ },
+ {
+  "segmento": "trader",
+  "titulo": "Novas regras de jornada após fim da escala 6x1",
+  "resumo": "O governo publica a Portaria nº 2.141/2026, regulamentando jornadas especiais e a compensação de horários, afetando diversos trabalhadores e empresas em suas rotinas laborais.",
+  "fatos": [
+   "O Ministério do Trabalho publicou a Portaria nº 2.141/2026 em 3 de outubro de 2026.",
+   "A nova medida regulamenta a compensação de horários e folgas em sete categorias profissionais.",
+   "As alterações começam a valer a partir de 16 de dezembro de 2028 para operadores de teleatendimento e telemarketing.",
+   "Os trabalhadores devem ter, obrigatoriamente, dois dias de repouso a cada sete dias.",
+   "Se não usufruírem as folgas adiadas, devem ser quitadas ao término do contrato.",
+   "Empresas devem ajustar suas normas de ergonomia em função da nova jornada e pausas estabelecidas.",
+   "A transferência de folgas pendentes entre ciclos de trabalho é proibida."
+  ],
+  "explicacao": [
+   "A nova portaria surge em consequência do fim da escala 6x1, regulando melhor as jornadas de trabalho.",
+   "A possibilidade de compensação torna os acordos coletivos essenciais, deixando mais espaço para negociações entre empresas e trabalhadores.",
+   "O foco é no bem-estar do trabalhador, garantindo descanso adequado e condições saudáveis de trabalho.",
+   "As mudanças podem impactar diretamente a renda e a organização do trabalho, exigindo adaptação das empresas.",
+   "O objetivo geral é assegurar um ambiente de trabalho mais justo e que respeite os direitos laborais."
+  ],
+  "materia": "O Ministério do Trabalho e Emprego (MTE) publicou, nesta quinta-feira (3), a Portaria nº 2.141/2026 , que estabelece regras para categorias submetidas a regimes especiais de jornada de trabalho no contexto do fim da escala 6×1. A medida regulamenta a compensação de horários, a concessão de folgas e a redução da jornada de operadores de teleatendimento e telemarketing. O documento, publicado em edição extra do Diário Oficial da União (DOU) e assinado pelo ministro do Trabalho e Emprego, Luiz Marinho, complementa a regulamentação da Emenda Constitucional nº 141 , de 16 de outubro de 2026. A portaria permite, em determinadas atividades, a compensação da jornada e dos dias de descanso por meio de convenções ou acordos coletivos de trabalho. As empresas deverão respeitar os limites de duração do trabalho previstos na Constituição, além das normas de saúde e segurança de cada categoria. Leia mais: Fim da escala 6×1: quando a mudança começa a valer e quem fica de fora A portaria autoriza, em caráter de exceção, a compensação da jornada de trabalho de sete categorias profissionais: A adoção desse regime dependerá de convenção ou acordo coletivo de trabalho. A compensação deverá respeitar, na apuração de cada mês, a média de duração do trabalho correspondente ao limite constitucional da jornada semanal e os dois dias de repouso por semana. As empresas também deverão preservar as pausas e os intervalos previstos nas normas de cada atividade, além de garantir o controle dos riscos ocupacionais. A portaria estabelece condições para a concessão de folgas a trabalhadores que, por exigências da atividade, precisam permanecer fora de seu domicílio ou de sua base contratual por mais de sete dias consecutivos. Nessas situações, convenções ou acordos coletivos poderão autorizar o adiamento de repousos semanais até o término do ciclo de trabalho. A possibilidade se restringe às seguintes categorias: Os acordos deverão assegurar a média de dois dias de repouso a cada sete dias e o respeito ao limite constitucional da jornada semanal, com apuração ao longo do ciclo de trabalho. Também deverão estabelecer o período máximo de afastamento, a quantidade de folgas que poderão ser adiadas e a forma de registro dos descansos. Os trabalhadores deverão usufruir das folgas adiadas imediatamente após o retorno à base contratual ou ao domicílio. A portaria proíbe a transferência de folgas pendentes entre ciclos de trabalho. No caso dos motoristas, a regulamentação preserva o repouso semanal previsto na Consolidação das Leis do Trabalho ( CLT ) e proíbe seu fracionamento ou acúmulo. Apenas o segundo dia de descanso poderá ser adiado, desde que a empresa cumpra as normas de direção e repouso. Para os aquaviários, as folgas adiadas deverão ocorrer após o desembarque, sem prejuízo dos descansos durante o período de embarque. Já os aeronautas terão assegurados os períodos de repouso e o número mínimo de folgas mensais previstos na legislação da categoria. Em caso de encerramento do contrato de trabalho, o empregador deverá quitar os repousos adiados que o trabalhador não usufruiu, conforme a legislação, sem prejuízo das hipóteses de pagamento em dobro. A portaria também altera a Norma Regulamentadora nº 17 ( NR-17 ), que trata das condições de ergonomia no trabalho, e estabelece um período de transição para a redução da jornada de operadores de teleatendimento e telemarketing. Mediante convenção ou acordo coletivo, as empresas poderão adotar os seguintes limites de jornada: A partir de 16 de dezembro de 2028, o tempo de trabalho em atividade de teleatendimento ou telemarketing terá limite de seis horas diárias e 30 horas semanais, com a inclusão das pausas e sem redução da remuneração . Durante o período de transição, as empresas que adotarem o regime de compensação deverão revisar as avaliações de ergonomia para adequar as pausas e a organização do trabalho às jornadas. As medidas decorrentes dessa revisão deverão integrar o Programa de Gerenciamento de Riscos ( P",
+  "numeros": [
+   {
+    "valor": "6x1",
+    "rotulo": "antiga escala de trabalho"
+   },
+   {
+    "valor": "2",
+    "rotulo": "dias de repouso obrigatórios por semana"
+   },
+   {
+    "valor": "16 de dezembro de 2028",
+    "rotulo": "data da nova jornada para telemarketing"
+   }
+  ],
+  "fonte": "Alma Preta Jornalismo",
+  "categoria": "Trabalho",
+  "publico": [
+   "CLT",
+   "Autônomos",
+   "Profissionais liberais",
+   "Empresários"
+  ],
+  "dor": "custo com operações e logística reajustados na empresa",
+  "angulo": "Com as novas regras, entender melhor o mercado financeiro pode ser a chave para diversificar sua renda, evitando dependência excessiva do salário ou da escala.",
+  "gancho": "Descubra como *sua jornada de trabalho muda*",
+  "ideias": [
+   "Impactos do fim da escala 6x1",
+   "Nova portaria e as oportunidades para trabalhadores",
+   "Como a compensação de jornada afeta seu bolso"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "calendario",
+  "potencial": 4,
+  "status": "nova",
+  "coletadoEm": "2026-12-04T15:29:21-03:00",
+  "url": "https://almapreta.com.br/sessao/politica/jornadas-especiais-fim-escala-6-1/",
+  "publicadoEm": "2026-12-04T13:02:34-03:00",
+  "data": "2026-12-04",
+  "id": "2026-12-04-trader-07"
+ },
+ {
+  "segmento": "trader",
+  "titulo": "Nova portaria altera jornada de trabalho no Brasil",
+  "resumo": "O governo publicou novas regras para profissões com jornadas especiais, terminando a escala 6x1. Isso pode impactar diretamente a rotina de muitos trabalhadores e empresários no país.",
+  "fatos": [
+   "Foi publicada a Portaria MTE nº 2.141, detalhando mudanças na jornada de trabalho.",
+   "A transição para novas jornadas especiais se inicia em 16 de dezembro de 2026.",
+   "O limite de trabalho geral cairá de 44 para 42 horas semanais, e 40 horas em 2027.",
+   "Profissionais podem negociar jornadas adaptadas via acordos coletivos.",
+   "Jornais, telemarketing, petroleiros e motoristas de longa distância são afetados.",
+   "A norma exige que empresas mantenham registros dos repousos e horas trabalhadas."
+  ],
+  "explicacao": [
+   "Com o fim da escala 6x1, a nova legislação traz flexibilidade nas jornadas de trabalho.",
+   "A partir de 2026, haverá uma redução gradual na carga horária máxima semanal.",
+   "As mudanças visam adaptar as profissões às necessidades do setor e ao bem-estar dos trabalhadores."
+  ],
+  "materia": "O Ministério do Trabalho e Emprego publicou regras para adaptar profissões com jornadas especiais ao fim da escala 6×1 . A portaria detalha como poderão ser distribuídas as horas de trabalho e as folgas de categorias como jornalistas, radialistas, operadores de telemarketing, petroleiros e motoristas de longa distância. A norma também estabelece uma transição específica para o teleatendimento. Nesse setor, acordos ou convenções coletivas poderão prever jornadas diárias de até 7h12 a partir de 16 de dezembro de 2026, com redução gradual até o limite de seis horas diárias e 30 semanais em dezembro de 2028. Para os profissionais que permanecem por períodos prolongados fora de casa ou da base contratual, o texto admite que parte dos repousos seja concedida após o ciclo de trabalho, desde que exista negociação coletiva e sejam cumpridas as condições previstas para cada atividade. A Portaria MTE nº 2.141 foi publicada em edição extra do Diário Oficial da União ontem. O texto complementa as regras da Emenda Constitucional nº 141/2026, que prevê a redução gradual da jornada geral e dois dias de repouso semanal remunerado. A partir de 16 de dezembro de 2026, o limite geral de trabalho passa de 44 para 42 horas semanais. A redução para 40 horas semanais está prevista para dezembro de 2027. Categorias com limites próprios continuam sujeitas às regras específicas de suas atividades. A portaria permite que profissionais sujeitos a regimes especiais tenham a jornada compensada de forma excepcional por meio de acordo ou convenção coletiva de trabalho. Na prática, a negociação poderá estabelecer uma distribuição das horas adaptada às necessidades da atividade. O texto determina, porém, que sejam observados, no mês-calendário, a média correspondente ao limite semanal constitucional e o repouso semanal de dois dias. A norma também exige o controle dos riscos ocupacionais e a preservação das pausas e dos intervalos previstos para cada profissão. Os grupos mencionados nessa parte da portaria são: A possibilidade de compensação depende de acordo ou convenção coletiva. A publicação da portaria, por si só, não altera automaticamente a jornada diária de todos os trabalhadores dessas categorias. A portaria inclui uma regra específica para o tempo de trabalho em atividade de teleatendimento e telemarketing. Durante a transição, a distribuição da jornada poderá ser ajustada por negociação coletiva, respeitados dois dias de repouso semanal. Os limites das duas primeiras etapas são uma possibilidade prevista para regimes compensatórios estabelecidos por acordo ou convenção coletiva. A norma não determina que todas as empresas adotem jornadas de 7h12 ou 6h48. Quando o regime de transição for adotado, a empresa deverá revisar a avaliação ergonômica preliminar e, quando necessário, a análise ergonômica do trabalho. O objetivo é adequar as pausas e a organização das atividades à jornada negociada. As medidas resultantes dessa revisão também deverão ser incluídas no Programa de Gerenciamento de Riscos da empresa. Outro trecho da portaria trata de trabalhadores que, por exigências técnicas ou operacionais, precisam permanecer fora do domicílio ou da base contratual por mais de sete dias consecutivos. Para esse grupo, acordo ou convenção coletiva poderá estabelecer a compensação de horários e de repousos semanais, permitindo que folgas sejam usufruídas após o fim do ciclo de trabalho. A possibilidade se aplica, nas condições previstas pela norma, a: O ciclo de trabalho é o período entre a apresentação do profissional para iniciar o deslocamento ou a escala e o retorno à base contratual ou ao domicílio. A aplicação desse regime depende das condições reais de trabalho e fica limitada aos períodos de permanência contínua fora da base ou de casa. As regras de cada categoria também devem ser observadas. A negociação coletiva que instituir esse regime deverá tratar da duração máxima dos afastamentos e da periodicidade dos repousos durante o período de trabalho, respei",
+  "numeros": [
+   {
+    "valor": "44 a 42",
+    "rotulo": "horas semanais na jornada geral"
+   },
+   {
+    "valor": "16/12/2026",
+    "rotulo": "início da nova transição para teleatendimento"
+   },
+   {
+    "valor": "16/12/2028",
+    "rotulo": "limite final para telemarketing"
+   }
+  ],
+  "fonte": "Agora RN",
+  "categoria": "Emprego e renda",
+  "publico": [
+   "CLT",
+   "Profissionais liberais",
+   "Autônomos"
+  ],
+  "dor": "receio de instabilidade na rotina de trabalho",
+  "angulo": "Aprender sobre o mercado financeiro pode ser uma alternativa para não depender apenas da jornada diária. Novas regras podem gerar incertezas e é importante se preparar.",
+  "gancho": "Condições de trabalho mudando para *melhor*?",
+  "ideias": [
+   "Nova jornada de trabalho: saiba como se ajustar",
+   "Mudanças nas leis trabalhistas: o que esperar?",
+   "Adeus à escala 6x1: o que isso significa para você?"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "calendario",
+  "potencial": 5,
+  "status": "nova",
+  "coletadoEm": "2026-12-04T15:29:21-03:00",
+  "url": "https://agorarn.com.br/economia/regras-fim-escala-6x1-telemarketing-petroleiros/",
+  "publicadoEm": "2026-12-04T12:45:59-03:00",
+  "data": "2026-12-04",
+  "id": "2026-12-04-trader-06"
+ },
+ {
+  "segmento": "trader",
+  "titulo": "Fim da escala 6x1: mudanças para várias profissões",
+  "resumo": "A nova portaria do MTE altera a carga horária de 44 para 42 horas, garantindo dois descansos por semana. A mudança impactará categorias como telemarketing e petroleiros a partir de dezembro de 2026.",
+  "fatos": [
+   "O MTE publicou a portaria 2.141 em 2026 sobre o fim da escala 6x1.",
+   "A carga horária deve ser reduzida de 44 horas para 42 horas a partir de 16 de dezembro.",
+   "Telemarketing terá até 2028 para adaptar-se à nova jornada.",
+   "Jornadas especiais para essas categorias garantem dois dias de descanso remunerados.",
+   "A portaria permite negociações coletivas para ajustes de jornadas e compensações.",
+   "As regras se aplicam a 12 categorias, incluindo petroleiros, caminhoneiros e aeronautas.",
+   "As transições de jornada para telemarketing serão até seis horas diárias a partir de 2028.",
+   "A nova norma reforça a negociação coletiva como essencial para adaptações."
+  ],
+  "explicacao": [
+   "A mudança surgiu para garantir jornadas mais justas e adequadas às necessidades de cada categoria.",
+   "Setores com regimes diferenciados agora têm possibilidade de ter normas específicas.",
+   "Isso impacta diretamente a forma como os trabalhadores lidam com suas horas, oferecendo mais tempo livre.",
+   "A negociação coletiva será crucial para que as empresas se ajustem a essas novas regras.",
+   "Profissionais que dependem exclusivamente do salário podem se sentir mais pressionados pela adaptação necessária."
+  ],
+  "materia": "Gostaria de receber as principais notÃ­cias do Brasil e do mundo? Gostaria de receber as principais notÃ­cias do Brasil e do mundo? Acesse seus artigos salvos em Minha Folha , sua Ã¡rea personalizada Acesse os artigos do assunto seguido na Minha Folha , sua Ã¡rea personalizada Gostaria de receber as principais notÃ­cias do Brasil e do mundo? VocÃª tem 7 acessos por dia para dar de presente. Qualquer pessoa que nÃ£o Ã© assinante poderÃ¡ ler. Assinantes podem liberar 7 acessos por dia para conteÃºdos da Folha. O MTE ( MinistÃ©rio do Trabalho e Emprego) publicou nova portaria sobre o fim da escala 6x1 , com regulamentaÃ§Ãµes para 12 categorias com jornadas especiais de trabalho. A partir de 16 de dezembro, a carga horÃ¡ria no paÃ­s deve cair de 44 horas para 42 horas, com dois descansos remunerados por semana, sem reduÃ§Ã£o de salÃ¡rio. A portaria 2.141 de 2026 regulamenta a possibilidade de exceÃ§Ãµes para profissionais como telemarketing, telefonistas, petroleiros, aeronautas, aquaviÃ¡rios e jornalistas, entre outros. A principal alteraÃ§Ã£o Ã© no telemarketing, que conseguiu uma ampliaÃ§Ã£o no perÃ­odo de transiÃ§Ã£o da mudanÃ§a, e terÃ¡ atÃ© dezembro de 2028 para o ajuste final. Os demais trabalhadores terÃ£o a reduÃ§Ã£o para a jornada de 40 horas em dezembro de 2027, segundo a emenda constitucional 141. A advogada trabalhista Elisa Alonso, sÃ³cia do RCA Advogados, afirma que a nova portaria reforÃ§a o papel da negociaÃ§Ã£o coletiva na adaptaÃ§Ã£o das jornadas Ã s particularidades de cada setor. Para ela, o MTE reconheceu que atividades com regimes diferenciados, como a de petroleiros embarcados e trabalhadores de setores contÃ­nuos, por exemplo, precisam de regras especÃ­ficas. \"A portaria veio para mostrar que regimes diferenciados merecem normas diferenciadas, isso que a gente falou desde o inÃ­cio\", afirma. Receba no seu email o que de mais importante acontece na economia; aberta para nÃ£o assinantes. Para ela, essa transiÃ§Ã£o maior dada aos telemarketing permite que as empresas organizem melhor as mudanÃ§as. A advogada afirma que muitas das companhias atendidas por ela jÃ¡ comeÃ§aram a negociar aditivos com sindicatos, enquanto outras aguardavam a publicaÃ§Ã£o das regras para fazer os ajustes. HÃ¡ empresas, no entanto, que jÃ¡ adotaram jornadas de 40 horas semanais. Elisa cita o exemplo de um empregador cuja contabilidade contratada nÃ£o conseguiria fazer o ajuste do divisor mÃ­nimo no meio do mÃªs. Para nÃ£o pagar a mudanÃ§a no sistema duas vezes, resolveu jÃ¡ reduzir para 40 horas, em vez de fazer a diminuiÃ§Ã£o para 42 horas agora e, depois, para 40. A advogada afirma ainda que tem orientado empregadores a fazer a negociaÃ§Ã£o coletiva, adaptar suas escalas e, caso seja necessÃ¡rio, investir em tecnologia ou novas contrataÃ§Ãµes. A escala 5x2 deve ser garantida a partir 16 dezembro, diz ela, e nÃ£o pode ser paga hora extra como compensaÃ§Ã£o. \"Hora extra nÃ£o Ã© folga. VocÃª tem que dar a folga, se nÃ£o der, estarÃ¡ descumprindo\", diz, lembrando que hÃ¡ formas de negociar, como banco de horas, por exemplo, e outros mecanismos de compensaÃ§Ã£o que podem suprir as necessidades imediatas do empregador nesta Ã©poca de final de ano e garantir ao trabalhador que o descanso seja concedido, por ser uma questÃ£o de saÃºde do profissional. A portaria permite a prorrogaÃ§Ã£o da jornada diÃ¡ria, prevista na emenda constitucional 141, inclusive para categorias com limites especÃ­ficos de duraÃ§Ã£o do trabalho ou regimes prÃ³prios de descanso, desde que sejam cumpridas outras regras que estÃ£o previstas na CLT (ConsolidaÃ§Ã£o das Leis do Trabalho) e que haja negociaÃ§Ã£o coletiva para tal. A duraÃ§Ã£o normal do trabalho poderÃ¡ ser compensada desde que seja respeitado, na mÃ©dia mensal, o limite semanal previsto na ConstituiÃ§Ã£o, de atÃ© 42 horas a partir de 16 de dezembro de 2026, e 40 horas semanais em 16 de dezembro de 2027, e dois dias de repouso por semana, com oito folgas por mÃªs. A norma permite que acordos e convenÃ§Ãµes",
+  "numeros": [
+   {
+    "valor": "42",
+    "rotulo": "carga horária máxima a partir de dezembro de 2026"
+   },
+   {
+    "valor": "2",
+    "rotulo": "dias de descanso por semana"
+   },
+   {
+    "valor": "36",
+    "rotulo": "horas semanais para telemarketing até 2027"
+   },
+   {
+    "valor": "30",
+    "rotulo": "horas semanais de atividade em 2028"
+   }
+  ],
+  "fonte": "Folha Mercado",
+  "categoria": "Trabalho",
+  "publico": [
+   "CLT",
+   "Autônomos",
+   "Aposentados",
+   "Profissionais liberais"
+  ],
+  "dor": "preocupação com a adaptação e perda de renda",
+  "angulo": "Entender essa nova realidade pode ser um diferencial para quem busca novas formas de geração de renda.",
+  "gancho": "*Mudanças na carga de trabalho*: o que isso significa?",
+  "ideias": [
+   "O fim da escala 6x1 e suas implicações",
+   "Como a nova portaria impacta seu salário",
+   "Negociação coletiva: a chave para se adaptar a novas regras"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "funil",
+  "potencial": 5,
+  "status": "nova",
+  "coletadoEm": "2026-12-04T15:29:21-03:00",
+  "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/veja-o-que-muda-para-telemarketing-petroleiro-caminhoneiro-e-mais-9-profissoes-com-o-fim-da-escala-6x1.shtml",
+  "publicadoEm": "2026-12-04T13:52:00-03:00",
+  "data": "2026-12-04",
+  "id": "2026-12-04-trader-05"
  },
  {
   "segmento": "trader",
