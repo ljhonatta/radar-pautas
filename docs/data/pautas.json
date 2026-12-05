@@ -1,6 +1,406 @@
 [
  {
   "segmento": "vpr",
+  "titulo": "IA em 2027: Riscos crescentes para empresas",
+  "resumo": "O uso acelerado de IA pode gerar falhas nas empresas, prejudicando a segurança de dados e aumentando riscos de ataques. Empresários devem se preparar para um cenário complexo.",
+  "fatos": [
+   "Previsões indicam que falhas internas com IA podem superar ataques de criminosos até 2027.",
+   "64% das violações de dados no Brasil envolvem informações pessoais e financeiras relacionadas à IA.",
+   "Adoção de aplicações de IA para programação subiu de 42% para 84% em um ano nas empresas.",
+   "Modelos mais eficientes de IA podem facilitar o cibercrime, criando novos desafios de segurança para as empresas.",
+   "Atualizações de segurança devem ser instaladas rapidamente para evitar exploração de vulnerabilidades desconhecidas."
+  ],
+  "explicacao": [
+   "A busca por maior produtividade com IA está levando empresas a implementações apressadas que podem criar vulnerabilidades.",
+   "Sistemas mal estruturados e permissões excessivas aumentam os riscos de invasão por hackers.",
+   "A situação demandará vigilância constante para proteger dados e processos de negócios essenciais."
+  ],
+  "materia": "Previsões indicam que falhas criadas dentro de companhias podem superar golpes de criminosos e encurtar prazo para corrigir sistemas Previsões indicam que falhas criadas dentro de companhias podem superar golpes de criminosos e encurtar prazo para corrigir sistemas A busca por produtividade com inteligência artificial (IA) deve ampliar os riscos de invasão nas empresas em 2027. A previsão é que o uso da tecnologia dentro das próprias companhias provoque mais violações de grande porte do que seu emprego por criminosos. Entre as causas estão sistemas que recebem mais permissões do que precisam e ferramentas colocadas em operação sem avaliação. Programas criados por pessoas sem conhecimento de código também podem se multiplicar na tentativa de cortar custos. No Brasil, o problema já aparece nos registros. Dados regulados, como informações pessoais e financeiras, respondem por 64% das violações de políticas de dados em aplicações de IA generativa. O número vem de um relatório do Netskope Threat Labs, laboratório da empresa de segurança Netskope , com base em uma parcela de seus clientes no país. Para Claudio Bannwart, gerente da companhia no Brasil, a experiência com a nuvem deixa uma lição. “Muitas empresas ampliaram o uso da nuvem antes de estruturar sua governança, e essa experiência precisa orientar a adoção de IA. A segurança deve trabalhar com as áreas de negócio desde o início para entender o que cada ferramenta precisa fazer e proteger os dados envolvidos”, afirma. Nesse ponto, Ray Canzanese, diretor sênior do laboratório, avalia que software sem verificação e infraestrutura sem supervisão devem abrir caminhos de ataque mais depressa do que as ferramentas usadas por invasores. Já os fornecedores de agentes tendem a atrair criminosos. Colin Estep, engenheiro da equipe, prevê golpes contra funcionários dessas empresas para roubar autorizações digitais que permitem consultar dados e acionar outros sistemas. O código também exige atenção. Na amostra global de clientes analisada pela Netskope, a adoção de aplicações de IA para programação passou de 42% para 84% das organizações em um ano. Segundo o pesquisador Dagmawi Mulugeta, a ferramenta pode inventar o nome de um componente ao gerar código. O invasor, então, publica um programa malicioso com esse nome e aguarda a instalação. Extensões e repositórios de modelos também entram na lista de armadilhas. Do outro lado, o pesquisador brasileiro Vini Egerland prevê que modelos mais capazes e eficientes facilitarão a entrada e a especialização no cibercrime. “Os criminosos, que passaram 2026 preparando seus arsenais, colocarão em uso vulnerabilidades de dia zero acumuladas, acessos obtidos anteriormente, automação e outros ganhos de eficiência, desencadeando um aumento de ataques de grande repercussão e comprometimentos da cadeia de suprimentos”, afirma. Vulnerabilidades de dia zero são falhas ainda desconhecidas por quem desenvolve o programa. Para Egerland, os ataques também devem levar modelos de IA a equipamentos conectados e à infraestrutura das vítimas. Além disso, John Carlo Marquez, pesquisador do laboratório, prevê ofensivas automatizadas a qualquer hora, o que pode exigir defesas capazes de se ajustar durante a invasão. Identificar autores, por sua vez, deve ficar mais difícil. Jan Michael Alcantara, também da equipe, relata que códigos maliciosos já recorrem à tecnologia, o que tende a apagar traços de programação usados para associar ataques a grupos. Outro alerta envolve atualizações. Gianpietro Cutolo, pesquisador da empresa, prevê que criminosos usarão modelos para examinar correções publicadas e explorar, em poucas horas, quem ainda não as instalou. Com isso, prazos de semanas deixam de servir. A mesma tecnologia pode ajudar equipes de defesa a localizar sistemas vulneráveis e preparar ajustes para revisão. Para funcionar, porém, o processo depende de inventário preciso e testes. Sem essas condições, a automação pode apenas acelerar a instalação de correções inadequad",
+  "numeros": [
+   {
+    "valor": "64",
+    "rotulo": "percentual de violações de dados com IA"
+   }
+  ],
+  "fonte": "CartaCapital",
+  "categoria": "Inteligência artificial",
+  "publico": [
+   "Empresários",
+   "Comércio local",
+   "Prestadores de serviço",
+   "Profissionais liberais"
+  ],
+  "dor": "Perda de dados e segurança nas empresas",
+  "angulo": "O crescimento do uso de IA exige que empresários reavaliem suas estratégias de segurança e gestão de dados para se manterem competitivos no mercado.",
+  "gancho": "Evite *vulnerabilidades crescentes* com IA!",
+  "ideias": [
+   "Os riscos da IA em sua empresa",
+   "Como proteger sua empresa da IA",
+   "Preparação para o futuro: IA e segurança"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "imposto",
+  "potencial": 3,
+  "status": "nova",
+  "coletadoEm": "2026-12-05T15:29:24-03:00",
+  "url": "https://www.cartacapital.com.br/do-micro-ao-macro/pressao-produtividade-ia-riscos-empresas-2027/",
+  "publicadoEm": "2026-12-05T15:00:00-03:00",
+  "data": "2026-12-05",
+  "id": "2026-12-05-vpr-15"
+ },
+ {
+  "segmento": "vpr",
+  "titulo": "Novo PL pode criminalizar ligações indesejadas",
+  "resumo": "O PL 1938/2025 propõe punições severas para ligações e mensagens de telemarketing não autorizadas. Isto pode afetar empresas e seus métodos de comunicação.",
+  "fatos": [
+   "O PL 1938/2025 estabelece uma pena de um a três anos de prisão para ligações indesejadas.",
+   "Penas podem aumentar em 50% se as chamadas forem feitas por robocalls.",
+   "Empresas de telecomunicações devem implementar sistemas de rastreamento para identificar ligações indesejadas.",
+   "O projeto ainda precisa passar por outras comissões no Congresso antes de ser aprovado.",
+   "Os consumidores poderão cancelar o consentimento para receber telemarketing a qualquer momento."
+  ],
+  "explicacao": [
+   "Este projeto de lei surge como uma resposta às incessantes ligações de telemarketing incomodativas no Brasil.",
+   "A proposta visa proteger os consumidores e responsabilizar tanto as empresas de telemarketing quanto as que as contratam.",
+   "Caso aprovado, esse projeto pode gerar mudanças significativas na forma como os negócios se comunicam com seus clientes."
+  ],
+  "materia": "PL prevê 3 anos de cadeia para quem fizer ligações indesejadas (ilustração: Vitor Pádua/Tecnoblog) Resumo IA O Projeto de Lei 1938/2025 prevê pena de um a três anos de reclusão para quem realizar ligações indesejadas em massa sem autorização. A pena pode aumentar em metade se as ligações forem feitas por robocalls, e também haverá multa. As empresas de telecomunicações terão que implementar sistemas de autenticação e rastreamento para identificar a origem das chamadas indesejadas, se a proposta virar lei. Gerado com IA e revisado pela redação No Brasil, somos tão atormentados com ligações e mensagens de telemarketing abusivas que esse tipo de prática pode até virar crime com pena de prisão, havendo possibilidade de agravamento se as chamadas forem feitas por sistemas automatizados (robocalls). Pelo menos é o que prevê uma proposta que está em tramitação na Câmara dos Deputados. Trata-se do Projeto de Lei (PL) 1938/2025 , apresentado pelo deputado Capitão Augusto (PL-SP) em abril de 2025. O texto original previa a criminalização de ligações abusivas realizadas por robocalls. Mas, recentemente, a Comissão de Segurança Pública e Combate ao Crime Organizado aprovou um texto substituto mais abrangente, que chega a alterar o Código Penal, o Código de Defesa do Consumidor e a Lei Geral de Telecomunicações. O que prevê o PL das chamadas abusivas de telemarketing? O novo texto estabelece uma pena que vai de um a três anos de reclusão para quem promover, intermediar ou executar o disparo massivo de ligações indesejadas sem autorização prévia do cidadão, podendo também haver multa. Se as ligações forem realizadas por robocalls, que conseguem fazer um grande número de chamadas automaticamente, a pena aplicada pode aumentar em metade do que tiver sido determinado originalmente. Além disso, os consumidores que autorizarem o recebimento das ligações de telemarketing terão o direito de cancelar esse consentimento a qualquer momento. O pedido de autorização deve ser claro, de modo que a pessoa compreenda o que está permitindo, bem como precisa ser oferecido sem forçar a sua aceitação. A proposta também prevê responsabilidade solidária. Com isso, não somente a empresa que opera o serviço de telemarketing poderá ser responsabilizada, como também aquelas que contratarem os seus serviços. Também haverá obrigações para as companhias de telecomunicações. Essas empresas terão que implementar sistemas de autenticação e rastreamento capazes de identificar a origem das chamadas indesejadas. Sob determinadas circunstâncias, as operadoras também poderão ser submetidas à responsabilidade solidária. Repare que, além de ligações telefônicas, o projeto de lei abrange mensagens eletrônicas disparadas em massa. PL ainda precisa passar pelo Congresso (imagem: André Batz/Flickr) O projeto de lei foi aprovado para entrar em vigor? Não. Até o momento, houve apenas a aprovação do texto substitutivo pela Comissão de Segurança Pública e Combate ao Crime Organizado. A proposta ainda precisa passar pela Comissão de Comunicação e pela Comissão de Constituição e Justiça e de Cidadania. Depois disso, o projeto deve ser votado pelos deputados, ser apreciado pelo Senado e então receber sanção presidencial para, de fato, virar lei. PL prevê 3 anos de cadeia para quem fizer ligações indesejadas",
+  "numeros": [
+   {
+    "valor": "1 a 3 anos",
+    "rotulo": "pena de prisão"
+   },
+   {
+    "valor": "50%",
+    "rotulo": "aumento de pena por robocalls"
+   }
+  ],
+  "fonte": "Tecnoblog",
+  "categoria": "Leis e economia",
+  "publico": [
+   "Empresários",
+   "Prestadores de serviço"
+  ],
+  "dor": "medo de prejuízos e processos por telemarketing irrespeitoso",
+  "angulo": "Com a possibilidade de criminalização, empresários precisam se adaptar às novas regras, buscando serviços de marketing que respeitem a legislação.",
+  "gancho": "Prepare-se para *novas regras de telemarketing*!",
+  "ideias": [
+   "Como o novo PL mudará seu negócio?",
+   "Entenda as implicações do PL 1938/2025.",
+   "Prepare-se: novas leis sobre telemarketing estão chegando."
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "calendario",
+  "potencial": 4,
+  "status": "nova",
+  "coletadoEm": "2026-12-05T15:29:24-03:00",
+  "url": "https://tecnoblog.net/noticias/pl-preve-3-anos-de-cadeia-para-quem-fizer-ligacoes-indesejadas/",
+  "publicadoEm": "2026-12-04T16:30:15-03:00",
+  "data": "2026-12-04",
+  "id": "2026-12-05-vpr-14"
+ },
+ {
+  "segmento": "vpr",
+  "titulo": "Anatel Protege: novo serviço impacta operadoras móveis",
+  "resumo": "A Anatel implementará o Anatel Protege, permitindo que cidadãos bloqueiem a habilitação de novas linhas com seu CPF, afetando operadoras. Serviço deve ser publicado em janeiro de 2027.",
+  "fatos": [
+   "As operadoras móveis terão 90 dias para se adequarem ao serviço Anatel Protege após sua publicação em janeiro de 2027.",
+   "O serviço permitirá que cidadãos bloqueiem a habilitação de novas linhas móveis com seu CPF, acessando um portal da Anatel.",
+   "A autenticação no serviço será feita através da plataforma Gov.br com conta prata ou ouro.",
+   "Operadoras precisarão consultar um sistema da Anatel para verificar se há restrições em CPF antes da habilitação de novas linhas.",
+   "Em caso de problemas no sistema, as operadoras podem habilitar a linha, mas a consulta só pode ocorrer vinculada a uma venda."
+  ],
+  "explicacao": [
+   "O Anatel Protege visa combater fraudes de subscrição, como a habilitação de linhas com dados de terceiros.",
+   "A proposta surgiu a partir da necessidade de proteger os cidadãos de fraudes, semelhante ao BC Protege+ do Banco Central.",
+   "A Anatel manterá registros de ativações e desativações de bloqueios por cinco anos, reforçando a transparência e segurança."
+  ],
+  "materia": "As operadoras móveis terão 90 dias para se adequarem ao serviço Anatel Protege , contados a partir da publicação do seu regulamento, o que deve acontecer em janeiro de 2027. Esse é o prazo proposto pela agência reguladora em uma primeira versão da minuta do regulamento que circula entre as operadoras e à qual Mobile Time teve acesso. A minuta foi produzida pelo Grupo Técnico de Suporte à Segurança Pública (SGT Fraudes, subgrupo de combate a fraudes no setor de telecomunicações). A agência pretende receber comentários iniciais sobre a minuta na próxima reunião do grupo de trabalho, marcada para 11 de dezembro. O Anatel Protege será um serviço público e gratuito, a ser disponibilizado pela Anatel em um portal na Internet para o cidadão brasileiro bloquear a abertura de novas linhas móveis com o seu CPF. O acesso ao serviço será feito por meio de autenticação com o Gov.br. Será necessário ter uma conta prata ou ouro na plataforma do governo. A qualquer momento o usuário poderá ativar ou desativar a restrição. Antes de qualquer habilitação de uma nova linha, a operadora móvel precisará verificar, por meio de API a ser criada pela Anatel, se aquele CPF está com a restrição ativada. Esse procedimento precisará ser feito tanto pelas operadoras proprietárias de redes quanto por operadoras móveis virtuais (MVNOs). A minuta prevê que, em caso de indisponibilidade do sistema, por qualquer razão, a operadora poderá proceder com a habilitação da linha móvel. É proibida a consulta ao sistema sem vinculação a uma venda de nova linha. A Anatel manterá registro de todas as ativações e desativações de bloqueio, assim como dos eventuais períodos de indisponibilidade. E as operadoras deverão manter por cinco anos os registros de todas as consultas realizadas, com data e hora. O objetivo do Anatel Protege é evitar as chamadas fraudes de subscrição, quando criminosos habilitam linhas com dados pessoais de terceiros. O projeto é inspirado no BC Protege+ , serviço do Banco Central que possibilita que qualquer pessoa ou empresa bloqueie a criação de conta bancária com seu CPF ou CNPJ, evitando golpes semelhantes no setor financeiro. O BC Protege+ foi lançado em dezembro de 2025. Receba gratuitamente a newsletter do Mobile Time e fique bem informado sobre tecnologia móvel e negócios. Cadastre-se aqui! As ilustrações das matérias são produzidas por Mobile Time com IA As principais notícias da indústria móvel, de segunda a sexta, no seu email. Para mais informações sobre a coleta e uso dos dados no Mobile Time, consulte nossa Política de Privacidade",
+  "numeros": [
+   {
+    "valor": "90 dias",
+    "rotulo": "prazo para adequação das operadoras"
+   },
+   {
+    "valor": "janeiro de 2027",
+    "rotulo": "publicação do regulamento"
+   }
+  ],
+  "fonte": "Mobile Time",
+  "categoria": "Consumo",
+  "publico": [
+   "Empresários",
+   "Prestadores de serviço"
+  ],
+  "dor": "temor de fraudes e impactos nas vendas",
+  "angulo": "Com a implementação do Anatel Protege, empresários precisam se adaptar para garantir segurança e evitar perdas financeiras. Um planejamento adequado é essencial para adaptação ao novo cenário.",
+  "gancho": "*Anatel Protege*: saiba como se preparar!",
+  "ideias": [
+   "Como a Anatel Protege impactará seus negócios?",
+   "Fraude no setor de telecomunicações? Atenção redobrada!",
+   "Preparação das empresas para regulamentação de telecomunicações"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels"
+  ],
+  "cena": "calendario",
+  "potencial": 4,
+  "status": "nova",
+  "coletadoEm": "2026-12-05T15:29:24-03:00",
+  "url": "https://www.mobiletime.com.br/noticias/04/12/2026/anatel-protege-90-dias/",
+  "publicadoEm": "2026-12-04T18:26:26-03:00",
+  "data": "2026-12-04",
+  "id": "2026-12-05-vpr-13"
+ },
+ {
+  "segmento": "vpr",
+  "titulo": "A queda da Ricardo Eletro e o futuro do varejo",
+  "resumo": "A Ricardo Eletro, que já teve mais de mil lojas, encerrou operações físicas após crise financeira. A transformação no varejo evidencia a necessidade de inovação.",
+  "fatos": [
+   "A Ricardo Eletro chegou a 1.100 lojas e 45 mil funcionários, com receita de R$ 12 bilhões.",
+   "Em 2020, a empresa entrou em recuperação judicial com dívidas superiores a R$ 4 bilhões.",
+   "O nome foi mudado para Nossa Eletro e a empresa tentou retomar a presença no mercado.",
+   "Em 2026, a Justiça decretou a falência da Máquina de Vendas com dívidas de R$ 5,3 bilhões.",
+   "O empresário Ricardo Nunes, fundador da marca, fundou o Grupo R1 para ajudar outros empreendedores após sair do varejo."
+  ],
+  "explicacao": [
+   "A mudança na trajetória da Ricardo Eletro ilustra a oscilação do varejo brasileiro e a pressão à adaptação às novas tecnologias.",
+   "O abandono das lojas físicas reflete uma tendência crescente, onde operações online são essenciais para a sobrevivência.",
+   "Empresas consolidadas enfrentam desafios devido à concorrência de gigantes como Amazon e Mercado Livre.",
+   "A falta de atualização nas redes sociais e sites da Nossa Eletro indica dificuldades em engajar consumidores e manter visibilidade.",
+   "É um claro sinal de que estratégias de marketing digital são cruciais para a revitalização de marcas."
+  ],
+  "materia": "Inteligência artificial vai aumentar lucro do varejo, diz cofundador da plataforma Innovation Week Para Fábio Queiroz, especialista em negócios de varejo, os agentes de IA já atuam como vendedores e o avanço da tecnologia vai derrubar barreiras entre o físico. Crédito: Edição: Larissa Kinoshita motion: Raul Carvalho, Coord de pós: Anderson Russo, Captação: Felipe Pedro, Produção: Vitória Schimdtz O varejo brasileiro é um setor bastante concorrido e que muda com frequência ao longo das décadas. Porém, alguns nomes permanecem na memória do público, por mais que ele nunca tenha comprado algo do local. É o caso da Ricardo Eletro , que por um momento foi a segunda maior varejista de eletrônicos do Brasil com forte presença no digital e em unidades físicas. Porém, a companhia passou por uma grande crise e não conseguiu se recuperar de uma recuperação judicial, além de encarar todo um novo cenário do comércio pela internet. Abaixo, conheça ou relembre a trajetória dessa loja e saiba também o que aconteceu com o empreendimento. Nascido em Divinópolis, o mineiro Ricardo Nunes abre em 1989 e apenas aos 18 anos uma loja própria com 20 metros quadrados para vender produtos variados. Ele já era empreendedor desde a adolescência, quando comercializava mexericas e, mais tarde, viajar de ônibus até São Paulo para comprar produtos baratos na famosa Rua 25 de Março para vender de porta em porta no seu estado. Com o tempo, o empreendimento cresceu sob o nome de Ricardo Eletro e se consolidou primeiro regionalmente e, com o passar dos anos, em quase todo o território nacional. Inicialmente apenas com unidades físicas e depois com força no comércio eletrônico, a Ricardo Eletro focou em alguns elementos durante a expansão, feita na segunda metade da década de 2000. Eles incluem: Em 2010, um ano depois de começar a entregar produtos vendidos no site para São Paulo, vem o maior salto. A empresa se une com a rede baiana Insinuante e cria a Máquina de Vendas , um grupo de redes de varejistas com operações nacionais e locais. Nomes como a catarinense Salfer, City Lar (fundada no Mato Grosso) e Eletroshopping, do Recife, aos poucos passam a fazer parte do conglomerado. A boa fase rendeu até a entrada do empresário no Guinness Book, o Livro dos Recordes. Em outubro de 2014, ele recebeu o título pela “ maior venda de eletrodomésticos individuais em 24 horas ”, com 600 aparelhos comercializados por ele sem ajuda de outros vendedores. Em 2016, Ricardo Eletro substitui o nome de boa parte das varejistas regionais e “unifica” a marca. No auge, a empresa chegou a 1.100 lojas em todo o país , com 45 mil funcionários e receita anual de R$ 12 bilhões. A Ricardo Eletro chegou a preparar uma abertura de capital na Bolsa de Valores, mas a nova década significou também o acúmulo de obstáculos e problemas financeiros. O público só soube da má fase quando as notícias sobre a situação da empresa começaram a se acumular. No fim de 2018, já havia uma mudança importante acontecendo. Após ter uma proposta de recuperação extrajudicial aprovada, Ricardo vende a própria fatia do negócio para Pedro Bianchi , que veio do fundo Startboard e se torna presidente da Máquina de Vendas. Nunes chegou a ser preso temporariamente sob a acusação de sonegação de impostos em 2020, mas foi solto em um dia após prestar depoimento e negar irregularidades. Neste mesmo ano, o grupo oficializa a recuperação judicial e revela uma dívida superior a R$ 4 bilhões com bancos e fornecedores. Na direção, Bianchi reestrutura a companhia, fecha todas as unidades físicas e tenta recomeçar com presença tímida na internet. Só em 2022 e ainda devendo, a Justiça decreta a falência da empresa mais de uma vez, mas a Máquina de Vendas recorre e consegue impedir a denominação. Um ano depois, no que parecia uma retomada, o grupo mantém o comércio eletrônico operando e já planejava a reabertura de lojas físicas. Além disso, o nome da loja principal foi trocado para Nossa Eletro , se afastando em definitivo da imagem ",
+  "numeros": [
+   {
+    "valor": "1.100",
+    "rotulo": "número de lojas da Ricardo Eletro"
+   },
+   {
+    "valor": "45.000",
+    "rotulo": "número de funcionários da Ricardo Eletro"
+   },
+   {
+    "valor": "R$ 4 bilhões",
+    "rotulo": "dívidas na recuperação judicial em 2020"
+   },
+   {
+    "valor": "R$ 5,3 bilhões",
+    "rotulo": "dívidas decretadas na falência em 2026"
+   }
+  ],
+  "fonte": "TecMundo",
+  "categoria": "Varejo",
+  "publico": [
+   "Empresários",
+   "Comércio local",
+   "Prestadores de serviço"
+  ],
+  "dor": "perda de clientes e dificuldades financeiras",
+  "angulo": "A situação da Ricardo Eletro destaca a importância de ter uma presença digital robusta e uma estratégia de marketing eficaz para evitar crises semelhantes.",
+  "gancho": "O *fim de uma era* no varejo brasileiro",
+  "ideias": [
+   "Como o digital pode salvar seu negócio?",
+   "A importância do marketing na era da transformação",
+   "O que a falência da Ricardo Eletro ensina?"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "loja",
+  "potencial": 4,
+  "status": "nova",
+  "coletadoEm": "2026-12-05T15:29:24-03:00",
+  "url": "https://www.estadao.com.br/tecmundo/produto-e-review/que-fim-levou-a-ricardo-eletro-gigante-mineira-do-varejo-que-teve-mais-de-mil-lojas-no-pais/",
+  "publicadoEm": "2026-12-05T10:00:00-03:00",
+  "data": "2026-12-05",
+  "id": "2026-12-05-vpr-12"
+ },
+ {
+  "segmento": "vpr",
+  "titulo": "Feira conecta sellers a fornecedores asiáticos em SP",
+  "resumo": "A Marketplace Trade Show, em São Paulo, facilita o contato entre sellers e importadores asiáticos. O evento ocorre nos dias 5 e 6 de dezembro e promete gerar novas oportunidades de negócio.",
+  "fatos": [
+   "A feira Marketplace Trade Show acontece em 5 e 6 de dezembro de 2026 no Expo Center Norte, São Paulo.",
+   "O evento é organizado por Erick Rui Chen e espera receber 10 mil visitantes.",
+   "A feira conta com o apoio de grandes plataformas como TikTok, Shopee e Amazon.",
+   "Serão 100 estandes e uma área de exposição de 3.040 metros quadrados.",
+   "O e-commerce no Brasil teve um movimento de R$ 208,4 bilhões no primeiro semestre de 2026, crescimento de 16,9% em relação ao ano anterior."
+  ],
+  "explicacao": [
+   "A Marketplace Trade Show surge em um cenário de crescimento do e-commerce no Brasil, especialmente com a presença forte de fornecedores asiáticos.",
+   "O evento une sellers e distribuidores, permitindo que os vendedores reduzam prazos de abastecimento através de estoque local.",
+   "Com uma programação variada, incluindo palestras e workshops, a feira oferece aprendizado e oportunidades para novos empreendedores."
+  ],
+  "materia": "A primeira edição da Marketplace Trade Show acontece neste sábado (5) e domingo (6), no Expo Center Norte, em São Paulo, com foco na aproximação entre vendedores de marketplaces, importadores de produtos asiáticos e distribuidores com estoque no Brasil. A feira B2B tem expectativa de receber 10 mil visitantes e contará com uma programação voltada à geração de negócios e à operação do comércio eletrônico. Organizado pelo empresário chinês Erick Rui Chen, presidente da Associação Geral E-Commercio China do Brasil, o evento conta com o apoio de TikTok, Shopee, Kwai, Mercado Livre, Temu, Amazon e Shein, além da Prefeitura de São Paulo. A proposta da feira é ampliar as alternativas de abastecimento para os vendedores do comércio eletrônico. Além do contato direto com importadores de produtos asiáticos, os sellers terão acesso a distribuidores que já mantêm mercadorias em estoque no Brasil, o que permite reduzir os prazos de abastecimento das operações. O evento também reúne empresas especializadas em logística, tecnologia, marketing, contabilidade e serviços jurídicos voltados ao comércio digital. Com 3.040 metros quadrados de área de exposição, 100 estandes planejados e dois auditórios, a feira terá rodadas de negócios, palestras, workshops e apresentações de cases sobre estratégias de vendas e operação em marketplaces. Entre os expositores confirmados estão LTOMEX, AMFORTE Logística Internacional, Anjun Express, Blademaster, H’Maston, New’Ion, Fukai Shipping, Kwai, Maban, TransOnda, TRERP, XTRAD, M-MAX, iMile Delivery, Oásis Market e XTransfer. O público-alvo inclui vendedores de marketplaces, distribuidores regionais, afiliados, profissionais que operam no modelo de dropshipping e empreendedores interessados em ingressar no comércio eletrônico. Expansão do e-commerce brasileiro A realização da feira ocorre em um cenário de expansão do comércio eletrônico e de forte presença dos fornecedores asiáticos no mercado brasileiro. O e-commerce nacional movimentou R$ 208,4 bilhões no primeiro semestre de 2026, crescimento de 16,9% em relação ao mesmo período do ano anterior, segundo dados divulgados pelo Fórum E-Commerce Brasil 2026 com dados da Confi/Neotrust. Segundo dados da Associação Brasileira de Inteligência Artificial e E-commerce (Abiacom), o setor movimentou R$ 125 bilhões – resultado que representa uma alta de 24,37% em relação aos R$ 100,5 bilhões registrados no mesmo período de 2025. A presença de distribuidores com estoque nacional na feira evidencia uma alternativa ao modelo de importação direta pelos sellers, permitindo a comercialização de produtos estrangeiros sem que cada vendedor precise assumir individualmente os processos e os prazos envolvidos na importação. A entrada na feira é gratuita, incluindo o acesso às palestras e aos workshops. Serviço Marketplace Trade Show – 1ª edição Data: 5 e 6 de dezembro de 2026 Horário: das 10h às 18h Local: Expo Center Norte – Centro de Convenções, 2º pavimento, São Paulo (SP) Entrada: gratuita Site: marketplacetradeshow.com.br Imagem: Divulgação O post Feira em São Paulo conecta sellers a fornecedores de produtos asiáticos apareceu primeiro em Mercado&Consumo .",
+  "numeros": [
+   {
+    "valor": "10 mil",
+    "rotulo": "visitantes esperados"
+   },
+   {
+    "valor": "R$ 208,4 bilhões",
+    "rotulo": "movimentação do e-commerce no Brasil"
+   }
+  ],
+  "fonte": "Mercado & Consumo",
+  "categoria": "Varejo",
+  "publico": [
+   "Empresários",
+   "Comércio local",
+   "Prestadores de serviço",
+   "Profissionais liberais"
+  ],
+  "dor": "perder oportunidades no comércio eletrônico",
+  "angulo": "A feira revela a importância de estar conectado a uma rede de fornecimento e inovação, mostrando como a gestão de marketing e presença online são essenciais para aproveitar essas oportunidades.",
+  "gancho": "*Conecte-se* com fornecedores na Marketplace Trade Show!",
+  "ideias": [
+   "Você está preparado para o e-commerce?",
+   "Descubra como se abastecer melhor!",
+   "Não perca a Feira Marketplace Trade Show!"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "calendario",
+  "potencial": 4,
+  "status": "nova",
+  "coletadoEm": "2026-12-05T15:29:24-03:00",
+  "url": "https://mercadoeconsumo.com.br/05/12/2026/noticias/feira-em-sao-paulo-conecta-sellers-a-fornecedores-de-produtos-asiaticos/",
+  "publicadoEm": "2026-12-05T13:00:53-03:00",
+  "data": "2026-12-05",
+  "id": "2026-12-05-vpr-11"
+ },
+ {
+  "segmento": "vpr",
+  "titulo": "Automatização do atendimento com IA no WhatsApp: cuidados essenciais",
+  "resumo": "O Meta Business Agent permite atendimento 24h no WhatsApp, mas exige planejamento. Empresários devem avaliar a integração com sistemas e a estrutura do processo comercial.",
+  "fatos": [
+   "O Meta Business Agent foi apresentado globalmente em junho de 2026.",
+   "Mais de um milhão de empresas utilizam a ferramenta no WhatsApp e Messenger.",
+   "O pacote empresarial Essencial começa a partir de R$ 59 por mês.",
+   "As funcionalidades do Business Agent variam conforme o tipo de conta e região.",
+   "A Meta lançou novos planos em setembro de 2026, com capacidades diferentes de atendimento."
+  ],
+  "explicacao": [
+   "A automatização com IA no WhatsApp promete melhorar o atendimento, mas exige um processo comercial bem estruturado.",
+   "As empresas precisam decidir quais tarefas a IA vai realizar e quando o atendimento humano será necessário.",
+   "A integração com sistemas de gestão, como CRM, é crucial para manter a continuidade no relacionamento com o cliente."
+  ],
+  "materia": "A inteligência artificial avança sobre uma das principais ferramentas de comunicação entre empresas e consumidores: o WhatsApp. Com o Meta Business Agent, empresas podem utilizar agentes de IA para responder clientes 24 horas por dia, recomendar produtos, coletar informações de potenciais compradores, realizar agendamentos e auxiliar em processos de venda. Apresentada globalmente pela Meta em junho de 2026, a ferramenta funciona nos canais da companhia, incluindo o WhatsApp, e pode ser configurada com informações específicas de cada empresa. Para personalizar as respostas, o agente utiliza conteúdos como sites, catálogos de produtos, perguntas frequentes e outras informações fornecidas pelo negócio. Diferentemente dos chatbots tradicionais, que funcionam principalmente com respostas predefinidas, o Business Agent pode esclarecer dúvidas sobre produtos e serviços, recomendar itens do catálogo, qualificar potenciais clientes e apoiar processos comerciais. Também é possível estabelecer situações em que um funcionário deve assumir a conversa, especialmente em casos mais complexos ou sensíveis. Em junho, a Meta informou que mais de um milhão de empresas já utilizavam o Business Agent no WhatsApp e no Messenger. O dado corresponde ao cenário divulgado pela companhia naquele período e não representa uma estimativa atualizada do número de usuários da ferramenta. A possibilidade de manter um atendimento disponível durante todo o dia pode reduzir o tempo de espera dos consumidores. No entanto, a adoção da tecnologia também exige que as empresas definam quais atividades serão automatizadas e em que situações o contato deverá ser transferido para um vendedor ou atendente. Nesse processo, a integração com sistemas de CRM (Customer Relationship Management), utilizados para organizar contatos, oportunidades e etapas das vendas, ganha importância. Embora a inteligência artificial possa responder rapidamente, as empresas precisam registrar informações, acompanhar potenciais clientes e garantir a continuidade do relacionamento comercial. “Automatizar o atendimento não é simplesmente colocar uma inteligência artificial para responder o WhatsApp. Se o processo comercial da empresa já é desorganizado, a tecnologia pode apenas fazer essa desorganização acontecer mais rápido. O empresário precisa definir o que a IA vai resolver, quais informações precisam chegar ao CRM e em que momento um vendedor deve assumir a conversa. A tecnologia funciona melhor quando existe um processo bem estruturado por trás dela”, afirma Matheus França, diretor operacional da Use Escala Corp. A disponibilidade da ferramenta também exige atenção. Segundo informações da Central de Ajuda do WhatsApp, o acesso ao Business Agent pode ser restrito a determinados países e empresas selecionadas. As funcionalidades também podem variar conforme o tipo de conta. O modelo de acesso aos recursos de inteligência artificial também passou por mudanças. Em setembro de 2026, a Meta lançou os planos Meta One, voltados a empresas e criadores de conteúdo. No Brasil, o pacote empresarial Essencial foi anunciado a partir de R$ 59 por mês e inclui maior acesso ao Meta Business Agent para atendimento 24 horas. Os planos Avançado, Expert e Máximo oferecem níveis progressivamente maiores de capacidade do agente. Segundo a Meta, preços, funcionalidades e disponibilidade podem variar conforme a região, o aplicativo e o tipo de conta. A documentação oficial da empresa também registra atualizações ao longo de novembro, com a inclusão de recursos interativos, suporte a diferentes tipos de mensagens e mudanças relacionadas às condições de elegibilidade e cobrança. Para empresas que utilizam o WhatsApp como canal de vendas, a novidade amplia as possibilidades de atendimento automatizado. O desafio passa a ser integrar a inteligência artificial aos sistemas de gestão e às equipes comerciais, definindo quais tarefas podem ser realizadas pela tecnologia e quais ainda dependem da participação humana. O TCM Not",
+  "numeros": [
+   {
+    "valor": "R$ 59",
+    "rotulo": "preço do pacote empresarial Essencial"
+   },
+   {
+    "valor": "1 milhão",
+    "rotulo": "empresas usando o Business Agent"
+   }
+  ],
+  "fonte": "TCM Notícia",
+  "categoria": "Atendimento",
+  "publico": [
+   "Empresários",
+   "Prestadores de serviço",
+   "Profissionais liberais"
+  ],
+  "dor": "Perda de clientes devido a atendimento ineficiente",
+  "angulo": "Entender a implementação de IA no atendimento pode fazer a diferença no sucesso comercial. Conheça nossos serviços de automação e gestão.",
+  "gancho": "*Automatizar o atendimento* requer planejamento estratégico",
+  "ideias": [
+   "O que muda com a IA no WhatsApp?",
+   "Como integrar IA ao seu atendimento?",
+   "Desafios da automatização no atendimento"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels"
+  ],
+  "cena": "celular",
+  "potencial": 5,
+  "status": "nova",
+  "coletadoEm": "2026-12-05T15:29:24-03:00",
+  "url": "https://tcmnoticia.com.br/estado/whatsapp-com-ia-24-horas-o-que-empresarios-devem-saber-antes-de-automatizar-o-atendimento/",
+  "publicadoEm": "2026-12-05T11:38:48-03:00",
+  "data": "2026-12-05",
+  "id": "2026-12-05-vpr-10"
+ },
+ {
+  "segmento": "vpr",
+  "titulo": "Isenção de IPVA e seus impactos nos negócios",
+  "resumo": "Entenda as mudanças na isenção de IPVA para carros elétricos e híbridos em 2027 e seu impacto no segmento automotivo. Conhecimento é chave para se antecipar às novas cobranças.",
+  "fatos": [
+   "Em 2027, estados como Acre e Distrito Federal manterão isenção de 100% para carros elétricos e híbridos.",
+   "Minas Gerais isentará apenas veículos fabricados no território mineiro.",
+   "A Bahia irá isentar carros elétricos até R$ 300 mil de IPVA.",
+   "São Paulo acaba com isenção para híbridos em 2026 e começará a taxar em 2027.",
+   "O Amapá e Tocantins também voltarão a cobrar IPVA a partir de 2027."
+  ],
+  "explicacao": [
+   "As isenções de IPVA em 2027 variam entre estados, refletindo a estratégia de cada um em atrair investimentos ou aumentar arrecadação.",
+   "As mudanças levam empresários e consumidores a reconsiderarem a compra de veículos elétricos ou híbridos.",
+   "A recuperação do IPVA em estados importantes indica um aumento nos custos de propriedade, impactando as finanças dos proprietários."
+  ],
+  "materia": "Quais estados terão isenção de IPVA para carros elétricos ou híbridos em 2027? O final de ano está logo ali na esquina e, com a chegada de 2027 , muita gente já começou a se preocupar com o pagamento do IPVA , imposto que, ao menos por enquanto, segue obrigatório e bastante oneroso ao orçamento do brasileiro . Por isso, saber quais estados terão isenção total da alíquota para carros elétricos ou híbridos é algo que sempre gera curiosidade. Se você também está ansioso para saber sobre o assunto antes de decidir se troca ou não de carro , prepare-se, pois há novidades, embora ainda também haja incertezas. Enquanto algumas regiões decidiram blindar os incentivos para proteger o meio ambiente e atrair investimentos, outras começam a retirar os subsídios para recompor o caixa dos governos estaduais. Diante desse cenário de mudanças legislativas , surge a dúvida. Enquanto certas federações mantêm o incentivo , outros mercados automotivos, incluindo gigantes, como São Paulo , preparam o retorno gradual das taxas , sinalizando que a era do IPVA zero irrestrito pode estar com os dias contados. Confira, então, o que já sabemos sobre quais estados terão isenção total de IPVA para carros elétricos ou híbridos em 2027 . Quais estados devem manter o imposto zerado? Até o momento, sabe-se que Acre e Distrito Federal manterão a isenção de 100% tanto para modelos puramente elétricos quanto para híbridos. Em Minas Gerais , o benefício total também segue vigente, mas com um porém: a regra beneficia apenas os veículos fabricados dentro do próprio território mineiro . Já a Bahia optou por blindar a isenção integral para os carros 100% elétricos , desde que o valor venal não ultrapasse o teto de R$ 300 mil. Essa linha de corte que privilegia os modelos movidos exclusivamente a bateria também é a realidade de outras praças importantes . Regiões como o Paraná, Rio Grande do Sul, Paraíba, Pernambuco, Rio Grande do Norte e Maranhão continuam com suas leis de IPVA zero focadas estritamente nos elétricos puros. Nesses locais, os veículos híbridos ficam de fora da gratuidade total , sendo submetidos a alíquotas normais ou a descontos parciais. Atenção à volta da cobrança Em contrapartida , o ano de 2027 marcará o início de uma nova fase de arrecadação em mercados de grande relevância no país. O caso mais emblemático é o de São Paulo , onde a atual isenção integral para modelos híbridos flex e movidos a hidrogênio chega ao fim no último dia de 2026. A partir do ano seguinte, o governo paulista iniciará a cobrança progressiva do imposto para essa categoria, estipulando uma alíquota inicial de 1%, o que deve encarecer o custo de propriedade desses veículos. A virada de chave também atinge estados que atrelaram seus pacotes de bondades a prazos de validade específicos . No Amapá e em Tocantins , os decretos que zeravam o imposto expiram no fim de 2026 , abrindo caminho para o retorno das cobranças em 2027. Como a autonomia sobre o IPVA pertence a cada unidade federativa , o melhor conselho a todos os proprietários de carros híbridos e elétricos é que consultem constantemente as secretarias de fazenda locais para evitar surpresas no orçamento. Quer saber mais sobre IPVA e o que pode mudar em breve sobre a cobrança da alíquota? Então leia nossa matéria que mostra como ficará o imposto após a PEC que altera o cálculo ter sido aprovada pela Câmara .",
+  "numeros": [
+   {
+    "valor": "100%",
+    "rotulo": "isenção no Acre e DF"
+   },
+   {
+    "valor": "R$ 300 mil",
+    "rotulo": "valor máximo na Bahia"
+   },
+   {
+    "valor": "1%",
+    "rotulo": "alíquota inicial em São Paulo"
+   }
+  ],
+  "fonte": "Canaltech",
+  "categoria": "Leis e economia",
+  "publico": [
+   "Empresários",
+   "Comércio local",
+   "Indústria"
+  ],
+  "dor": "Aumento inesperado de custos operacionais e de propriedade",
+  "angulo": "As mudanças na cobrança do IPVA podem assustar empresários que não se planejam adequadamente. É hora de repensar estratégias de marketing e vendas.",
+  "gancho": "Prepare-se para as novas *cobranças de IPVA* em 2027",
+  "ideias": [
+   "Mudanças no IPVA: o que seu negócio precisa saber",
+   "Como a isenção de IPVA impacta suas vendas",
+   "Estratégias para enfrentar o aumento de custos com IPVA"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "calendario",
+  "potencial": 5,
+  "status": "nova",
+  "coletadoEm": "2026-12-05T15:29:24-03:00",
+  "url": "https://canaltech.com.br/carros/quais-estados-terao-isencao-de-ipva-para-carros-eletricos-ou-hibridos-em-2027/",
+  "publicadoEm": "2026-12-05T09:01:00-03:00",
+  "data": "2026-12-05",
+  "id": "2026-12-05-vpr-09"
+ },
+ {
+  "segmento": "vpr",
   "titulo": "Iniciativa acelera startups de tecnologia educacional",
   "resumo": "O Cubo Educação, lançado por instituições renomadas, busca qualificar startups com soluções tecnológicas para a educação pública. O objetivo é melhorar a educação no Brasil.",
   "fatos": [
@@ -474,6 +874,231 @@
   "publicadoEm": "2026-12-04T16:09:15-03:00",
   "data": "2026-12-04",
   "id": "2026-12-05-vpr-01"
+ },
+ {
+  "segmento": "trader",
+  "titulo": "Novas regras de jornada após fim da escala 6x1",
+  "resumo": "O governo implementou novas regras para jornadas especiais, afetando diversas categorias. Profissionais passarão a ter maior flexibilidade, mas também precisam estar atentos às mudanças.",
+  "fatos": [
+   "A Portaria do Ministério do Trabalho estabelece novas regras após a emenda que encerrou a escala 6x1.",
+   "As categorias afetadas incluem telemarketing, mineração, transporte aéreo e jornalismo.",
+   "Os trabalhadores vão ter jornadas médias de até 42 horas semanais e dois dias de folga.",
+   "Em 2026, a jornada de telemarketing será reduzida para 36 horas semanais e, em 2028, para 30 horas.",
+   "Públicos que precisam trabalhar fora da base contratual também terão novas compensações de horário."
+  ],
+  "explicacao": [
+   "A mudança ocorreu para adequar as jornadas de trabalho às novas legislações que visam o descanso dos trabalhadores.",
+   "Com a nova regra, setores como o telemarketing terão jornadas cada vez mais curtas nos próximos anos.",
+   "Essas variações podem gerar impactos diretos na renda dos colaboradores, que devem estar preparados para se adaptar às novas exigências."
+  ],
+  "materia": "Portaria define compensação de horários para categorias específicas e prevê redução gradual da jornada de telemarketing até 30 horas semanais em 2028 O Ministério do Trabalho e Emprego publicou regras para a adaptação das jornadas de categorias profissionais submetidas a regimes especiais após a promulgação da emenda constitucional que estabeleceu dois dias de descanso semanal remunerado e encerrou a escala 6x1. A portaria foi publicada nesta quinta-feira (3) no Diário Oficial da União e trata de atividades como telemarketing, mineração, transporte aéreo, radiodifusão e jornalismo. A norma permite que a duração habitual do trabalho dessas categorias seja compensada por meio de convenção ou acordo coletivo, desde que a média da jornada não ultrapasse o limite constitucional de 42 horas semanais e sejam garantidos dois dias de repouso por semana. A portaria também determina que os modelos de compensação considerem os riscos ocupacionais de cada atividade e preservem as pausas e os intervalos previstos nas regulamentações específicas. Entre os profissionais abrangidos estão telefonistas, operadores de teleatendimento e telemarketing, trabalhadores em minas de subsolo, artistas e técnicos em espetáculos de diversões, radialistas, jornalistas e empregados em serviços auxiliares de transporte aéreo. Regras para trabalhadores que permanecem fora de casa A portaria também estabelece condições para profissionais que, por exigências técnicas ou operacionais, precisam permanecer fora da base contratual ou do domicílio por mais de sete dias consecutivos. Nesse caso, o ciclo de trabalho será considerado o período entre a apresentação do empregado para iniciar o deslocamento ou a escala e o retorno à base contratual ou à residência, mesmo que a volta ocorra antes do prazo inicialmente previsto. A compensação dos horários e dos repousos poderá ser definida por convenção ou acordo coletivo. A norma admite que os dias de descanso sejam usufruídos no mês seguinte ao período trabalhado. A possibilidade vale exclusivamente para algumas atividades: motoristas profissionais do transporte rodoviário de cargas ou passageiros em viagens de longa distância, petroleiros em unidades marítimas ou locais de difícil acesso, aquaviários embarcados, aeronautas que precisam se afastar continuamente da base contratual e trabalhadores da mineração em locais remotos com alojamento fornecido pelo empregador. Segundo o Ministério do Trabalho, os repousos deverão ser contabilizados por ciclo de trabalho e usufruídos imediatamente após o retorno do profissional à base contratual ou ao domicílio. Não será permitido transferir saldos de descanso entre ciclos diferentes. O registro dos repousos deverá permanecer disponível para fiscalização. A pasta também ressalta que o adiamento das folgas não permite eliminar intervalos, pausas ou descansos previstos nas normas específicas de cada profissão. Telemarketing terá redução gradual da jornada A portaria estabelece um calendário específico para trabalhadores de teleatendimento e telemarketing. A redução da jornada será gradual e dependerá de convenção ou acordo coletivo de trabalho. Entre 16 de dezembro de 2026 e 15 de dezembro de 2027, poderão ser adotadas jornadas de até sete horas e 12 minutos por dia, respeitado o limite de 36 horas semanais. No período seguinte, de 16 de dezembro de 2027 a 15 de dezembro de 2028, o limite poderá ser de seis horas e 48 minutos diários, com carga máxima de 34 horas por semana. A partir de 16 de dezembro de 2028, o tempo de trabalho em efetiva atividade de teleatendimento e telemarketing ficará limitado a seis horas por dia e 30 horas semanais, incluindo as pausas, sem redução da remuneração. A eventual prorrogação da jornada deverá respeitar a legislação, manter as pausas obrigatórias e não ultrapassar o limite de 30 horas semanais de atividade efetiva. O Ministério do Trabalho também determina que a adoção dos regimes de transição seja acompanhada de revisão das avaliações ergonômicas, ",
+  "numeros": [
+   {
+    "valor": "30",
+    "rotulo": "horas semanais de trabalho a partir de 2028"
+   },
+   {
+    "valor": "42",
+    "rotulo": "horas semanais máximas permitidas"
+   }
+  ],
+  "fonte": "Gazeta do Paraná",
+  "categoria": "Trabalho",
+  "publico": [
+   "CLT",
+   "Profissionais liberais",
+   "Autônomos",
+   "Jovens"
+  ],
+  "dor": "dependência de emprego fixo pode limitar suas opções de renda",
+  "angulo": "Com as novas regras, buscar aprendizado no mercado financeiro se torna uma solução viável para garantir rendimentos flexíveis além do salário.",
+  "gancho": "*A nova jornada de trabalho está mudando!*",
+  "ideias": [
+   "Entenda as novas regras de jornada de trabalho",
+   "Como a nova legislação afeta seu emprego?",
+   "Descubra como a flexibilidade pode aumentar sua renda"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels"
+  ],
+  "cena": "calendario",
+  "potencial": 3,
+  "status": "nova",
+  "coletadoEm": "2026-12-05T15:29:24-03:00",
+  "url": "https://gazetadoparana.com.br/publico/governo-estabelece-regras-para-jornadas-especiais-apos-fim-da-escala-6x1",
+  "publicadoEm": "2026-12-05T12:00:00-03:00",
+  "data": "2026-12-05",
+  "id": "2026-12-05-trader-06"
+ },
+ {
+  "segmento": "trader",
+  "titulo": "Impacto do fim da escala 6x1 nas profissões",
+  "resumo": "Novas regras de jornada publicadas pelo governo incluem motoristas, jornalistas e outros. O fim da escala 6x1 promete trazer condições mais justas e equilibradas de trabalho.",
+  "fatos": [
+   "A portaria, divulgada em 3 de outubro, estabelece mudanças específicas nas jornadas de trabalho.",
+   "Cerca de 14,8 milhões de trabalhadores que seguem a escala 6x1 serão afetados.",
+   "(Sete) categorias, como telefonistas e radialistas, terão regras complementares definidas por negociação coletiva.",
+   "Os operadores de telemarketing terão sua carga horária reduzida em três etapas, garantindo dois dias de descanso.",
+   "O adiamento de dias de descanso não elimina regras específicas de cada profissão e deve ser regularizado em acordos coletivos."
+  ],
+  "explicacao": [
+   "As mudanças são parte de uma transição para substituir a escala 6x1, promovendo um equilíbrio melhor na carga de trabalho.",
+   "A regulamentação permite que profissionais afastados acumulem dias de descanso, proporcionando mais controle sobre seu tempo.",
+   "Na prática, os trabalhadores podem ter mais folgas sem perder salários, o que melhora a qualidade de vida e reduz o estresse."
+  ],
+  "materia": "Jornalistas, radialistas, motoristas, petroleiros e operadores de telemarketing estão entre os profissionais contemplados por novas regras de jornada e descanso publicadas pelo Ministério do Trabalho e Emprego. A portaria, divulgada na quinta-feira (3), estabelece condições específicas para a aplicação das mudanças previstas no fim da escala 6x1. Uma das novidades é a possibilidade de determinadas categorias acumularem dias de descanso quando precisam passar longos períodos longe de casa. A medida depende de negociação coletiva. A regulamentação também estabelece um calendário para diminuir a carga horária dos trabalhadores de telemarketing. Ao todo, sete grupos profissionais terão regras complementares: telefonistas, operadores de teleatendimento, trabalhadores de minas subterrâneas, artistas e técnicos em espetáculos, radialistas, jornalistas e funcionários de serviços auxiliares de transporte aéreo. Para os operadores de telemarketing e teleatendimento, a redução acontecerá em três etapas: Nas duas primeiras fases, deverão ser garantidos dois dias de descanso por semana. A adoção do novo regime depende de acordo ou convenção coletiva. A portaria também determina que as empresas avaliem possíveis adaptações ergonômicas e incorporem as medidas necessárias ao Programa de Gerenciamento de Riscos (PGR). Quando a jornada de 30 horas entrar em vigor, não poderá haver redução salarial. A possibilidade de reunir folgas para aproveitá-las depois do retorno à residência ou à base de trabalho vale para profissionais que permanecem afastados por mais de sete dias consecutivos devido às exigências da atividade. O acúmulo precisa estar previsto em negociação coletiva. Os dias de descanso adiados deverão ser concedidos logo após o encerramento do período de trabalho. Não será permitido transportar folgas pendentes de um ciclo para outro. O adiamento dos descansos não elimina as regras específicas de cada atividade. Para motoristas, por exemplo, o repouso semanal obrigatório nas viagens de longa distância não poderá ser dividido ou acumulado. O adiamento do segundo descanso dependerá do cumprimento das normas sobre direção e repouso. Aquaviários deverão receber as folgas acumuladas após o desembarque, mantendo os períodos obrigatórios de descanso durante o embarque. Aeronautas também precisarão cumprir as exigências de repouso e o número mínimo mensal de folgas estabelecidos para a categoria. Os acordos coletivos deverão estabelecer os limites de jornada, a frequência dos descansos, o tempo máximo de afastamento e a quantidade de folgas que poderão ser adiadas. Também será necessário manter registros dos dias de descanso devidos, concedidos e pendentes. Essas informações deverão ficar disponíveis para fiscalização do Ministério do Trabalho. A portaria ressalta que o adiamento das folgas não permite eliminar intervalos entre jornadas ou outras pausas previstas em lei. Se o contrato terminar antes da concessão dos descansos acumulados, os dias pendentes deverão ser pagos conforme a legislação. A mudança faz parte da transição geral do fim da escala 6x1, que prevê dois dias de descanso remunerado por semana e redução da jornada máxima, sem corte salarial. Segundo o governo federal, aproximadamente 14,8 milhões de trabalhadores que atualmente cumprem a escala 6x1 serão diretamente afetados pela mudança. A nova portaria complementa as regras gerais publicadas em novembro e detalha como a transição deverá funcionar em profissões com jornadas diferenciadas, atividades externas e períodos prolongados de afastamento.",
+  "numeros": [
+   {
+    "valor": "14,8 milhões",
+    "rotulo": "trabalhadores afetados"
+   }
+  ],
+  "fonte": "Jornal da Paraíba",
+  "categoria": "Emprego e renda",
+  "publico": [
+   "CLT",
+   "Profissionais liberais",
+   "Autônomos"
+  ],
+  "dor": "perda de rendimentos e tempo livre escasso",
+  "angulo": "Esta mudança mostra a importância de diversificar fontes de renda, já que a flexibilidade no trabalho gera novas oportunidades para quem aprende a atuar no mercado financeiro.",
+  "gancho": "O novo *modelo de jornada* pode beneficiar você!",
+  "ideias": [
+   "Mudanças na jornada: como afetam sua profissão?",
+   "Fim da escala 6x1: o que você precisa saber!",
+   "Como a nova portaria facilita sua vida profissional"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "calendario",
+  "potencial": 4,
+  "status": "nova",
+  "coletadoEm": "2026-12-05T15:29:24-03:00",
+  "url": "https://jornaldaparaiba.com.br/vamos-trabalhar/o-que-muda-jornalistas-motoristas-outras-profissoes-fim-escala-6x1",
+  "publicadoEm": "2026-12-05T14:55:18-03:00",
+  "data": "2026-12-05",
+  "id": "2026-12-05-trader-05"
+ },
+ {
+  "segmento": "trader",
+  "titulo": "Mudanças na jornada de trabalho impactam seu bolso",
+  "resumo": "A nova portaria do Ministério do Trabalho redefine regras para categorias com jornadas especiais, como jornalistas e telemarketing. Isso pode afetar sua renda e qualidade de vida.",
+  "fatos": [
+   "A portaria foi publicada no Diário Oficial da União e define novas regras para regimentos especiais de trabalho, como no telemarketing e jornalismo.",
+   "A escala 6x1 foi extinta, estabelecendo a obrigatoriedade de dois dias de folga remunerada por semana.",
+   "Trabalhadores poderão ter compensação de horas, mas a média não deve ultrapassar 42 horas semanais.",
+   "Os novos limites de jornada são de até 36 horas semanais até 15 de dezembro de 2027.",
+   "De 16 de dezembro de 2027 a 15 de dezembro de 2028, o limite será ainda menor, de até 34 horas semanais."
+  ],
+  "explicacao": [
+   "As novas regras surgem após a promulgação da emenda que extinguiu a escala 6x1, buscando melhorar a qualidade de vida dos trabalhadores.",
+   "As compensações de horários devem ser acordadas em convenções coletivas, refletindo as necessidades de cada categoria.",
+   "Para quem atua em atividades especiais, isso pode levar a uma maior flexibilidade, mas também a incertezas sobre a renda mensal.",
+   "A transição das jornadas acontecerá gradualmente, o que requer adaptação por parte das empresas e dos trabalhadores."
+  ],
+  "materia": "Quer receber notícias como esta em seu Whatsapp? Clique aqui e entre para nosso grupo Uma portaria do Ministério do Trabalho e Emprego publicada no Diário Oficial da União (DOU) definiu as regras para atividades consideradas regimes especiais após a promulgação da emenda que extinguiu a escala 6x1 e estabeleceu dois dias de folgas semanais remunerados. O texto inclui quem atua como telefonista, operador de teleatendimento ou telemarketing, trabalhadores em minas, artias e técnicos em espetáculos, radialistas e jornalistas e trabalhadores em serviços auxiliares de transporte aéreo. Para esses profissionais, a publicação define que o modelo de compensação de horários deve garantir o controle dos riscos ocupacionais, preservadas as pausas e os intervalos previstos na regulamentação específica aplicáveis a cada atividade. A duração habitual do trabalho dessas categorias poderá, excepcionalmente, ser compensada mediante convenção ou acordo coletivo de trabalho, desde que a média de duração de trabalho não ultrapasse o limite constitucional de 42 horas semanais. Em nota, o ministério informou que a convenção ou o acordo coletivo de trabalho poderá estabelecer regime de compensação de horários e de repousos semanais para trabalhadores com permanência fora da base contratual ou do domicílio, admitida a função dos repousos em mês-calendário subsequente. “A apuração e o diferimento dos repousos semanais serão feitos por ciclo de trabalho, e os repousos diferidos deverão ser usufruídos imediatamente após o retorno do trabalhador à sua base contratual ou ao domicílio, vedada a compensação de saldos entre ciclos de trabalho distintos”, informou a pasta. A portaria também estabeleceu regras para transição para trabalhadores em atividades de teleatendimento e telemarketing. Mediante convenção ou acordo coletivo de trabalho, poderá ser estabelecido regime de compensação com jornadas diárias até sete horas e 12 minutos, respeitado o limite de 36 horas semanais, no período de 16 de dezembro a 15 de dezembro de 2027, e de até 6 horas e 48 minutos, respeitando o limite de 34 horas semanais, no período de 16 de dezembro de 2027 a 15 de dezembro de 2028. Em ambos os períodos, deverão ser assegurados dois dias de repouso semanal. “A adoção desse regime deverá ser acompanhada da revisão das avaliações ergonômicas, conforme aplicável, para adequação das pausas e da organização do trabalho, bem como da incorporação das medidas decorrentes dessa revisão ao Programa de Gerenciamento de Riscos”, informou o ministério. Copyright © 2026. Todos os direitos reservados ao Portal 4oito Utilizamos cookies e outras tecnologias para aprimorar sua experiência de navegação de acordo com nossa Política de Privacidade .",
+  "numeros": [
+   {
+    "valor": "42",
+    "rotulo": "horas semanais permitidas"
+   },
+   {
+    "valor": "36",
+    "rotulo": "horas semanais até 2027"
+   },
+   {
+    "valor": "34",
+    "rotulo": "horas semanais de 2027 a 2028"
+   }
+  ],
+  "fonte": "4oito",
+  "categoria": "Emprego e renda",
+  "publico": [
+   "CLT",
+   "Profissionais liberais",
+   "Autônomos"
+  ],
+  "dor": "o que acontece com a renda diante de mudanças",
+  "angulo": "Com essas novas regras, é possível explorar alternativas para aumentar a renda, como o mercado financeiro, que oferece liberdade além das amarras do emprego convencional.",
+  "gancho": "*Saiba como as novas regras afetam seu bolso!*",
+  "ideias": [
+   "Entenda as mudanças da jornada de trabalho",
+   "Como a nova portaria impacta suas finanças",
+   "Jornada de trabalho: a flexibilidade que pode custar caro"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "calendario",
+  "potencial": 4,
+  "status": "nova",
+  "coletadoEm": "2026-12-05T15:29:24-03:00",
+  "url": "https://www.4oito.com.br/noticia/escala-6x1-jornalistas-telemarketing-e-outras-categorias-com-jornadas-especiais-terao-regras-especificas-90364",
+  "publicadoEm": "2026-12-05T13:16:00-03:00",
+  "data": "2026-12-05",
+  "id": "2026-12-05-trader-04"
+ },
+ {
+  "segmento": "trader",
+  "titulo": "Fim da escala 6x1 e seus impactos financeiros",
+  "resumo": "A nova portaria do trabalho altera jornadas de diversos setores, mas traz preocupações com prazos e perdas. Entenda como isso pode afetar seu bolso.",
+  "fatos": [
+   "A portaria do Ministério do Trabalho estabelece o fim da escala 6x1 em setores como telemarketing e aviação.",
+   "Entre 16 de dezembro de 2026 e 15 de dezembro de 2027, empresas poderão adotar jornadas de até 7h12, respeitando 36 horas semanais.",
+   "A transição finaliza em 16 de dezembro de 2028, com jornada máxima de 6 horas diárias e 30 horas semanais, sem redução salarial.",
+   "O setor de telemarketing critica o prazo de transição de dois anos, pleiteando uma implementação mais rápida.",
+   "Federações pedem cautela nas negociações para evitar custos operacionais e perda de benefícios para os trabalhadores."
+  ],
+  "explicacao": [
+   "A nova regulamentação representa uma mudança significativa nas jornadas de trabalho, buscando maior flexibilização.",
+   "O aumento da carga horária em transição pode gerar tensões, especialmente em setores que dependem de escalas rígidas.",
+   "As preocupações com os prazos estreitos e as incertezas jurídicas podem afetar diretamente o planejamento financeiro de empresas e trabalhadores."
+  ],
+  "materia": "Gostaria de receber as principais notÃ­cias do Brasil e do mundo? Gostaria de receber as principais notÃ­cias do Brasil e do mundo? Acesse seus artigos salvos em Minha Folha , sua Ã¡rea personalizada Acesse os artigos do assunto seguido na Minha Folha , sua Ã¡rea personalizada Gostaria de receber as principais notÃ­cias do Brasil e do mundo? VocÃª tem 7 acessos por dia para dar de presente. Qualquer pessoa que nÃ£o Ã© assinante poderÃ¡ ler. Assinantes podem liberar 7 acessos por dia para conteÃºdos da Folha. Entidades sindicais e representantes patronais avaliaram como um avanÃ§o a portaria do MinistÃ©rio do Trabalho e Emprego que regulamentou jornadas especiais no Ã¢mbito do fim da escala 6x1 . Apesar da recepÃ§Ã£o positiva, representantes de setores como telemarketing, aviaÃ§Ã£o e mineraÃ§Ã£o apontam ressalvas sobre prazos, manutenÃ§Ã£o de benefÃ­cios e limites de exposiÃ§Ã£o a riscos. No setor de teleatendimento e telemarketing, a portaria estabeleceu uma transiÃ§Ã£o de dois anos, condicionada a acordo ou convenÃ§Ã£o coletiva. Entre 16 de dezembro de 2026 e 15 de dezembro de 2027, as empresas poderÃ£o adotar jornadas diÃ¡rias de atÃ© 7h12, respeitando o limite de 36 horas semanais e dois dias de repouso. No ano seguinte, o teto cai para 6h48 por dia e 34 horas semanais, atÃ© chegar ao limite definitivo de 6 horas diÃ¡rias e 30 horas semanais, sem reduÃ§Ã£o salarial, a partir de 16 de dezembro de 2028. A reduÃ§Ã£o final atende a uma demanda que jÃ¡ vinha sendo defendida pela categoria. Em novembro, Ã Folha , o secretÃ¡rio-geral do Sintetel-SP (Sindicato dos Trabalhadores em TelecomunicaÃ§Ãµes no Estado de SÃ£o Paulo), Mauro Britto, afirmou que o modelo ideal seria manter as seis horas diÃ¡rias em cinco dias por semana (30 horas semanais) e criticou a escala de 7h12 , entÃ£o considerada irregular pelo sindicato. Com a publicaÃ§Ã£o da portaria, Britto avalia o saldo final como positivo por garantir uma reduÃ§Ã£o de 17% na jornada semanal da categoria, ainda que tenha permitido a jornada de 7h12. Ele critica, porÃ©m, o \"pedÃ¡gio\" de dois anos, jÃ¡ que o sindicato pleiteava a aplicaÃ§Ã£o imediata das 30 horas ou uma transiÃ§Ã£o de no mÃ¡ximo um ano. Para o dirigente, a nova regra dÃ¡ um norte para as empresas e fortalece os sindicatos ao condicionar a transiÃ§Ã£o Ã negociaÃ§Ã£o coletiva. Ele relata que diversas companhias jÃ¡ procuraram a entidade em um turbilhÃ£o por causa do prazo de 16 de dezembro. Nas mesas de negociaÃ§Ã£o, o Sintetel-SP definiu como prioridade buscar folgas casadas (consecutivas) aos trabalhadores, de preferÃªncia aos fins de semana âdemanda voltada sobretudo Ã s mulheres com filhos, maioria na categoria. A preservaÃ§Ã£o e o reajuste dos benefÃ­cios Ã© outro ponto central para o sindicato. Segundo Britto, o vale-refeiÃ§Ã£o pago hoje a quem trabalha 7h12 por dia Ã© bem menor do que o de funcionÃ¡rios com jornada de 8 horas, mesmo com cargas diÃ¡rias prÃ³ximas, e a entidade quer corrigir essa diferenÃ§a. AlÃ©m disso, como o benefÃ­cio costuma ser calculado por dia trabalhado, o sindicato teme perdas com a reduÃ§Ã£o dos dias na escala e tenta barrar eventuais cortes propostos pelas empresas para compensar custos. Receba no seu email o que de mais importante acontece na economia; aberta para nÃ£o assinantes. Do lado patronal, a presidente da Feninfra (FederaÃ§Ã£o Nacional de Call Center, InstalaÃ§Ã£o e ManutenÃ§Ã£o de Infraestrutura de Redes de TelecomunicaÃ§Ãµes e de InformÃ¡tica), Vivien Mello Suruagy, classifica a portaria como um avanÃ§o na organizaÃ§Ã£o das jornadas. A entidade, porÃ©m, demonstra preocupaÃ§Ã£o imediata com o calendÃ¡rio. Segundo Suruagy, o intervalo entre a publicaÃ§Ã£o da norma, em 3 de dezembro, e o inÃ­cio da primeira etapa da transiÃ§Ã£o, no dia 16, Ã© extremamente curto para negociar e formalizar os instrumentos coletivos. \"Um eventual atraso na negociaÃ§Ã£o poderÃ¡ trazer consequÃªncias severas para as empresas e trabalhadores, comprometendo o planejamento das operaÃ§Ãµes, reorgani",
+  "numeros": [
+   {
+    "valor": "7h12",
+    "rotulo": "jornada de trabalho permitida inicialmente"
+   },
+   {
+    "valor": "2 anos",
+    "rotulo": "período de transição até a jornada final"
+   }
+  ],
+  "fonte": "Folha Mercado",
+  "categoria": "Emprego e renda",
+  "publico": [
+   "CLT",
+   "Autônomos",
+   "Profissionais liberais"
+  ],
+  "dor": "temor de perder benefícios e segurança no trabalho",
+  "angulo": "Entender essas mudanças é crucial para quem busca renda alternativa, sem depender de jornadas fixas ou horários rígidos.",
+  "gancho": "*Mudanças no trabalho!* O que isso significa para você?",
+  "ideias": [
+   "Mudanças na jornada de trabalho: o que esperar?",
+   "Fim da escala 6x1: impactos para trabalhadores",
+   "Como a nova portaria pode afetar sua renda?"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "calendario",
+  "potencial": 5,
+  "status": "nova",
+  "coletadoEm": "2026-12-05T15:29:24-03:00",
+  "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/sindicatos-e-associacoes-aprovam-regras-do-fim-da-6x1-mas-criticam-prazo-apertado.shtml",
+  "publicadoEm": "2026-12-05T04:00:00-03:00",
+  "data": "2026-12-05",
+  "id": "2026-12-05-trader-03"
  },
  {
   "segmento": "trader",

@@ -1,13 +1,14 @@
 {
  "trader": {
-  "ultimaColeta": "2026-12-05T00:11:20-03:00",
-  "novas": 2,
+  "ultimaColeta": "2026-12-05T15:29:24-03:00",
+  "novas": 4,
   "atualizadas": 0,
   "status": "ok",
-  "mensagem": "2 pauta(s) nova(s): Fim da escala 6x1: impactos ao produtor rural; Fim da escala 6x1: novas regras para trabalho.",
+  "mensagem": "4 pauta(s) nova(s): Fim da escala 6x1 e seus impactos financeiros; Mudanças na jornada de trabalho impactam seu bolso; Impacto do fim da escala 6x1 nas profissões.",
   "falhas": [],
   "manual": false,
   "historico": [
+   "2026-12-05T15:29:24-03:00",
    "2026-12-05T00:11:20-03:00",
    "2026-12-04T19:56:25-03:00",
    "2026-12-04T15:29:21-03:00",
@@ -18,19 +19,19 @@
    "2026-12-02T14:05:02-03:00",
    "2026-12-02T10:27:18-03:00",
    "2026-12-02T04:20:31-03:00",
-   "2026-12-01T07:16:13-03:00",
-   "2026-12-01T03:22:05-03:00"
+   "2026-12-01T07:16:13-03:00"
   ]
  },
  "vpr": {
-  "ultimaColeta": "2026-12-05T00:11:20-03:00",
-  "novas": 8,
+  "ultimaColeta": "2026-12-05T15:29:24-03:00",
+  "novas": 7,
   "atualizadas": 0,
   "status": "ok",
-  "mensagem": "8 pauta(s) nova(s): Muse da Meta é um novo risco para o Mercado Livre; Cibercrime afeta empresas e ameaça sua infraestrutura; IA e segurança digital: desafios e oportunidades.",
+  "mensagem": "7 pauta(s) nova(s): Isenção de IPVA e seus impactos nos negócios; Automatização do atendimento com IA no WhatsApp: cuidados essenciais; Feira conecta sellers a fornecedores asiáticos em SP.",
   "falhas": [],
   "manual": false,
   "historico": [
+   "2026-12-05T15:29:24-03:00",
    "2026-12-05T00:11:20-03:00",
    "2026-12-04T19:56:25-03:00",
    "2026-12-04T15:29:21-03:00",
@@ -41,8 +42,7 @@
    "2026-12-02T14:05:02-03:00",
    "2026-12-02T10:27:18-03:00",
    "2026-12-02T04:20:31-03:00",
-   "2026-12-01T07:16:13-03:00",
-   "2026-12-01T03:22:05-03:00"
+   "2026-12-01T07:16:13-03:00"
   ]
  }
 }
