@@ -1,13 +1,14 @@
 {
  "trader": {
-  "ultimaColeta": "2026-12-05T15:29:24-03:00",
+  "ultimaColeta": "2026-12-05T19:33:24-03:00",
   "novas": 4,
   "atualizadas": 0,
   "status": "ok",
-  "mensagem": "4 pauta(s) nova(s): Fim da escala 6x1 e seus impactos financeiros; Mudanças na jornada de trabalho impactam seu bolso; Impacto do fim da escala 6x1 nas profissões.",
+  "mensagem": "4 pauta(s) nova(s): Fim da escala 6x1: o que muda para você?; Mudanças na jornada de trabalho: impacto e oportunidades; Fim da escala 6x1: impactos e desafios.",
   "falhas": [],
   "manual": false,
   "historico": [
+   "2026-12-05T19:33:24-03:00",
    "2026-12-05T15:29:24-03:00",
    "2026-12-05T00:11:20-03:00",
    "2026-12-04T19:56:25-03:00",
@@ -18,19 +19,19 @@
    "2026-12-03T09:05:49-03:00",
    "2026-12-02T14:05:02-03:00",
    "2026-12-02T10:27:18-03:00",
-   "2026-12-02T04:20:31-03:00",
-   "2026-12-01T07:16:13-03:00"
+   "2026-12-02T04:20:31-03:00"
   ]
  },
  "vpr": {
-  "ultimaColeta": "2026-12-05T15:29:24-03:00",
+  "ultimaColeta": "2026-12-05T19:33:24-03:00",
   "novas": 7,
   "atualizadas": 0,
   "status": "ok",
-  "mensagem": "7 pauta(s) nova(s): Isenção de IPVA e seus impactos nos negócios; Automatização do atendimento com IA no WhatsApp: cuidados essenciais; Feira conecta sellers a fornecedores asiáticos em SP.",
+  "mensagem": "7 pauta(s) nova(s): Sua equipe está pronta para competir com IA?; Elo7 encerra operações frente à pressão do e-commerce; Como automatizar seu atendimento pelo WhatsApp para vender mais.",
   "falhas": [],
   "manual": false,
   "historico": [
+   "2026-12-05T19:33:24-03:00",
    "2026-12-05T15:29:24-03:00",
    "2026-12-05T00:11:20-03:00",
    "2026-12-04T19:56:25-03:00",
@@ -41,8 +42,7 @@
    "2026-12-03T09:05:49-03:00",
    "2026-12-02T14:05:02-03:00",
    "2026-12-02T10:27:18-03:00",
-   "2026-12-02T04:20:31-03:00",
-   "2026-12-01T07:16:13-03:00"
+   "2026-12-02T04:20:31-03:00"
   ]
  }
 }

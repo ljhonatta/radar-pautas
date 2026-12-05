@@ -1,6 +1,397 @@
 [
  {
   "segmento": "vpr",
+  "titulo": "IA da Meta pode impactar negócios de anúncios",
+  "resumo": "O Mercado Livre busca bloquear a IA Muse da Meta, que pode afetar receitas de anúncios. Especialistas alertam sobre a mudança na jornada de compra do consumidor.",
+  "fatos": [
+   "O Mercado Livre planeja bloquear o assistente Muse da Meta, lançado em 3 de outubro.",
+   "Estimativas do Goldman Sachs apontam que a publicidade representará cerca de 66% do EBIT do Mercado Livre em 2026.",
+   "Expectativa é que os anúncios respondam por 30 a 40% do EBIT em 2024 e 2025.",
+   "O Muse pode realizar compras e executar tarefas, influenciando a experiência do consumidor.",
+   "Atualmente, o Mercado Livre detém 47% do comércio eletrônico brasileiro.",
+   "Testes mostram que o Muse consegue acessar a plataforma mesmo com bloqueios.",
+   "Concorrentes como Shopee e TikTok Shop ainda permitem o uso do assistente."
+  ],
+  "explicacao": [
+   "O bloqueio do Muse é uma tentativa do Mercado Livre de proteger sua receita publicitária.",
+   "Com o Muse, os consumidores podem fazer compras e descobrir produtos sem abrir aplicativos de varejo.",
+   "Se a jornada de compra mudar para agentes de IA, o timing dos anúncios periga ser comprometido.",
+   "A confiança do consumidor em compartilhar dados e a disposição das plataformas para liberar acesso são questões críticas.",
+   "As empresas precisam ficar atentas a como os agentes de IA podem alterar o mercado de anúncios."
+  ],
+  "materia": "O Mercado Livre afirmou que pretende bloquear o acesso do Muse, assistente de inteligência artificial que a Meta lançou no Brasil na quinta-feira (3) com capacidade de realizar compras e executar tarefas em nome do usuário. O motivo é a publicidade, que nas estimativas do Goldman Sachs deverá concentrar aproximadamente dois terços do resultado operacional (EBIT) da companhia em 2026. A dependência da publicidade é recente e cresceu em ritmo acelerado. Em 2024 e em 2025, os anúncios ficaram entre 30% e 40% do EBIT, e a escalada projetada para este ano transforma qualquer ameaça a essa receita em teste direto da tese de investimento na empresa. O Muse não se limita a responder perguntas como um chatbot comum. O agente pessoal de inteligência artificial da Meta executa tarefas em nome do usuário, como organizar viagens. Na prática, o aplicativo pode funcionar como ferramenta de produtividade e descoberta de produtos. E foi o lançamento do Muse AI, da Meta Platforms, no Brasil que fez o tema ganhar relevância no varejo. O Muse não está sozinho. A expansão dos agentes de inteligência artificial no varejo online é o movimento por trás do mal-estar das plataformas, e a preocupação é que a popularização de agentes capazes de pesquisar produtos e intermediar compras mude o caminho percorrido pelo consumidor. O Muse opera separado da Meta IA, o assistente de conversa já embutido no WhatsApp, no Instagram e no Facebook, ainda que pertença à mesma empresa responsável pelo serviço. Nas contas do Goldman para 2026, o Mercado Livre (BDR: MELI34) concentra 47% do comércio eletrônico brasileiro. Testes do próprio banco, porém, mostraram que a barreira anunciada ainda falha, já que o agente entra na plataforma pelo navegador. A Amazon também bloqueia o assistente. Shopee, Magalu e TikTok Shop, que juntos ocupam cerca de 30% do mercado, o permitem até o momento. O alerta central do banco está na jornada de compra. Se a comparação de preços migra para o agente da Meta, a descoberta do produto acontece antes de o consumidor abrir o aplicativo, e o anúncio vendido pelo Mercado Livre perde a hora exata da decisão. A autonomia plena ainda esbarra em dois requisitos apontados pelo Goldman: confiança do consumidor para compartilhar dados pessoais e bancários, e disposição das plataformas em liberar acesso a terceiros. Por isso, o banco recomenda acompanhar de perto o avanço das compras conduzidas por agentes. Os mais vistos nas últimas 24 horas · deslize ou use as setas para ver as 10 mais · atualizado às 18:25 Os comentários aqui postados são de responsabilidade exclusiva de seus autores e não representam a opinião do site O CAFEZINHO. Todos as mensagens são moderadas. Não serão aceitos comentários com ofensas, com links externos ao site, e em letras maiúsculas. Em casos de ofensas pessoais, preconceituosas, ou que incitem o ódio e a violência, denuncie. Nenhum comentário ainda, seja o primeiro!",
+  "numeros": [
+   {
+    "valor": "66%",
+    "rotulo": "EBIT do Mercado Livre em 2026 proveniente de anúncios"
+   },
+   {
+    "valor": "30 a 40%",
+    "rotulo": "percentual de EBIT advindo de anúncios em 2024 e 2025"
+   },
+   {
+    "valor": "47%",
+    "rotulo": "participação do Mercado Livre no comércio eletrônico brasileiro"
+   }
+  ],
+  "fonte": "O Cafezinho",
+  "categoria": "Anúncios",
+  "publico": [
+   "Empresários",
+   "Comércio local",
+   "Prestadores de serviço"
+  ],
+  "dor": "Perder participação no mercado para concorrentes mais adaptados",
+  "angulo": "O surgimento da IA no varejo mostra a necessidade urgente de estratégias modernas de marketing digital para não perder relevância e vendas.",
+  "gancho": "*IA da Meta pode mudar tudo!*",
+  "ideias": [
+   "Como a IA pode afetar seu negócio?",
+   "O que fazer para se adaptar à nova era?",
+   "Mantenha-se competitivo no varejo digital"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "funil",
+  "potencial": 3,
+  "status": "nova",
+  "coletadoEm": "2026-12-05T19:33:24-03:00",
+  "url": "https://www.ocafezinho.com/2026-12-05/goldman-ve-ia-da-meta-como-risco-ao-negocio-de-anuncios-do-mercado-livre/",
+  "publicadoEm": "2026-12-05T13:35:00-03:00",
+  "data": "2026-12-05",
+  "id": "2026-12-05-vpr-22"
+ },
+ {
+  "segmento": "vpr",
+  "titulo": "Prepare sua empresa para as mudanças de 2027",
+  "resumo": "Mudanças trabalhistas e tributárias podem prejudicar as finanças. Pequenos empresários precisam se planejar para evitar surpresas em 2027.",
+  "fatos": [
+   "A nova escala 5x2 entra em vigor em 16 de dezembro, aumentando o custo por hora trabalhada.",
+   "A CBS será implementada em 2027, com alíquota estimada de 11,3%.",
+   "O Banco Central manteve a Selic em 13,75% ao ano, dificultando o crédito.",
+   "O Brasil tem 9,4 milhões de empresas inadimplentes, o maior número da história.",
+   "47% das pequenas e médias empresas citam má gestão financeira como uma causa de fechamento."
+  ],
+  "explicacao": [
+   "As mudanças na legislação e na tributação exigem que empresários se preparem financeiramente antes de 2027.",
+   "A nova jornada de trabalho e a implementação da CBS aumentam custos operacionais.",
+   "Empresas que não conhecem seus números financeiros enfrentam risco maior de problemas financeiros e podem não se adaptar às novas realidades."
+  ],
+  "materia": "O início de 2027 promete exigir atenção redobrada dos pequenos e médios empresários. A combinação de alterações trabalhistas, mudanças na tributação sobre o consumo e crédito ainda caro pode comprometer a saúde financeira de negócios que encerrarem 2026 com o caixa apertado. Entre os principais desafios estão a escala 5x2, prevista para entrar em vigor em 16 de dezembro, com jornada máxima de 42 horas semanais e redução para 40 horas em dezembro de 2027. Como os salários serão mantidos, o custo por hora trabalhada tende a aumentar. A regulamentação, porém, ainda está em discussão no Supremo Tribunal Federal, que pediu explicações ao governo. Entidades empresariais também reivindicam mais prazo para adaptação. Outra mudança é a entrada da CBS, nova Contribuição sobre Bens e Serviços, em 2027. O Tribunal de Contas da União estimou uma alíquota de referência de aproximadamente 11,3% para o primeiro ano, acima da previsão do Ministério da Fazenda. O percentual ainda é alvo de questionamentos e pedidos de esclarecimento no Senado. O cenário também é pressionado pelo custo do crédito. Em novembro, o Banco Central manteve a Selic em 13,75% ao ano, interrompendo a sequência de cortes. Cheque especial, capital de giro e antecipação de recebíveis seguem pesando no orçamento empresarial. Segundo levantamento da Serasa Experian divulgado em novembro, o Brasil chegou a 9,4 milhões de empresas inadimplentes, recorde nacional. Para o especialista em gestão financeira Victor Rocha, o problema muitas vezes começa dentro da própria empresa. “A maioria dos pequenos empresários fatura bem, mas não sabe quanto sobra. Decide preço, contratação e retirada no achismo. Quando o custo sobe, essa empresa é a primeira a sentir”, afirma. A dificuldade também aparece em pesquisa da Serasa Experian divulgada em outubro: 47% das pequenas e médias empresas apontaram a má gestão financeira como uma das principais causas do fechamento de negócios, à frente da carga tributária (40%) e da burocracia (34%). Rocha recomenda cinco medidas para preparar o negócio: projetar o fluxo de caixa dos próximos 90 dias, incluindo 13º salário, férias e tributos; recalcular os custos da folha diante da nova jornada; revisar preços e margens; separar as finanças pessoais das empresariais, com pró-labore fixo; e antecipar negociações com bancos quando houver dificuldades de pagamento. “ Muitas empresas colocam 50% em cima do custo e acham que lucram 50%. Depois de imposto, taxa e despesas fixas, às vezes sobra 1%”, alerta o especialista. Para Victor Rocha, conhecer os próprios números é decisivo para atravessar o próximo ano. “O ano de 2027 não será fácil para quem chegar no escuro. Mas a empresa que conhece os próprios números consegue ajustar a rota a tempo. Planejamento financeiro não é planilha bonita: é decidir antes de o problema aparecer.” Os comentários são de responsabilidade de seus autores. Reservamo-nos o direito de moderar ou remover conteúdos ofensivos ou que contrariem as regras do portal. Ainda não há comentários. Seja o primeiro!",
+  "numeros": [
+   {
+    "valor": "9,4 milhões",
+    "rotulo": "empresas inadimplentes no Brasil"
+   },
+   {
+    "valor": "47%",
+    "rotulo": "empresas que enfrentam fechamento por má gestão financeira"
+   }
+  ],
+  "fonte": "Tanabi Noticias",
+  "categoria": "Leis e economia",
+  "publico": [
+   "Empresários",
+   "Comércio local",
+   "Prestadores de serviço"
+  ],
+  "dor": "perda de controle financeiro e aumento de custos inesperados",
+  "angulo": "Conhecer seus números e planejar se torna essencial para a sobrevivência do seu negócio. Marketing digital e gestão de redes sociais ajudam na visibilidade e gestão financeira.",
+  "gancho": "Evite surpresas em 2027: *prepare-se agora!*",
+  "ideias": [
+   "5 dicas práticas para o fluxo de caixa",
+   "Como a nova legislação afetará seu negócio",
+   "A importância da gestão financeira em tempos incertos"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "calendario",
+  "potencial": 3,
+  "status": "nova",
+  "coletadoEm": "2026-12-05T19:33:24-03:00",
+  "url": "https://tanabinoticias.com.br/noticia/7270/planejamento-financeiro-5-medidas-para-o-pequeno-empresario-evitar-comecar-2027-no-vermelho",
+  "publicadoEm": "2026-12-05T16:40:57-03:00",
+  "data": "2026-12-05",
+  "id": "2026-12-05-vpr-21"
+ },
+ {
+  "segmento": "vpr",
+  "titulo": "Novo sinal de celular pode beneficiar pequenos negócios",
+  "resumo": "A partir de 2027, celulares em cidades pequenas poderão usar sinal de outras operadoras. Isso pode impactar a comunicação das empresas na região.",
+  "fatos": [
+   "A primeira fase da medida começa em 9 de março de 2027.",
+   "Municípios com menos de 30 mil habitantes serão beneficiados, como Tanabi, Monte Aprazível e Bálsamo.",
+   "O celular poderá buscar automaticamente uma rede diferente ao perder o sinal da operadora contratada.",
+   "Não será necessário cadastro ou troca de chip para usufruir da medida.",
+   "O desconto para chamadas, mensagens e internet seguirá da mesma forma que na operadora original."
+  ],
+  "explicacao": [
+   "Essa nova regra permitirá que celulares em regiões menos atendidas tenham melhor conectividade.",
+   "Caso a operadora principal perca sinal, o usuário poderá se conectar a outra rede sem complicações.",
+   "Com isso, pequenos negócios poderão melhorar seu atendimento e comunicação, evitando perdas."
+  ],
+  "materia": "A primeira fase está prevista para 9 de março de 2027 e contempla municípios com menos de 30 mil habitantes. Conforme apurado pelo Tanabi Notícias, Tanabi, Monte Aprazível, Bálsamo, Mirassolândia, Cosmorama e Palestina estão entre as cidades da região que se enquadram nesse critério. A medida também alcançará pequenos municípios de todo o Brasil. Na prática, quando o celular perder o sinal da operadora contratada, poderá buscar automaticamente uma rede de outra empresa disponível na área. Não será necessário fazer cadastro, solicitar o serviço ou trocar de chip. Ligações, mensagens e internet serão descontadas normalmente da franquia do plano, como se o usuário estivesse na rede de origem. A obrigação também abrange localidades que não são sede de município, como distritos, vilarejos e comunidades rurais, além de rodovias federais e estaduais. Nos trechos rodoviários que passam pela área urbana de cidades com mais de 30 mil habitantes, a regra não se aplica. A implantação terá três etapas: municípios com menos de 30 mil habitantes, a partir de 9 de março de 2027; localidades fora das sedes municipais, em 8 de maio; e rodovias federais e estaduais, em 7 de julho. Clientes de operadoras virtuais, as MVNOs, também terão direito ao serviço por meio dos acordos com suas operadoras de origem. As empresas deverão firmar acordos de roaming sem exclusividade, permitindo que mais de uma operadora ofereça cobertura compartilhada. A medida aproveita redes já existentes para ampliar a conectividade, mas não garante sinal em todos os lugares. O funcionamento depende de haver outra rede disponível e não substitui investimentos das empresas na expansão da cobertura. Os comentários são de responsabilidade de seus autores. Reservamo-nos o direito de moderar ou remover conteúdos ofensivos ou que contrariem as regras do portal. Ainda não há comentários. Seja o primeiro!",
+  "numeros": [
+   {
+    "valor": "3",
+    "rotulo": "datas de implantação da medida"
+   }
+  ],
+  "fonte": "Tanabi Noticias",
+  "categoria": "Atendimento",
+  "publico": [
+   "Comércio local",
+   "Prestadores de serviço",
+   "Profissionais liberais"
+  ],
+  "dor": "perda de clientes por falta de sinal e comunicação",
+  "angulo": "Essa inovação pode ajudar empresas a manterem contato com clientes, exigindo uma estratégia de comunicação eficiente e o uso de ferramentas digitais.",
+  "gancho": "Você sabia que *seus clientes podem perder o sinal*?",
+  "ideias": [
+   "Benefícios do novo sinal de celular para empresas",
+   "Como a conectividade pode aumentar suas vendas",
+   "A importância de estar sempre online para o negócio"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Stories"
+  ],
+  "cena": "celular",
+  "potencial": 3,
+  "status": "nova",
+  "coletadoEm": "2026-12-05T19:33:24-03:00",
+  "url": "https://tanabinoticias.com.br/noticia/7272/celular-podera-usar-sinal-de-outra-operadora-sem-custo-extra-tanabi-e-regiao-serao-beneficiadas",
+  "publicadoEm": "2026-12-05T16:44:58-03:00",
+  "data": "2026-12-05",
+  "id": "2026-12-05-vpr-20"
+ },
+ {
+  "segmento": "vpr",
+  "titulo": "Surge a necessidade de marketing digital para varejistas",
+  "resumo": "As vendas online da Elgin cresceram 136%, mas o faturamento avançou menos, indicando uma queda no ticket médio. Isso evidencia a importância de estratégias eficazes de marketing.",
+  "fatos": [
+   "Em novembro, as vendas online da Elgin aumentaram 136% em comparação a novembro de 2025.",
+   "O faturamento cresceu apenas 25,5%, resultando em uma queda média de 47% no valor por pedido.",
+   "A base de clientes que compraram no período cresceu 136,8%.",
+   "No dia da Black Friday, os pedidos subiram 67,3% e o faturamento, 37,8%.",
+   "Itens de reposição lideraram vendas, com a loja própria respondendo por 70% do faturamento online."
+  ],
+  "explicacao": [
+   "O crescimento das vendas online é um indicativo do potencial do e-commerce, mas o baixo aumento no faturamento sugere que muitos consumidores estão optando por produtos de menor preço.",
+   "As vendas foram impulsionadas pela combinação de live shopping e marketplaces, que atraem novos clientes.",
+   "A diferença no crescimento entre vendas e faturamento reflete desafios no posicionamento de preço e na necessidade de atrair clientes com maior poder aquisitivo."
+  ],
+  "materia": "Atraso em relatório trimestral da Nvidia aumenta ansiedade de investidores com depoimento de Huang Transcrição do depoimento de Huang mostra que ele desconhecia detalhes da empresa e não sabia por que a Megaspeed havia sido vetada Nvidia adia divulgação do relatório 10-Q à SEC e diz investigar ex-chefe de vendas por relacionamento com cliente F1: Ferrari é avaliada em US$ 10 bilhões e lidera ranking da CNBC OpenAI diz a funcionários que precisa “se adaptar às pressões” de ser uma empresa de capital aberto Publicado 05/12/2026 • 12:45 | Atualizado há 7 horas Os pedidos nos canais online da Elgin cresceram 136% em novembro , na comparação com o mesmo mês de 2025 , enquanto o faturamento avançou em ritmo menor, de 25,5%. Os dados são preliminares e foram divulgados pela empresa com exclusividade ao Times Brasil – Licenciado Exclusivo CNBC . A diferença entre os dois percentuais indica que o valor médio por pedido caiu cerca de 47%, de acordo com cálculo feito a partir dos números da companhia. Já a base de clientes que compraram no período aumentou 136,8%. Nos marketplaces, as vendas do mês foram 5,57 vezes maiores que as de novembro do ano passado, informa a Elgin. 🔍 Marketplace é uma plataforma na internet que reúne ofertas de diferentes vendedores em um mesmo ambiente. Leia também: Kiwi ganha espaço no consumo dos brasileiros e fruta vira aposta para elevar o tíquete médio no varejo No dia da Black Friday , os pedidos subiram 67,3% sobre a data de 2025, e o faturamento cresceu 37,8%. O volume de itens vendidos, por sua vez, avançou 156%. Segundo a empresa, o resultado foi puxado por carrinhos mais cheios, com aumento de 53% na quantidade de itens por pedido. Siga o Times | CNBC no Google e receba as principais notícias do Brasil e do Mundo. Entre os produtos, os itens de reposição lideraram as vendas em quantidade. A pilha Ultra Alcalina AA, a pilha de zinco AAA e a lâmpada LED de 12W ficaram entre os cinco mais vendidos. A loja própria respondeu por 70% do faturamento online de novembro. Entre os marketplaces, a Shopee concentrou 45% das vendas. Parte do movimento passou pelas transmissões ao vivo, de acordo com a companhia. Foram mais de 30 horas de live shopping no TikTok Shop e na Shopee, com mais de 219 mil visualizações. 🔍 Live shopping é a transmissão ao vivo em que produtos são apresentados e podem ser comprados pela internet. Para o diretor-executivo de Bens de Consumo e Eletrificação da Elgin, Marcel Serafim, o destaque vai além dos números e alcança a evolução da atuação digital da empresa. “Usamos as lives para estar mais próximos do consumidor, combinando preço, informação e experiência. Crescer é importante, mas evoluir a forma como nos conectamos com o mercado é o que sustenta o próximo passo”, afirma Serafim. 🔷 Canal 562 ClaroTV+ | Canal 562 Sky | Canal 592 Vivo | Canal 187 Oi | Operadoras regionais 🔷 ONLINE: www.timesbrasil.com.br | YouTube 🔷 FAST Channels: Samsung TV Plus, LG Channels, TCL Channels, Pluto TV, Roku, Zapping | Novos Streamings Siga o Times Brasil - Licenciado Exclusivo CNBC no Bitcoin cai abaixo de US$ 41 mil e perde metade do valor em um mês com temor de que IA quebre criptografia; menor valor em 3 anos BC liquida Conta Pronta, fintech que operava nos setores imobiliário e de saúde, por crise financeira e irregularidades Leilão de baterias para armazenamento de energia prevê R$ 14,91 bilhões em investimentos FGC afasta presidente após mensagens com Vorcaro e abre investigação sobre relação com Banco Master IA e computação quântica acendem alerta sobre segurança digital",
+  "numeros": [
+   {
+    "valor": "136%",
+    "rotulo": "crescimento das vendas online"
+   },
+   {
+    "valor": "25,5%",
+    "rotulo": "crescimento do faturamento"
+   },
+   {
+    "valor": "67,3%",
+    "rotulo": "aumento de pedidos na Black Friday"
+   }
+  ],
+  "fonte": "Times Brasil | CNBC",
+  "categoria": "Varejo",
+  "publico": [
+   "Comércio local",
+   "Empresários"
+  ],
+  "dor": "perda de vendas sem marketing adequado e adaptação às mudanças",
+  "angulo": "Entender essas dinâmicas pode conduzir empresários a explorar soluções de marketing digital, como gestão de redes e anúncios, para otimizar resultados.",
+  "gancho": "O que pode *reduzir seu faturamento*?",
+  "ideias": [
+   "Crescimento nas vendas, mas o ticket médio despenca",
+   "Como melhorar seu faturamento no e-commerce",
+   "A importância do marketing digital no varejo"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels"
+  ],
+  "cena": "loja",
+  "potencial": 4,
+  "status": "nova",
+  "coletadoEm": "2026-12-05T19:33:24-03:00",
+  "url": "https://timesbrasil.com.br/empresas-e-negocios/e-commerce/elgin-pedidos-online-novembro-faturamento/",
+  "publicadoEm": "2026-12-05T12:45:00-03:00",
+  "data": "2026-12-05",
+  "id": "2026-12-05-vpr-19"
+ },
+ {
+  "segmento": "vpr",
+  "titulo": "Como automatizar seu atendimento pelo WhatsApp para vender mais",
+  "resumo": "Com as festas de fim de ano chegando, automatizar o atendimento pelo WhatsApp é crucial para não perder vendas. As ferramentas de IA podem ajudar a otimizar essa comunicação.",
+  "fatos": [
+   "82% dos micro e pequenos negócios utilizam o WhatsApp como canal de vendas, revela o Sebrae.",
+   "59% dos consumidores enviam mensagens a empresas pelo WhatsApp, Instagram e Messenger, segundo levantamento da Ipsos.",
+   "A inteligência artificial pode automatizar atendimentos enquanto o empreendedor se ocupa com a produção.",
+   "O WhatsApp Business oferece recursos como mensagens de ausência e respostas rápidas.",
+   "É essencial manter informações atualizadas para evitar erros na automação do atendimento ao cliente."
+  ],
+  "explicacao": [
+   "Com o aumento das vendas de fim de ano, muitos empreendedores enfrentam a pressão de atender clientes rapidamente.",
+   "A automação, principalmente com ferramentas de inteligência artificial, permite atender uma quantidade maior de consumidores sem comprometer a tempo.",
+   "A importância do número de telefone como canal de vendas reforça a necessidade de um atendimento automatizado e seguro."
+  ],
+  "materia": "Com a proximidade do Natal e das festas de fim de ano, empreendedores que vendem pelo WhatsApp precisam conciliar a produção, a organização dos pedidos e as entregas com o atendimento aos clientes. Para quem trabalha por conta própria ou tem uma equipe reduzida, a demora em responder uma mensagem pode significar a perda de uma venda. Segundo a Pesquisa Pulso dos Pequenos Negócios, divulgada pelo Sebrae em abril de 2026, 82% dos micro e pequenos negócios apontam o WhatsApp como principal canal de comunicação e vendas. Do outro lado, um levantamento global realizado pela Ipsos a pedido da Meta, publicado em julho deste ano, mostra que 59% dos consumidores que utilizam redes sociais para compras de fim de ano enviaram mensagens diretamente a empresas por aplicativos como WhatsApp, Instagram e Messenger. Nesse cenário, recursos de inteligência artificial (IA) podem ajudar empreendedores a atender mais pessoas sem precisar passar o dia inteiro no celular. No entanto, além de automatizar as conversas, é importante garantir que o negócio tenha controle sobre seus canais de comunicação. “Para muitos empreendedores brasileiros, o número de telefone tem hoje a mesma importância que o endereço de uma loja. É por meio dele que os clientes descobrem produtos, fazem pedidos e voltam a comprar. A tecnologia já permite que mesmo quem trabalha sozinho tenha uma estrutura de atendimento automatizada, integrada e segura, sem depender exclusivamente da sua disponibilidade para manter o negócio funcionando”, explica Duda Kumlehn, especialista em telecomunicações e CRO da Salvy, operadora de telefonia corporativa centrada no cliente. A seguir, a especialista apresenta sete dicas para preparar o atendimento pelo WhatsApp para as vendas de fim de ano. Confira! O WhatsApp Business, versão do aplicativo voltada para empresas, oferece ferramentas como mensagens de ausência, respostas rápidas e catálogos de produtos . A plataforma também passou a disponibilizar o Meta Business Agent, recurso de inteligência artificial capaz de interpretar perguntas e responder aos clientes com base nas informações fornecidas pelo empreendedor. A funcionalidade não exige conhecimentos em programação. Como está sendo disponibilizada gradualmente, vale manter o aplicativo atualizado e verificar se ela já está disponível para a sua conta. Horários especiais de funcionamento, preços, disponibilidade de produtos, condições de pagamento e prazos de entrega são informações que merecem atenção redobrada durante as festas de fim de ano. Mantê-las atualizadas ajuda a evitar que a inteligência artificial forneça orientações incorretas aos clientes. “Imagine uma confeiteira que recebe dezenas de encomendas de ceias de Natal pelo WhatsApp. Ela pode utilizar a inteligência artificial para esclarecer dúvidas sobre sabores, tamanhos, preços e prazos, enquanto dedica seu tempo à produção. Mas, para isso funcionar, a ferramenta precisa ter acesso às informações corretas”, exemplifica Duda Kumlehn. Revisite as conversas com seus clientes e identifique quais dúvidas aparecem com maior frequência. Perguntas sobre formas de pagamento , valores, disponibilidade de horários e taxas de entrega são bons exemplos de situações em que a automação pode ajudar. Começar pelas tarefas mais repetitivas permite economizar tempo sem precisar transformar toda a rotina de atendimento de uma só vez. Também é possível orientar a ferramenta sobre o tom de voz desejado, preservando a personalidade do negócio nas conversas automatizadas. Misturar conversas particulares com pedidos de clientes pode dificultar a organização da rotina, especialmente em períodos de maior movimento. Ter um número exclusivo para o negócio ajuda a estabelecer limites entre trabalho e vida pessoal, além de facilitar o uso de ferramentas de automação. “O telefone profissional precisa estar vinculado ao negócio, e não exclusivamente à pessoa que realiza o atendimento. Isso permite que o empreendedor tire férias, divida responsabilidades ou ",
+  "numeros": [
+   {
+    "valor": "82",
+    "rotulo": "% dos micro e pequenos negócios que usam o WhatsApp"
+   },
+   {
+    "valor": "59",
+    "rotulo": "% dos consumidores que contatam empresas por aplicativos"
+   }
+  ],
+  "fonte": "GZH",
+  "categoria": "Atendimento",
+  "publico": [
+   "Empresários",
+   "Comércio local",
+   "Prestadores de serviço"
+  ],
+  "dor": "Perda de vendas devido a tempo de resposta lento",
+  "angulo": "Entender como a automação no WhatsApp pode facilitar seu atendimento é essencial para maximizar as vendas, especialmente em épocas de alta demanda.",
+  "gancho": "Transforme *seu atendimento* para vendas de fim de ano!",
+  "ideias": [
+   "5 benefícios da automação no WhatsApp",
+   "Como a IA pode otimizar seu atendimento",
+   "Dicas para garantir um atendimento eficaz nas festas"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "celular",
+  "potencial": 4,
+  "status": "nova",
+  "coletadoEm": "2026-12-05T19:33:24-03:00",
+  "url": "https://gauchazh.clicrbs.com.br/viral/noticia/2026/12/7-dicas-para-automatizar-o-atendimento-pelo-whatsapp-e-vender-mais-neste-fim-de-ano-cmx6eovcb00zm017qj32nz9bg.html",
+  "publicadoEm": "2026-12-05T15:57:58-03:00",
+  "data": "2026-12-05",
+  "id": "2026-12-05-vpr-18"
+ },
+ {
+  "segmento": "vpr",
+  "titulo": "Elo7 encerra operações frente à pressão do e-commerce",
+  "resumo": "O Elo7 fechou suas portas devido à intensa competição imposta por gigantes do e-commerce, resultando em queda receita e aumento de custos operacionais.",
+  "fatos": [
+   "O Elo7 viu sua receita líquida cair 39,5% em comparação ao ano anterior.",
+   "A Enjoei, controladora do Elo7, decidiu encerrar as operações da plataforma por inviabilidade econômica.",
+   "A forte concorrência de gigantes como Mercado Livre e Shopee aumentou os custos de marketing e aquisição de clientes.",
+   "Apesar das tentativas de melhorar a eficiência operacional, as perdas de demanda continuaram.",
+   "O encerramento da plataforma foi anunciado após resultados financeiros insatisfatórios no quarto semestre de 2025."
+  ],
+  "explicacao": [
+   "A competição acirrada no e-commerce brasileiro tem feito com que marketplaces como o Elo7 se tornem obsoletos frente a grandes multinacionais.",
+   "As gigantes do setor têm maior capacidade de investimento em tecnologia e logística, criando barreiras para os menores.",
+   "Isso leva empresas menores a enfrentarem maiores custos e dificuldades em escalar suas operações.",
+   "A situação do Elo7 ilustra a necessidade de adaptação das empresas frente a um mercado em constante mudança."
+  ],
+  "materia": "Atraso em relatório trimestral da Nvidia aumenta ansiedade de investidores com depoimento de Huang Transcrição do depoimento de Huang mostra que ele desconhecia detalhes da empresa e não sabia por que a Megaspeed havia sido vetada Nvidia adia divulgação do relatório 10-Q à SEC e diz investigar ex-chefe de vendas por relacionamento com cliente F1: Ferrari é avaliada em US$ 10 bilhões e lidera ranking da CNBC OpenAI diz a funcionários que precisa “se adaptar às pressões” de ser uma empresa de capital aberto Publicado 12/05/2026 • 10:21 | Atualizado há 7 meses Como gigantes do e-commerce pressionaram o Elo7 Entenda o que aconteceu O mercado de e-commerce no Brasil vive uma disputa cada vez mais intensa entre plataformas nacionais e grandes empresas globais. Nos últimos anos, o avanço de gigantes internacionais aumentou a concorrência no setor e pressionou marketplaces menores , principalmente aqueles focados em nichos específicos, como o Elo7 . Nesse cenário, empresas passaram a enfrentar custos mais altos para atrair consumidores, além de dificuldades para manter escala e rentabilidade . No caso do Elo7, a forte concorrência no mercado e a baixa procura pelo estilo do serviço oferecido colocaram a empresa no caminho do encerramento das atividades. Leia também: Nintendo eleva preço do Switch 2 após pressão de custos e frustra mercado O conselho da Enjoei aprovou o fechamento definitivo do Elo7, plataforma voltada para venda de produtos artesanais. De acordo com a empresa, por meio de um fato relevante divulgado na última segunda-feira (11), o marketplace deixou de aceitar pedidos no início desta semana. Segundo a companhia, a decisão aconteceu após os resultados do quarto semestre de 2025 mostrarem piora no desempenho financeiro da operação. A receita líquida do Elo7 caiu 39,5% na comparação com o mesmo período do ano anterior. A Enjoei afirmou que a Elo7 sofreu forte pressão competitiva de grandes multinacionais do e-commerce. De acordo com o anúncio, essas plataformas ampliaram o custo de aquisição de clientes e criaram barreiras que dificultaram a continuidade da operação. Na prática, o Elo7 passou a enfrentar gastos maiores com marketing, publicidade e mídia para manter tráfego e vendas dentro da plataforma. Além disso, gigantes internacionais, como Mercado Livre e Shopee, possuem estrutura logística mais ampla, investimentos elevados em tecnologia e forte capacidade financeira. Siga o Times | CNBC no Google e receba as principais notícias do Brasil e do Mundo. A Enjoei informou que tentou reverter o cenário negativo com medidas de eficiência operacional. Entre as ações adotadas, a empresa buscou reduzir a dependência da mídia paga e melhorar a estrutura de custo da plataforma. Mesmo assim, a companhia reconheceu que os esforços não conseguiram impedir a perda de procura do Elo7. Com a queda de receita e o aumento da concorrência, a operação acabou se tornando economicamente inviável. Apesar do encerramento da plataforma, a empresa informou que vendedores e clientes com transações já realizadas continuarão recebendo atendimento normalmente. Os impactos financeiros e contábeis ligados ao fechamento devem ser divulgados nos próximos resultados trimestrais da companhia. Leia também: Cross-docking vs. fulfillment: qual é a diferença nos centros logísticos da Shopee Ainda de acordo com a administração, o encerramento do Elo7 permitirá simplificar a estrutura operacional do grupo e direcionar mais capital para a plataforma principal da empresa. A Enjoei descreve o próprio marketplace como principal motor de crescimento do grupo, com trajetória mais consistente de rentabilidade e alavancagem operacional. O caso também reforça como a presença de grandes empresas globais vem aumentando a pressão competitiva no mercado brasileiro e pressionando marcas, como o Elo7 , a se adaptarem aos avanços do e-commerce. Visualizando todos Stories Copa do Mundo Feminina: pacote de ingressos permite escolher três partidas; veja as regras Por Andre Am",
+  "numeros": [
+   {
+    "valor": "39,5%",
+    "rotulo": "queda na receita do Elo7"
+   }
+  ],
+  "fonte": "Times Brasil | CNBC",
+  "categoria": "Varejo",
+  "publico": [
+   "Empresários",
+   "Comércio local",
+   "Prestadores de serviço"
+  ],
+  "dor": "Perda de mercado e dificuldades financeiras crescentes",
+  "angulo": "A situação do Elo7 evidencia a importância de estratégias de marketing digital e gestão eficaz em plataformas online para se manter competitivo.",
+  "gancho": "*Pressão do e-commerce* afeta o Elo7 e o mercado",
+  "ideias": [
+   "Como o e-commerce afeta o seu negócio?",
+   "A importância da gestão de marketing na concorrência online",
+   "O que o fechamento do Elo7 ensina sobre o mercado?"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "loja",
+  "potencial": 4,
+  "status": "nova",
+  "coletadoEm": "2026-12-05T19:33:24-03:00",
+  "url": "https://timesbrasil.com.br/empresas-e-negocios/entenda-o-que-levou-ao-encerramento-do-elo7/",
+  "publicadoEm": "2026-12-05T17:09:51-03:00",
+  "data": "2026-12-05",
+  "id": "2026-12-05-vpr-17"
+ },
+ {
+  "segmento": "vpr",
+  "titulo": "Sua equipe está pronta para competir com IA?",
+  "resumo": "Com o acesso à IA se democratizando, a diferença entre organizações será a competência de suas equipes. O investimento em capacitação é essencial para transformar tecnologia em resultados.",
+  "fatos": [
+   "No final dos anos 90, ter um site bonito era um diferencial.",
+   "Hoje, acesso a ferramentas como IA é comum, mas a execução e competência fazem a diferença.",
+   "A maioria das empresas usa a IA apenas para acelerar processos, não para inovar.",
+   "O verdadeiro diferencial será a capacidade de usar IA com inteligência e eficácia.",
+   "Treinamentos em IA devem ser práticos e voltados para problemas reais do negócio."
+  ],
+  "explicacao": [
+   "As empresas devem adaptar suas estratégias para se destacarem em um mercado saturado de tecnologia acessível.",
+   "Companhias que investem em capacitação de suas equipes estarão melhores posicionadas para gerar valor a partir da IA.",
+   "A implementação de ferramentas sozinha não garante resultados; a habilidade de utilizá-las de forma eficaz é que traz resultados reais."
+  ],
+  "materia": "No final dos anos 90, quando a World Wide Web começava a transformar a maneira como as empresas se relacionavam com o mercado, ter um site bonito era um diferencial competitivo. Poucas empresas tinham presença na internet. Ter uma página bem construída, com informações sobre a empresa e os seus produtos, já transmitia modernidade, credibilidade e inovação. Nos anos 2000, a conversa mudou. ERP, CRM e Business Intelligence (BI) passaram a ocupar o centro das estratégias de transformação empresarial. Quem implementava um ERP prometia integrar a operação. Quem adotava um CRM prometia conhecer melhor os clientes. Quem investia em BI prometia tomar decisões baseadas em dados. E, durante algum tempo, tudo isso realmente diferenciou as empresas. Até que deixou de diferenciar. Hoje, praticamente qualquer empresa pode ter um site, um ERP, um CRM ou uma plataforma de BI. Há soluções excelentes e soluções medíocres, naturalmente. Mas a tecnologia, por si só, deixou de ser uma garantia de vantagem competitiva. O mesmo está acontecendo com a Inteligência Artificial. A IA está poderá criar uma nova geração de empresas medíocres? Pode parecer provocação. E é mesmo. E eu acho que sim. Vejo empresas com as quais trabalho, varejistas, contratando LLMs de mercado, versão Enterprise para seus funcionários. Provavelmente vão trocar o Excel pela IA e continuar trabalhando em silos. Ou pior, usando IA + Excel. Estamos assistindo a uma corrida para implementar IA. Empresas contratam ferramentas, criam agentes, automatizam processos e anunciam iniciativas de transformação digital. Mas há uma pergunta que poucos fazem: depois de implementar a IA, o que mudou efetivamente na capacidade da empresa de competir, decidir e entregar resultados? Quantas empresas estão usando IA para produzir mais do mesmo, apenas um pouco mais rápido? Hoje, a grande maioria. Quantas estão automatizando processos que deveriam ser eliminados? A maioria. Quantas estão usando agentes inteligentes para reproduzir decisões que continuam sendo tomadas com base em critérios ultrapassados? No varejo , muitas. E quantas estão confundindo o acesso à tecnologia com a capacidade de gerar valor? Isso sempre foi um grande problema. A IA tornou o conhecimento mais acessível. Mas não tornou todas as pessoas igualmente competentes. Tampouco transformou automaticamente empresas comuns em empresas extraordinárias. Na verdade, pode estar acontecendo exatamente o contrário: a facilidade de acesso à tecnologia está tornando ainda mais visíveis as diferenças de competência entre as organizações. O que realmente faz a diferença? A minha resposta é direta: é quem usa uma solução superior de forma superior. Não basta escolher a melhor plataforma. É preciso ter gente muito competente, bem capacitada e com capacidade de execução acima da média. Parece óbvio. Mas, se fosse realmente óbvio, não veríamos tantas empresas investindo milhões em tecnologia e tão pouco em desenvolver a capacidade das suas equipes de utilizá-la. Uma empresa pode ter acesso à mesma tecnologia que o seu concorrente e, ainda assim, obter resultados radicalmente diferentes. A vantagem não está apenas na ferramenta. Está na capacidade de formular o problema certo, fazer as perguntas certas, interpretar os resultados, questionar as recomendações, tomar decisões melhores e, principalmente, executá-las. O nome do jogo sempre foi: execução. E agora, mais do que nunca, é o que fará diferença. Uma IA pode identificar oportunidades de venda cruzada. Mas é preciso saber avaliar se as recomendações fazem sentido para o cliente, para a operação e para a rentabilidade. Pode identificar produtos com excesso de estoque. Mas é preciso saber decidir o que fazer com eles, em qual canal, em que momento e com que impacto sobre a margem. Pode produzir análises sofisticadas. Mas é preciso ter gente capaz de transformar essas análises em decisões e decisões em resultados. e, em execução. A IA pode ampliar a capacidade de uma equipe. Para o bem e para o mal",
+  "numeros": [
+   {
+    "valor": "100%",
+    "rotulo": "acesso à IA no mercado em breve"
+   }
+  ],
+  "fonte": "Mercado & Consumo",
+  "categoria": "Inteligência artificial",
+  "publico": [
+   "Empresários",
+   "Comércio local",
+   "Prestadores de serviço",
+   "Profissionais liberais"
+  ],
+  "dor": "Perder competitividade por falta de capacitação da equipe",
+  "angulo": "A necessidade de investir em competências da equipe para ter sucesso com a tecnologia. Venha descobrir como podemos ajudar nesse processo!",
+  "gancho": "A *competência* é o novo diferencial!",
+  "ideias": [
+   "Por que sua equipe precisa dominar a IA?",
+   "Tecnologia não é tudo: melhore a execução!",
+   "A importância da capacitação em IA para empresas"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "calendario",
+  "potencial": 5,
+  "status": "nova",
+  "coletadoEm": "2026-12-05T19:33:24-03:00",
+  "url": "https://mercadoeconsumo.com.br/05/12/2026/noticias/a-proxima-grande-vantagem-competitiva-nao-esta-na-ia-esta-em-quem-sabe-usa-la/",
+  "publicadoEm": "2026-12-05T10:00:47-03:00",
+  "data": "2026-12-05",
+  "id": "2026-12-05-vpr-16"
+ },
+ {
+  "segmento": "vpr",
   "titulo": "IA em 2027: Riscos crescentes para empresas",
   "resumo": "O uso acelerado de IA pode gerar falhas nas empresas, prejudicando a segurança de dados e aumentando riscos de ataques. Empresários devem se preparar para um cenário complexo.",
   "fatos": [
@@ -874,6 +1265,207 @@
   "publicadoEm": "2026-12-04T16:09:15-03:00",
   "data": "2026-12-04",
   "id": "2026-12-05-vpr-01"
+ },
+ {
+  "segmento": "trader",
+  "titulo": "Fim da escala 6x1 traz novos desafios ao mercado",
+  "resumo": "A nova legislação reduz jornada de trabalho, mas pode aumentar os custos para as empresas. Isso gera incertezas sobre a preservação de empregos e manutenção de salários.",
+  "fatos": [
+   "A Emenda Constitucional 141/2026 reduz a jornada de trabalho de 44 para 42 e depois 40 horas.",
+   "Nova emenda garante dois dias de descanso semanal remunerado sem redução salarial.",
+   "A aplicação da nova legislação pode resultar em um acréscimo salarial de até 14,5%.",
+   "Empresas precisam negociar com sindicatos para evitar demissões e perdas de competitividade.",
+   "A aprovação da emenda requer uma implementação consciente para não comprometer os negócios."
+  ],
+  "explicacao": [
+   "A redução de jornada altera a dinâmica no mercado de trabalho, exigindo que empresas reorganizem suas operações.",
+   "A legislação garante o direito ao descanso sem redução salarial, mas o aumento de custos pode ser um desafio para os empresários.",
+   "O equilíbrio entre direitos trabalhistas e a viabilidade dos negócios é essencial para a sustentabilidade das empresas."
+  ],
+  "materia": "O setor produtivo brasileiro tem pela frente um dos maiores desafios das relações trabalhistas das últimas décadas: implementar a redução da jornada de trabalho sem comprometer a sustentabilidade dos negócios e a manutenção dos empregos. Para os empregadores, será fundamental reorganizar operações, rever escalas e negociar com os sindicatos, evitando que o aumento dos custos resulte em demissões, perda de competitividade ou estímulo à informalidade. A aprovação da Emenda Constitucional 141/2026, que estabelece dois dias de descanso semanal remunerado e reduz gradualmente a jornada de 44 para 42 e, posteriormente, 40 horas, representa uma conquista social importante. Sua implementação, entretanto, exige responsabilidade jurídica e econômica. É preciso distinguir a ampliação do direito ao descanso de um aumento compulsório da remuneração. A Constituição, em seu artigo 7º, inciso VI, protege o trabalhador contra a redução salarial. A nova emenda reforça expressamente essa garantia. Isso significa que ninguém poderá receber menos em razão da diminuição da jornada. Entretanto, o Congresso Nacional não determinou um aumento automático dos salários pela criação do segundo dia de folga. É justamente nesse ponto que reside uma das principais controvérsias jurídicas da nova legislação, especialmente após a decisão cautelar do ministro Flávio Dino, no Supremo Tribunal Federal, que introduziu o conceito de neutralidade salarial na interpretação da emenda. O problema não está propriamente na concessão de mais um dia de descanso, mas na forma de remunerá-lo. E a matemática ajuda a compreender a dimensão econômica dessa questão. Na jornada tradicional de 44 horas semanais, distribuídas por seis dias de trabalho, o descanso remunerado corresponde, para fins de cálculo, a 7 horas e 20 minutos — resultado da divisão de 44 por seis. Somadas às horas trabalhadas, chegamos a 51 horas e 20 minutos de referência remuneratória por semana, equivalentes ao conhecido divisor mensal de 220 horas. Se a legislação anterior for aplicada literalmente para remunerar cada um dos dois repousos como um dia integral de trabalho, mantendo-se o valor da hora normal, o impacto poderá representar um acréscimo salarial de aproximadamente 14,5% na transição para 42 horas e de 9,1% na jornada definitiva de 40 horas. Há ainda um agravante: o aumento incorporado aos salários na primeira etapa não poderia, em regra, ser revertido na segunda, diante da garantia constitucional da irredutibilidade salarial. Para as empresas, isso significaria absorver não apenas os custos operacionais decorrentes da redução da jornada, mas também uma elevação compulsória dos salários. A negociação coletiva assume, portanto, papel estratégico nessa transição. O artigo 7º, inciso XXVI, da Constituição reconhece os acordos e convenções coletivas, enquanto o artigo 611-A da CLT admite a negociação sobre jornadas. É fundamental que empresas e sindicatos tenham espaço para construir soluções compatíveis com as particularidades de cada setor econômico, preservando empregos, salários e o direito ao descanso. O fim da escala 6×1 não pode ser implementado à margem da realidade econômica das empresas. A redução da jornada, por si só, já impõe desafios operacionais e financeiros ao empregador. Acrescentar a essa equação um aumento salarial compulsório pode comprometer os próprios empregos que a legislação trabalhista pretende proteger. O sucesso da reforma dependerá da capacidade de conciliar os avanços sociais com a sustentabilidade da atividade empresarial. Afinal, preservar empresas também é uma forma de proteger trabalhadores. é advogada, doutora em Direito, professora da Uerj e integrante da Academia Brasileira de Direito do Trabalho (ABDT). é advogada, doutora em Direito, professora da Uerj e integrante da Academia Brasileira de Direito do Trabalho (ABDT). Você precisa estar logado para enviar um comentário.",
+  "numeros": [
+   {
+    "valor": "44 para 42, depois 40",
+    "rotulo": "horas da jornada de trabalho"
+   }
+  ],
+  "fonte": "Consultor Jurídico",
+  "categoria": "Emprego e renda",
+  "publico": [
+   "Empresários",
+   "CLT",
+   "Autônomos"
+  ],
+  "dor": "Receber um salário menor em tempos de crise.",
+  "angulo": "Aprender sobre o mercado financeiro pode ajudar a diversificar sua renda, evitando a dependência do salário fixo em um cenário de incertezas.",
+  "gancho": "*Desafios da nova legislação* no fim da escala 6x1",
+  "ideias": [
+   "Como a nova jornada de trabalho impacta os negócios",
+   "Preservando empregos em tempos de mudança",
+   "A importância da negociação coletiva na nova legislação"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels"
+  ],
+  "cena": "calendario",
+  "potencial": 3,
+  "status": "nova",
+  "coletadoEm": "2026-12-05T19:33:24-03:00",
+  "url": "https://conjur.com.br/2026-dez-05/fim-da-escala-6x1-o-desafio-de-preservar-empregos-e-equilibrar-custos/",
+  "publicadoEm": "2026-12-05T17:24:26-03:00",
+  "data": "2026-12-05",
+  "id": "2026-12-05-trader-10"
+ },
+ {
+  "segmento": "trader",
+  "titulo": "Fim da escala 6x1: impactos e desafios",
+  "resumo": "A nova regulamentação reduz a jornada de trabalho, mas traz preocupações sobre a sustentabilidade financeira das empresas. É essencial adaptar-se a essa mudança para garantir a continuidade dos negócios.",
+  "fatos": [
+   "A Emenda Constitucional nº 141/2026 estabelece a jornada de trabalho reduzida de 44 para 40 horas semanais, sem diminuição salarial.",
+   "A mudança garante dois dias de repouso semanal remunerado.",
+   "Essa redução representa um aumento de 10% no custo da hora normal de trabalho.",
+   "Setores intensivos em mão de obra poderão enfrentar dificuldades para absorver os novos custos.",
+   "A negociação coletiva pode ser crucial para adaptar as empresas à nova realidade."
+  ],
+  "explicacao": [
+   "O fim da escala 6x1 busca promover mais tempo livre ao trabalhador, mas pode pressionar a estrutura econômica de diversas empresas.",
+   "Com essa mudança, é esperado que algumas empresas precisem reorganizar suas equipes ou até automatizar processos para manter a eficiência.",
+   "Os empresários devem estar atentos e iniciar um planejamento para adaptar suas estruturas operacionais às novas exigências."
+  ],
+  "materia": "O fim da escala 6x1 e o custo da uniformidade Artigos 05/12/2026 14:53 Por: Angelo Tagliari Neto A redução da jornada de trabalho e a ampliação do tempo destinado ao descanso, ao lazer e à convivência familiar são objetivos legítimos e socialmente desejáveis. A questão, porém, não está na importância desses propósitos, mas na escolha dos instrumentos para alcançá-los e na capacidade de acomodar seus efeitos em uma economia marcada por profundas diferenças setoriais, regionais e estruturais. A Emenda Constitucional nº 141/2026, promulgada em outubro, estabeleceu a redução progressiva da jornada semanal de 44 para 40 horas, sem diminuição salarial, e garantiu dois dias de repouso semanal remunerado. A mudança representa uma transformação significativa nas relações de trabalho brasileiras. Seu desafio, contudo, está em conciliar a ampliação dos direitos sociais com a diversidade das atividades econômicas e a sustentabilidade dos negócios. A realidade de uma instituição financeira não se confunde com a de um supermercado. A dinâmica de um escritório administrativo é substancialmente distinta daquela experimentada por hospitais, restaurantes, hotéis, indústrias e estabelecimentos comerciais. Enquanto determinadas atividades comportam a redução da jornada mediante reorganização de processos e ganhos de produtividade, outras dependem diretamente da presença física dos trabalhadores e da continuidade da prestação dos serviços. Os consumidores continuarão frequentando supermercados aos finais de semana, os hospitais permanecerão atendendo pacientes e os estabelecimentos comerciais seguirão sujeitos às exigências do mercado. A redução da jornada, portanto, não implica necessariamente a redução da demanda por trabalho. Em muitos casos, poderá exigir novas contratações, reorganização das equipes, investimentos em automação ou até mesmo redução dos horários de funcionamento. A dimensão econômica dessa mudança merece atenção. A redução de 44 para 40 horas semanais, mantida a remuneração mensal, representa um aumento de 10% no custo da hora normal de trabalho. Isso não significa que a folha de pagamento necessariamente aumentará na mesma proporção, mas evidencia que a adaptação exigirá ajustes na estrutura produtiva, especialmente nos setores intensivos em mão de obra. Também é preciso considerar os efeitos indiretos sobre os preços dos produtos e serviços, o poder de compra da população e a capacidade de contratação das empresas. Negócios com margens reduzidas, especialmente pequenas e médias empresas, poderão enfrentar dificuldades para absorver os novos custos. Dependendo da capacidade de adaptação, o resultado poderá ser o adiamento de investimentos, a redução de postos de trabalho ou o estímulo à informalidade. Não se trata de negar os benefícios potenciais da redução da jornada. Mais tempo de descanso pode contribuir para a saúde ocupacional, a convivência familiar e a qualidade de vida. A reorganização do trabalho também pode estimular ganhos de produtividade, redução do absenteísmo e melhoria do desempenho profissional. O ponto é que esses resultados dependem de condições concretas e não podem ser presumidos indistintamente para todas as atividades econômicas. A uniformização das jornadas, nesse contexto, suscita uma reflexão sobre o espaço reservado à autonomia coletiva da vontade e à negociação entre trabalhadores e empregadores. A Constituição Federal reconhece, em seu artigo 7º, inciso XXVI, as convenções e os acordos coletivos de trabalho. A Reforma Trabalhista de 2017 reforçou esse protagonismo ao estabelecer, no artigo 611-A da CLT, a prevalência dos instrumentos coletivos sobre a legislação em determinadas matérias, inclusive quanto à jornada de trabalho, observados os limites constitucionais e legais. O Supremo Tribunal Federal, no julgamento do Tema 1.046 da repercussão geral, também reconheceu a constitucionalidade de acordos e convenções coletivas que estabeleçam limitações ou afastamentos de direitos trabalhistas, desde ",
+  "numeros": [
+   {
+    "valor": "10",
+    "rotulo": "percentual de aumento no custo da hora normal"
+   }
+  ],
+  "fonte": "MT HOJE",
+  "categoria": "Trabalho",
+  "publico": [
+   "Empresários",
+   "CLT",
+   "Autônomos"
+  ],
+  "dor": "O que fazer para manter a lucratividade da empresa?",
+  "angulo": "A nova jornada de trabalho pode impactar seus lucros; aprender sobre o mercado financeiro pode ajudar a diversificar suas fontes de renda.",
+  "gancho": "O impacto da *nova jornada de trabalho* no seu",
+  "ideias": [
+   "O que muda com o fim da escala 6x1?",
+   "Como a nova jornada impacta os pequenos negócios?",
+   "Negociação coletiva: a chave para a adaptação ao novo cenário."
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "imposto",
+  "potencial": 3,
+  "status": "nova",
+  "coletadoEm": "2026-12-05T19:33:24-03:00",
+  "url": "https://www.mthoje.com.br/artigos/id-739013/o_fim_da_escala_6x1_e_o_custo_da_uniformidade",
+  "publicadoEm": "2026-12-05T14:53:00-03:00",
+  "data": "2026-12-05",
+  "id": "2026-12-05-trader-09"
+ },
+ {
+  "segmento": "trader",
+  "titulo": "Mudanças na jornada de trabalho: impacto e oportunidades",
+  "resumo": "Novas regras de jornada foram publicadas, afetando profissões como motoristas e jornalistas. O fim da escala 6x1 traz desafios, mas também oportunidades para autonomia financeira.",
+  "fatos": [
+   "A portaria do Ministério do Trabalho e Emprego foi divulgada em 3 de outubro.",
+   "A nova regulamentação afeta aproximadamente 14,8 milhões de trabalhadores que cumpriam a escala 6x1.",
+   "Profissões afetadas: jornalistas, radialistas, motoristas, petroleiros e operadores de telemarketing.",
+   "A adaptação às novas regras inclui acumular dias de descanso após longos períodos de trabalho.",
+   "A redução da jornada dos telemarketing ocorrerá em três etapas, garantindo dois dias de descanso por semana sem redução salarial.",
+   "Os acordos coletivos precisarão estabelecer limites de jornada, frequência de descansos e registros obrigatórios.",
+   "As novas regras proíbem acumular folgas pendentes de um ciclo para outro."
+  ],
+  "explicacao": [
+   "As novas regras visam garantir mais descanso para os trabalhadores e adequar a carga horária às necessidades das diferentes profissões.",
+   "A medida surge para melhorar a qualidade de vida dos profissionais que desempenham funções que exigem longos períodos afastados.",
+   "Para quem está no mercado, a mudança representa a necessidade de negociação coletiva e adaptação às novas condições de trabalho sem perda de salário.",
+   "Além dos novos direitos, surge a oportunidade de aprender sobre o mercado financeiro e diversificar as fontes de renda."
+  ],
+  "materia": "Jornalistas, radialistas, motoristas, petroleiros e operadores de telemarketing estão entre os profissionais contemplados por novas regras de jornada e descanso publicadas pelo Ministério do Trabalho e Emprego. A portaria, divulgada na quinta-feira (3), estabelece condições específicas para a aplicação das mudanças previstas no fim da escala 6x1. Uma das novidades é a possibilidade de determinadas categorias acumularem dias de descanso quando precisam passar longos períodos longe de casa. A medida depende de negociação coletiva. A regulamentação também estabelece um calendário para diminuir a carga horária dos trabalhadores de telemarketing. Ao todo, sete grupos profissionais terão regras complementares: telefonistas, operadores de teleatendimento, trabalhadores de minas subterrâneas, artistas e técnicos em espetáculos, radialistas, jornalistas e funcionários de serviços auxiliares de transporte aéreo. Para os operadores de telemarketing e teleatendimento, a redução acontecerá em três etapas: Nas duas primeiras fases, deverão ser garantidos dois dias de descanso por semana. A adoção do novo regime depende de acordo ou convenção coletiva. A portaria também determina que as empresas avaliem possíveis adaptações ergonômicas e incorporem as medidas necessárias ao Programa de Gerenciamento de Riscos (PGR). Quando a jornada de 30 horas entrar em vigor, não poderá haver redução salarial. A possibilidade de reunir folgas para aproveitá-las depois do retorno à residência ou à base de trabalho vale para profissionais que permanecem afastados por mais de sete dias consecutivos devido às exigências da atividade. O acúmulo precisa estar previsto em negociação coletiva. Os dias de descanso adiados deverão ser concedidos logo após o encerramento do período de trabalho. Não será permitido transportar folgas pendentes de um ciclo para outro. O adiamento dos descansos não elimina as regras específicas de cada atividade. Para motoristas, por exemplo, o repouso semanal obrigatório nas viagens de longa distância não poderá ser dividido ou acumulado. O adiamento do segundo descanso dependerá do cumprimento das normas sobre direção e repouso. Aquaviários deverão receber as folgas acumuladas após o desembarque, mantendo os períodos obrigatórios de descanso durante o embarque. Aeronautas também precisarão cumprir as exigências de repouso e o número mínimo mensal de folgas estabelecidos para a categoria. Os acordos coletivos deverão estabelecer os limites de jornada, a frequência dos descansos, o tempo máximo de afastamento e a quantidade de folgas que poderão ser adiadas. Também será necessário manter registros dos dias de descanso devidos, concedidos e pendentes. Essas informações deverão ficar disponíveis para fiscalização do Ministério do Trabalho. A portaria ressalta que o adiamento das folgas não permite eliminar intervalos entre jornadas ou outras pausas previstas em lei. Se o contrato terminar antes da concessão dos descansos acumulados, os dias pendentes deverão ser pagos conforme a legislação. A mudança faz parte da transição geral do fim da escala 6x1, que prevê dois dias de descanso remunerado por semana e redução da jornada máxima, sem corte salarial. Segundo o governo federal, aproximadamente 14,8 milhões de trabalhadores que atualmente cumprem a escala 6x1 serão diretamente afetados pela mudança. A nova portaria complementa as regras gerais publicadas em novembro e detalha como a transição deverá funcionar em profissões com jornadas diferenciadas, atividades externas e períodos prolongados de afastamento.",
+  "numeros": [
+   {
+    "valor": "14,8 milhões",
+    "rotulo": "trabalhadores afetados"
+   }
+  ],
+  "fonte": "Jornal da Paraíba",
+  "categoria": "Emprego e renda",
+  "publico": [
+   "CLT",
+   "Autônomos",
+   "Profissionais liberais"
+  ],
+  "dor": "A insegurança dos compromissos e da renda em épocas de mudanças.",
+  "angulo": "Com a mudança na jornada, a dependência do salário fixo se torna arriscada. Aprender sobre o mercado financeiro é essencial para garantir maior autonomia.",
+  "gancho": "O *fim da escala 6x1* e suas consequências",
+  "ideias": [
+   "Como a nova portaria afeta sua vida?",
+   "Trabalhar menos, descansar mais: entenda!",
+   "Autonomia financeira na era das mudanças"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels"
+  ],
+  "cena": "calendario",
+  "potencial": 4,
+  "status": "nova",
+  "coletadoEm": "2026-12-05T19:33:24-03:00",
+  "url": "https://jornaldaparaiba.com.br/vamos-trabalhar/o-que-muda-jornalistas-motoristas-outras-profissoes-fim-escala-6x1?_=amp",
+  "publicadoEm": "2026-12-05T14:55:18-03:00",
+  "data": "2026-12-05",
+  "id": "2026-12-05-trader-08"
+ },
+ {
+  "segmento": "trader",
+  "titulo": "Fim da escala 6x1: o que muda para você?",
+  "resumo": "O Ministério do Trabalho regulamentou a jornada 5x2, substituindo a 6x1, garantindo mais folgas. Essa mudança pode impactar na forma como trabalhamos e nossa renda.",
+  "fatos": [
+   "O Ministério do Trabalho decidiu regulamentar o fim da escala 6x1.",
+   "Agora, a jornada 5x2 será a nova norma, oferecendo dois dias de folga.",
+   "A alteração visa proporcionar mais equilíbrio entre trabalho e descanso."
+  ],
+  "explicacao": [
+   "A mudança aconteceu para atender demandas por melhores condições de trabalho.",
+   "Na prática, a jornada 5x2 permite que os trabalhadores tenham mais tempo livre.",
+   "Isso pode ser uma oportunidade para buscar novas formas de gerar renda fora do emprego tradicional."
+  ],
+  "materia": "",
+  "numeros": [],
+  "fonte": "CBN Goiânia",
+  "categoria": "Emprego e renda",
+  "publico": [
+   "CLT",
+   "Profissionais liberais",
+   "Autônomos"
+  ],
+  "dor": "receber menos com a perda de folgas e renda extra",
+  "angulo": "Com a nova regulamentação das jornadas, aprender sobre o mercado financeiro se torna essencial para aproveitar melhor as oportunidades e aumentar sua renda sem as amarras do emprego tradicional.",
+  "gancho": "Você está preparado para *mudar sua jornada*?",
+  "ideias": [
+   "O que muda com o fim da escala 6x1?",
+   "Como a jornada 5x2 pode afetar sua renda?",
+   "Trabalhar menos, ganhar mais: é possível?"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels"
+  ],
+  "cena": "calendario",
+  "potencial": 5,
+  "status": "nova",
+  "coletadoEm": "2026-12-05T19:33:24-03:00",
+  "url": "https://www.cbngoiania.com.br/tarde-cbn/ministerio-do-trabalho-regulamenta-fim-da-escala-6x1-e-institui-jornada-5x2-com-dois-dias-de-folga-1.3488585",
+  "publicadoEm": "2026-12-05T18:06:27-03:00",
+  "data": "2026-12-05",
+  "id": "2026-12-05-trader-07"
  },
  {
   "segmento": "trader",
