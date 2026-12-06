@@ -1,6 +1,292 @@
 [
  {
   "segmento": "vpr",
+  "titulo": "Wi-Fi de baixa qualidade pode custar vendas na sua PME",
+  "resumo": "Uma pesquisa revela que 22% das PMEs perdem vendas devido ao Wi-Fi ruim. A falta de conectividade afeta pagamentos digitais, especialmente no Natal.",
+  "fatos": [
+   "22% das pequenas e médias empresas (PMEs) perderam vendas por Wi-Fi de baixa qualidade.",
+   "21% das PMEs não conseguem aceitar pagamentos digitais devido à má conectividade.",
+   "23% das PMEs não têm cópias de segurança de rede para interrupções.",
+   "As pequenas empresas de varejo e hotelaria precisam de uma internet confiável mais do que nunca.",
+   "Problemas de Wi-Fi ocorrem cerca de 12 vezes por mês e causam 11 horas de cortes de energia por semana."
+  ],
+  "explicacao": [
+   "Com a temporada de Natal se aproximando, as PMEs enfrentam o risco de perda de vendas devido à má qualidade do Wi-Fi.",
+   "A conectividade ruim impacta diretamente a capacidade de realizar vendas e aceitar pagamentos digitais.",
+   "O diretor da Zen Internet ressaltou a necessidade de garantir a conectividade para proteger a receita e a confiança dos clientes."
+  ],
+  "materia": "Adicione-nos como fonte preferencial no Google Com o sábado para pequenas empresas e a temporada de compras de Natal chegando, a questão da confiabilidade do Wi-Fi nas pequenas empresas está sob escrutínio, com uma nova pesquisa da Zen Internet destacando a questão da baixa qualidade do Wi-Fi para pequenas e médias empresas em lojas de varejo voltadas para o cliente. O seu inquérito a 500 pequenas e médias empresas (PME) no Reino Unido revelou que 22% perderam vendas ou oportunidades de vendas devido à má qualidade do Wi-Fi. Enquanto isso, 21% disseram não poder aceitar pagamentos digitais. Associando isto aos relatórios anteriores da Zen Internet sobre a preparação empresarial, parece que 23% (quase uma em cada quatro) das PME não têm cópias de segurança de rede instaladas para se manterem operacionais durante interrupções. A preparação para o Sábado das Pequenas Empresas é uma grande oportunidade para as PME verificarem a sua conectividade e implementarem as medidas de contingência necessárias antes que as coisas fiquem realmente ocupadas. As pequenas empresas dos setores retalhista e hoteleiro dependem cada vez mais de pagamentos sem contacto. Acrescente a isso a necessidade de streaming de informações bancárias em tempo real e até mesmo integração de CRM para fidelidade e cupons, e as lojas físicas são indiscutivelmente ainda mais dependentes de uma Internet confiável do que as lojas online. O diretor administrativo da unidade de negócios Zen Internet, Jon Nowell, disse que, com problemas de Wi-Fi e conectividade física potencialmente prejudicando o negócio, agora é a hora de garantir que tudo esteja em ordem para garantir um período de Natal bem-sucedido. “O sábado para pequenas empresas é uma grande oportunidade para empresas independentes atrairem novos clientes e aumentarem as vendas em um momento crucial do ano. A última coisa que qualquer empresário deseja é perder uma venda porque sua tecnologia falhou. “Se você está na fila do caixa, não quer que a equipe descubra na primeira oportunidade se a máquina de cartão tem uma conexão de backup. Os clientes podem simplesmente levar seus negócios para outro lugar, e esse é um risco que uma pequena empresa não pode arcar. Você é um profissional? Assine nossa newsletter Inscreva-se no boletim informativo TechRadar Pro e receba todas as principais notícias, visualizações, recursos e orientações que sua empresa precisa para ter sucesso! A pesquisa da Zen descobriu que pequenas e médias empresas relatam problemas de Wi-Fi aproximadamente 12 vezes por mês. As empresas relataram que problemas de Wi-Fi causaram quase 11 horas de cortes de energia por semana, piorando a situação ao causar perda de produtividade. Nowell acrescentou: “Reserve um momento para entender como sua empresa continuará a operar se a conectividade falhar, o que pode ter um impacto real. A conectividade confiável é mais do que apenas uma consideração de TI; é fundamental para proteger a receita, manter a confiança do cliente e manter o negócio funcionando.” Não importa a situação, os desafios de conectividade podem ser frustrantes. Mas para as PME, muitas das quais dependem do período do Natal para sobreviver, garantir uma rede Wi-Fi fiável e implementar medidas de emergência pode significar a diferença entre vendas e oportunidades perdidas. Siga o TechRadar no Google Notícias e Adicione-nos como sua fonte preferida Receba notícias, análises e opiniões de nossos especialistas em seu feed.",
+  "numeros": [
+   {
+    "valor": "22%",
+    "rotulo": "PMEs que perderam vendas"
+   },
+   {
+    "valor": "21%",
+    "rotulo": "PMEs que não aceitam pagamentos digitais"
+   },
+   {
+    "valor": "11 horas",
+    "rotulo": "cortes de energia por semana"
+   }
+  ],
+  "fonte": "Segunda Base",
+  "categoria": "Varejo",
+  "publico": [
+   "Comércio local",
+   "Prestadores de serviço",
+   "Empresários"
+  ],
+  "dor": "Perda de vendas por tecnologia falha",
+  "angulo": "Entender a necessidade de uma rede confiável é vital para evitar prejuízos em vendas, especialmente durante as festas. Conhecer o nível de conectividade pode ser essencial para sua estratégia.",
+  "gancho": "Evite perda de vendas por *Wi-Fi ruim*!",
+  "ideias": [
+   "Garanta vendas sem interrupções neste Natal!",
+   "Wi-Fi confiável: essencial para o sucesso da sua PME!",
+   "Como a tecnologia pode impactar suas vendas!"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "loja",
+  "potencial": 4,
+  "status": "nova",
+  "coletadoEm": "2026-12-05T23:50:16-03:00",
+  "url": "https://www.segundabase.com.br/noticias/a-conectividade-confiavel-nao-e-apenas-uma-consideracao-de-ti-e-uma-questao-fundamental-o-wi-fi-de-baixa-qualidade-esta-colocando-em-risco-as-vendas-de-suas-pmes-neste-natal/374996/",
+  "publicadoEm": "2026-12-05T16:15:26-03:00",
+  "data": "2026-12-05",
+  "id": "2026-12-05-vpr-27"
+ },
+ {
+  "segmento": "vpr",
+  "titulo": "Novo Código Civil pode aumentar juros de empréstimos",
+  "resumo": "O novo Código Civil, em proposta, pode encarecer empréstimos e financiamentos, impactando diretamente famílias e empresas. Entenda como isso pode afetar seus negócios.",
+  "fatos": [
+   "A proposta do novo Código Civil pode elevar as taxas de juros para empréstimos e financiamentos.",
+   "Esse aumento afetará tanto famílias quanto empresas no Brasil.",
+   "As taxas de juros mais altas impactam diretamente o custo do crédito.",
+   "Empresários podem ter dificuldade em financiar suas operações e investimentos.",
+   "Um maior encarecimento dos empréstimos traz incertezas para o planejamento financeiro."
+  ],
+  "explicacao": [
+   "A mudança no Código Civil propõe alterações que, se implementadas, podem afetar as condições de crédito no país.",
+   "Isso significa que os empréstimos e financiamentos podem se tornar mais caros, aumentando a pressão financeira sobre famílias e empresas.",
+   "Empresários devem se preparar para um cenário onde acessar crédito se torna mais desafiador, impactando seu fluxo de caixa e investimentos futuros."
+  ],
+  "materia": "Economia Proposta de novo Código Civil eleva risco de juros altos para famílias e empresas UTV_NEWS 05/12/2026 - 15:20 Entenda como a reforma do Código Civil pode encarecer empréstimos e financiamentos, aumentando as taxas de juros para famílias e empresas no Brasil. Leia Mais UTV_NEWS Postagens relacionadas Subsídios do governo Lula garantem oferta de óleo diese... UTV_NEWS 10/11/2026 - 00:30 Fim da escala 6×1 e desconfiança em Lula vão segurar co... UTV_NEWS 10/11/2026 - 17:50 Dólar dispara e fecha na maior cotação desde julho de 2025 UTV_NEWS 10/11/2026 - 18:40 Fim da jornada 6×1 e incerteza fiscal impedem redução d... UTV_NEWS 10/11/2026 - 22:00 “Museu de novidades”: quem integra o time econômico que... UTV_NEWS 10/11/2026 - 22:00 Governo prorroga desoneração de gasolina e etanol até 9... UTV_NEWS 10/11/2026 - 14:30",
+  "numeros": [
+   {
+    "valor": "null",
+    "rotulo": "taxas de juros"
+   }
+  ],
+  "fonte": "redeutv.com.br",
+  "categoria": "Leis e economia",
+  "publico": [
+   "Empresários",
+   "Comércio local",
+   "Prestadores de serviço",
+   "Profissionais liberais",
+   "Indústria"
+  ],
+  "dor": "Aumento de juros desmotiva investimento e vendas.",
+  "angulo": "Entender como a situação do crédito pode levar à necessidade de uma gestão financeira mais eficaz e de marketing estratégico é crucial para se adaptar e crescer.",
+  "gancho": "Você está preparado para *juros mais altos*?",
+  "ideias": [
+   "Como o novo Código Civil afeta seu bolso?",
+   "Impacts dos juros altos nos negócios",
+   "Prepare-se para os desafios financeiros vindouros"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "calendario",
+  "potencial": 4,
+  "status": "nova",
+  "coletadoEm": "2026-12-05T23:50:16-03:00",
+  "url": "https://redeutv.com.br/proposta-de-novo-codigo-civil-eleva-risco-de-juros-altos-para-familias-e-empresas",
+  "publicadoEm": "2026-12-05T15:20:00-03:00",
+  "data": "2026-12-05",
+  "id": "2026-12-05-vpr-26"
+ },
+ {
+  "segmento": "vpr",
+  "titulo": "Crescimento de microempreendedores no Brasil requer planejamento estratégico",
+  "resumo": "Quase 5 milhões de pequenas empresas foram abertas no Brasil em 2026, mas a taxa de sobrevivência é baixa. Planejamento e marketing são essenciais para o sucesso.",
+  "fatos": [
+   "De janeiro a outubro de 2026, o Brasil teve um recorde na abertura de pequenos negócios com quase 5 milhões de novas empresas.",
+   "Essas incluem microempreendedores individuais (MEI), microempresas e empresas de pequeno porte, totalizando quase 25 milhões no país.",
+   "Dos novos negócios, cerca de 77,6% são de microempreendedores individuais.",
+   "Os MEIs enfrentam limitações na contratação de funcionários e no faturamento, podendo contratar apenas um funcionário e faturar até R$ 81 mil por ano.",
+   "Mais da metade das pequenas empresas fecha após 5 anos, destacando a necessidade de estratégias eficazes e marketing."
+  ],
+  "explicacao": [
+   "O aumento no número de microempreendedores reflete uma mudança no mercado, com muitos buscando flexibilidade e credibilidade.",
+   "Entretanto, as limitações dos MEIs e a alta taxa de fechamento indicam que só abrir uma empresa não garante sucesso.",
+   "É crucial que os novos empresários entendam a importância do planejamento estratégico e do marketing para sobreviver e prosperar."
+  ],
+  "materia": "O número de brasileiros que decidem empreender está crescendo. Adicione o g1 como Fonte Preferida no Google O número de brasileiros que abrem o próprio negócio tem aumentado. A Juliana Brumana, consultora de comunicação, precisava conciliar a maternidade e a carreira. Decidiu abrir uma consultoria para ter a flexibilidade de trabalhar de casa. \"Eu vi a necessidade de me formalizar pra ter mais credibilidade no meu trabalho, conseguir vender a minha consultoria, os meus seviços pra empresas também\" , disse Juliana. Em abril, ela virou uma microempreendedora individual, MEI. De janeiro a outubro, o Brasil bateu recorde na abertura de pequenos negócios . Segundo o Sebrae , foram quase cinco milhões de novas empresas, entre microempreendedores individuais, microempresas e empresas de pequeno porte. No total, hoje já são quase 25 milhões. \"Olha, todos os setores têm crescido, mas é visível o crescimento dos serviços que hoje representam em torno de mais de 64% desta capilaridade de novas micro e pequenas empresas\", disse Décio Lima, presidente nacional do Sebrae. Os economistas explicam que esse crescimento precisa ser visto com atenção. Isso porque quase oitenta por cento (77,6%) dele vem de microempreendedores individuais . E o MEI tem limitações: na contratação de funcionários e no faturamento. \"Ele vai poder contratar até um funcionário e ele tem que gastar ali de faturamento no ano até R$ 81 mil. Isso mostra que, mesmo que a gente tenha um número alto de aberturas, o poder de contratação dessas empresas ainda é muito pequeno. E isso faz com que a gente gere pouco impacto no mercado de trabalho brasileiro vindo da abertura das empresas \" , disse Janaína Feijó, economista da FGV/Ibre. Quase 78% das micro e pequenas empresas abertas em 2026 corresponde a microempreendedores individuais. — Foto: Reprodução / Jornal Nacional Além disso, a taxa de sobrevivência ainda é um desafio. \" Depois de 5 anos, mais da metade das empresas geralmente fecha . Às vezes, a facilidade, a burocracia diminuiu com o passar do tempo, hoje você abre um MEI em um dia, mas você manter esse negócio funcionando requer estratégia, marketing, você entender o mercado em que está atuando, então isso não é fácil\" , disse a economista. A Ana Paula Magalhães, empreendedora, estruturou o negócio antes de abrir uma pequena empresa. Há três meses, inaugurou essa franquia de sucos na Zona Norte do Rio. \"Eu fui estudando. Isso foi em agosto do ano passado. Entrei em contato com a franquia, levei pra casa. A família, marido, filha e pai acharam: melhor não. Mas algo mexia mais e eu acreditava que poderia dar certo\" , contou Ana Paula. GloboPop: clique para ver os vídeos do palco do Jornal Nacional De segunda a sábado, as notícias que você não pode perder diretamente no seu e-mail. Para se inscrever, entre ou crie uma conta Globo gratuita. 'Fui apagada quatro vezes': atriz relata 7 horas de agressões de ex-namorado lutador de jiu-jitsu em SP Palmeiras anuncia empresa de Inteligência Artificial como nova patrocinadora máster Thais Carla fala de recuperação após cirurgia e conta por que ainda não fez todas: 'Meu corpo não ia aguentar' Polícia do AM identifica 62 suspeitos de provocar incêndios; 20 são presos EUA executam ex-major em primeiro fuzilamento militar desde a 2ª Guerra Lula retira lesão na pele do braço e faz cirurgia na pálpebra Bolsonaro recebe alta após 16 dias internado e volta para prisão domiciliar Deputado federal José Rocha se perde durante trilha na Bahia, diz assessoria Devolução de PIX errado e mais segurança: BC prepara ferramentas Nova regra permitirá usar sinal de outra operadora em áreas sem cobertura 'Fiquei suspenso pelo cinto', diz sobrevivente de tragédia em MG",
+  "numeros": [
+   {
+    "valor": "5 milhões",
+    "rotulo": "novas empresas abertas em 2026"
+   },
+   {
+    "valor": "25 milhões",
+    "rotulo": "total de pequenos negócios no Brasil"
+   },
+   {
+    "valor": "77,6%",
+    "rotulo": "percentual de MEIs entre novos negócios"
+   },
+   {
+    "valor": "81 mil",
+    "rotulo": "faturamento máximo dos MEIs por ano"
+   }
+  ],
+  "fonte": "G1",
+  "categoria": "Varejo",
+  "publico": [
+   "Empresários",
+   "Comércio local",
+   "Prestadores de serviço",
+   "Profissionais liberais"
+  ],
+  "dor": "alta taxa de fechamento de novos negócios",
+  "angulo": "Entender o mercado e investir em marketing pode ajudar pequenos empresários a evitar o encerramento precoce de suas atividades.",
+  "gancho": "O *crescimento* dos microempreendedores exige atenção!",
+  "ideias": [
+   "Como planejar sua microempresa para o sucesso",
+   "Marketing: a chave para a sobrevivência de pequenos negócios",
+   "O impacto das novas empresas no mercado brasileiro"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "calendario",
+  "potencial": 4,
+  "status": "nova",
+  "coletadoEm": "2026-12-05T23:50:16-03:00",
+  "url": "https://g1.globo.com/jornal-nacional/noticia/2026/12/05/brasil-recorde-na-abertura-de-pequenos-negocios.ghtml",
+  "publicadoEm": "2026-12-05T22:29:20-03:00",
+  "data": "2026-12-05",
+  "id": "2026-12-05-vpr-25"
+ },
+ {
+  "segmento": "vpr",
+  "titulo": "Reforma tributária pode impactar seu negócio em 2028",
+  "resumo": "A Fiesp busca adiar a reforma tributária, porém a falta de regras claras gera insegurança econômica. Entenda como isso afeta a sua empresa.",
+  "fatos": [
+   "Fiesp deseja adiar a entrada em vigor da reforma tributária de 2027 para 2028.",
+   "A mudança é necessária para preparar empresas e órgãos públicos.",
+   "Paulo Skaf, presidente da Fiesp, destaca a falta de regras específicas.",
+   "O ministro da Fazenda afirma que adiamentos não estão cogitados pelo governo.",
+   "Outras confederações também solicitam adiamento ao STF."
+  ],
+  "explicacao": [
+   "A reforma tributária visa modernizar o sistema, mas muitas regras ainda faltam.",
+   "Se o adiamento for aceito, empresas terão mais tempo para se adaptar.",
+   "Sem definições claras, o setor produtivo corre o risco de ficar em desvantagem."
+  ],
+  "materia": "A Federação das Indústrias do Estado de São Paulo (Fiesp) afirmou nesta sexta-feira, 4, que recorrerá ao Congresso, ao Supremo Tribunal Federal (STF) e ao governo federal para adiar de 1º de janeiro de 2027 para janeiro de 2028 a entrada efetiva em vigor da nova estrutura tributária . Em nota, a entidade disse que 2026 não foi suficiente para preparar empresas e órgãos públicos para a mudança. A Fiesp declarou reconhecer a importância da modernização do sistema tributário, mas argumentou que a falta de regras definitivas e específicas prejudica a economia e gera insegurança jurídica. Entre os pontos ainda pendentes, citou a definição da alíquota da Contribuição sobre Bens e Serviços (CBS), além de normas sobre recolhimento, compensação de tributos e emissão de notas fiscais. Segundo a federação, a indefinição deixará empresas e órgãos públicos com poucos dias para implementar ajustes técnicos. “Não dá para fazer um teste real sem ter as regras do jogo definidas”, afirmou o presidente da Fiesp, Paulo Skaf. Para ele, os agentes envolvidos precisam de tempo, com a regulamentação concluída, para adaptar sistemas e contratos. A entidade defende que o adiamento permite ao setor produtivo e às administrações públicas se organizarem ao longo de 2027. Também afirma que a prorrogação daria mais tempo para a definição das alíquotas, com diálogo com a sociedade e transparência sobre as regras, sem aumento da carga tributária. O ministro da Fazenda, Dario Durigan, tem sido enfático em suas participações em eventos públicos no discurso de que não se cogita dentro do governo o adiamento da entrada em vigor da reforma tributária. O que o ministro tem admitido, em nome do governo, é que ajustes poderão ser feitos, mas sem adiamento. Outras entidades , como a Confederação da Agricultura e Pecuária do Brasil (CNA), a Confederação Nacional do Comércio de Bens, Serviços e Turismo (CNC) e a Confederação Nacional do Transporte (CNT) também pedem ao Supremo Tribunal Federal ( STF ) a prorrogação da entrada em vigor da reforma tributária. A solicitação consta de uma Ação Declaratória de Constitucionalidade cumulada com uma Ação Direta de Inconstitucionalidade por Omissão, com pedido de medida cautelar, protocolada na Suprema Corte. Com informações de Estadão Conteúdo (Francisco Carlos de Assis). Imagem: Envato Leia diariamente as notícias mais impactantes sobre varejo, consumo, franquias, shopping center e foodservice, entre outros temas, no Brasil e no mundo.",
+  "numeros": [
+   {
+    "valor": "1 ano",
+    "rotulo": "adiamento proposto para reforma tributária"
+   },
+   {
+    "valor": "2027",
+    "rotulo": "data original de entrada em vigor"
+   }
+  ],
+  "fonte": "Mercado & Consumo",
+  "categoria": "Leis e economia",
+  "publico": [
+   "Empresários",
+   "Comércio local",
+   "Prestadores de serviço",
+   "Profissionais liberais",
+   "Indústria"
+  ],
+  "dor": "perda de tempo para se adaptar às novas normas tributárias",
+  "angulo": "Entender o impacto da reforma tributária é essencial para se preparar e evitar surpresas desagradáveis nos negócios, evidenciando a importância de um planejamento sólido.",
+  "gancho": "*Reforma tributária em 2028?* Prepare-se agora!",
+  "ideias": [
+   "Você está preparado para a reforma tributária?",
+   "Saiba como a reforma tributária pode impactar sua empresa.",
+   "Atraso na reforma tributária: como se preparar?"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "calendario",
+  "potencial": 5,
+  "status": "nova",
+  "coletadoEm": "2026-12-05T23:50:16-03:00",
+  "url": "https://mercadoeconsumo.com.br/05/12/2026/economia/fiesp-promete-recorrer-para-adiar-em-um-ano-entrada-em-vigor-da-reforma-tributaria/",
+  "publicadoEm": "2026-12-05T19:36:53-03:00",
+  "data": "2026-12-05",
+  "id": "2026-12-05-vpr-24"
+ },
+ {
+  "segmento": "vpr",
+  "titulo": "Magalu aposta em AI para transformar vendas online",
+  "resumo": "Magalu integrou sua plataforma ao Muse, usando IA para facilitar compras. Iniciativa destaca a importância da tecnologia no relacionamento com consumidores e na experiência de compra.",
+  "fatos": [
+   "O Magalu se integrou ao Muse, agente de IA da Meta, lançado no Brasil.",
+   "Agora, consumidores podem pesquisar produtos e realizar compras diretamente no assistente.",
+   "A estratégia de AI commerce visa transformar a maneira como os consumidores interagem e compram.",
+   "O assistente resume avaliações e acompanha o andamento do pedido após a compra.",
+   "O Magalu já havia introduzido busca conversacional via WhatsApp como parte de sua agenda de IA."
+  ],
+  "explicacao": [
+   "A integração com o Muse é um passo na estratégia mais ampla de usar IA para aprimorar a experiência do consumidor.",
+   "Isso demonstra que a tecnologia está moldando novas formas de interação e personalização nas compras.",
+   "Empresas que não se adaptam a essas novas tecnologias podem achar mais difícil competir."
+  ],
+  "materia": "O Magalu integrou sua plataforma de vendas ao Muse, agente pessoal de Inteligência Artificial (IA) da Meta lançado no Brasil, avançando em sua estratégia de AI commerce. A conexão permite que consumidores pesquisem produtos, comparem opções, consultem avaliações, realizem compras e acompanhem pedidos diretamente no ambiente do assistente, sem precisar acessar o aplicativo ou o site da varejista. Entre os primeiros varejistas a se conectar à ferramenta no País, o Magalu aposta nos agentes de IA como um novo canal de relacionamento e vendas. Na prática, o consumidor pode descrever o que procura, solicitar recomendações de acordo com suas necessidades e pedir comparações entre produtos. O agente também consegue resumir avaliações de outros compradores e conduzir a finalização da compra. No Muse, é possível configurar uma carteira digital com cartão e limite de gastos para autorizar as transações. Depois da compra, o assistente acompanha o andamento do pedido e informa o consumidor sobre a evolução da entrega. “Nosso papel é estar integrado da melhor maneira possível onde quer que o cliente esteja, levando a experiência Magalu para esses novos canais”, afirma André Fatala, vice-presidente de plataformas do Magalu. Segundo o executivo, os agentes de IA devem transformar a maneira como as pessoas descobrem, escolhem e compram produtos. Estratégia de AI commerce A integração com o Muse faz parte de uma agenda mais ampla de IA do Magalu. Um dos primeiros movimentos foi o WhatsApp da Lu, que introduziu a busca conversacional como alternativa à navegação tradicional. Mais recentemente, a assistente também passou a integrar o aplicativo do Magalu. A empresa também desenvolveu servidores MCP (Model Context Protocol), tecnologia que permite conectar agentes de Inteligência Artificial a ferramentas e informações de suas plataformas de maneira estruturada. A infraestrutura foi pensada para facilitar a integração do Magalu não apenas com o Muse, mas também com outros ambientes de IA. A arquitetura já vinha sendo utilizada na relação com os vendedores do marketplace. Por meio de conectores disponíveis em plataformas de inteligência artificial, os sellers conseguem consultar o desempenho de suas lojas, identificar os produtos mais vendidos, analisar a competitividade de preços e alterar ofertas usando comandos conversacionais, sem precisar acessar diferentes relatórios e ferramentas do portal de parceiros. Nova jornada de compra Para o Magalu, o avanço dos agentes de IA não significa a substituição dos canais tradicionais de comércio eletrônico, mas a ampliação das possibilidades de interação com os consumidores. A estratégia considera que os assistentes de IA passarão a integrar um ecossistema de canais que já inclui lojas físicas, aplicativos e sites. A tecnologia também abre espaço para experiências mais personalizadas, com recomendações baseadas em interesses, necessidades, dados de navegação e histórico de compras. “Durante muito tempo, construímos o e-commerce reproduzindo a lógica das lojas físicas, com categorias e vitrines. Agora, a Inteligência Artificial nos obriga a repensar essa experiência a partir de uma página em branco, colocando as necessidades de cada consumidor no centro da jornada”, afirma Fatala. Imagem: Divulgação O post Magalu integra plataforma de vendas ao Muse e aposta em AI commerce apareceu primeiro em Mercado&Consumo .",
+  "numeros": [],
+  "fonte": "Mercado & Consumo",
+  "categoria": "Inteligência artificial",
+  "publico": [
+   "Empresários",
+   "Comércio local",
+   "Prestadores de serviço",
+   "Profissionais liberais",
+   "Indústria",
+   "Restaurantes"
+  ],
+  "dor": "perda de competitividade e conexão com clientes",
+  "angulo": "A evolução do e-commerce com IA destaca a necessidade de integrá-la ao seu negócio para se manter relevante.",
+  "gancho": "Descubra como *IA pode revolucionar seu negócio*",
+  "ideias": [
+   "Transforme seu e-commerce com IA",
+   "A nova era das vendas: a revolução da IA",
+   "Prepare-se para o futuro das compras online"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels"
+  ],
+  "cena": "celular",
+  "potencial": 5,
+  "status": "nova",
+  "coletadoEm": "2026-12-05T23:50:16-03:00",
+  "url": "https://mercadoeconsumo.com.br/05/12/2026/tecnologia/magalu-integra-plataforma-de-vendas-ao-muse-e-aposta-em-ai-commerce/",
+  "publicadoEm": "2026-12-05T19:49:21-03:00",
+  "data": "2026-12-05",
+  "id": "2026-12-05-vpr-23"
+ },
+ {
+  "segmento": "vpr",
   "titulo": "IA da Meta pode impactar negócios de anúncios",
   "resumo": "O Mercado Livre busca bloquear a IA Muse da Meta, que pode afetar receitas de anúncios. Especialistas alertam sobre a mudança na jornada de compra do consumidor.",
   "fatos": [
@@ -1265,6 +1551,235 @@
   "publicadoEm": "2026-12-04T16:09:15-03:00",
   "data": "2026-12-04",
   "id": "2026-12-05-vpr-01"
+ },
+ {
+  "segmento": "trader",
+  "titulo": "Endividamento das famílias: impacto e soluções",
+  "resumo": "O comprometimento da renda das famílias brasileiras com dívidas atingiu 29% em setembro de 2026. O cenário exige atenção e medidas para reduzir o custo do crédito e promover educação financeira.",
+  "fatos": [
+   "O endividamento das famílias brasileiras alcançou 29% da renda mensal em setembro de 2026, um recorde histórico.",
+   "As famílias no Brasil devem cerca de 50% de sua renda anual em dívidas.",
+   "Comparativamente, países como Austrália e Bélgica têm comprometimento de renda muito menor, abaixo de 20%.",
+   "A taxa básica de juros deve permanecer elevada, impactando a capacidade de pagamento das famílias.",
+   "O programa de refinanciamento realizado em 2023 mostrou que o alívio no orçamento foi temporário, com inadimplência retornando em 18 meses."
+  ],
+  "explicacao": [
+   "O aumento do endividamento está ligado ao custo elevado do crédito no Brasil, que é maior que em vários países avançados.",
+   "Com a taxa de crescimento econômico desacelerando, a pressão sobre as finanças das famílias tende a se agravar.",
+   "A educação financeira é crucial para modificar o comportamento de consumo das famílias, prevenindo o aumento do endividamento."
+  ],
+  "materia": "Gostaria de receber as principais notÃ­cias do Brasil e do mundo? Gostaria de receber as principais notÃ­cias do Brasil e do mundo? Acesse seus artigos salvos em Minha Folha , sua Ã¡rea personalizada Acesse os artigos do assunto seguido na Minha Folha , sua Ã¡rea personalizada Gostaria de receber as principais notÃ­cias do Brasil e do mundo? Economista, foi presidente do Banco Central do Brasil por seis anos. Ã vice-chairman do Nubank e mestre em economia pela universidade UCLA VocÃª tem 7 acessos por dia para dar de presente. Qualquer pessoa que nÃ£o Ã© assinante poderÃ¡ ler. Assinantes podem liberar 7 acessos por dia para conteÃºdos da Folha. O endividamento das famÃ­lias brasileiras atingiu nÃ­veis que merecem atenÃ§Ã£o. O comprometimento de renda com o serviÃ§o da dÃ­vida âa fatia da renda mensal destinada ao pagamento de juros e amortizaÃ§Ãµesâatingiu 29% em setembro de 2026, um recorde na sÃ©rie do Banco Central . Mas o diagnÃ³stico correto importa tanto quanto o dado em si. Ã importante adotar medidas eficientes que nÃ£o gerem retrocesso nos avanÃ§os alcanÃ§ados no processo de inclusÃ£o financeira. Nesta coluna, quero desenvolver algumas ideias para organizar esse diagnÃ³stico e apontar saÃ­das. Primeiro, o Brasil tem comprometimento de renda elevado para seu nÃ­vel de endividamento porque o crÃ©dito Ã© muito caro. As famÃ­lias brasileiras devem cerca de 50% da renda anual. O BIS (Banco de CompensaÃ§Ãµes Internacionais) publica o indicador de comprometimento de renda para o setor privado nÃ£o financeiro de 32 paÃ­ses, com dados atÃ© 2025, restrito a economias avanÃ§adas no caso de famÃ­lias isoladamente. Para o Brasil, o dado mais recente Ã© do Banco Central e vai atÃ© 2026. PaÃ­ses como AustrÃ¡lia (20,8%), BÃ©lgica (17%) e Noruega (20,9%) tÃªm comprometimento de renda inferior ao do Brasil, apesar de nÃ­veis de endividamento das famÃ­lias em relaÃ§Ã£o ao PIB muito mais elevados. Juros reais estruturalmente altos fazem com que o mesmo estoque de dÃ­vida gere uma parcela mensal muito maior. NÃ£o Ã© intenÃ§Ã£o deste artigo discutir polÃ­tica monetÃ¡ria, que tem sido bem conduzida pelo Banco Central. A realidade Ã© que as famÃ­lias brasileiras pagam caro mesmo devendo menos que os pares. Em segundo lugar, a trajetÃ³ria Ã frente preocupa. As simulaÃ§Ãµes de modelos que integram variÃ¡veis macroeconÃ´micas ao mercado de crÃ©dito apontam para uma trajetÃ³ria ascendente do comprometimento de renda. A taxa bÃ¡sica de juros, de acordo com as expectativas de mercado, deve permanecer em patamares elevados no mÃ©dio prazo , com inflaÃ§Ã£o resistente e economia desacelerando para prÃ³ximo de 0,5% em 2027. O crescimento da renda das famÃ­lias, sustentado em parte pela expansÃ£o das transferÃªncias pÃºblicas, enfrenta agora o limite do espaÃ§o fiscal. Com a renda crescendo menos e o crÃ©dito ainda caro, a pressÃ£o sobre o orÃ§amento domÃ©stico dificilmente se aliviarÃ¡ no curto prazo. Enfrentar esse quadro exige respostas em mais de uma frente. A primeira Ã© reduzir o custo do crÃ©dito sem depender exclusivamente da polÃ­tica monetÃ¡ria. O colateral Ã© a alavanca mais direta: estudo do Banco Central mostra que o crÃ©dito pessoal sem garantia custa, em mÃ©dia, mais de 90 pontos percentuais ao ano acima do crÃ©dito garantido para o mesmo tomador. O Brasil avanÃ§ou na agenda de garantias. O Marco Legal de 2023 abriu espaÃ§o para o uso de imÃ³veis parcialmente quitados e outros ativos como colateral, mas o potencial dessa agenda esbarra na escassez de garantias para famÃ­lias de baixa renda. Uma soluÃ§Ã£o complementar seria aperfeiÃ§oar a estruturaÃ§Ã£o do crÃ©dito consignado privado, que hoje nÃ£o consegue exercer com eficiÃªncia essa funÃ§Ã£o de reduÃ§Ã£o do risco percebido pelo credor por meio do uso de colateral. Receba no seu email o que de mais importante acontece na economia; aberta para nÃ£o assinantes. A segunda frente Ã© combater um padrÃ£o comportamental bem documentado: o brasileiro tende a decidir quanto pode se endivid",
+  "numeros": [
+   {
+    "valor": "29",
+    "rotulo": "percentual de renda comprometida com dívidas"
+   },
+   {
+    "valor": "50",
+    "rotulo": "percentual da renda anual que as famílias devem"
+   }
+  ],
+  "fonte": "Folha Mercado",
+  "categoria": "Custo de vida",
+  "publico": [
+   "CLT",
+   "Profissionais liberais",
+   "Autônomos",
+   "Aposentados",
+   "Jovens"
+  ],
+  "dor": "Aumento das dívidas pode comprometer seu orçamento mensal",
+  "angulo": "Compreender estas dinâmicas é essencial para quem busca alternativas financeiras, como as oferecidas no mercado financeiro.",
+  "gancho": "O endividamento pode ser *reduzido com educação financeira*",
+  "ideias": [
+   "Como o endividamento impacta seu dia a dia?",
+   "Dicas para evitar dívidas no seu orçamento",
+   "A importância da educação financeira na vida moderna"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "calendario",
+  "potencial": 4,
+  "status": "nova",
+  "coletadoEm": "2026-12-05T23:50:16-03:00",
+  "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/colunas/roberto-campos-neto/2026/12/o-endividamento-das-familias-diagnostico-e-saidas.shtml",
+  "publicadoEm": "2026-12-05T23:00:00-03:00",
+  "data": "2026-12-05",
+  "id": "2026-12-05-trader-14"
+ },
+ {
+  "segmento": "trader",
+  "titulo": "Aumento nas vendas sem as bets transformam mercado",
+  "resumo": "A proibição das apostas pela internet gerou um impacto positivo nas vendas de supermercados, bares e restaurantes em outubro, de acordo com as entidades do setor.",
+  "fatos": [
+   "Em outubro, vendas em supermercados cresceram 5,7% em termos reais em comparação ao ano anterior.",
+   "Esse aumento é o maior para o mês desde 2023, segundo a Abras.",
+   "Os bares e restaurantes tiveram um faturamento 8,4% maior em relação ao mesmo mês do ano passado.",
+   "A medida provisória que proibiu as apostas foi publicada em 25 de setembro de 2026.",
+   "Uma pesquisa revelou que 97% dos apostadores diminuíram ou pararam de jogar após a proibição.",
+   "71% das famílias que interromperam as apostas relataram aumento nas compras de bens essenciais."
+  ],
+  "explicacao": [
+   "A proibição das apostas online fez com que o dinheiro antes destinado aos jogos fosse redirecionado para o consumo em supermercados e restaurantes.",
+   "A queda nas transações via Pix em torno de 10% após a proibição sugere que as famílias estão ajustando seus orçamentos.",
+   "Esse fenômeno trouxe um alívio financeiro para muitos, evidenciado pelo aumento nas vendas em setores essenciais da economia."
+  ],
+  "materia": "Gostaria de receber as principais notÃ­cias do Brasil e do mundo? Gostaria de receber as principais notÃ­cias do Brasil e do mundo? Acesse seus artigos salvos em Minha Folha , sua Ã¡rea personalizada Acesse os artigos do assunto seguido na Minha Folha , sua Ã¡rea personalizada Gostaria de receber as principais notÃ­cias do Brasil e do mundo? VocÃª tem 7 acessos por dia para dar de presente. Qualquer pessoa que nÃ£o Ã© assinante poderÃ¡ ler. Assinantes podem liberar 7 acessos por dia para conteÃºdos da Folha. Supermercados, bares e restaurantes registraram aceleraÃ§Ã£o das vendas em outubro, movimento que representantes dos dois setores associam principalmente Ã reduÃ§Ã£o dos gastos das famÃ­lias com apostas pela internet. A hipÃ³tese Ã© que parte do dinheiro antes destinado Ã s bets tenha voltado a circular no comÃ©rcio e nos serviÃ§os de alimentaÃ§Ã£o. Ainda nÃ£o hÃ¡, porÃ©m, estudos mais robustos que comprovem essa transferÃªncia direta. As bets foram proibidas pela medida provisÃ³ria 1.394/2026, em 25 de setembro âe seu fim definitivo ainda depende de anÃ¡lise do Congresso. Dados do Banco Central indicaram queda imediata de cerca de 10% no nÃºmero de transaÃ§Ãµes via Pix apÃ³s o veto Ã s apostas, estabilizando-se depois em torno de -7%. Nos supermercados, o consumo cresceu 5,7% em termos reais em outubro (jÃ¡ descontada a inflaÃ§Ã£o) na comparaÃ§Ã£o com o mesmo mÃªs do ano anterior, segundo dados da AssociaÃ§Ã£o Brasileira de Supermercados (Abras) . Foi o maior aumento para outubro desde 2023. JoÃ£o Galassi, presidente da Abras, vÃª uma relaÃ§Ã£o direta entre a melhora do consumo e a reduÃ§Ã£o dos gastos com apostas online. Ele afirma que o dinheiro comprometido com os jogos poderia estar fazendo falta no orÃ§amento destinado a alimentos e outros produtos essenciais. \"Quem ignora essa realidade Ã© ignorante tambÃ©m sobre os grandes impactos negativos que as bets vinham tendo sobre as famÃ­lias brasileiras\", diz. Em 2025, as bets autorizadas receberam R$ 220,6 bilhÃµes em depÃ³sitos, segundo o MinistÃ©rio da Fazenda . Desse total, R$ 36,9 bilhÃµes representaram o saldo negativo para os apostadores e se converteram em receitas para as casas de apostas. O restante, R$ 183,7 bilhÃµes, foi destinado ao pagamento de prÃªmios e Ã oferta de bÃ´nus sacÃ¡veis âvalores promocionais que o jogador pode retirar a qualquer momento. Na alimentaÃ§Ã£o fora do lar, o faturamento de bares e restaurantes tambÃ©m apresentou crescimento em outubro. O Ã­ndice Abrasel-Stone, da AssociaÃ§Ã£o Brasileira de Bares e Restaurantes e da fintech Stone, apontou alta de 8,4% em relaÃ§Ã£o ao mesmo mÃªs do ano passado e chegou ao maior nÃ­vel da sÃ©rie histÃ³rica para o perÃ­odo. Os resultados foram mais expressivos no Nordeste (13,6%) e no Norte (10,8%). \"Nossa suposiÃ§Ã£o Ã© que a proibiÃ§Ã£o das apostas, mais o reajuste de 15% no Bolsa FamÃ­lia a partir de outubro, tenha impactado no movimento do setor, sobretudo nas regiÃµes mais carentes\", afirma Paulo Solmucci, presidente da Abrasel. \"Fomos os primeiros a criticar a legalizaÃ§Ã£o das bets no Brasil, temendo o efeito sobre o consumo\", afirma. Solmucci diz, no entanto, considerar um erro \"a proibiÃ§Ã£o, numa canetada, de uma hora para a outra, de uma atividade desse tamanho\". Pesquisa realizada por Febrafar (FederaÃ§Ã£o Brasileira das Redes Associativistas e Independentes de FarmÃ¡cias), NÃºcleo de Economia Industrial e da Tecnologia da Unicamp e Instituto Axxus aponta mudanÃ§as no comportamento dos apostadores depois da medida provisÃ³ria que restringiu as plataformas. Segundo o levantamento, 97% dos jogadores reentrevistados (apÃ³s a proibiÃ§Ã£o) disseram ter interrompido ou reduzido os jogos : 30,8% pararam e 66,2% diminuÃ­ram as apostas. Entre os que continuaram apostando, a proporÃ§Ã£o com gasto mensal acima de R$ 300,00 caiu de 29,1% para 3,9%, reduÃ§Ã£o de 25,2 pontos percentuais. A queda estaria associada Ã desconfianÃ§a dos apostadores em relaÃ§Ã£o a plataformas clandestinas. Segundo o levanta",
+  "numeros": [
+   {
+    "valor": "8,4%",
+    "rotulo": "crescimento em bares e restaurantes"
+   },
+   {
+    "valor": "5,7%",
+    "rotulo": "crescimento em supermercados"
+   }
+  ],
+  "fonte": "Folha Mercado",
+  "categoria": "Negócios",
+  "publico": [
+   "Empresários",
+   "CLT",
+   "Profissionais liberais",
+   "Autônomos",
+   "Aposentados",
+   "Jovens"
+  ],
+  "dor": "você pode perder renda ao depender só de um salário",
+  "angulo": "Entender como os mercados se adaptam a mudanças pode abrir novas oportunidades de aprendizado e renda, mostrando que o conhecimento financeiro é crucial para manter liberdade e segurança.",
+  "gancho": "O impacto das *novas regras no seu bolso*",
+  "ideias": [
+   "Como a proibição das bets mudou o comércio",
+   "A importância da flexibilidade financeira",
+   "Saiba como adaptar seu negócio à nova realidade"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "loja",
+  "potencial": 4,
+  "status": "nova",
+  "coletadoEm": "2026-12-05T23:50:16-03:00",
+  "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/proibicao-das-bets-aumentou-vendas-em-supermercados-bares-e-restaurantes-dizem-entidades.shtml",
+  "publicadoEm": "2026-12-05T23:00:00-03:00",
+  "data": "2026-12-05",
+  "id": "2026-12-05-trader-13"
+ },
+ {
+  "segmento": "trader",
+  "titulo": "Redução da jornada pode impactar seu bolso positivamente",
+  "resumo": "Estudo aponta que países com jornada de trabalho reduzida tiveram aumento no PIB per capita. A mudança reflete uma tendência positiva no mercado de trabalho e produtividade.",
+  "fatos": [
+   "Estudo de Pedro Gomes analisou 179 países: 140 reformas trabalhistas ao longo de um século.",
+   "Doze anos após a redução de jornada, o PIB per capita cresceu, em média, 6,9%.",
+   "A carga horária efetivamente trabalhada caiu apenas 2% em uma década.",
+   "Gomes alerta que o PIB não necessariamente sobe após redução de jornada.",
+   "A implementação de jornadas mais curtas pode beneficiar setores como lazer e turismo."
+  ],
+  "explicacao": [
+   "A pesquisa sugere que a redução da jornada de trabalho pode levar a um aumento na produtividade e, consequentemente, um crescimento no PIB.",
+   "Essas reformas não impactam apenas as horas trabalhadas, mas também a saúde e a satisfação dos trabalhadores.",
+   "Menos horas de trabalho podem resultar em menos faltas e maior eficiência, beneficiando tanto empresas quanto colaboradores."
+  ],
+  "materia": "Gostaria de receber as principais notÃ­cias do Brasil e do mundo? Gostaria de receber as principais notÃ­cias do Brasil e do mundo? Acesse seus artigos salvos em Minha Folha , sua Ã¡rea personalizada Acesse os artigos do assunto seguido na Minha Folha , sua Ã¡rea personalizada Gostaria de receber as principais notÃ­cias do Brasil e do mundo? VocÃª tem 7 acessos por dia para dar de presente. Qualquer pessoa que nÃ£o Ã© assinante poderÃ¡ ler. Assinantes podem liberar 7 acessos por dia para conteÃºdos da Folha. PaÃ­ses que reduziram por lei a jornada de trabalho tiveram, em mÃ©dia, ganho de PIB (Produto Interno Bruto) per capita em relaÃ§Ã£o a naÃ§Ãµes semelhantes que nÃ£o fizeram a mudanÃ§a, segundo estudo do economista portuguÃªs Pedro Gomes, da Birkbeck, instituiÃ§Ã£o de ensino da Universidade de Londres. O levantamento analisou um sÃ©culo de legislaÃ§Ã£o trabalhista , usou base de dados de 179 paÃ­ses e comparou o desempenho de 140 reformas com grupos de controle âas Ãºltimas que entraram em vigor na amostra foram aplicadas em 2019. Doze anos apÃ³s o inÃ­cio da discussÃ£o dessas leis, o PIB per capita e o PIB total dos paÃ­ses que encurtaram a jornada estavam, em mÃ©dia, 6,9% e 3,6% maiores, respectivamente, do que os do grupo de comparaÃ§Ã£o, mostra o cÃ¡lculo do pesquisador. O estudo mostra ainda que as horas efetivamente trabalhadas caÃ­ram cerca de 2% em uma dÃ©cada, menos que o corte previsto em lei, porque parte das empresas compensa a mudanÃ§a pagando horas extras. AlÃ©m disso, algumas categorias jÃ¡ praticavam jornadas menores por acordos coletivos, segundo o levantamento. Apesar disso, Gomes alerta que os dados nÃ£o mostram que o PIB necessariamente sobe apÃ³s reduÃ§Ã£o de jornada , jÃ¡ que refletem uma mÃ©dia de paÃ­ses. Os resultados mostram, por exemplo, que o PIB per capita ficou abaixo do grupo de comparaÃ§Ã£o em 43% dos episÃ³dios analisados. \"NÃ£o podemos concluir que qualquer reduÃ§Ã£o de horas aumentarÃ¡ o PIB. Ã preciso pensar em que condiÃ§Ãµes os efeitos positivos sÃ£o mais provÃ¡veis e em que condiÃ§Ãµes Ã© mais provÃ¡vel haver efeitos negativos \", diz o pesquisador. O economista foi o coordenador de um projeto-piloto para a semana de quatro dias organizado pelo governo de Portugal em 2023 com 41 empresas voluntÃ¡rias, e Ã© autor do livro \"Sexta-Feira Ã© o Novo SÃ¡bado\", lanÃ§ado no Brasil pela editora RelÃ³gio D'Ãgua. \"Historicamente, as reduÃ§Ãµes [de jornada] acontecem em ondas , e muitas servem para harmonizar as condiÃ§Ãµes de trabalho entre paÃ­ses\", aponta ele, que mapeou centenas de reduÃ§Ãµes de jornada estabelecidas por lei pelo mundo, envolvendo tanto a criaÃ§Ã£o de tetos onde nÃ£o havia regra quanto cortes em limites jÃ¡ existentes. Dessas, filtrou os episÃ³dios aprovados por motivos polÃ­ticos ou institucionais, sem relaÃ§Ã£o com o ciclo econÃ´mico. O filtro evita distorÃ§Ãµes: se um paÃ­s corta a jornada no auge de um ciclo econÃ´mico ou no fundo de uma recessÃ£o, fica difÃ­cil saber se o avanÃ§o posterior do PIB veio da lei ou apenas do movimento natural da economia . AlÃ©m disso, para cada reforma, o economista criou um \"paÃ­s virtual\", ou sintÃ©tico, formado pela mÃ©dia de naÃ§Ãµes que nÃ£o mudaram suas leis trabalhistas. Esse modelo estatÃ­stico combina economias de modo a reproduzir o nÃ­vel de renda , o ritmo de crescimento, a jornada inicial e o histÃ³rico de crises do paÃ­s reformista antes da mudanÃ§a. O objetivo foi simular como a economia teria evoluÃ­do caso a jornada nÃ£o tivesse sido encurtada. A diferenÃ§a entre o desempenho real do paÃ­s e a trajetÃ³ria desse \"gÃªmeo\" artificial ao longo dos anos seguintes revela o impacto estimado da lei. Gomes tambÃ©m fez uma outra comparaÃ§Ã£o, essa baseada em projeÃ§Ãµes locais, uma tÃ©cnica estatÃ­stica que acompanha a trajetÃ³ria econÃ´mica de um paÃ­s ano a ano apÃ³s uma mudanÃ§a. Nesse modelo, o economista descontou tendÃªncias histÃ³ricas individuais, choques globais e episÃ³dios de instabilidade polÃ­tica ou financeira. A concl",
+  "numeros": [
+   {
+    "valor": "6,9%",
+    "rotulo": "crescimento do PIB per capita"
+   }
+  ],
+  "fonte": "Folha Mercado",
+  "categoria": "Trabalho",
+  "publico": [
+   "CLT",
+   "Profissionais liberais",
+   "Autônomos"
+  ],
+  "dor": "dependência de salário pode não ser suficiente para a estabilidade",
+  "angulo": "Entender o mercado financeiro como uma alternativa à renda fixa pode abrir oportunidades para quem busca liberdade financeira.",
+  "gancho": "Como a *redução de jornada* pode melhorar seu trabalho?",
+  "ideias": [
+   "O que a redução de jornada traz para você?",
+   "Porque investir no aprendizado do mercado financeiro é crucial.",
+   "Liberdade financeira: como o mercado pode te ajudar!"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "calendario",
+  "potencial": 4,
+  "status": "nova",
+  "coletadoEm": "2026-12-05T23:50:16-03:00",
+  "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/estudo-sugere-relacao-entre-reducao-de-jornada-e-crescimento-do-pib-per-capita.shtml",
+  "publicadoEm": "2026-12-05T23:00:00-03:00",
+  "data": "2026-12-05",
+  "id": "2026-12-05-trader-12"
+ },
+ {
+  "segmento": "trader",
+  "titulo": "Trabalho em restaurantes muda: do 6x1 para 5x2 e 4x3",
+  "resumo": "Restaurantes e padarias de São Paulo já adaptaram suas escalas, reduzindo a carga horária e melhorando a retenção de funcionários. O modelo 6x1 está em extinção no setor.",
+  "fatos": [
+   "Estabelecimentos como Mocotó e Kim Confeitaria adotam escalas de 5x2 e 4x3.",
+   "Mudanças começaram a ser implementadas em 2025 e beneficiarão funcionários com novas jornadas.",
+   "O modelo atual baseado em 6x1 está previsto para acabar até 2027.",
+   "Estabelecimentos não demitiram, mas investiram em equipamentos e contratação para reorganização.",
+   "Restaurantes estão focados em melhorar a qualidade de vida do trabalhador e manter talentos."
+  ],
+  "explicacao": [
+   "A mudança nas escalas de trabalho reflete uma tentativa de adaptação ao fim do modelo 6x1, que se mostra ineficaz.",
+   "Restaurantes têm optado por novos modelos que oferecem jornadas reduzidas para atrair e manter funcionários.",
+   "Com a 5x2 e 4x3, a expectativa é de melhor produtividade e satisfação dos colaboradores, reduzindo a rotatividade."
+  ],
+  "materia": "SÃ£o Paulo Restaurantes, padarias, cafÃ©s e confeitarias da capital paulista se anteciparam ao fim da escala 6x1 e implantaram jornadas de trabalho reduzidas . Em alguns casos, a nova jornada foi estabelecida hÃ¡ mais de um ano. Em alguns, mesmo funcionando sete dias por semana, nunca houve operaÃ§Ã£o na escala 6x1 e o negÃ³cio jÃ¡ foi iniciado no modelo 5x2. A maioria oferece hoje aos funcionÃ¡rios a escala 4x3 ao menos uma vez por mÃªs. Os que ainda nÃ£o chegaram a ela miram a mudanÃ§a em 2027. A lista inclui estabelecimentos como o MocotÃ³ e o Balaio IMS (Instituto Moreira Salles), a Kim Confeitaria e a padaria Na Fila do PÃ£o . Os negÃ³cios nÃ£o precisaram demitir funcionÃ¡rios para cobrir os custos de reorganizar as jornadas, conseguiram reter talentos e estÃ£o em expansÃ£o. A mudanÃ§a, segundo os chefs e empresÃ¡rios, exige planejamento, investimentos em equipamentos, revisÃ£o de processos e, em alguns casos, novas contrataÃ§Ãµes. Na padaria Na Fila do PÃ£o , do empresÃ¡rio DiÃªgo Penido, a escala 5x2 foi implantada no inÃ­cio de 2025. Ele diz ter se antecipado ao modelo pela certeza de que a 6x1 chegaria ao final e porque nÃ£o acredita que o modelo ainda vigente no Brasil, no qual se trabalha seis dias por semana com um de folga, seja eficaz. Com 22 funcionÃ¡rios e duas unidades na regiÃ£o central da capital paulista âuma delas aberta neste anoâ, o negÃ³cio jÃ¡ reduziu para 40 horas semanais a jornada das equipes de cozinha e panificaÃ§Ã£o. No atendimento, os trabalhadores cumprem jornada de 42 horas, com escala 5x2 e, uma vez por mÃªs, tÃªm escala 4x3. Segundo Penido, a decisÃ£o tambÃ©m foi uma forma de enfrentar a rotatividade em um setor marcado pela dificuldade em reter mÃ£o de obra. Antes da mudanÃ§a, a padaria registrava saÃ­das frequentes, algumas depois de seis meses de trabalho. Com a nova escala, ele afirma ter conseguido manter profissionais que estavam com ele quando abriu o negÃ³cio, em 2021. \"A mudanÃ§a para a escala 5x2 foi um divisor de Ã¡guas. A gente comeÃ§ou a reter mais talentos e parou de ter aquele giro de funcionÃ¡rios.\" A adaptaÃ§Ã£o exigiu reorganizaÃ§Ã£o da produÃ§Ã£o. A empresa criou cronogramas diÃ¡rios para definir o volume de pÃ£es, bolos e outros produtos produzidos todos os dias, e investiu em equipamentos para acelerar tarefas. Uma fatiadora substituiu o corte manual dos pÃ£es. A laminadora aumentou de 24 para 60 a quantidade de folhados produzidos por vez. A capacidade das masseiras tambÃ©m foi ampliada. Outra medida foi concentrar a produÃ§Ã£o em uma central de 350 m Â² , responsÃ¡vel por abastecer as duas lojas âa segunda unidade tambÃ©m foi aberta neste ano. O estabelecimento passou a fechar Ã s segundas-feiras, dia reservado Ã manutenÃ§Ã£o e Ã limpeza, alÃ©m de permitir o descanso dos funcionÃ¡rios depois do movimento intenso do fim de semana. Na Kim Confeitaria, a escala 5x2 tambÃ©m nÃ£o Ã© novidade. A empresÃ¡ria Veronica Kim adotou o modelo desde a abertura do ateliÃª, hÃ¡ cerca de cinco anos. Com a mudanÃ§a para uma loja na regiÃ£o central de SÃ£o Paulo , no fim de 2023, passou a trabalhar com duas equipes em horÃ¡rios alternados para manter o funcionamento de terÃ§a a domingo, enquanto todos descansam Ã s segundas-feiras. A confeitaria tem nove funcionÃ¡rios que trabalham atualmente 42 horas semanais. Em breve, o local vai implantar jornada de 39 horas por semana, mesmo que a exigÃªncia de reduzir a carga para 40 horas seja apenas para dezembro de 2027. A ideia Ã© manter uma margem para absorver pequenos atrasos, evitar horas extras e identificar possÃ­veis problemas na operaÃ§Ã£o. \"Se tem que mudar, jÃ¡ vou mudar logo\", afirma Veronica. Renata de Aguiar, gerente da Kim Confeitaria, diz que a valorizaÃ§Ã£o dos funcionÃ¡rios Ã© o que deve orientar as decisÃµes das empresas. O local, que jÃ¡ adota a escala 5x2, estuda implementar a 4x3 em 2027, mas pretende reorganizar os turnos de atendimento e cozinha em conjunto, com possÃ­vel ampliaÃ§Ã£o da equipe. Renata afirma que a n",
+  "numeros": [
+   {
+    "valor": "22",
+    "rotulo": "funcionários da padaria Na Fila do Pão"
+   },
+   {
+    "valor": "5",
+    "rotulo": "anos de adoção da escala 5x2 na Kim Confeitaria"
+   }
+  ],
+  "fonte": "Folha Mercado",
+  "categoria": "Emprego e renda",
+  "publico": [
+   "Empresários",
+   "CLT",
+   "Profissionais liberais",
+   "Autônomos",
+   "Aposentados",
+   "Jovens"
+  ],
+  "dor": "não conseguir manter funcionários qualificados",
+  "angulo": "A adaptação dos restaurantes às novas jornadas de trabalho pode ser um exemplo de como otimizar o tempo e aumentar a renda sem depender só do salário mensal.",
+  "gancho": "Mudanças que afetam *seu salário e bem-estar*",
+  "ideias": [
+   "Nova era no trabalho em restaurantes",
+   "Reta final do modelo 6x1 é agora",
+   "Qualidade de vida no trabalho é prioritária"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "calendario",
+  "potencial": 5,
+  "status": "nova",
+  "coletadoEm": "2026-12-05T23:50:16-03:00",
+  "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/restaurantes-e-padarias-da-capital-paulista-trocam-6x1-por-5x2-e-planejam-4x3.shtml",
+  "publicadoEm": "2026-12-05T23:00:00-03:00",
+  "data": "2026-12-05",
+  "id": "2026-12-05-trader-11"
  },
  {
   "segmento": "trader",
