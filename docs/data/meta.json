@@ -1,13 +1,14 @@
 {
  "trader": {
-  "ultimaColeta": "2026-12-05T23:50:16-03:00",
+  "ultimaColeta": "2026-12-06T15:20:25-03:00",
   "novas": 4,
   "atualizadas": 0,
   "status": "ok",
-  "mensagem": "4 pauta(s) nova(s): Trabalho em restaurantes muda: do 6x1 para 5x2 e 4x3; Redução da jornada pode impactar seu bolso positivamente; Aumento nas vendas sem as bets transformam mercado.",
+  "mensagem": "4 pauta(s) nova(s): Pejotização pode gerar perda de R$ 200 bi anuais; Como o novo PL pode afetar sua conta de luz; Cesta básica: aumento impacta bolso do trabalhador.",
   "falhas": [],
   "manual": false,
   "historico": [
+   "2026-12-06T15:20:25-03:00",
    "2026-12-05T23:50:16-03:00",
    "2026-12-05T19:33:24-03:00",
    "2026-12-05T15:29:24-03:00",
@@ -18,19 +19,19 @@
    "2026-12-03T18:14:30-03:00",
    "2026-12-03T14:43:41-03:00",
    "2026-12-03T09:05:49-03:00",
-   "2026-12-02T14:05:02-03:00",
-   "2026-12-02T10:27:18-03:00"
+   "2026-12-02T14:05:02-03:00"
   ]
  },
  "vpr": {
-  "ultimaColeta": "2026-12-05T23:50:16-03:00",
-  "novas": 5,
+  "ultimaColeta": "2026-12-06T15:20:25-03:00",
+  "novas": 4,
   "atualizadas": 0,
   "status": "ok",
-  "mensagem": "5 pauta(s) nova(s): Magalu aposta em AI para transformar vendas online; Reforma tributária pode impactar seu negócio em 2028; Crescimento de microempreendedores no Brasil requer planejamento estratégico.",
+  "mensagem": "4 pauta(s) nova(s): Mercado premium de bebidas e a importância do marketing; E-commerce brasileiro deve crescer 24% no Natal de 2026; E-commerce Natal: alta de 24% no faturamento!.",
   "falhas": [],
   "manual": false,
   "historico": [
+   "2026-12-06T15:20:25-03:00",
    "2026-12-05T23:50:16-03:00",
    "2026-12-05T19:33:24-03:00",
    "2026-12-05T15:29:24-03:00",
@@ -41,8 +42,7 @@
    "2026-12-03T18:14:30-03:00",
    "2026-12-03T14:43:41-03:00",
    "2026-12-03T09:05:49-03:00",
-   "2026-12-02T14:05:02-03:00",
-   "2026-12-02T10:27:18-03:00"
+   "2026-12-02T14:05:02-03:00"
   ]
  }
 }
