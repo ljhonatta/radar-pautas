@@ -1,6 +1,365 @@
 [
  {
   "segmento": "vpr",
+  "titulo": "E-commerce deve crescer 24% no Natal de 2026",
+  "resumo": "O comércio eletrônico deverá movimentar R$ 33,34 bilhões neste Natal, com alta no volume de pedidos, mas queda no ticket médio. O planejamento é essencial para aproveitar essa oportunidade.",
+  "fatos": [
+   "Projeção da Abiacom indica movimentação de R$ 33,34 bilhões no Natal de 2026.",
+   "Crescimento de 24% em relação ao ano passado, que foi de R$ 28,82 bilhões.",
+   "Quantidade de pedidos crescerá de 38,27 milhões para 50,19 milhões.",
+   "Ticket médio deve cair de R$ 700,70 em 2025 para R$ 664,30.",
+   "Mais de 60% dos consumidores planejam comprar durante a Black Friday.",
+   "Compras de Natal estão começando cada vez mais cedo, exigindo planejamento."
+  ],
+  "explicacao": [
+   "O aumento nas vendas do e-commerce mostra que, mesmo em tempos difíceis, o setor se fortalece.",
+   "A conveniência das compras online tem atraído mais consumidores, que buscam comparar preços e condições.",
+   "As empresas precisam se adaptar a essas mudanças, planejando estoque e logística adequadamente."
+  ],
+  "materia": "Projeção mostra alta de 24% em relação ao ano passado, mas ticket médio cai O comércio eletrônico no Brasil deve movimentar R$ 33,34 bilhões durante o Natal de 2026, conforme projeção da Abiacom (Associação Brasileira Inteligência Artificial e E-commerce). Esse montante representa um crescimento de mais de 24% em relação ao mesmo período do ano anterior, quando o e-commerce faturou R$ 28,82 bilhões entre a Black Friday, que ocorreu em 23 de novembro, e o Natal, no dia 25 de dezembro. Além do faturamento, a quantidade de pedidos deve crescer, passando de 38,27 milhões no ano passado para 50,19 milhões neste ano. Entretanto, o ticket médio deve cair, com uma estimativa de R$ 664,30, contra R$ 700,70 em 2025. Fernando Mansano, presidente da Abiacom, destacou que, mesmo com a economia desafiadora, o e-commerce está se consolidando no varejo brasileiro. Ele ressaltou que a conveniência das compras pela internet tem atraído consumidores. Segundo ele, “o consumidor está cada vez mais habituado a comprar pela internet, não apenas pela comodidade, mas também pela facilidade de comparar preços, encontrar produtos e escolher as melhores condições de compra”. As expectativas são de que muitos consumidores antecipem suas compras de Natal durante a Black Friday, com mais de 60% afirmando que pretendem aproveitar as promoções de novembro. Mansano observou que “uma mudança importante que estamos observando é que as compras de Natal começam cada vez mais cedo”, exigindo das empresas planejamento de estoque e logística eficiente. As categorias de produtos que devem se destacar nas vendas de Natal incluem eletrônicos, moda e beleza, com a presença da inteligência artificial auxiliando os consumidores na busca por recomendações e comparação de preços. Portal Fala Matão – A notícia que Matão confia! Usamos cookies para melhorar sua experiência e exibir anúncios. Saiba mais",
+  "numeros": [
+   {
+    "valor": "33,34 bilhões",
+    "rotulo": "faturamento esperado no Natal"
+   },
+   {
+    "valor": "50,19 milhões",
+    "rotulo": "número de pedidos esperados"
+   },
+   {
+    "valor": "664,30",
+    "rotulo": "ticket médio estimado"
+   }
+  ],
+  "fonte": "Fala Matão",
+  "categoria": "Leis e economia",
+  "publico": [
+   "Empresários",
+   "Comércio local",
+   "Prestadores de serviço"
+  ],
+  "dor": "perda de vendas e clientes devido à falta de estratégia",
+  "angulo": "Este cenário reforça a importância de ter um site e um planejamento eficaz para atrair e reter consumidores.",
+  "gancho": "O *crescimento do e-commerce* no Natal",
+  "ideias": [
+   "Como se preparar para o Natal no e-commerce",
+   "A importância do planejamento logístico para a Black Friday",
+   "Tendências de consumo: o que esperar do Natal deste ano"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "calendario",
+  "potencial": 4,
+  "status": "nova",
+  "coletadoEm": "2026-12-06T19:33:58-03:00",
+  "url": "https://falamatao.com.br/e-commerce-deve-movimentar-r-3334-bilhoes-no-natal-diz-associacao/",
+  "publicadoEm": "2026-12-06T12:39:02-03:00",
+  "data": "2026-12-06",
+  "id": "2026-12-06-vpr-10"
+ },
+ {
+  "segmento": "vpr",
+  "titulo": "Mudança de comportamento: consumidores preferem D2C a marketplaces",
+  "resumo": "A pesquisa E-consumidor 2027 mostra a queda na preferência por marketplaces e o aumento na confiança em sites oficiais. Implicações diretas para negócios são evidentes.",
+  "fatos": [
+   "A preferência por marketplaces caiu de 74% para 64% entre os consumidores brasileiros.",
+   "33% confiam em sites oficiais para inserir dados de cartão, em comparação com 31% que confiam em marketplaces.",
+   "O frete grátis é considerado o maior motivador de compra por 44% dos entrevistados.",
+   "A pesquisa evidenciou que 46% dos brasileiros utilizam inteligência artificial no processo de compra.",
+   "O interesse por live commerce atinge 55% do público, mas muitos relataram dificuldades no checkout."
+  ],
+  "explicacao": [
+   "A pesquisa E-consumidor 2027 reflete um cenário de mudança no comportamento de compra dos brasileiros, que buscam maior segurança nas lojas próprias.",
+   "A confiança em locais oficiais está crescendo, influenciada pela necessidade de um atendimento pós-venda eficaz.",
+   "Além disso, o uso de inteligência artificial para tomada de decisão na compra está em ascensão.",
+   "Isso indica que empresas que não se adaptam a essas mudanças podem perder vendas significativas."
+  ],
+  "materia": "Nuvemshop e Opinion box divulgam resultados da pesquisa E-consumidor 2027. Dados detalham o favoritismo do frete grátis e o uso utilitário da Inteligência Artificial pelos consumidores brasileiros A Nuvemshop, plataforma de e-commerce líder na América Latina, e o Opinion Box divulgaram hoje os resultados da pesquisa E-consumidor 2027 durante o D2C Summit 2026. Com base em respostas autodeclaradas de 1.025 consumidores, o levantamento aponta o comportamento atual do e-commerce brasileiro, destacando a consolidação da segurança nos canais próprios (D2C), a reconfiguração da importância do frete e o impacto prático da Inteligência Artificial na jornada de compra. Confiança no D2C alcança marketplaces no pagamento e lidera no pós-venda Um dos principais marcos do relatório é o nível de credibilidade das lojas virtuais próprias. Atualmente, 33% dos consumidores sentem-se seguros para inserir dados de cartão de crédito no site oficial da marca, em um empate técnico estatístico com os 31% que confiam nos marketplaces. No ano anterior, o marketplace liderava este quesito com 40% ante 29%. O D2C também demonstra força no atendimento pós-venda: em casos de atrasos na entrega, 40% dos consumidores se sentem mais seguros de que resolverão o problema comprando direto no site oficial, contra apenas 33% no marketplace. A preferência declarada por compras em marketplaces também registrou queda geral, recuando de 74% para 64% na edição atual. Contudo, o desafio das lojas próprias permanece na percepção de custo: 43% dos respondentes ainda esperam encontrar a melhor promoção de um produto dentro do marketplace, contra 27% que buscam a vantagem financeira no site da marca. Frete grátis supera preço do produto na decisão O custo logístico consolidou-se como a principal métrica de conversão do e-commerce. Para 44% dos entrevistados, o frete grátis é o maior motivador de compra, ultrapassando o “preço mais baixo” (40%), que liderava a última pesquisa. A exigência por entregas gratuitas é o formato de promoção favorito, sobretudo entre a geração de mais de 50 anos, atingindo 71% de preferência. Em contrapartida, a pesquisa revela um contraste geracional: entre os jovens de 16 a 24 anos, o modelo promocional favorito é o desconto percentual, apontado por 43% desse público, número quase duas vezes maior que o registrado entre o público maduro. A pesquisa registra uma rápida adoção de novos canais de venda, com a preferência geral por redes sociais como canal de compra triplicando em um ano (de 2% para 6%). A fatia de consumidores que já comprou especificamente pelo TikTok Shop saltou de 17% para 44%, sendo que entre os jovens de 16 a 24 anos a penetração já atinge 63%. Apesar da força na descoberta de produtos, a loja virtual própria se mantém como o ambiente de segurança primário: quando encontram um produto via Instagram, Facebook ou TikTok, 40% dos consumidores preferem ser direcionados ao site oficial da loja para finalizar a transação, número superior aos 28% que preferem o checkout dentro da própria rede social. Além disso, ainda há uma barreira de confiança a ser superada, visto que 26% dos entrevistados afirmam que não se sentem seguros comprando diretamente a partir das redes sociais. Uso utilitário da inteligência artificial A inteligência artificial generativa já integra o processo de compra de 46% dos brasileiros (alta de 7 pontos percentuais em relação ao último ano). A utilização é majoritariamente racional: 48% utilizam a IA para esclarecer dúvidas técnicas e 48% para comparar vantagens e desvantagens de produtos. A automação, no entanto, não anula a demanda por atendimento humano. A pesquisa indica que 40% dos consumidores preferem aguardar em fila para falar com um humano na resolução de problemas, contra 24% que aceitam ser atendidos imediatamente por IA. Essa exigência por contato humano é mais alta justamente entre adultos jovens, na faixa dos 25 a 39 anos (47%). O estudo E-consumidor mapeou também cenários do momento atual do vare",
+  "numeros": [
+   {
+    "valor": "74 a 64",
+    "rotulo": "percentual de preferência por marketplaces"
+   },
+   {
+    "valor": "44",
+    "rotulo": "percentual que busca frete grátis"
+   }
+  ],
+  "fonte": "Confederação Nacional de Dirigentes Lojistas",
+  "categoria": "Varejo",
+  "publico": [
+   "Empresários",
+   "Comércio local",
+   "Prestadores de serviço",
+   "Profissionais liberais",
+   "Indústria"
+  ],
+  "dor": "perda de vendas para concorrentes mais adaptados",
+  "angulo": "Entender essa mudança é vital para se adequar às novas preferências do consumidor e evitar quedas em vendas.",
+  "gancho": "*Novos dados sobre comportamento* do consumidor!",
+  "ideias": [
+   "Você sabe o que seus clientes desejam?",
+   "Como a confiança nas compras online mudou?",
+   "Frete grátis: o novo segredo das vendas!"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "loja",
+  "potencial": 4,
+  "status": "nova",
+  "coletadoEm": "2026-12-06T19:33:58-03:00",
+  "url": "https://cndl.org.br/varejosa/preferencia-por-marketplaces-cai-de-74-para-64-enquanto-confianca-em-sites-oficiais-cresce/",
+  "publicadoEm": "2026-12-06T15:55:25-03:00",
+  "data": "2026-12-06",
+  "id": "2026-12-06-vpr-09"
+ },
+ {
+  "segmento": "vpr",
+  "titulo": "Como a IA transforma pagamentos e simplifica rotinas",
+  "resumo": "A nova funcionalidade de cobrança por voz em maquininhas melhora a experiência do comerciante. Essa inovação pode reduzir o tempo gasto em tarefas administrativas, aumentando a eficiência do negócio.",
+  "fatos": [
+   "Em maio de 2026, uma grande instituição financeira anunciou a integração de IA generativa às maquininhas.",
+   "O comerciante poderá cobrar valores informados por voz, facilitando pagamentos via crédito, débito ou Pix.",
+   "Estudos mostram que varejistas gastam, em média, 11 horas por semana em tarefas financeiras e burocráticas.",
+   "30% dos entrevistados consideram a conciliação de recebimentos uma das tarefas mais demoradas.",
+   "Essa inovação poderá levar as maquininhas a desempenharem um papel maior no varejo.",
+   "O uso de IA é visto como uma oportunidade de otimização para as rotinas comerciais."
+  ],
+  "explicacao": [
+   "A integração de IA às maquininhas representa uma evolução importante para o comércio, onde a cobrança se torna mais ágil e simples.",
+   "Com o recurso de voz, os lojistas poderão minimizar o tempo gasto em transações, impactando positivamente em sua produtividade.",
+   "Além disso, a redução de tarefas administrativas auxilia na melhora do atendimento ao cliente e eficiência do negócio."
+  ],
+  "materia": "ACIA ARAÇATUBA - Todos os Direitos Reservados Rights Reserved. Em maio de 2026, uma das maiores instituições financeiras do Brasil anunciou a integração de inteligência artificial generativa às maquininhas de pagamento. Com o recurso, o comerciante informa por voz o valor e a forma de pagamento, e a cobrança aparece imediatamente na tela. O tema é analisado em artigo de Norberto Maraschin Filho, vice-presidente de Negócios de Consumo e Mobilidade da Positivo Tecnologia, publicado no Olhar Digital. Na prática, o lojista diz ao equipamento quanto deseja cobrar e indica se o pagamento será por crédito, débito ou Pix. Em seguida, a cobrança surge de imediato na tela da maquininha. O comando abrange, portanto, as três modalidades mencionadas no anúncio, sem distinção quanto ao meio escolhido pelo cliente. De acordo com o artigo, a inovação, sem dúvida, simplifica a rotina da loja. O autor sustenta ainda que a possibilidade de realizar um pagamento por comando de voz já começa a transformar a relação entre comerciantes e maquininhas. Ambas as avaliações são do articulista e dizem respeito ao uso cotidiano do equipamento no estabelecimento comercial. O anúncio de maio de 2026 foi feito por uma das maiores instituições financeiras do país e tem como ponto central a inteligência artificial generativa. A tecnologia passa a integrar um aparelho que já faz parte do dia a dia de quem vende e recebe por meios eletrônicos. É nesse ponto que o texto situa a mudança: a interação com a maquininha ganha a voz como forma de comando. O artigo observa que a conciliação evidencia outro custo pouco visível na operação do varejo . Pesquisas apontam que varejistas dedicam, em média, 11 horas semanais a tarefas financeiras e burocráticas. O número oferece uma medida do esforço administrativo que acompanha a atividade comercial, além do atendimento ao cliente. Dentro desse conjunto de obrigações, a conciliação dos recebimentos estava entre as atividades mais demoradas para 30% dos entrevistados. Isso significa que quase um terço dos participantes das pesquisas incluiu essa tarefa entre as que mais consomem tempo. O dado ajuda a entender por que o assunto aparece associado à discussão sobre novas funções para as maquininhas. O estudo não quantifica a economia possível com inteligência artificial, mas dimensiona o esforço administrativo. Os números funcionam, assim, como retrato da rotina atual dos varejistas e não como projeção de ganhos com a tecnologia. A distinção é relevante para quem avalia o tema do ponto de vista da gestão de uma empresa. Segundo o artigo, a inteligência artificial permite simplificar a cobrança e abre caminho para ampliar as funções desses equipamentos na gestão do comércio. A afirmação indica que a cobrança por voz seria o primeiro passo de uma transformação mais ampla no papel da maquininha. O texto apresenta essa perspectiva como possibilidade, sem tratá-la como fato já consumado. A tese combina dois elementos presentes na análise. De um lado, há o recurso já anunciado, que permite cobrar por comando de voz. De outro, há o conjunto de tarefas financeiras e burocráticas que continua a ocupar parte relevante do tempo dos varejistas, conforme as pesquisas citadas. É a união dessas duas frentes que sustenta o tema central do artigo: a inteligência artificial como ponto de partida para que as maquininhas assumam um papel maior no varejo. Para empresários e comerciantes, a discussão envolve tanto a agilidade no momento da venda quanto o trabalho que se estende após o pagamento. Norberto Maraschin Filho é colunista do Olhar Digital e ocupa o cargo de vice-presidente de Negócios de Consumo e Mobilidade da Positivo Tecnologia. O veículo informa que as opiniões do artigo não representam, necessariamente, a opinião do Olhar Digital. A ressalva é importante para a leitura das avaliações sobre simplificação da rotina e ampliação de funções, que pertencem ao autor. Os elementos de caráter objetivo, por sua vez, são o anúncio feito em maio de",
+  "numeros": [
+   {
+    "valor": "11 horas",
+    "rotulo": "tempo médio semanal dedicado a tarefas administrativas"
+   },
+   {
+    "valor": "30%",
+    "rotulo": "percentual de varejistas que acham a conciliação demorada"
+   }
+  ],
+  "fonte": "Acia Araçatuba",
+  "categoria": "Inteligência artificial",
+  "publico": [
+   "Empresários",
+   "Comércio local",
+   "Prestadores de serviço"
+  ],
+  "dor": "Tempo excessivo gasto em tarefas administrativas",
+  "angulo": "A adoção dessa tecnologia pode melhorar sua operação e relacionamento com clientes, mostrando a importância de investir em soluções de gestão e automação.",
+  "gancho": "Transforme sua maquininha com *comando de voz*",
+  "ideias": [
+   "IA nas vendas: menos tempo, mais lucro!",
+   "Prepare-se para a cobrança por *voz*!",
+   "Transformação no varejo: descubra como!"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels"
+  ],
+  "cena": "funil",
+  "potencial": 4,
+  "status": "nova",
+  "coletadoEm": "2026-12-06T19:33:58-03:00",
+  "url": "https://aciara.com.br/inteligencia-artificial-passa-permitir-cobranca-por-voz-em-maquininhas/",
+  "publicadoEm": "2026-12-06T17:10:28-03:00",
+  "data": "2026-12-06",
+  "id": "2026-12-06-vpr-08"
+ },
+ {
+  "segmento": "vpr",
+  "titulo": "Meta lança IA que pode revolucionar o e-commerce",
+  "resumo": "A nova IA, Muse, da Meta, promete impactar o comércio eletrônico brasileiro, colocando empresas tradicionais em alerta. A inovação traz desafios e oportunidades no setor.",
+  "fatos": [
+   "O Muse foi lançado no Brasil, permitindo navegação em sites e comparação de produtos pelo WhatsApp.",
+   "Atualmente, o comércio eletrônico brasileiro deve movimentar R$ 472 bilhões em 2026.",
+   "As vendas on-line no varejo cresceram de 4% em 2016 para 13,8% em 2023.",
+   "24 empresas já estão integradas ao Muse, mas Mercado Livre e Amazon não estão entre elas.",
+   "Mercado Livre e Amazon juntas respondem por 54% do comércio eletrônico brasileiro.",
+   "A utilização de ferramentas de IA aumentou as visitas a sites de varejo em 203% nos EUA entre junho de 2025 e maio de 2026.",
+   "Taxas de conversão por visitantes da IA são 54% superiores às de usuários comuns."
+  ],
+  "explicacao": [
+   "A Meta lançou o Muse para melhorar a experiência de compra dos consumidores, especialmente pela popularidade do WhatsApp no Brasil.",
+   "Essa tecnologia torna a jornada de compra mais interativa, ajudando na comparação de preços e na realização de transações.",
+   "Com Mercado Livre e Amazon fora da lista de parceiros, a IA pode aumentar a concorrência ao facilitar o acesso a produtos de várias marcas."
+  ],
+  "materia": "Muse chega ao país integrado ao WhatsApp e já nasce com parcerias com 24 empresas, mas ausência de Mercado Livre e Amazon chama a atenção; BTG vê disputa pelo controle da relação com o consumidor A disputa pelo comércio eletrônico brasileiro pode ganhar um novo protagonista — e ele não é exatamente uma varejista. A Meta, dona do WhatsApp , Facebook e Instagram , lançou no Brasil o Muse, seu agente pessoal de inteligência artificial (IA) , que promete ir além de responder perguntas e passa a atuar diretamente na jornada de compra dos consumidores. Disponível em português pelo WhatsApp, em aplicativo próprio para iOS e Android e também na versão web, o Muse consegue navegar por sites, comparar produtos e preços, consultar estoques, acompanhar entregas, organizar viagens e até executar transações, desde que o usuário autorize. A ferramenta chega ao país menos de três meses depois de sua estreia nos Estados Unidos, em setembro, e após a expansão para Singapura e Austrália. Segundo o BTG Pactual , o lançamento coloca o Brasil em posição especialmente interessante para a estratégia da Meta, diante da popularidade do WhatsApp, da familiaridade dos consumidores com compras por conversa e da infraestrutura de pagamentos digitais já estabelecida no país. O banco estima que o comércio eletrônico brasileiro movimentará R$ 472 bilhões em 2026. A participação das vendas on-line no varejo doméstico também vem crescendo: saiu de aproximadamente 4% em 2016 para uma projeção de 13,8% neste ano. Na avaliação dos analistas, o Muse pode adicionar uma nova camada de intermediação ao setor, alterando a maneira como os consumidores encontram produtos, comparam ofertas e decidem onde comprar. Um dos pontos que mais chamaram a atenção do BTG no lançamento brasileiro foi a quantidade de empresas que já integram o ecossistema comercial da Meta. Queridinha do Barsi, Paranapanema (PMAM3) enfrenta resistência de acionistas para grupamento de ações; veja o que está em jogo Vale (VALE3) com desconto de 35%: BB-BI volta a recomendar a compra da mineradora. Vem dividendo aí? Ao todo, são 24 parceiros e grupos empresariais, incluindo companhias acompanhadas pelo banco. Entre os nomes estão Magazine Luiza (MGLU3), Shopee, Lojas Renner (LREN3), Riachuelo (RIAA3), Grupo Boticário, Natura (NATU3), Avon, Carrefour Brasil, Rappi, RD Saúde (RADL3), Decolar, CVC (CVCB3), Localiza (RENT3) e Movida (MOVI3). A VTEX também participa das integrações, conectando marcas como C&A, Asics, Pague Menos, Whirlpool e Electrolux à plataforma. As funcionalidades ainda variam de acordo com cada parceria e estão sendo disponibilizadas gradualmente. Entre as possibilidades estão a descoberta de produtos, consulta de disponibilidade em estoque, reservas e conclusão de compras. Mas há duas ausências importantes na lista inicial: Mercado Livre (MELI) e Amazon . Juntas, as duas plataformas respondem por aproximadamente 54% do volume bruto de mercadorias (GMV) do comércio eletrônico brasileiro, considerando também as transações internacionais, segundo estimativas do BTG. O Mercado Livre representa 42% desse mercado, enquanto a Amazon responde por 12%. A Shopee, por sua vez, tem participação estimada em 17%. A ausência de integrações oficiais não significa necessariamente que o Muse esteja impedido de acessar os sites das duas companhias por meio de seu próprio navegador. Ainda assim, para o BTG, a decisão evidencia uma discussão estratégica cada vez mais importante: até que ponto os marketplaces devem permitir que agentes de inteligência artificial de terceiros conduzam as compras de seus clientes? A aposta da Meta não parte do zero. Nos Estados Unidos, o Muse apresentou uma rápida expansão desde o lançamento. Dados da Similarweb citados pelo BTG mostram que o número de usuários ativos diários (DAUs) passou de aproximadamente 250 mil em 17 de setembro para 1,4 milhão em 25 de setembro e 2,1 milhões em 5 de outubro. Estimativas mais recentes da Sensor Tower apontam que a ferramenta alcançou 6,",
+  "numeros": [
+   {
+    "valor": "472 bilhões",
+    "rotulo": "movimentação do e-commerce em 2026"
+   },
+   {
+    "valor": "54%",
+    "rotulo": "participação do Mercado Livre e Amazon no e-commerce brasileiro"
+   }
+  ],
+  "fonte": "Seu Dinheiro",
+  "categoria": "Leis e economia",
+  "publico": [
+   "Empresários",
+   "Comércio local",
+   "Indústria"
+  ],
+  "dor": "perder participação de mercado para novas tecnologias",
+  "angulo": "A exigência por um site otimizado e a gestão eficaz nas redes sociais se tornam cruciais nessa nova era de compra impulsionada por IA.",
+  "gancho": "Explorando o *futuro das compras online*",
+  "ideias": [
+   "Muse: a nova revolução das compras online!",
+   "Como a IA pode afetar seu comércio?",
+   "Seu e-commerce está preparado para a competição?"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "funil",
+  "potencial": 5,
+  "status": "nova",
+  "coletadoEm": "2026-12-06T19:33:58-03:00",
+  "url": "https://www.seudinheiro.com/2026/empresas/mercado-livre-meli34-e-amazon-na-mira-meta-lanca-ia-que-promete-mudar-o-jeito-de-comprar-on-line-e-ja-ameaca-gigantes-do-varejo-bdap/",
+  "publicadoEm": "2026-12-06T17:10:00-03:00",
+  "data": "2026-12-06",
+  "id": "2026-12-06-vpr-07"
+ },
+ {
+  "segmento": "vpr",
+  "titulo": "Inteligência Artificial vai transformar o mercado de trabalho até 2032",
+  "resumo": "A IA pode criar 89 milhões de empregos até 2032, mas 1 em cada 7 trabalhadores pode ser deixado para trás. Habilidades em IA são essenciais para a adaptação ao mercado.",
+  "fatos": [
+   "A economia mundial pode criar 89 milhões de empregos líquidos até 2032.",
+   "Um em cada sete trabalhadores corre o risco de ser deixado para trás devido à IA.",
+   "A IA vai gerar 19 milhões de novos postos e deslocar 18 milhões de empregos em todo o mundo.",
+   "Serão criados 217 milhões de empregos, mas 128 milhões podem desaparecer até 2032.",
+   "64% dos trabalhadores precisarão de treinamento, mas 14% provavelmente não o receberão."
+  ],
+  "explicacao": [
+   "O relatório do Fórum Econômico Mundial destaca como a IA está mudando a dinâmica do mercado de trabalho.",
+   "Empresas precisam treinar suas equipes para evitar a perda de talentos essenciais.",
+   "As profissões mais afetadas incluem trabalhos em tecnologia e nos setores de energia e saúde."
+  ],
+  "materia": "A economia mundial pode criar 89 milhões de novos empregos líquidos até 2032, mas um em cada sete trabalhadores corre o risco de ser deixado para trás, sobretudo por causa da Inteligência Artificial (IA), de acordo com estudo do Fórum Econômico Mundial (WEF, na sigla em inglês) publicado neste fim de semana. A IA é o que mais vai impulsionar a criação de vagas, com 19 milhões de novos postos, e o deslocamento, com 18 milhões de empregos no período, acima do que qualquer outra tendência, aponta o estudo. Até 2032 podem ser criados 217 milhões de empregos na economia mundial , mas outros 128 milhões podem deixar de existir, o que dá o ganho líquido de 89 milhões de vagas, segundo o relatório. “A alfabetização em IA ocupa o primeiro lugar entre as habilidades identificadas como essenciais hoje”, ressalta o documento. Em segundo lugar também estão habilidades ligadas a IA, automação e aplicação de dados. Além da IA, os empregadores enfrentam “pressões convergentes”: 63% dos entrevistados na pesquisa citam tendências de pelo menos três de cinco áreas afetando os empregos – tecnologia, geopolítica, economia, demografia e energia. Os empregadores estimam que 64 em cada 100 trabalhadores precisarão de treinamento e 14 – ou um em cada sete – provavelmente não o receberão, em comparação com 59 e 11, respectivamente do relatório de 2025. O relatório do WEF também mapeia as 15 profissões com empregos em declínio e outras 15 com tendência de crescimento. No primeiro grupo estão, nesta ordem, caixas (de lojas e supermercados), encarregados de registros de material e controle de estoque e assistentes administrativos. Já entre as profissões que mais crescem em importância são em áreas ligadas a tecnologia e transição energética, incluindo especialistas em IA e engenheiros de energia solar e ambientais. Mas em número absoluto, mais vagas serão criadas nos trabalhos de linha de frente: trabalhadores agrícolas (12 milhões de empregos a mais), construção civil (10 milhões) e enfermeiros (8 milhões). “Os empregadores e governos precisam ampliar o acesso ao treinamento, e eles precisam começar agora, porque a tecnologia está mudando o mercado de trabalho em uma velocidade sem precedentes”, afirma a chefe do Centro para a Nova Economia e Sociedade do Fórum Econômico Mundial, Sriram Gutta. Na transição do mercado de trabalho, quase seis em cada 10 empregadores planejam redesenhar os empregos para que os funcionários realizem tarefas diferentes. O relatório chamado de “Futuro dos Empregos 2026” do Fórum Econômico Mundial reuniu as expectativas de mais de 1.500 empregadores de vários países para o período de 2027 a 2032. O estudo é anual está em sua sexta edição, e conta com a colaboração de nomes como LinkedIn, ADP e Nvidia. Com informações de Estadão Conteúdo (Altamiro Silva Junior). Imagem: Envato Leia diariamente as notícias mais impactantes sobre varejo, consumo, franquias, shopping center e foodservice, entre outros temas, no Brasil e no mundo.",
+  "numeros": [
+   {
+    "valor": "89 milhões",
+    "rotulo": "novos empregos líquidos até 2032"
+   },
+   {
+    "valor": "19 milhões",
+    "rotulo": "novos postos devido à IA"
+   },
+   {
+    "valor": "18 milhões",
+    "rotulo": "empregos deslocados pela IA"
+   },
+   {
+    "valor": "64%",
+    "rotulo": "trabalhadores que precisarão de treinamento"
+   }
+  ],
+  "fonte": "Mercado & Consumo",
+  "categoria": "Inteligência artificial",
+  "publico": [
+   "Empresários",
+   "Comércio local",
+   "Prestadores de serviço",
+   "Profissionais liberais",
+   "Indústria"
+  ],
+  "dor": "medo de não acompanhar as mudanças e perder talentos",
+  "angulo": "A transformação no mercado mostra que investir em tecnologia e treinamento é essencial para a sustentabilidade do negócio e na retenção de talentos.",
+  "gancho": "A *Inteligência Artificial* vai mudar tudo!",
+  "ideias": [
+   "Se prepare para o futuro do trabalho",
+   "Como a IA pode beneficiar sua empresa?",
+   "A importância de treinar sua equipe"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "calendario",
+  "potencial": 5,
+  "status": "nova",
+  "coletadoEm": "2026-12-06T19:33:58-03:00",
+  "url": "https://mercadoeconsumo.com.br/06/12/2026/tecnologia/wef-ia-e-o-que-mais-vai-criar-e-deslocar-empregos-ate-2032/",
+  "publicadoEm": "2026-12-06T16:56:55-03:00",
+  "data": "2026-12-06",
+  "id": "2026-12-06-vpr-06"
+ },
+ {
+  "segmento": "vpr",
+  "titulo": "Como a IA transforma compras na ceia de Natal",
+  "resumo": "A Inteligência Artificial se torna essencial nas compras de Natal, com 80% dos consumidores pesquisando online. Entenda seu impacto nas vendas e no comportamento do consumidor.",
+  "fatos": [
+   "Oito em cada dez consumidores realizam pesquisas online antes de comprar.",
+   "50 milhões de brasileiros, 32% da população conectada, já usam IA.",
+   "93% já usaram IA em alguma atividade do dia a dia.",
+   "A busca por \"ceia de Natal simples\" gera 9,9 mil consultas, e \"ceia de Natal completa\" 6,6 mil.",
+   "77% dos consumidores preferem avaliações de pessoas comuns em vez de influenciadores."
+  ],
+  "explicacao": [
+   "O uso crescente de IA no Brasil está mudando o comportamento do consumidor, que agora busca soluções mais personalizadas.",
+   "Consumidores fazem perguntas mais específicas, levando a respostas que consideram contexto e necessidades individuais.",
+   "Marcas que utilizam IA, como Qualy e Sadia, estão se adaptando para oferecer suporte ao planejamento das festas de fim de ano."
+  ],
+  "materia": "Oito em cada dez consumidores pesquisam online antes de comprar. Estudo do Connections Lab, núcleo de inteligência de e análise de tendências de mercado da MBRF , revela como a Inteligência Artificial ganha espaço nos preparativos para as comemorações de fim de ano. Os resultados apontam novas demandas de consumo que orientam as iniciativas da companhia para o Natal e o Ano-Novo. Nos buscadores tradicionais, as dúvidas giram em torno do que fazer, como preparar e onde comprar. Na IA, as consultas incluem contexto e critérios mais específicos. Com respostas personalizadas, essas ferramentas apoiam o planejamento das festas e participam dos preparativos de uma das principais celebrações do calendário brasileiro. A mudança acompanha o crescimento do uso de IA no Brasil. Os dados reunidos no estudo apontam que 50 milhões de brasileiros já utilizam IA, o equivalente a 32% da população conectada à internet, enquanto 93% já recorreram à inteligência artificial em alguma atividade da rotina. Nesse cenário, ferramentas como o ChatGPT dividem espaço com os buscadores, redes sociais e sites especializados como fontes de informação para os que se organizam para o fim de ano. Um novo jeito de organizar a ceia A influência desses canais se estende por diferentes momentos da preparação das festas. Nas buscas analisadas pelo estudo, “ceia de Natal simples” registra volume estimado de 9,9 mil, enquanto “ceia de Natal completa” chega a 6,6 mil. Entre as perguntas, “o que fazer ceia de Natal” soma 5,4 mil buscas estimadas e “o que servir ceia de Natal”, 2,4 mil. Com a IA, essas dúvidas assumem outra dinâmica. Nas ferramentas de Inteligência Artificial, o estudo traz que as consultas reúnem diferentes critérios em uma mesma pergunta, como ingredientes disponíveis, orçamento, restrições alimentares e prazo de entrega. Esse formato permite que o consumidor apresente detalhes sobre o que procura e receba respostas mais contextualizadas. A qualidade dessas respostas também está relacionada às fontes consultadas pela tecnologia. Segundo o estudo, conteúdos de usuários, fóruns e veículos editoriais representam 60% das fontes citadas pela tecnologia. O levantamento aponta ainda que 77% dos consumidores preferem avaliações de pessoas comuns às de influenciadores, indicando a importância das experiências compartilhadas na escolha de produtos. MBRF apresenta IA própria ao consumidor Essa mudança de comportamento se refletiu em novas soluções desenvolvidas pelas marcas da MBRF. Por meio do chatbot Qualy Lovers e da ferramenta Leitura da Geladeira, Qualy, Sadia e Perdigão utilizam IA para sugerir receitas com os ingredientes disponíveis na casa do consumidor. Ao enviar fotos, áudios, textos e vídeos com os itens disponíveis na geladeira, freezer ou despensa, o usuário recebe sugestões de receitas. As ferramentas aproximam as marcas do consumidor e estimulam novas formas de experimentar seus produtos. “O que os dados mostram é que o consumidor não busca apenas inspiração para a ceia. Ele procura respostas práticas sobre o que servir e como se preparar para diferentes cenários. A IA amplia essas possibilidades ao considerar o contexto das consultas. Para o setor de alimentos, entender esse comportamento é essencial para desenvolver um portfólio que atenda às mais variadas ocasiões e aos diferentes hábitos de consumo”, disse Luiz Franco, diretor de Marketing e Inovação da MBRF. Uma jornada que vai além da compra A organização da ceia não termina na escolha dos produtos. O preparo, a apresentação dos pratos e o compartilhamento de receitas e experiências geram novas buscas e inspirações. Ao longo dessa jornada, conteúdos culinários são consultados em diferentes momentos, enquanto ferramentas de IA facilitam a busca por respostas. O movimento cresce com a proximidade das festas. Dados do Google Trends mostram que as buscas por “ceia de Natal”, “ceia Ano Novo” e “Chester” atingem o pico em dezembro. Nesse cenário, o desafio para as marcas será garantir que informa",
+  "numeros": [
+   {
+    "valor": "80%",
+    "rotulo": "consumidores que pesquisam online"
+   },
+   {
+    "valor": "50 milhões",
+    "rotulo": "usuários de IA no Brasil"
+   },
+   {
+    "valor": "9,9 mil",
+    "rotulo": "buscas por 'ceia de Natal simples'"
+   }
+  ],
+  "fonte": "Mercado & Consumo",
+  "categoria": "Consumo",
+  "publico": [
+   "Comércio local",
+   "Restaurantes"
+  ],
+  "dor": "perder vendas se não se adaptar às novas demandas",
+  "angulo": "À medida que a IA influencia o comportamento do consumidor, empresas precisam se atualizar. Um site bem estruturado e estratégias de marketing digital são essenciais para se destacar.",
+  "gancho": "Descubra como *IA pode otimizar suas vendas*",
+  "ideias": [
+   "A importância da IA nas vendas de Natal",
+   "Como adaptar seu negócio com IA",
+   "Estratégias de marketing digital para as festas"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "celular",
+  "potencial": 5,
+  "status": "nova",
+  "coletadoEm": "2026-12-06T19:33:58-03:00",
+  "url": "https://mercadoeconsumo.com.br/06/12/2026/noticias/ia-vira-ferramenta-que-ajuda-brasileiro-a-economizar-na-ceia-de-natal/",
+  "publicadoEm": "2026-12-06T17:00:09-03:00",
+  "data": "2026-12-06",
+  "id": "2026-12-06-vpr-05"
+ },
+ {
+  "segmento": "vpr",
   "titulo": "Apostadores estão agora nas prateleiras dos supermercados",
   "resumo": "Uma nova pesquisa revela que a proibição das apostas on-line pode ter redirecionado o consumo no Brasil. Supermercados e restaurantes já sentem o impacto positivo nas vendas.",
   "fatos": [
@@ -235,6 +594,597 @@
   "publicadoEm": "2026-12-06T15:00:35-03:00",
   "data": "2026-12-06",
   "id": "2026-12-06-vpr-01"
+ },
+ {
+  "segmento": "trader",
+  "titulo": "Salário mínimo sobe para R$ 1.744 em 2027",
+  "resumo": "O salário mínimo deverá ser alterado para R$ 1.744 a partir de 1º de janeiro de 2027, representando um aumento no poder de compra, mas impactando diversas obrigações no mercado.",
+  "fatos": [
+   "O salário mínimo pode subir de R$ 1.621 para R$ 1.744 em janeiro de 2027.",
+   "Essa estimativa depende da inflação e do PIB de 2025.",
+   "O reajuste resulta em um aumento de R$ 123.",
+   "A mudança afetará milhões de trabalhadores com salários ou benefícios atrelados ao mínimo.",
+   "62,5% dos benefícios do INSS são calculados com base no salário mínimo."
+  ],
+  "explicacao": [
+   "A projeção de aumento está ligada à valorização do piso nacional iniciada em 2023.",
+   "O novo valor, se confirmado, terá impacto direto em pagamentos e obrigações trabalhistas e previdenciárias.",
+   "A mudança pode oferecer maior segurança financeira, mas também indica a necessidade de adaptação dos empresários aos novos custos e cálculos."
+  ],
+  "materia": "O salário mínimo brasileiro poderá subir dos atuais R$ 1.621 para aproximadamente R$ 1.744 a partir de 1º de janeiro de 2027, caso se confirme a projeção atualizada pelo governo federal. A estimativa considera a revisão do crescimento econômico de 2025 e a política de valorização do piso nacional, que combina a inflação acumulada com o resultado do Produto Interno Bruto (PIB) de dois anos anteriores. O valor definitivo, porém, ainda depende da divulgação do Índice Nacional de Preços ao Consumidor (INPC) de novembro de 2026 e da publicação de um decreto presidencial. A previsão representa um aumento de R$ 123 em relação ao piso vigente e poderá alterar os rendimentos de milhões de brasileiros que recebem o mínimo ou têm benefícios e pagamentos vinculados a ele. O reajuste também interfere em despesas do governo e em obrigações trabalhistas, previdenciárias e tributárias calculadas com base no valor nacional. Apesar da estimativa já estar próxima da definição, o montante ainda pode sofrer alterações até o encerramento do cálculo oficial. A previsão é que o salário mínimo de R$ 1.744 entre em vigor em 1º de janeiro de 2027, data que marca o início da aplicação do novo piso nacional. Para trabalhadores contratados pelo regime da Consolidação das Leis do Trabalho (CLT), o reajuste será considerado na remuneração referente ao primeiro mês do ano, cujo pagamento normalmente ocorre até o quinto dia útil de fevereiro. A mudança também alcança aposentadorias, pensões e outros benefícios previdenciários vinculados ao salário mínimo. Os pagamentos do Instituto Nacional do Seguro Social (INSS) seguem calendário próprio, organizado conforme o valor do benefício e o número final do cartão, sem considerar o dígito verificador. Por isso, embora o novo piso passe a valer em janeiro, parte dos segurados receberá o valor atualizado de acordo com as datas estabelecidas para os depósitos. O Benefício de Prestação Continuada (BPC), destinado a idosos com 65 anos ou mais e pessoas com deficiência que atendam aos critérios legais de renda e elegibilidade, também corresponde a um salário mínimo. Como consequência, o valor mensal do benefício acompanha o reajuste do piso nacional. Diferentemente da aposentadoria, o BPC é assistencial e não exige contribuição prévia à Previdência Social. O aumento ainda repercute em outros pagamentos e contribuições que utilizam o mínimo como referência, como o valor mínimo do seguro-desemprego e a contribuição previdenciária dos microempreendedores individuais (MEIs). No caso do abono salarial PIS/Pasep, o piso também serve de referência para o cálculo do pagamento, respeitadas as regras de acesso ao programa e o tempo trabalhado no período considerado. A projeção de R$ 1.744 está relacionada à política de valorização do salário mínimo retomada em 2023, durante o terceiro mandato do presidente Luiz Inácio Lula da Silva. O modelo prevê a reposição da inflação medida pelo INPC acumulado em 12 meses até novembro, somada à variação do PIB registrada dois anos antes do reajuste. A proposta busca preservar o poder de compra dos trabalhadores e permitir ganhos reais quando a economia apresenta crescimento. Para o cálculo de 2027, entra na conta o desempenho da economia brasileira em 2025. Inicialmente, a proposta orçamentária enviada pelo governo ao Congresso Nacional considerava uma estimativa de R$ 1.741 para o salário mínimo. A previsão foi revista depois que o Instituto Brasileiro de Geografia e Estatística (IBGE) atualizou o crescimento do PIB de 2025, de 2,3% para 2,5%. Com a revisão, a expectativa para o piso nacional passou a aproximadamente R$ 1.744. O resultado incorpora o limite de ganho real previsto nas regras fiscais em vigor, que restringem a parcela de aumento acima da inflação a uma faixa entre 0,6% e 2,5%. Assim, mesmo com um crescimento econômico superior ao limite estabelecido, o percentual considerado para a valorização real não ultrapassa o teto. A inflação, por sua vez, ainda precisa ser fechada para que",
+  "numeros": [
+   {
+    "valor": "123",
+    "rotulo": "aumento em reais no salário mínimo"
+   },
+   {
+    "valor": "62,5%",
+    "rotulo": "percentual de benefícios atrelados ao salário mínimo"
+   }
+  ],
+  "fonte": "Brasil Fora da Caverna",
+  "categoria": "Emprego e renda",
+  "publico": [
+   "CLT",
+   "Aposentados",
+   "Profissionais liberais",
+   "Autônomos"
+  ],
+  "dor": "Receber menos do que precisa para viver decentemente",
+  "angulo": "Investir no mercado financeiro pode ser uma saída para aumentar sua renda, independente do salário.",
+  "gancho": "*Salário mínimo pode subir*; veja o que isso significa!",
+  "ideias": [
+   "Entenda a previsão do salário mínimo para 2027",
+   "Como o aumento do mínimo impactará sua vida financeira",
+   "Prepare-se para o reajuste do salário mínimo"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "calendario",
+  "potencial": 3,
+  "status": "nova",
+  "coletadoEm": "2026-12-06T19:33:58-03:00",
+  "url": "https://brasilforadacaverna.com.br/salario-minimo-2027/",
+  "publicadoEm": "2026-12-06T18:22:25-03:00",
+  "data": "2026-12-06",
+  "id": "2026-12-06-trader-14"
+ },
+ {
+  "segmento": "trader",
+  "titulo": "Lula apresenta olho após cirurgia; quais os impactos?",
+  "resumo": "O presidente Lula passou por uma cirurgia nas pálpebras e revelou detalhes em uma transmissão ao vivo. Embora a situação seja pessoal, pode impactar em sua agenda política e econômica.",
+  "fatos": [
+   "Lula, 81 anos, fez uma cirurgia de blefaroplastia no dia 5 de dezembro de 2026.",
+   "Ele mostrou a região dos olhos após a operação durante uma live com André Janones.",
+   "O procedimento foi realizado no Hospital Sírio-Libanês, em São Paulo.",
+   "O presidente afirmou ter removido 5 manchas de pele e estar livre de câncer.",
+   "Lula também brincou sobre uma luta imaginária com Mike Tyson, destacando seu passado no boxe."
+  ],
+  "explicacao": [
+   "A cirurgia de Lula pode ser interpretada como um reflexo de sua saúde e, consequentemente, influenciar a percepção pública sobre sua liderança.",
+   "Mudanças em sua saúde podem afetar a continuidade de projetos e propostas do governo, impactando a economia e os negócios.",
+   "Embora os efeitos diretos da cirurgia sejam pessoais, a instabilidade em sua imagem pode gerar insegurança para empresários e investidores."
+  ],
+  "materia": "Em transmissão com Janones, presidente exibiu região avermelhada das pálpebras e brincou ao falar que treinou boxe na juventude O presidente Luiz Inácio Lula da Silva (PT), 81 anos, tirou os óculos escuros durante uma transmissão ao vivo neste domingo (6.dez.2026) e mostrou a região dos olhos, um dia depois de passar por uma cirurgia nas pálpebras. Em tom de brincadeira, disse que havia enfrentado o ex-boxeador Mike Tyson e levado a pior na luta. “Eu vi que o Mike Tyson veio ao Brasil, passou uma semana aqui e eu tinha resolvido desafiar o Mike Tyson pra uma luta de boxe. […] E aí eu fui lutar. Ó o que ele me fez o olho. Ele me arrebentou” , afirmou. A brincadeira foi durante uma live com o deputado federal André Janones (Rede-MG). Lula apareceu inicialmente de óculos escuros, usados para esconder as marcas do procedimento realizado no sábado (5.dez), no Hospital Sírio-Libanês, em São Paulo. A cirurgia foi uma blefaroplastia, uma operação plástica para retirar o excesso de pele das pálpebras. O presidente também contou que treinou boxe por quase um ano e meio, quando tinha 17 anos, e que era peso-galo. Disse ainda que tinha a mão esquerda forte e perdeu um dedo depois de dar um soco em um adversário. “Se eu fosse lutar com o Mike, seria capaz de eu ganhar dele. Porque eu lutei boxe ”, declarou. A cirurgia foi no sábado foi uma blefaroplastia, procedimento para retirar o excesso de pele das pálpebras. Durante a internação, Lula também passou pela retirada de lesões na pele. Na transmissão, o presidente explicou que retirou 5 manchas do corpo e afirmou estar livre de câncer de pele . Também recomendou que as pessoas usem protetor solar e observem o surgimento de novas manchas. a) Para receber as informações solicitadas, você nos autoriza a usar o seu nome, endereço de e-mail e/ou telefone e assuntos de interesse (a depender da opção assinalada e do interesse indicado). Independentemente da sua escolha, note que o Poder360 poderá lhe contatar para assuntos regulares. b) Caso não deseje oferecer o seu consentimento para as divulgações do Poder360, é possível seguir sem receber as informações assinaladas acima. Você poderá, a qualquer momento, se descadastrar de nossos contatos ou revogar o consentimento dado abaixo pelos nossos canais de atendimento. c) O Poder360 garantirá o exercício de quaisquer direitos e prerrogativas de proteção de dados pessoais em conformidade com a Lei 13.709/2018. Mais informações, leia nossa Política de Privacidade . O Poder360 enviou um e-mail para você confirmar a inscrição. Clique no link enviado para o seu e-mail para concluir o cadastro. Não chegou ainda? Dê uma olhada na caixa de spam se a mensagem não tiver aparecido em alguns minutos.",
+  "numeros": [
+   {
+    "valor": "5",
+    "rotulo": "manchas removidas"
+   },
+   {
+    "valor": "81",
+    "rotulo": "anos de Lula"
+   }
+  ],
+  "fonte": "Poder360",
+  "categoria": "Negócios",
+  "publico": [
+   "Empresários",
+   "CLT"
+  ],
+  "dor": "incerteza sobre a continuidade de políticas e projetos",
+  "angulo": "Entender o cenário financeiro exige acompanhar líderes como Lula. Uma habilidade financeira pode oferecer segurança em momentos de incerteza.",
+  "gancho": "Como *saúde instável* impacta sua vida financeira?",
+  "ideias": [
+   "Como a saúde do governo afeta sua renda?",
+   "O que a recuperação de Lula significa para a economia?",
+   "Saúde do líder e suas consequências nos negócios"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Stories"
+  ],
+  "cena": "calendario",
+  "potencial": 3,
+  "status": "nova",
+  "coletadoEm": "2026-12-06T19:33:58-03:00",
+  "url": "https://www.poder360.com.br/poder-gente/lula-mostra-olho-depois-de-cirurgia-veja-video/",
+  "publicadoEm": "2026-12-06T19:07:08-03:00",
+  "data": "2026-12-06",
+  "id": "2026-12-06-trader-13"
+ },
+ {
+  "segmento": "trader",
+  "titulo": "Grau de investimento: caminho para recuperação econômica",
+  "resumo": "O futuro ministro da Fazenda, Luiz Carlos Trabuco, busca recuperar o grau de investimento até 2030. Um ajuste fiscal é essencial para melhorar a situação econômica do Brasil.",
+  "fatos": [
+   "O Brasil perdeu o grau de investimento em 2015 devido ao aumento de gastos do governo.",
+   "Trabuco estabeleceu o objetivo de retomar essa condição até 2030.",
+   "A meta é viável se as contas públicas forem colocadas em ordem.",
+   "Um grau de investimento atrai investimentos estrangeiros que geram empregos.",
+   "Trabuco possui reservas internacionais, uma vantagem em relação a gestões anteriores."
+  ],
+  "explicacao": [
+   "O ajuste fiscal é fundamental para controlar a dívida pública e garantir a confiança dos investidores.",
+   "O grau de investimento é um indicador chave que pode melhorar a economia e criar novas oportunidades de emprego.",
+   "Com a responsabilidade fiscal, o governo busca dinamizar a economia de forma sustentável."
+  ],
+  "materia": "O futuro ministro da Fazenda, Luiz Carlos Trabuco , estabeleceu como objetivo retomar o grau de investimento para o Brasil até 2030. A meta é plenamente alcançável, desde que seja feito o ajuste fiscal necessário. Afinal, não é possível retomar essa condição sem colocar as contas públicas em ordem. O Brasil obteve o grau de investimento em 2008, quando eu era presidente do Banco Central . Foi elevado a esse patamar pelas agências de classificação de risco porque a inflação estava sob controle, o governo produzia superávits primários e o BC havia acumulado robustas reservas internacionais. Perdeu essa condição em 2015 devido ao aumento do gasto pelo governo, que deteriorou as contas, elevou a dívida pública e jogou o país na pior recessão da história recente. Portanto, o caminho para retomar o grau de investimento passa necessariamente por colocar as despesas públicas em ordem. O governo precisa gastar menos do que arrecada e interromper a tendência de alta da dívida. O Brasil de hoje tem uma vantagem em relação ao passado: um Banco Central legalmente independente. Na minha gestão de 2003 a 2011, o BC era independente de fato, mas não por lei. O grau de investimento é importante porque atrai maiores investimentos estrangeiros para o país. Alguns grandes agentes do mercado internacional só investem em países que têm essa avaliação. Esses recursos dinamizam a economia e geram mais empregos e crescimento. Leia também Meirelles: Trabuco deve evitar embates públicos e dialogar diretamente com seus críticos O melhor programa social é o emprego Taxa de juros no Brasil é alta porque a economia ainda é indexada à inflação, diz Henrique Meirelles Meirelles: Trabuco deve evitar embates públicos e dialogar diretamente com seus críticos Taxa de juros no Brasil é alta porque a economia ainda é indexada à inflação, diz Henrique Meirelles A escolha de Trabuco, um executivo de reconhecido valor no setor bancário, indica que o presidente Lula percebeu a gravidade do problema. Espero que indique também uma predisposição a enfrentar a questão e fazer um ajuste sério nas contas. Trabuco não terá vida fácil, mas chega em melhores condições do que seus antecessores. A mais importante delas é o fato de que temos as reservas internacionais que, em sua maior parte, foram construídas na minha gestão. Em 2003, ao assumir a presidência do Banco Central, fui alvo de fortes críticas, não só pela dura política monetária, mas também por ter sido banqueiro na maior parte da minha vida profissional. Nesses primeiros momentos da escolha de Trabuco, vemos velhas críticas à sua origem. Mas elas são menores do que há duas décadas. Em discurso na Febraban, Trabuco disse: “Responsabilidade fiscal não é escolha de ocasião, é condição para o desenvolvimento sustentável do país”. Como eu já disse aqui diversas vezes, a responsabilidade fiscal gera crescimento, empregos e renda. Possibilita ao país oferecer a melhor política social que existe: o emprego. Ex-presidente do Banco Central e ex-ministro da Fazenda The Economist: China transforma domínio industrial em arma estratégica e desafia o Ocidente Ajuste fiscal, reformas, transição energética: o que Trabuco defendeu em 6 anos de coluna no Estadão Conselheiros ganham mais de R$ 240 mil por ano, mas dizem que remuneração não é o principal atrativo Trabuco é aconselhado a acelerar formação de equipe na Fazenda e recebe indicações; veja nomes Viver mais muda muita coisa e exige novas formas de pensar o futuro",
+  "numeros": [
+   {
+    "valor": "2030",
+    "rotulo": "ano alvo para retomar grau de investimento"
+   },
+   {
+    "valor": "2015",
+    "rotulo": "ano em que o grau foi perdido"
+   }
+  ],
+  "fonte": "Estadão Economia",
+  "categoria": "Negócios",
+  "publico": [
+   "Empresários",
+   "CLT",
+   "Profissionais liberais",
+   "Autônomos",
+   "Aposentados"
+  ],
+  "dor": "medos sobre a instabilidade econômica e falta de emprego",
+  "angulo": "Entender o ajuste fiscal e o grau de investimento pode abrir portas para novos aprendizados no mercado financeiro.",
+  "gancho": "O que *significa o grau de investimento* para o",
+  "ideias": [
+   "Como o grau de investimento afeta sua renda?",
+   "A importância do ajuste fiscal para os brasileiros",
+   "Entenda o que é o grau de investimento"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "calendario",
+  "potencial": 3,
+  "status": "nova",
+  "coletadoEm": "2026-12-06T19:33:58-03:00",
+  "url": "https://www.estadao.com.br/economia/henrique-meirelles/so-o-ajuste-fiscal-leva-ao-grau-de-investimento/",
+  "publicadoEm": "2026-12-06T17:00:00-03:00",
+  "data": "2026-12-06",
+  "id": "2026-12-06-trader-12"
+ },
+ {
+  "segmento": "trader",
+  "titulo": "Juros altos afetam sua renda e investimentos",
+  "resumo": "A elevação da Selic impacta toda a economia, afetando diretamente as contas públicas e a renda dos investidores em títulos. Entenda como isso repercute no seu bolso e nas suas finanças pessoais.",
+  "fatos": [
+   "Em 2014, 18% da dívida pública era pós-fixada, em setembro de 2023, esse número subiu para 51,6%.",
+   "O estoque de títulos pós-fixados alcançou R$ 4,84 trilhões em setembro.",
+   "Cada 1% de alta na Selic aumenta a despesa com juros em R$ 48,4 bilhões por ano.",
+   "Os títulos prefixados caíram de 42,5% em 2015 para 21,1% atualmente.",
+   "A estrutura da dívida influencia a necessidade de juros mais altos para controlar o risco."
+  ],
+  "explicacao": [
+   "O aumento de títulos pós-fixados faz com que despesas com juros subam quando a Selic é elevada.",
+   "Isso pode diminuir a demanda agregada e impactar negativamente a atividade econômica.",
+   "Investidores de títulos pós-fixados recebem rendimentos maiores, mas também há riscos de inflação e câmbio.",
+   "A responsabilidade fiscal se torna crucial para estabilizar a economia diante desses juros altos.",
+   "A falta de ajuste fiscal pode prolongar a necessidade de taxas de juros elevadas, afetando empregos e renda."
+  ],
+  "materia": "Às vésperas de mais uma reunião do Comitê de Política Monetária (Copom) , uma particularidade estrutural da economia brasileira merece atenção: a composição da dívida pública e seus efeitos sobre a eficácia da política monetária . No fim de 2014, cerca de 18% da dívida pública federal era remunerada por taxas flutuantes (pós-fixadas – Selic ). Em setembro deste ano, essa fatia chegou a 51,6%. Já os títulos prefixados, que atingiram 42,5% em 2015, recuaram para 21,1%. Essa inversão ampliou a sensibilidade das contas públicas aos movimentos da taxa básica. Quando o Banco Central eleva a Selic, os prefixados já emitidos, sobretudo os mais longos, tendem a perder valor de mercado. Essa perda patrimonial ajuda a contrair a demanda agregada. Os detentores de papéis pós-fixados, porém, não sofrem perda equivalente e ainda passam a receber rendimentos maiores. Costuma-se minimizar esse efeito renda sob o argumento de que tais investidores têm baixa propensão a consumir. A hipótese carece de comprovação empírica, sobretudo com a popularização de aplicações atreladas à Selic e ao CDI entre famílias de renda média. O aperto financeiro também é amortecido nas empresas com elevada liquidez remunerada pela taxa básica. Mais preocupante, contudo, é o impacto dessa estrutura sobre as contas públicas, qualquer que seja o comportamento dos poupadores. Em setembro, o estoque de títulos pós-fixados somava R$ 4,84 trilhões. Mantida essa base, cada ponto porcentual de alta da Selic acrescenta R$ 48,4 bilhões ao ano à despesa com juros. Se a deterioração fiscal ampliar os prêmios de risco, parte do efeito desinflacionário dos juros poderá ser neutralizada por pressões no câmbio e nas expectativas de inflação . Isso pode exigir juros restritivos por mais tempo, tornando a desinflação mais lenta e custosa, com maior contração da atividade e queda dos investimentos. Não se nega aqui o poder da Selic para conter a demanda, nem se defende o corte prematuro da taxa. O ponto é reconhecer o risco de retroalimentação: juros altos comprometem a dinâmica da dívida, elevam a percepção de risco e podem exigir juros ainda maiores. A alta fatia de pós-fixados, em parte decorrente da incerteza, pode perpetuar as condições que lhe deram origem. Nada disso dispensa o ajuste fiscal. Ao contrário, a consolidação das contas públicas é condição indispensável para alongar prazos e reduzir o peso dos papéis indexados. Mas é um erro restringir o debate da sustentabilidade da dívida apenas ao resultado primário, tratando o custo de carregamento e a indexação como variáveis secundárias. Responsabilidade fiscal e eficácia monetária condicionam-se mutuamente. A composição da dívida precisa voltar ao centro do debate econômico. Economista e diretor-presidente da Vértice Macroeconomia, foi cofundador da MCM Consultores, consultor do Banco Mundial, subsecretário do Tesouro Nacional e chefe da Assessoria Econômica do Ministério da Fazenda The Economist: China transforma domínio industrial em arma estratégica e desafia o Ocidente Ajuste fiscal, reformas, transição energética: o que Trabuco defendeu em 6 anos de coluna no Estadão Conselheiros ganham mais de R$ 240 mil por ano, mas dizem que remuneração não é o principal atrativo Trabuco é aconselhado a acelerar formação de equipe na Fazenda e recebe indicações; veja nomes Viver mais muda muita coisa e exige novas formas de pensar o futuro",
+  "numeros": [
+   {
+    "valor": "51,6%",
+    "rotulo": "porcentagem da dívida pública pós-fixada"
+   },
+   {
+    "valor": "R$ 4,84 trilhões",
+    "rotulo": "estoque de títulos pós-fixados"
+   },
+   {
+    "valor": "R$ 48,4 bilhões",
+    "rotulo": "custo adicional por cada 1% de Selic"
+   }
+  ],
+  "fonte": "Estadão Economia",
+  "categoria": "Juros e crédito",
+  "publico": [
+   "Empresários",
+   "CLT",
+   "Profissionais liberais",
+   "Autônomos",
+   "Aposentados"
+  ],
+  "dor": "perda de poder aquisitivo e aumento de despesas",
+  "angulo": "Aprender a lidar com os efeitos da Selic no seu orçamento pode abrir novas oportunidades de renda e investimentos, além de mitigar os riscos de depender de um único salário.",
+  "gancho": "Entenda como *juros altos* afetam seu bolso",
+  "ideias": [
+   "Como os juros afetam seu dia a dia?",
+   "Dependência de salário é arriscada, veja como mudar isso!",
+   "Estratégias para enfrentar juros altos e manter sua renda"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "calendario",
+  "potencial": 3,
+  "status": "nova",
+  "coletadoEm": "2026-12-06T19:33:58-03:00",
+  "url": "https://www.estadao.com.br/economia/claudio-adilson-goncalez/quando-juros-elevados-alimentam-juros-elevados/",
+  "publicadoEm": "2026-12-06T17:00:00-03:00",
+  "data": "2026-12-06",
+  "id": "2026-12-06-trader-11"
+ },
+ {
+  "segmento": "trader",
+  "titulo": "Recessão pode impactar seu bolso e negócios",
+  "resumo": "Com PIB em queda e demanda doméstica fraca, especialistas alertam para riscos de recessão, o que pode dificultar cortes de juros e pressionar ainda mais a economia.",
+  "fatos": [
+   "O PIB do terceiro trimestre de 2023 caiu 0,4% em relação aos três meses anteriores.",
+   "A demanda doméstica cresceu apenas 1% em quatro trimestres, metade do crescimento do PIB total.",
+   "Esse é o menor ritmo de crescimento da demanda desde o primeiro trimestre de 2021.",
+   "A economia pode enfrentar riscos de uma recessão técnica com nova queda do PIB no quarto trimestre.",
+   "Especialistas destacam que o fim da escala 6×1 e a nova reforma tributária podem impactar ainda mais o cenário."
+  ],
+  "explicacao": [
+   "A retração no PIB reflete a queda no consumo das famílias, investimentos e gastos do governo.",
+   "Com um cenário de juros altos e incertezas fiscais, o Banco Central pode ter dificuldade em cortar juros mesmo em caso de recessão.",
+   "O mapeamento de choques de oferta e mudanças trabalhistas poderá pressionar ainda mais a inflação no próximo ano."
+  ],
+  "materia": "Mais do que a fragilidade do nível de atividade observada no Produto Interno Bruto ( PIB ) do terceiro trimestre, a derrocada da demanda doméstica indicou um quadro preocupante para economistas e profissionais de mercado ouvidos pela Broadcast , sistema de notícias em tempo real do Grupo Estado. A retração conjunta do consumo das famílias, dos investimentos e dos gastos do governo dentro do PIB se aprofundou, em dinâmica similar à observada em períodos recessivos da economia brasileira. O PIB do terceiro trimestre caiu 0,4% em relação aos três meses anteriores , feitos os ajustes sazonais. Se, por um lado, a desaceleração mais intensa que o previsto pela ótica da demanda poderia abrir espaço para que o Banco Central retome o ciclo de cortes de juros à frente, de outro, choques de oferta e um dólar global forte não devem dar alívio à inflação no próximo ano, avaliam especialistas, sinalizando um cenário bastante desafiador para 2027. Nos cálculos do economista-chefe para Brasil do Barclays, Roberto Secemski, a demanda doméstica cresceu 1% no acumulado dos últimos quatro trimestres, metade do crescimento do PIB total, que foi de 2%. Esse é o menor ritmo de avanço da demanda desde o primeiro trimestre de 2021, observou Secemski. Pela série do banco britânico, a demanda interna teve retração mais forte que a do PIB em meados de 2015 a 2017, quando a economia enfrentou sua pior recessão , em meados de 2020 até o início de 2021, em meio à pandemia de covid-19 , e cresceu menos do que o PIB no biênio de 2023 a 2024. “Continuamos a ver a transmissão do aperto monetário anterior na economia, com algumas das medidas expansionistas promovidas pelo governo antes das eleições não conseguindo fornecer um suporte mais significativo, já que o setor privado altamente endividado não conseguiu absorver totalmente as linhas de crédito subsidiadas”, avalia o economista, que revisou para baixo, de 1% para 0,7%, sua projeção para a expansão do PIB em 2027. E os riscos são de baixa, diz, considerando condições financeiras mais apertadas em meio à incerteza fiscal . Isso não significa, porém, que deve haver refresco do lado da inflação, pondera o economista-chefe para Brasil do banco britânico. A desaceleração da atividade pode ocorrer de forma “não linear”, disse, à medida que as empresas ajustam investimentos, contratações e balanços em meio à percepção de juros mais altos por mais tempo. O fim da escala 6×1, assim como a transição para um novo sistema de IVA a partir de janeiro, também podem causar volatilidade, acrescenta. Gestor de portfólio da Azimut Brasil Wealth Management, Marcelo Bacelar destaca que o consumo das famílias recuou pelo segundo trimestre consecutivo nos três meses terminados em setembro, comportamento que chama a atenção, dado que o mercado de trabalho ainda está resiliente, com taxa de desemprego nas mínimas históricas e geração de postos formais relativamente estabilizada. “O PIB está assim e o desemprego está na mínima, o Caged está parado. É algo preocupante”, disse, indicando risco de que a economia entre em recessão técnica, com nova queda do PIB no quarto trimestre. Mesmo assim, Bacelar diz que o Banco Central tem um quadro bastante desafiador à frente, e não vê o enfraquecimento da demanda como um fator que ajudaria o Comitê de Política Monetária ( Copom ) a voltar a cortar juros, ao menos por enquanto. Além dos choques de oferta já mapeados pela autoridade monetária, como um câmbio mais depreciado e a transição para a jornada de trabalho 5×2, ele avalia que a curva de juros futuros não voltou a precificar cortes da Selic devido às incertezas fiscais no radar. Em comentário sobre a estratégia de alocação para dezembro, o economista do BTG Pactual Álvaro Frasson afirma que, antes de consolidar o otimismo, é preciso analisar com mais detalhes o potencial plano de ajuste nas despesas públicas e aguardar a consolidação de um cenário que permita ao Copom reabrir um ciclo de corte de juros no próximo ano. Uma recessão poderia",
+  "numeros": [
+   {
+    "valor": "0,4%",
+    "rotulo": "queda do PIB no 3º trimestre"
+   },
+   {
+    "valor": "1%",
+    "rotulo": "crescimento da demanda doméstica nos últimos quatro trimestres"
+   },
+   {
+    "valor": "2%",
+    "rotulo": "crescimento total do PIB"
+   }
+  ],
+  "fonte": "Money Times",
+  "categoria": "Negócios",
+  "publico": [
+   "Empresários",
+   "CLT",
+   "Profissionais liberais",
+   "Autônomos",
+   "Jovens"
+  ],
+  "dor": "preocupação com o futuro financeiro e estabilidade do emprego",
+  "angulo": "Aprender sobre o mercado financeiro pode ser essencial para gerar renda independente, especialmente em tempos de incertezas econômicas.",
+  "gancho": "*Recessão à vista?* Prepare-se agora!",
+  "ideias": [
+   "Como a recessão impacta seu bolso?",
+   "O que muda com o fim da escala 6x1?",
+   "Prepare-se para as incertezas econômicas"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "funil",
+  "potencial": 3,
+  "status": "nova",
+  "coletadoEm": "2026-12-06T19:33:58-03:00",
+  "url": "https://www.moneytimes.com.br/pib-acende-alerta-de-recessao-no-brasil-e-bc-pode-ter-pouco-espaco-para-cortar-juros-em-2027/",
+  "publicadoEm": "2026-12-06T08:55:53-03:00",
+  "data": "2026-12-06",
+  "id": "2026-12-06-trader-10"
+ },
+ {
+  "segmento": "trader",
+  "titulo": "Reforma tributária: impactos e desafios a partir de 2027",
+  "resumo": "A reforma tributária programada para 2027 traz a necessidade de planejamento contábil e novas regras que impactam diretamente empresários e contribuintes. Esteja preparado para as mudanças que virão.",
+  "fatos": [
+   "A reforma tributária começará a produzir mudanças a partir de janeiro de 2027.",
+   "A Contribuição sobre Bens e Serviços (CBS) substituirá o PIS e a Cofins.",
+   "A separação entre o preço do produto e o valor dos tributos será uma das principais alterações.",
+   "Pequenos empresários precisam revisar cadastros e parametrização nos sistemas de emissão de notas fiscais.",
+   "O aumento na base de cálculo do lucros presumido poderá impactar o IRPJ, com elevações de até 10%.",
+   "Contribuintes com mais de três imóveis para aluguel e receita anual acima de R$ 240 mil poderão pagar a CBS."
+  ],
+  "explicacao": [
+   "As mudanças na reforma tributária foram desenhadas para aumentar a transparência dos tributos no preço final dos produtos.",
+   "Empresas precisarão estar atentas aos cadastros e sistemas para evitar rejeições de notas fiscais a partir de 2027.",
+   "O aumento na base de cálculo do lucro presumido pode gerar uma carga tributária maior para os empresários, necessitando de um acompanhamento mais detalhado."
+  ],
+  "materia": "A reforma tributária e as mudanças na legislação federal exigem atenção redobrada de empresários e contribuintes a partir de 2027. A necessidade de planejamento contábil, revisão de sistemas e análise dos regimes tributários foi o tema de uma entrevista com Mauro Ricardo, sócio-diretor da Contas Contabilidade, e Valdirene Calasans, supervisora do setor tributário da empresa, durante o quadro Conversa Franca, no programa Jornal do Meio Dia. Durante a conversa, os especialistas abordaram os impactos das novas regras para quem compra e vende produtos e serviços, as possibilidades de adesão ao Simples Nacional híbrido, o aumento da tributação para empresas do lucro presumido e as mudanças que atingem pessoas físicas com renda proveniente de imóveis alugados. Mauro destacou que a reforma tributária começa a produzir mudanças práticas a partir de janeiro de 2027, alterando a maneira como os impostos aparecem nas operações comerciais. Segundo ele, uma das principais mudanças será a separação entre o preço do produto e o valor dos tributos. O novo modelo prevê a implementação da Contribuição sobre Bens e Serviços (CBS), que substituirá o PIS e a Cofins. \"O que muda é a forma de fazer negócio. A partir de janeiro de 2027, existe o início da vigência da reforma tributária. Hoje, quando você compra um produto, o valor que paga já tem os impostos embutidos. Com a mudança, os impostos passam a aparecer fora do preço do produto\", explicou. O contador também alertou para os possíveis reflexos no custo das mercadorias e dos serviços, com impactos que podem chegar ao consumidor final. Valdirene chamou a atenção para a necessidade de as empresas revisarem seus cadastros de produtos e a parametrização dos sistemas utilizados na emissão de notas fiscais. De acordo com ela, informações incorretas, especialmente relacionadas à Nomenclatura Comum do Mercosul (NCM), podem provocar rejeições de notas fiscais e interromper as operações das empresas. \"O impacto maior é que o cliente precisa realizar todo o cadastro dele. É fundamental conferir as notas fiscais e verificar a parametrização dos sistemas, porque, a partir de janeiro, se o cadastro do produto não estiver correto, as notas podem ser rejeitadas\", alertou. A supervisora explicou ainda que erros nos cadastros podem provocar recolhimento indevido de impostos e comprometer o aproveitamento de créditos tributários. Uma das principais dúvidas dos pequenos empresários diz respeito à continuidade do Simples Nacional. Mauro esclareceu que o regime continuará existindo, mas as empresas poderão avaliar a possibilidade de adotar o chamado modelo híbrido. Nesse formato, o negócio poderá permanecer enquadrado no Simples Nacional, mas recolher a CBS pelo regime regular, permitindo a geração e o aproveitamento de créditos tributários nas operações comerciais. A escolha exige uma análise da carteira de clientes e fornecedores, principalmente quando a empresa vende para outras pessoas jurídicas. \"Se minha empresa tem um percentual maior de faturamento para empresas do lucro presumido, do lucro real ou que vão migrar para o híbrido, eu preciso analisar a possibilidade de gerar crédito para esse cliente. Caso contrário, pode existir uma empresa semelhante à minha, vendendo pelo mesmo preço, mas oferecendo esse crédito ao comprador\", explicou Mauro. O empresário contou que a Contas Contabilidade desenvolveu uma plataforma para analisar o histórico tributário dos clientes. Foram considerados dados dos últimos cinco anos, incluindo fornecedores, compradores e regimes de tributação, com o objetivo de identificar a opção mais adequada para cada negócio. Valdirene ressaltou que a decisão precisa ser tomada em conjunto entre contador e empresário, considerando também as particularidades de cada operação. \"Hoje, o contador não consegue mais tomar essa decisão sozinho. Precisamos trabalhar juntamente com o cliente, porque dependemos das informações sobre o funcionamento da empresa e das particularidades que podem influen",
+  "numeros": [
+   {
+    "valor": "8 para 8,8",
+    "rotulo": "aumento percentual do IRPJ (comércio)"
+   },
+   {
+    "valor": "32 para 35,2",
+    "rotulo": "aumento percentual do IRPJ (serviços)"
+   },
+   {
+    "valor": "3",
+    "rotulo": "imóveis para cobrança da CBS"
+   }
+  ],
+  "fonte": "De Olho na Cidade",
+  "categoria": "Impostos",
+  "publico": [
+   "Empresários",
+   "CLT",
+   "Profissionais liberais",
+   "Autônomos"
+  ],
+  "dor": "aumento de impostos pesando no bolso",
+  "angulo": "Aprender sobre o mercado financeiro pode ajudar a diversificar rendas e lidar melhor com as mudanças tributárias que estão por vir.",
+  "gancho": "Prepare-se para *mudanças tributárias em 2027*",
+  "ideias": [
+   "O que esperar da reforma tributária de 2027?",
+   "Como as mudanças tributárias vão afetar seu negócio?",
+   "Impostos mais altos: como se preparar agora?"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "calendario",
+  "potencial": 4,
+  "status": "nova",
+  "coletadoEm": "2026-12-06T19:33:58-03:00",
+  "url": "https://www.deolhonacidade.net/reforma-tributaria-contadores-alertam-para-mudancas-e-aumento-de-impostos-em-2027",
+  "publicadoEm": "2026-12-06T19:03:36-03:00",
+  "data": "2026-12-06",
+  "id": "2026-12-06-trader-09"
+ },
+ {
+  "segmento": "trader",
+  "titulo": "Apostas on-line: o impacto no bolso do brasileiro",
+  "resumo": "O governo busca eliminar as apostas on-line no Brasil, o que já provocou aumento nas vendas no comércio. A proibição pode afetar a forma como as pessoas gastam seu dinheiro.",
+  "fatos": [
+   "O governo anunciou que irá zerar as apostas on-line no Brasil.",
+   "As apostas foram proibidas por uma Medida Provisória (MP) em 25 de setembro.",
+   "A MP proíbe a exploração, oferta e publicidade das apostas até 5 de março de 2027.",
+   "O comércio teve um aumento de 5,7% nas vendas em outubro, comparando-se ao ano anterior.",
+   "A ex-ministra Gleisi Hoffmann pediu que o Congresso vote a MP rapidamente."
+  ],
+  "explicacao": [
+   "O governo visa acabar com as apostas on-line para redirecionar o consumo da população.",
+   "Essa mudança pode ter impacto positivo no comércio, aumentando as vendas e o consumo útil.",
+   "A proibição se baseia em uma iniciativa do governo para controlar gastos e otimizar a economia dos brasileiros."
+  ],
+  "materia": "O presidente Luiz Inácio Lula da Silva afirmou neste domingo (6) que o governo vai zerar as apostas on-line no Brasil, as chamadas bets. Segundo ele, a polícia federal tem trabalhado para impedir novos sites de apostas que surgiram após a proibição das apostas no país . “As pessoas vão voltar a gastar o dinheiro com o que é útil.” A declaração ocorreu durante uma live com o deputado federal André Janones . Na conversa, Lula citou o aumento das vendas no comércios, após a decisão de barrar esse tipo de jogo. Segundo a Associação Brasileira de Supermercados (Abras), o consumo do brasileiro nos supermercados cresceu 5,7% em outubro, em termos reais, em comparação com o mesmo mês do ano passado. Esse foi o maior aumento para outubro desde 2023. Para a Abras, ao menos parte desse aumento tem relação com o fim das apostas no país. As apostas no Brasil foram proibidas por meio de uma Medida Provisória (MP) editada no dia 25 de setembro . De acordo com o texto, ficam proibidas a exploração, a oferta, a intermediação e a publicidade das bets, inclusive as oferecidas por empresas sediadas no exterior a pessoas no Brasil. A MP fica em vigor até o dia 5 de março de 2027 e, para que ela passe a valer de forma definitiva, o Congresso Nacional precisa votar a medida até o fim do prazo. Caso o Congresso não aprove ou não vote a MP, a norma deixa de valer. Hoje, a ex-ministra de relações institucionais do governo e ex-presidente do PT Gleisi Hoffmann usou as redes sociais para pedir ao Congresso que agilize a votação da medida provisória.",
+  "numeros": [
+   {
+    "valor": "5,7%",
+    "rotulo": "aumento nas vendas no comércio em outubro"
+   }
+  ],
+  "fonte": "Agência Brasil Política",
+  "categoria": "Negócios",
+  "publico": [
+   "CLT",
+   "Autônomos",
+   "Profissionais liberais",
+   "Aposentados"
+  ],
+  "dor": "medo de novos gastos excessivos e perda de renda",
+  "angulo": "Entender o mercado financeiro pode gerar alternativas de renda, sem depender de medidas governamentais.",
+  "gancho": "O fim das *apostas on-line* e suas consequências",
+  "ideias": [
+   "Como o fim das bets afeta seu bolso?",
+   "Renda extra: aprenda a investir",
+   "Economia com o fim das apostas"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "calendario",
+  "potencial": 4,
+  "status": "nova",
+  "coletadoEm": "2026-12-06T19:33:58-03:00",
+  "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-diz-que-brasil-trabalha-para-zerar-apostas-line",
+  "publicadoEm": "2026-12-06T13:51:00-03:00",
+  "data": "2026-12-06",
+  "id": "2026-12-06-trader-08"
+ },
+ {
+  "segmento": "trader",
+  "titulo": "Autônomos buscam formalização para ampliar oportunidades de trabalho",
+  "resumo": "Mais de 70% dos autônomos sem CNPJ consideram se formalizar nos próximos 12 meses, segundo pesquisa da GetNinjas. A formalização pode ampliar a atuação e garantir direitos previdenciários.",
+  "fatos": [
+   "Sete em cada dez autônomos sem CNPJ pretendem abrir uma empresa em até um ano.",
+   "51% dos entrevistados atuam sem CNPJ, enquanto 39% são MEIs registrados.",
+   "72% dos profissionais sem CNPJ consideram se formalizar em 2024.",
+   "A informalidade é mais comum entre profissionais de limpeza e diaristas, com 73% sem CNPJ.",
+   "A abertura de empresa permite emitir notas fiscais e acessar benefícios previdenciários."
+  ],
+  "explicacao": [
+   "A pesquisa realizada pela GetNinjas entre outubro e dezembro de 2022 revela um interesse crescente em formalização entre autônomos.",
+   "A formalização facilita a emissão de notas fiscais, permitindo atender clientes corporativos e expandir o mercado.",
+   "Para os microempreendedores individuais (MEIs), a formalização também garante acesso a benefícios previdenciários, desde que as contribuições estejam em dia."
+  ],
+  "materia": "Gostaria de receber as principais notÃ­cias do Brasil e do mundo? Gostaria de receber as principais notÃ­cias do Brasil e do mundo? Acesse seus artigos salvos em Minha Folha , sua Ã¡rea personalizada Acesse os artigos do assunto seguido na Minha Folha , sua Ã¡rea personalizada Gostaria de receber as principais notÃ­cias do Brasil e do mundo? MÃ´nica Bergamo Ã© jornalista e colunista VocÃª tem 7 acessos por dia para dar de presente. Qualquer pessoa que nÃ£o Ã© assinante poderÃ¡ ler. Assinantes podem liberar 7 acessos por dia para conteÃºdos da Folha. Receba no seu email as informaÃ§Ãµes exclusivas da coluna MÃ´nica Bergamo Sete em cada dez profissionais autÃ´nomos que trabalham sem CNPJ pretendem ou consideram abrir uma empresa nos prÃ³ximos 12 meses. Ã o que aponta uma pesquisa realizada on-line pela plataforma GetNinjas entre 22 de outubro e 13 de dezembro com trabalhadores brasileiros cadastrados no serviÃ§o. Segundo o levantamento, 51% dos entrevistados ainda atuam sem CNPJ, enquanto 39% jÃ¡ estÃ£o registrados como microempreendedores individuais (MEIs). Entre os profissionais que nÃ£o tÃªm empresa aberta, 72% afirmaram que pretendem ou consideram se formalizar no prÃ³ximo ano. A informalidade Ã© ainda mais frequente entre profissionais de limpeza e diaristas. Nesse grupo, 73% disseram trabalhar sem CNPJ. A abertura de uma empresa permite, entre outras possibilidades, emitir notas fiscais e atender clientes corporativos. No caso dos MEIs, tambÃ©m garante acesso a benefÃ­cios previdenciÃ¡rios, desde que sejam cumpridas as regras e contribuiÃ§Ãµes exigidas. Quando observamos que 72% dos profissionais sem CNPJ pretendem ou consideram se formalizar, percebemos que existe um interesse importante em estruturar melhor essas atividades. Nosso papel Ã© conectar esses profissionais a oportunidades de trabalho e contribuir para que possam ampliar sua atuaÃ§Ã£o no mercado\", afirma Pedro Nazareth, CEO da GetNinjas. A plataforma nÃ£o informou o nÃºmero total de pessoas ouvidas na pesquisa. Segundo a empresa, o serviÃ§o reÃºne mais de 6 milhÃµes de profissionais cadastrados e oferece mais de 500 tipos de serviÃ§os. com DIEGO ALEJANDRO, JULLIA GOUVE IA e KARINA MATIAS LINK PRESENTE: Gostou deste texto? Assinante pode liberar sete acessos gratuitos de qualquer link por dia. Basta clicar no F azul abaixo. VocÃª tem 7 acessos por dia para dar de presente. Qualquer pessoa que nÃ£o Ã© assinante poderÃ¡ ler. Assinantes podem liberar 7 acessos por dia para conteÃºdos da Folha. VocÃª jÃ¡ conhece as vantagens de ser assinante da Folha? AlÃ©m de ter acesso a reportagens e colunas, vocÃª conta com newsletters exclusivas ( conheÃ§a aqui ). TambÃ©m pode baixar nosso aplicativo gratuito na Apple Store ou na Google Play para receber alertas das principais notÃ­cias do dia. A sua assinatura nos ajuda a fazer um jornalismo independente e de qualidade. Obrigado! Mais de 180 reportagens e anÃ¡lises publicadas a cada dia. Um time com mais de 200 colunistas e blogueiros. Um jornalismo profissional que fiscaliza o poder pÃºblico, veicula notÃ­cias proveitosas e inspiradoras, faz contraponto Ã intolerÃ¢ncia das redes sociais e traÃ§a uma linha clara entre verdade e mentira. Quanto custa ajudar a produzir esse conteÃºdo? Equipe alviverde se impÃµe sobre a formaÃ§Ã£o tricolor em BrasÃ­lia e conquista o torneio pela quinta vez TransmissÃ£o reÃºne professores para comentar a prova Lei permite reduzir penas de condenados pelos ataques de 8 de Janeiro de 2023 e pela trama golpista Copyright Folha de S.Paulo. Todos os direitos reservados. Ã proibida a reproduÃ§Ã£o do conteÃºdo desta pÃ¡gina em qualquer meio de comunicaÃ§Ã£o, eletrÃ´nico ou impresso, sem autorizaÃ§Ã£o escrita da Folhapress. Ãudio adicionado Ã playlist com sucesso!",
+  "numeros": [
+   {
+    "valor": "72%",
+    "rotulo": "autônomos que consideram se formalizar"
+   },
+   {
+    "valor": "51%",
+    "rotulo": "autônomos que atuam sem CNPJ"
+   },
+   {
+    "valor": "39%",
+    "rotulo": "profissionais registrados como MEIs"
+   },
+   {
+    "valor": "73%",
+    "rotulo": "profissionais de limpeza sem CNPJ"
+   }
+  ],
+  "fonte": "Folha Mercado",
+  "categoria": "Negócios",
+  "publico": [
+   "Autônomos",
+   "Profissionais liberais"
+  ],
+  "dor": "perder oportunidades e clientes por falta de formalização",
+  "angulo": "Aprender sobre o mercado financeiro pode ser a chave para diversificar sua renda e deixar de depender apenas da formalização.",
+  "gancho": "Você *pode diversificar sua renda* sem formalização?",
+  "ideias": [
+   "Por que formalizar é essencial para autônomos",
+   "Como a formalização pode impulsionar seu negócio",
+   "Estratégias para aumentar sua renda como autônomo"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels"
+  ],
+  "cena": "imposto",
+  "potencial": 4,
+  "status": "nova",
+  "coletadoEm": "2026-12-06T19:33:58-03:00",
+  "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/colunas/monicabergamo/2026/12/mais-de-70-dos-autonomos-sem-cnpj-consideram-se-formalizar-em-ate-um-ano-diz-levantamento.shtml",
+  "publicadoEm": "2026-12-06T19:00:00-03:00",
+  "data": "2026-12-06",
+  "id": "2026-12-06-trader-07"
+ },
+ {
+  "segmento": "trader",
+  "titulo": "Novo regime de trabalho muda a rotina do trabalhador",
+  "resumo": "A nova portaria estabelece regras para jornadas especiais, garantindo dois dias de folga semanal e flexibilidade para várias categorias. Entenda as mudanças e como isso afeta seu tempo e rendimento.",
+  "fatos": [
+   "A portaria foi publicada em 3 de outubro de 2023 pelo Ministério do Trabalho e Emprego.",
+   "Estabelece a eliminação da escala 6x1 e garante dois dias de folga semanal remunerados.",
+   "As categorias afetadas incluem telefonistas, operadores de telemarketing, motoristas e trabalhadores da mineração.",
+   "A duração do trabalho poderá ser compensada por convenção ou acordo coletivo, respeitando limites de 42 horas semanais.",
+   "As novas regras também mencionam transições para teleatendentes com jornadas que podem variar entre 34 e 36 horas semanais."
+  ],
+  "explicacao": [
+   "A mudança na legislação busca trazer mais equilíbrio na jornada de trabalho dos profissionais e, assim, melhorar a qualidade de vida.",
+   "Com o novo regime, é possível ter mais liberdade na gestão do tempo, evitando a sobrecarga e promovendo o cuidado com a saúde.",
+   "Profissionais devem se atentar para as atualizações no eSocial, devido à transição para as novas regras."
+  ],
+  "materia": "Portaria do Ministério do Trabalho e Emprego publicada nesta quinta-feira (3) no Diário Oficial da União estabelece regras para atividades consideradas regimes especiais após a promulgação da emenda à Constituição que acabou com a escala 6×1 e instituiu dois dias de folga semanais remunerados. As categorias abarcadas pelo texto incluem: telefonistas; operadores de teleatendimento ou telemarketing; trabalhadores em minas de subsolo; artistas e técnicos em espetáculos de diversões; radialistas e jornalistas; trabalhadores em serviços auxiliares de transporte aéreo. Notícias relacionadas: Fim da escala 6×1 exige atualização no eSocial até 15 de janeiro. Dino marca audiência de conciliação sobre fim da escala 6×1. Fim da escala 6×1 traz esperança de mais tempo para família e saúde. Para esses profissionais, a publicação define que o modelo de compensação de horários deve garantir o controle dos riscos ocupacionais, preservadas as pausas e os intervalos previstos na regulamentação específica aplicáveis a cada atividade. A duração habitual do trabalho dessas categorias poderá, excepcionalmente, ser compensada mediante convenção ou acordo coletivo de trabalho, desde que a média de duração de trabalho não ultrapasse o limite constitucional de 42 horas, garantindo o repouso semanal de dois dias. A portaria trata também dos repousos semanais de trabalhadores em regime de permanência continuada fora da base contratual ou do domicílio, cuja atividade, em razão das condições técnicas ou operacionais, exija permanência fora da base contratual ou de seu domicílio por período superior a sete dias consecutivos. Para esses casos, a norma define o ciclo de trabalho como o período contínuo compreendido entre a apresentação do trabalhador para o início do deslocamento ou da escala de trabalho e o retorno à base contratual ou ao domicílio, ainda que antes do término previsto. Regime de compensação Em nota, o ministério informou que a convenção ou o acordo coletivo de trabalho poderá estabelecer regime de compensação de horários e de repousos semanais para trabalhadores com permanência fora da base contratual ou do domicílio, admitida a fruição dos repousos em mês-calendário subsequente. O regime aplica-se exclusivamente a: motoristas profissionais empregados no transporte rodoviário de cargas ou de passageiros em viagens de longa distância; petroleiros em unidades marítimas ou locais de difícil acesso; aquaviários embarcados; aeronautas em atividades que impliquem afastamento contínuo da base contratual; trabalhadores da mineração em locais remotos com alojamento fornecido pelo empregador. “A apuração e o diferimento dos repousos semanais serão feitos por ciclo de trabalho, e os repousos diferidos deverão ser usufruídos imediatamente após o retorno do trabalhador à sua base contratual ou ao domicílio, vedada a compensação de saldos entre ciclos de trabalho distintos”, informou a pasta. O registro desses repousos deverá ser mantido à disposição da fiscalização do trabalho. “O diferimento dos repousos não autoriza a supressão dos intervalos, das pausas e dos descansos previstos na legislação específica”, reforçou a nota. Teleatendimento e telemarketing A portaria também estabelece regras de transição para trabalhadores em atividades de teleatendimento e telemarketing. Mediante convenção ou acordo coletivo de trabalho, poderá ser estabelecido regime de compensação com jornadas diárias de até sete horas e 12 minutos, respeitado o limite de 36 horas semanais, no período de 16 de dezembro de 2026 a 15 de dezembro de 2027, e de até 6 horas e 48 minutos, respeitado o limite de 34 horas semanais, no período de 16 de dezembro de 2027 a 15 de dezembro de 2028. Em ambos os períodos, deverão ser assegurados dois dias de repouso semanal. “A adoção desse regime deverá ser acompanhada da revisão das avaliações ergonômicas, conforme aplicável, para adequação das pausas e da organização do trabalho, bem como da incorporação das medidas decorrentes dessa revisão ao P",
+  "numeros": [
+   {
+    "valor": "6",
+    "rotulo": "horas diárias máximas para teleatendentes a partir de 2028"
+   },
+   {
+    "valor": "2",
+    "rotulo": "dias de folga garantidos por semana"
+   },
+   {
+    "valor": "42",
+    "rotulo": "horas semanais máximas permitidas na jornada"
+   }
+  ],
+  "fonte": "iBand CE",
+  "categoria": "Emprego e renda",
+  "publico": [
+   "CLT",
+   "Profissionais liberais",
+   "Autônomos"
+  ],
+  "dor": "a insegurança sobre a jornada de trabalho e os direitos trabalhistas",
+  "angulo": "Entender as novas regras de trabalho é fundamental para evitar prejuízos e garantir mais tempo livre, além de abrir portas para oportunidades de renda no mercado financeiro.",
+  "gancho": "Mudanças que afetam *seu dia a dia no trabalho*",
+  "ideias": [
+   "Entenda como a nova portaria impacta sua rotina!",
+   "Do trabalho ao descanso: as novas regras de jornada!",
+   "A nova era da jornada de trabalho: tudo o que você precisa saber"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "calendario",
+  "potencial": 5,
+  "status": "nova",
+  "coletadoEm": "2026-12-06T19:33:58-03:00",
+  "url": "https://ibandce.com.br/fim-da-escala-6x1-governo-publica-regras-para-jornadas-especiais/",
+  "publicadoEm": "2026-12-06T17:05:27-03:00",
+  "data": "2026-12-06",
+  "id": "2026-12-06-trader-06"
+ },
+ {
+  "segmento": "trader",
+  "titulo": "Fim da escala 6x1: impacto no bolso do trabalhador",
+  "resumo": "A proposta de redução da jornada de trabalho de 44 para 40 horas semanais, com dois dias de folga, pode beneficiar a qualidade de vida e o bem-estar dos trabalhadores.",
+  "fatos": [
+   "A Câmara dos Deputados aprovou a PEC 221/19 com 461 votos a favor e 19 contra.",
+   "A proposta reduz a jornada de 44 horas para 40 horas semanais, garantindo dois dias de folga.",
+   "O presidente do Senado, Davi Alcolumbre, anunciou que a proposta será analisada nas comissões antes de ir ao plenário.",
+   "A PEC deve ser aprovada por três quintos dos senadores em duas votações.",
+   "Estudos indicam que a redução da jornada pode aumentar a autoestima e bem-estar do trabalhador."
+  ],
+  "explicacao": [
+   "A proposta surge em meio a um debate crescente sobre a jornada de trabalho e seus efeitos sobre a vida dos trabalhadores.",
+   "Ela visa oferecer mais tempo livre para atividades pessoais, melhorar a saúde mental e física, e possibilitar qualificações.",
+   "As novas gerações têm uma relação diferente com o trabalho, priorizando qualidade de vida sobre carga horária extensa.",
+   "O impacto econômico dessa mudança pode ser diluído, com alguns setores sendo mais afetados que outros.",
+   "Em contrapartida, melhorias na qualidade de vida podem contribuir para um aumento da produtividade em várias áreas."
+  ],
+  "materia": "Nos últimos meses, o debate sobre o fim da escala 6×1 ganhou fôlego nas redes sociais, na imprensa e no Congresso Nacional a ponto de a Câmara dos Deputados aprovar, por 461 votos favoráveis e 19 contra, a Proposta de Emenda à Constituição 221/19. A PEC reduz a jornada de 44 horas semanais, seis dias trabalhados e apenas um de folga para uma realidade de 40 horas semanais, com dois dias de folga, obrigatoriamente, e sem perda salarial. Agora, a disputa pela aprovação final acontece no Senado Federal, onde a proposta está em tramitação. O presidente do Senado, Davi Alcolumbre (União-AP), afirmou que a proposta passará pela análise das comissões, e não diretamente pelo plenário da Casa. A primeira delas é a Comissão de Constituição e Justiça (CCJ), comandada por Otto Alencar (PSD-BA). Assim como na Câmara, após passar por uma ou mais comissões, a PEC precisa ser aprovada por três quintos dos senadores em plenário, em duas votações seguidas. Para entender o que está em jogo e os impactos que a mudança na jornada pode causar na vida do trabalhador e nos setores econômicos do país, a Marco Zero entrevistou a economista e pesquisadora da Fundação Joaquim Nabuco (Fundaj) Darcilene Gomes. Ela analisa que a redução do tempo de trabalho vai dar fôlego ao trabalhador brasileiro e possibilitar que eleve até a autoestima da classe. Pesquisadora da Fundaj Darcilene Gomes acredita que fim da escala 6×1 pode impactar até mesmo a autoestima do trabalhador brasileiro. Crédito: ascom Fundaj Marco Zero – Como a jornada atual influencia a vida social dos trabalhadores, principalmente em relação à convivência, ao lazer e à saúde? Darcilene Gomes – Obviamente, em uma jornada extensa, como é a de mais de 44 horas semanais, a pessoa tem apenas um dia e meio para todas as outras atividades da vida. É uma redução do espaço para cuidar da própria reprodução, inclusive. Do ponto de vista do trabalhador, é uma jornada cansativa, extensa e que prejudica a saúde física e mental e inclusive também a possibilidade de qualificação e melhoria das condições de vida. Pelo fato de você trabalhar o dia inteiro, só resta uma parte do seu dia para fazer todas as outras coisas de que você precisa na vida: estudar, fazer comida, ir ao médico, praticar exercício físico, cuidar de filho, cuidar de casa. Essa equação não fecha, não tem como fechar. Na verdade, esse debate sobre o tempo de trabalho existe desde sempre, desde que o capitalismo existe, pois se trata da apropriação do tempo do trabalhador. Já tivemos jornadas mais extensas. Agora, é um movimento histórico de redução da jornada de trabalho. Do ponto de vista legal, são poucos os países do mundo que ainda mantêm 44 horas, os países já transitaram para uma jornada menor. Até países aqui vizinhos, um exemplo é o Chile, que já tem uma legislação de redução da hora de trabalho. As novas gerações, da geração Z em diante (considera-se geração Z o conjunto de indivíduos nascidos entre 1997 e 2009), têm uma relação diferente com o trabalho. Lembro que meu pai trabalhava numa área de construção pesada, de estradas, na construção civil, em que, além de trabalhar a jornada completa, fazia muitas horas extras. Essa geração atual não é mais tão apegada ao trabalho. Tivemos uma experiência recente, com a pandemia, que mostrou o tanto que avançamos. Uma sociedade civilizada, avançada tecnologicamente, com antibióticos, vacinas, mas, do dia para noite, tivemos que sucumbir a tudo isso e ver parentes, amigos e a sociedade como um todo morrer por conta da covid-19. Acho que essa experiência está ainda muito próxima da gente. Então vou trabalhar tanto assim para quê? Vem aí de novo um vírus qualquer e eu vou embora no dia seguinte. Então eu preciso viver o agora. Eu acho que o que está talvez muito forte nessas gerações é isso: viver o agora. O que percebemos é que muitos trabalhadores que ainda estão sob a jornada de 44 horas são mais jovens. Então, por exemplo, onde é comum esse tipo de trabalho? É no comércio e em determinados ",
+  "numeros": [
+   {
+    "valor": "461 a 19",
+    "rotulo": "votos na Câmara dos Deputados"
+   },
+   {
+    "valor": "40 horas",
+    "rotulo": "nova jornada de trabalho"
+   }
+  ],
+  "fonte": "Marco Zero Conteúdo",
+  "categoria": "Emprego e renda",
+  "publico": [
+   "CLT",
+   "Autônomos",
+   "Profissionais liberais",
+   "Jovens"
+  ],
+  "dor": "perda de tempo para atividades pessoais e familiares",
+  "angulo": "Entender como capacitar-se no mercado financeiro é essencial para construir uma renda sem depender de escalas exaustivas.",
+  "gancho": "Descubra como *ganhar tempo e qualidade de vida*",
+  "ideias": [
+   "Nova jornada de trabalho: o que muda para você?",
+   "Fim da escala 6x1: mais tempo livre e oportunidades",
+   "Como a nova jornada pode alavancar sua carreira?"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "calendario",
+  "potencial": 5,
+  "status": "nova",
+  "coletadoEm": "2026-12-06T19:33:58-03:00",
+  "url": "https://marcozero.org/o-fim-da-escala-6x1-e-uma-questao-de-luta-de-classes/",
+  "publicadoEm": "2026-12-06T17:38:04-03:00",
+  "data": "2026-12-06",
+  "id": "2026-12-06-trader-05"
  },
  {
   "segmento": "trader",
