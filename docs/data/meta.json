@@ -1,13 +1,14 @@
 {
  "trader": {
-  "ultimaColeta": "2026-12-07T20:25:20-03:00",
-  "novas": 6,
+  "ultimaColeta": "2026-12-08T01:45:19-03:00",
+  "novas": 4,
   "atualizadas": 0,
   "status": "ok",
-  "mensagem": "6 pauta(s) nova(s): C&A adota escala 5x2: mudança que impacta todos; Fim da escala 6x1: impacto nas jornadas de trabalho; Novo IOF sobre LCI e LCA: impactos no seu bolso.",
+  "mensagem": "4 pauta(s) nova(s): Governo quer taxar renda rural e aumentar impostos; Governo anuncia IOF sobre novas aplicações em LCI e LCA; Taxação de títulos pode afetar seu bolso.",
   "falhas": [],
   "manual": false,
   "historico": [
+   "2026-12-08T01:45:19-03:00",
    "2026-12-07T20:25:20-03:00",
    "2026-12-06T23:55:53-03:00",
    "2026-12-06T19:33:58-03:00",
@@ -18,19 +19,19 @@
    "2026-12-05T00:11:20-03:00",
    "2026-12-04T19:56:25-03:00",
    "2026-12-04T15:29:21-03:00",
-   "2026-12-04T07:50:57-03:00",
-   "2026-12-03T18:14:30-03:00"
+   "2026-12-04T07:50:57-03:00"
   ]
  },
  "vpr": {
-  "ultimaColeta": "2026-12-07T20:25:20-03:00",
-  "novas": 8,
+  "ultimaColeta": "2026-12-08T01:45:19-03:00",
+  "novas": 5,
   "atualizadas": 0,
   "status": "ok",
-  "mensagem": "8 pauta(s) nova(s): Pacote fiscal afeta negócios de R$ 1,1 trilhão; Tributação de big techs pode afetar sua empresa; Aumento de impostos pode afetar seu negócio!.",
+  "mensagem": "5 pauta(s) nova(s): Big techs sob pressão: novo tributo de 5%; Taxação de Big Techs pode impactar negócios locais; Novo plano fiscal pode impactar diretamente seus negócios.",
   "falhas": [],
   "manual": false,
   "historico": [
+   "2026-12-08T01:45:19-03:00",
    "2026-12-07T20:25:20-03:00",
    "2026-12-06T23:55:53-03:00",
    "2026-12-06T19:33:58-03:00",
@@ -41,8 +42,7 @@
    "2026-12-05T00:11:20-03:00",
    "2026-12-04T19:56:25-03:00",
    "2026-12-04T15:29:21-03:00",
-   "2026-12-04T07:50:57-03:00",
-   "2026-12-03T18:14:30-03:00"
+   "2026-12-04T07:50:57-03:00"
   ]
  }
 }
