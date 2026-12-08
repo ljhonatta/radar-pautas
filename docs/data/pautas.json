@@ -1,6 +1,320 @@
 [
  {
   "segmento": "vpr",
+  "titulo": "Como o Envios iFood impacta o seu negócio?",
+  "resumo": "O Envios iFood permite que pequenas e médias empresas realizem entregas sem precisar acessar o aplicativo. Conheça as vantagens para os lojistas e o que isso significa para seu negócio.",
+  "fatos": [
+   "O Envios iFood foi lançado para pequenas e médias empresas em setembro de 2026.",
+   "Mais de 75 mil lojas em 900 cidades brasileiras já aderiram ao serviço.",
+   "A meta do iFood é atingir 10 milhões de entregas mensais no primeiro semestre de 2027.",
+   "Atualmente, o serviço já completou 1 milhão de entregas.",
+   "O tempo médio de entrega varia entre 1h20 e 2h20, podendo ser de apenas 30 minutos para farmácias."
+  ],
+  "explicacao": [
+   "O Envios iFood conecta consumidores e entregadores sem que seja necessário acessar o aplicativo do iFood.",
+   "O lojista solicita a entrega e o iFood localiza um entregador disponível na área.",
+   "Esse sistema reduz custos logísticos para os varejistas, enquanto oferece mais oportunidades de ganho para os entregadores."
+  ],
+  "materia": "A bolsa de entregas do iFood (imagem: Emerson Alecrim/Tecnoblog) Resumo IA O iFood lançou o Envios iFood, serviço de logística para pequenas e médias empresas que permite receber entregas sem acessar o aplicativo. Mais de 75 mil lojas em 900 cidades brasileiras jaderiram ao serviço, com meta de alcançar 10 milhões de entregas por mês no primeiro semestre de 2027. O Envios iFood conecta compradores e entregadores por meio da plataforma do iFood, sem necessidade de aplicativo, e oferece opções de entrega mais rápida e redução de custos para lojistas. Gerado com IA e revisado pela redação Imagine fazer uma compra em um pequeno comércio, como uma loja de perfumes no bairro onde você mora, e receber o pedido por meio do iFood sem, no entanto, acessar o aplicativo da plataforma. Esse cenário é possível graças ao Envios iFood, um serviço de logística para pequenas e médias empresas. O Tecnoblog esteve na sede do iFood em Osasco (SP), nesta terça-feira (08/12), para conhecer mais detalhes sobre a novidade. Logo de início, ficamos sabendo que a empresa está celebrando a marca de 1 milhão de entregas já realizadas via Envios iFood. Isso desde que o serviço foi anunciado, em setembro de 2026. De lá para cá, mais de 75 mil lojas espalhadas por cerca de 900 cidades brasileiras aderiram à novidade. A meta é alcançar 10 milhões de entregas por mês já no primeiro semestre de 2027. É um número ousado, mas que encontra apoio naquilo que o iFood tem de mais essencial: uma base com mais de 2 milhões de entregadores cadastrados em sua plataforma. Não por acaso, a companhia vê o Envios iFood com potencial de alcançar 200 milhões de entregas em apenas dois anos de operação. Como funciona o Envios iFood? Como já dito, o Envios iFood é um serviço de logística. Funciona assim: você compra um produto no site, WhatsApp, Instagram ou qualquer outro canal de atendimento da loja; o lojista solicita a entrega pelo Envios iFood; O iFood localiza um entregador disponível na região; o entregador coleta o produto no estabelecimento e o leva até você. Repare que, nessa dinâmica, o consumidor não precisa abrir o aplicativo do iFood para efetuar a compra. A entrega via Envios iFood é uma opção do lojista, que pode aderir ao serviço por uma série de motivos, entre eles, fazer entregas mais rápidas e reduzir os custos com logística. O Envios iFood não conta com entregadores próprios, afinal, o serviço aproveita a base de entregadores já disponível para o iFood como um todo. Nesse sentido, Arnaldo Bertolaccini, vice-presidente de logística da companhia, explica que a modalidade acaba oferecendo mais oportunidades de ganhos para os entregadores fora dos períodos de pico do dia, isto é, naqueles em que há mais demanda por refeições. Arnaldo Bertolaccini, vice-presidente de logística (imagem: divulgação/iFood) Vale o reforço de que o Envios iFood é focado em pequenas e médias empresas. Vários tipos de estabelecimentos podem ser atendidos pelo serviço. Alguns exemplos incluem: farmácias, pet shops, minimercados, comércio de roupas ou calçados, perfumarias, papelarias, livrarias, entre tantos outros. O tempo de entrega depende de alguns fatores, como distância do cliente, condições climáticas e disponibilidade de entregadores. Mas o prazo médio de entrega varia entre 1h20 e 2h20. Algumas categorias conseguem ser ainda mais rápidas. O tempo médio de entregas de farmácias via Envios iFood é de 30 minutos, por exemplo; já na Shopper Now (supermercado), 80% das entregas são realizadas dentro desse mesmo período. Ainda é cedo para sabermos se o Envios iFood irá “vingar” no mercado. Mas como o serviço aproveita a estrutura de entregas que a plataforma já tem, há boas chances de que a concorrência no segmento de entregas de última milha, que inclui plataformas como Loggi e 99Entrega, fique ainda mais acirrada no Brasil. Receber entregas via iFood sem acessar o app? Conheça o Envios iFood",
+  "numeros": [
+   {
+    "valor": "1 milhão",
+    "rotulo": "entregas já realizadas"
+   },
+   {
+    "valor": "75 mil",
+    "rotulo": "lojas que aderiram ao serviço"
+   },
+   {
+    "valor": "10 milhões",
+    "rotulo": "meta de entregas mensais"
+   }
+  ],
+  "fonte": "Tecnoblog",
+  "categoria": "Varejo",
+  "publico": [
+   "Comércio local",
+   "Prestadores de serviço",
+   "Indústria"
+  ],
+  "dor": "Perder vendas por falta de opções de entrega rápida.",
+  "angulo": "Entender o funcionamento do Envios iFood pode inspirar empresários a investir em estratégias de entrega e logística, integrando suas plataformas de vendas.",
+  "gancho": "Você *já conhece o Envios iFood*?",
+  "ideias": [
+   "Vantagens do Envios iFood para pequenas empresas",
+   "Como o iFood está mudando a entrega no Brasil",
+   "Prepare sua loja para a nova era das entregas"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels"
+  ],
+  "cena": "funil",
+  "potencial": 3,
+  "status": "nova",
+  "coletadoEm": "2026-12-08T18:37:04-03:00",
+  "url": "https://tecnoblog.net/noticias/receber-entregas-via-ifood-sem-acessar-o-app-conheca-o-envios-ifood/",
+  "publicadoEm": "2026-12-08T14:54:13-03:00",
+  "data": "2026-12-08",
+  "id": "2026-12-08-vpr-17"
+ },
+ {
+  "segmento": "vpr",
+  "titulo": "Cibersegurança: Uma prioridade na Black November",
+  "resumo": "A Black November intensifica a necessidade de segurança digital nas empresas, com um aumento significativo nas tentativas de fraudes. Sem planejamento adequado, empresas podem enfrentar sérios prejuízos.",
+  "fatos": [
+   "Durante novembro de 2025, foram identificadas 179.936 tentativas de fraude no comércio eletrônico, com potenciais prejuízos de R$ 161,4 milhões.",
+   "Entre a Black Friday e a Cyber Monday, quase 30 mil tentativas de fraudes ocorreram, representando perdas superiores a R$ 30,7 milhões.",
+   "O custo médio global de uma violação de dados é de US$ 4,44 milhões, segundo a IBM.",
+   "As organizações levam, em média, 241 dias para identificar e conter um incidente de segurança.",
+   "A indisponibilidade de sistemas pode causar atrasos em pedidos, perda de receita e desgaste no relacionamento com clientes."
+  ],
+  "explicacao": [
+   "O aumento das transações cria oportunidades para negócios, mas também para criminosos digitais, que se aproveitam do cenário de vendas intensas.",
+   "As empresas precisam integrar a segurança cibernética ao planejamento comercial, garantindo que suas operações permaneçam seguras, mesmo quando as vendas aumentam.",
+   "O tempo médio para identificar e conter um ataque pode levar a prejuízos significativos e prejudicar a imagem da empresa.",
+   "Preparações adequadas incluem não apenas a prevenção de ataques, mas a capacidade de recuperação dos sistemas e dados afetados.",
+   "A evolução das ameaças cibernéticas, incluindo o uso de inteligência artificial, demanda uma combinação de prevenção, monitoramento e recuperação."
+  ],
+  "materia": "Black November coloca à prova a capacidade de resistir aos ataques cibernéticos Enquanto as empresas se preparam para vender mais, conquistar clientes e aproveitar o aumento do consumo, também precisam lidar com um ambiente digital mais movimentado e, consequentemente, mais exposto. O crescimento das transações, a intensificação das campanhas promocionais e a circulação de um volume maior de dados criam oportunidades para os negócios, mas também para os criminosos digitais. No Brasil, a Serasa Experian identificou 179.936 tentativas de fraude no comércio eletrônico durante novembro de 2025, associadas a R$ 161,4 milhões em possíveis prejuízos. Considerando apenas os quatro dias entre a Black Friday e o início da Cyber Monday, foram quase 30 mil tentativas, com potencial de perdas superiores a R$ 30,7 milhões. O problema não está restrito às fraudes contra consumidores. Para as empresas, períodos de grande movimentação comercial também representam um desafio de segurança operacional . Quanto maior a dependência dos canais digitais, maior o impacto potencial de uma interrupção nos sistemas, do comprometimento de credenciais ou de um ataque que afete dados e aplicações essenciais. É importante entender que os criminoso s acompanham o comportamento do mercado . Eles sabem que, em novembro, equipes trabalham sob pressão, empresas ampliam campanhas, fornecedores precisam responder a uma demanda maior e consumidores estão mais propensos a clicar em ofertas e comunicações promocionais. Esse contexto pode facilitar golpes de phishing, roubo de credenciais e outras formas de acesso indevido aos ambientes corporativos. Na minha avaliação, um dos maiores equívocos das organizações é tratar a segurança cibernética como uma questão separada do planejamento comercial . A preparação para a Black November costuma envolver estoques, logística, atendimento, infraestrutura e capacidade de processamento. Mas será que todas as empresas também estão preparadas para manter essas operações caso sofram um ataque? O impacto financeiro de um incidente ajuda a dimensionar essa preocupação, pois o relatório Cost of a Data Breach 2025, da IBM, aponta que o custo médio global de uma violação de dados chega a US$ 4,44 milhões. O levantamento também identificou que as organizações levam, em média, 241 dias para identificar e conter um incidente. Embora o tempo tenha diminuído em relação aos anos anteriores, ainda estamos falando de um período longo, com potencial para afetar profundamente a rotina de qualquer negócio. E o prejuízo não termina quando a ameaça é identificada. Uma empresa pode conseguir bloquear um ataque e, ainda assim, enfrentar dificuldades para recuperar seus dados, restabelecer aplicações e normalizar processos. Em um período de vendas intensas, algumas horas de indisponibilidade já podem representar pedidos não concluídos, atrasos nas entregas, perda de receita e desgaste no relacionamento com clientes. Por isso, acredito que a discussão precisa avançar da prevenção para a capacidade de recuperação , já que não basta investir em mecanismos para impedir invasões. É necessário saber como a organização vai reagir quando alguma barreira falhar e quais condições terá para retomar suas atividades com segurança. Isso começa com uma visão clara dos dados e sistemas essenciais para a operação. É preciso identificar quais informações precisam de proteção prioritária, definir quanto tempo cada serviço pode permanecer indisponível e estabelecer procedimentos de recuperação. Também é fundamental manter cópias de segurança protegidas contra alterações e acessos indevidos, testar regularmente os processos de restauração e verificar se os dados recuperados estão íntegros. Ter um backup, por si só, não significa estar preparado. Se as cópias também forem comprometidas ou se a empresa não souber como restaurar seus sistemas em um ambiente confiável, a recuperação pode se tornar mais uma etapa de uma crise já complexa. Outro ponto importante é a evolução das ",
+  "numeros": [
+   {
+    "valor": "179.936",
+    "rotulo": "tentativas de fraude"
+   },
+   {
+    "valor": "R$ 161,4 milhões",
+    "rotulo": "prejuízos potenciais"
+   },
+   {
+    "valor": "30.000",
+    "rotulo": "tentativas entre Black Friday e Cyber Monday"
+   },
+   {
+    "valor": "R$ 30,7 milhões",
+    "rotulo": "perdas potenciais entre Black Friday e Cyber Monday"
+   },
+   {
+    "valor": "US$ 4,44 milhões",
+    "rotulo": "custo médio de violação"
+   },
+   {
+    "valor": "241",
+    "rotulo": "dias para identificar ataques"
+   }
+  ],
+  "fonte": "Canaltech",
+  "categoria": "Leis e economia",
+  "publico": [
+   "Empresários",
+   "Comércio local",
+   "Prestadores de serviço",
+   "Profissionais liberais",
+   "Indústria"
+  ],
+  "dor": "A perda de receita devido a ataques cibernéticos.",
+  "angulo": "Com a Black November se aproximando, a segurança digital se torna uma prioridade inadiável. É crucial que empresários entendam a importância de integrar a segurança cibernética ao seu planejamento comercial.",
+  "gancho": "Preparado para a *Black November* sem surpresas?",
+  "ideias": [
+   "Cibersegurança: sua prioridade na Black November",
+   "Como evitar fraudes no e-commerce neste novembro",
+   "Preparativos para Black November: Não esqueça da segurança!"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "funil",
+  "potencial": 3,
+  "status": "nova",
+  "coletadoEm": "2026-12-08T18:37:04-03:00",
+  "url": "https://canaltech.com.br/seguranca/black-november-coloca-a-prova-a-capacidade-de-resistir-aos-ataques-ciberneticos/",
+  "publicadoEm": "2026-12-08T17:45:05-03:00",
+  "data": "2026-12-08",
+  "id": "2026-12-08-vpr-16"
+ },
+ {
+  "segmento": "vpr",
+  "titulo": "Natal movimentará R$ 57,5 bilhões no varejo brasileiro",
+  "resumo": "O varejo deve registrar R$ 57,5 bilhões em compras natalinas, representando um crescimento de 8% em comparação a 2025. Os brasileiros gastaram, em média, R$ 547 cada.",
+  "fatos": [
+   "O Natal deve movimentar R$ 57,5 bilhões em 2026, crescimento de 8% comparado a 2025.",
+   "64% dos brasileiros pretendem presentear, com um gasto médio de R$ 547.",
+   "Cartões de crédito e débito são usados por 46% dos consumidores na data.",
+   "O Pix é preferência para 51% das compras, enquanto 63% optam por lojas físicas.",
+   "A preferência por lojas físicas é maior entre consumidores com 60 anos ou mais, chegando a 73%."
+  ],
+  "explicacao": [
+   "O crescimento nas compras de Natal reflete a recuperação econômica e o aumento da confiança do consumidor.",
+   "Com 64% dos brasileiros planejando comprar presentes, o varejo se vê diante de uma ótima oportunidade para impulsionar vendas.",
+   "Para os empresários, é crucial ter uma presença digital forte, além de estratégias como e-commerce bem estruturado e gestão de redes."
+  ],
+  "materia": "O Natal deve movimentar R$ 57,5 bilhões em compras de presentes em todo o Brasil, um crescimento de 8% em relação ao projetado em 2025. Os dados são de um levantamento da Associação Brasileira das Empresas de Cartões de Crédito e Serviços ( Abecs ) em parceria com o Instituto Datafolha. Em 2026, 64% dos brasileiros pretendem presentear na data e devem gastar, em média, R$ 547, alta de 9% em relação aos R$ 503 registrados em 2025. Os cartões de crédito e débito aparecem entre os principais meios de pagamento, com 46% das intenções de uso. Entre as demais formas de pagamento estão o Pix, com 51%, e o dinheiro, com 27%. A preferência pelo cartão chega a 64% entre os consumidores das classes A e B. No geral, 71% dos consumidores que preferem pagar com cartão de crédito ou de loja afirmam que pretendem parcelar a compra. O meio de pagamento também tem presença expressiva nas intenções de compra em todo o Brasil, com maior adesão no Centro-Oeste (54%), seguido pelo Sudeste (51%), Norte (48%), Sul (42%) e Nordeste (37%). Entre as faixas etárias, o cartão é mais utilizado por consumidores de 25 a 34 anos (52%), seguidos pelos de 35 a 44 anos (49%), de 18 a 24 anos (47%) e de 45 a 59 anos (47%). Roupas e calçados lideram intenção de compra Entre os presentes mais citados como desejo de compra neste fim de ano estão roupas e calçados (61%), seguidos por brinquedos (29%). Perfumes e cosméticos aparecem em terceiro lugar (20%), à frente de eletrônicos (8%) e alimentos e bebidas (6%). Utensílios domésticos; acessórios, bijuterias e joias registram 3% cada. Eletrodomésticos, árvores e enfeites de Natal, além de bicicletas, somam 2% cada. Lojas físicas concentram preferência A pesquisa da Abecs também identificou a preferência dos consumidores pelo local de compra neste Natal. Entre aqueles que pretendem comprar presentes na data ou ainda não se decidiram, 63% optam pelas lojas físicas, enquanto 43% preferem as compras online. A preferência pelo comércio presencial aparece em todas as regiões, com maior índice no Norte (72%), seguido pelo Nordeste (69%), Sul (64%), Centro-Oeste (62%) e Sudeste (57%). Por faixa etária, a preferência pelas lojas físicas aumenta conforme a idade e chega a 73% entre consumidores com 60 anos ou mais. Entre os mais jovens, de 18 a 24 anos, o índice é de 61%. Jovens têm maior intenção de compra Entre as faixas etárias, os jovens lideram as intenções de compra, com índices de 79% entre pessoas de 18 a 24 anos e 76% na faixa de 25 a 34 anos. Já o tíquete médio é maior entre os consumidores de 35 a 44 anos, com previsão de R$ 588. Na sequência, aparecem as faixas de 45 a 59 anos (R$ 570) e de 60 anos ou mais (R$ 553). Entre os mais jovens, a média é de R$ 482, enquanto, no grupo de 25 a 34 anos, chega a R$ 517. Imagem: Envato O post Varejo deve movimentar R$ 57,5 bilhões com compras de Natal apareceu primeiro em Mercado&Consumo .",
+  "numeros": [
+   {
+    "valor": "57,5 bilhões",
+    "rotulo": "movimentação no varejo"
+   },
+   {
+    "valor": "64%",
+    "rotulo": "brasileiros que pretendem presentear"
+   },
+   {
+    "valor": "R$ 547",
+    "rotulo": "gasto médio por consumidor"
+   }
+  ],
+  "fonte": "Mercado & Consumo",
+  "categoria": "Varejo",
+  "publico": [
+   "Empresários",
+   "Comércio local",
+   "Prestadores de serviço"
+  ],
+  "dor": "Prejuízos ao não se adaptar ao novo comportamento do consumidor",
+  "angulo": "Com a alta no consumo natalino, as empresas precisam se preparar com um site otimizado e presença nas redes sociais para captar clientes.",
+  "gancho": "*Natal de 2026*: veja as tendências de compra!",
+  "ideias": [
+   "Como o Natal impacta seu negócio?",
+   "Preparação para vendas: o que você precisa saber.",
+   "Transforme a sua loja para o Natal com marketing digital!"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "loja",
+  "potencial": 4,
+  "status": "nova",
+  "coletadoEm": "2026-12-08T18:37:04-03:00",
+  "url": "https://mercadoeconsumo.com.br/08/12/2026/noticias-varejo/varejo-deve-movimentar-r-575-bilhoes-com-presentes-de-natal/",
+  "publicadoEm": "2026-12-08T16:10:45-03:00",
+  "data": "2026-12-08",
+  "id": "2026-12-08-vpr-15"
+ },
+ {
+  "segmento": "vpr",
+  "titulo": "Endividamento avança: o que isso significa para seu negócio?",
+  "resumo": "O aumento do endividamento em São Paulo afeta o comportamento de compra das famílias e gera desafios para os empresários. Conhecer essas mudanças é fundamental para se adaptar ao novo cenário.",
+  "fatos": [
+   "O endividamento em São Paulo subiu de 75,2% em outubro para 75,6% em novembro.",
+   "Cerca de 3,4 milhões de lares estão endividados na capital paulista.",
+   "Os dados são da Peic, da Federação do Comércio de Bens, Serviços e Turismo do Estado de SP.",
+   "Desde janeiro, o endividamento acumulou alta de 6,7 pontos porcentuais.",
+   "A inadimplência se manteve estável em 19,7%, com 888 mil famílias com contas em atraso."
+  ],
+  "explicacao": [
+   "O aumento do endividamento sinaliza que as famílias estão enfrentando dificuldades financeiras para gerenciar suas despesas.",
+   "A alta no uso do cartão de crédito, que subiu para 80,3%, demonstra que muitos recorrem ao crédito para sustentar o consumo.",
+   "Essa mudança no comportamento do consumidor pode impactar o varejo e o e-commerce, afetando as vendas."
+  ],
+  "materia": "O endividamento das famílias paulistanas subiu de 75,2% em outubro para 75,6% em novembro, atingindo cerca de 3,4 milhões de lares na capital. Os dados são da Pesquisa de Endividamento e Inadimplência do Consumidor (Peic), realizada pela Federação do Comércio de Bens, Serviços e Turismo do Estado de São Paulo (FecomercioSP). Desde janeiro, quando o indicador estava em 68,9%, o endividamento acumula alta de 6,7 pontos porcentuais. Em relação a novembro de 2025, quando marcava 70,6%, o avanço foi de 4,9 pontos porcentuais, considerando os dados sem arredondamento. A inadimplência permaneceu estável em 19,7%, após recuos nos últimos meses. O índice representa uma queda de 1,5 ponto porcentual em relação a novembro de 2025, quando estava em 21,2%. Atualmente, cerca de 888 mil famílias estão com contas em atraso na cidade de São Paulo. Já a proporção de famílias que afirmaram não ter condições de quitar as dívidas em atraso permaneceu estável em 8,5%, abaixo dos 9,2% registrados em igual período do ano anterior. Cartão de crédito é a principal modalidade de endividamento O cartão de crédito permanece como a principal modalidade de endividamento das famílias paulistanas, passando de 79,6%, em outubro, para 80,3%, em novembro. Dentre as demais modalidades, o crédito consignado avançou de 6% para 6,2%, atingindo um patamar que não era registrado desde setembro de 2024. O financiamento de veículos também avançou, passando de 11,2% para 11,7%, o maior índice desde abril de 2024. Já o crédito pessoal recuou de 11,5% para 11,1%, enquanto o financiamento imobiliário permaneceu praticamente estável, com leve queda de 16,8% para 16,7%. Endividamento avança nas duas faixas de renda O endividamento avançou em novembro tanto entre as famílias com renda de até dez salários mínimos quanto entre aquelas com rendimentos superiores a esse patamar. No grupo de menor renda, o porcentual de famílias endividadas passou de 78,5% para 78,9%, enquanto a inadimplência permaneceu estável em 24,1%, abaixo dos 25,9% registrados em novembro de 2025. A proporção de famílias dessa faixa de renda que afirmaram não ter condições de quitar as dívidas em atraso subiu de 10,5% para 10,7%, mantendo esse grupo como o mais vulnerável financeiramente. Entre as famílias com renda superior a dez salários mínimos, o endividamento passou de 65,6% para 66%, enquanto a inadimplência subiu de 8,4% para 8,8%. Apesar da alta mensal, o índice segue abaixo dos 9,6% registrados em novembro de 2025. Uso de carnês atinge menor nível da série histórica Um dos sinais de alerta para o varejo é a redução da participação dos carnês entre as modalidades de endividamento. O índice caiu de 5,2%, em outubro, para 4,8%, em novembro, o menor nível da série histórica da pesquisa. Tradicionalmente associada às compras no comércio, sobretudo entre as famílias de menor renda, a modalidade funciona como um instrumento de acesso ao consumo. Comprometimento da renda recua, mas atraso aumenta Apesar do avanço do endividamento, a pesquisa identificou uma melhoria no comprometimento médio da renda das famílias com dívidas, que recuou de 26%, em outubro, para 25,4%, em novembro. Há um ano, esse porcentual era de 27,6%. O tempo médio de comprometimento da renda permaneceu estável em 6,9 meses, abaixo dos 7,1 meses registrados em novembro de 2025. Entre as famílias inadimplentes, entretanto, o tempo médio de atraso aumentou de 65,5 para 65,9 dias, apontando a dificuldade de parte dos consumidores de regularizar as pendências financeiras. Por outro lado, a proporção de dívidas vencidas há mais de 90 dias recuou de 51,2% para 50,5%, ao passo que houve aumento na participação dos atrasos entre 30 e 90 dias. Crédito perde espaço entre consumidores A disposição dos consumidores paulistanos para contratar crédito ou financiamento nos próximos três meses também recuou. O porcentual passou de 10%, em outubro, para 9,5%, em novembro, atingindo o menor nível desde maio de 2023. Entre os consumidores que pretendem contr",
+  "numeros": [
+   {
+    "valor": "75,6%",
+    "rotulo": "famílias endividadas"
+   },
+   {
+    "valor": "3,4 milhões",
+    "rotulo": "lares em São Paulo endividados"
+   },
+   {
+    "valor": "19,7%",
+    "rotulo": "taxa de inadimplência"
+   }
+  ],
+  "fonte": "Mercado & Consumo",
+  "categoria": "Consumo",
+  "publico": [
+   "Comércio local",
+   "Empresários",
+   "Restaurantes"
+  ],
+  "dor": "Dificuldade em vender e manter clientes fiéis.",
+  "angulo": "Com as famílias endividadas, a alteração no consumo se torna evidente. Empresários precisam de estratégias de marketing e venda para se destacarem e se adaptarem ao novo normal econômico.",
+  "gancho": "Endividamento: *um alerta para os negócios*",
+  "ideias": [
+   "Como o endividamento impacta seu negócio?",
+   "Estratégias para vencer em tempos de crise!",
+   "Entenda o comportamento do consumidor endividado."
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "alta",
+  "potencial": 4,
+  "status": "nova",
+  "coletadoEm": "2026-12-08T18:37:04-03:00",
+  "url": "https://mercadoeconsumo.com.br/08/12/2026/economia/endividamento-avanca-em-sao-paulo-e-chega-a-756-das-familias/",
+  "publicadoEm": "2026-12-08T15:30:44-03:00",
+  "data": "2026-12-08",
+  "id": "2026-12-08-vpr-14"
+ },
+ {
+  "segmento": "vpr",
+  "titulo": "Fim da escala 6×1: o que os empresários precisam saber",
+  "resumo": "A mudança na jornada de trabalho para 42 horas pressiona empresas a se reorganizarem e pode impactar as vendas neste Natal.",
+  "fatos": [
+   "A jornada máxima semanal diminuirá de 44 para 42 horas a partir de 16 de dezembro.",
+   "Os trabalhadores terão direito a dois dias de repouso semanal sem redução salarial.",
+   "As empresas precisam reorganizar operações e dimensionar equipes para atender à demanda do Natal.",
+   "Desde 16 de outubro, três atos regulamentam a mudança, e o STF avalia questionamentos sobre a nova legislação.",
+   "Mudanças nas escalas podem impactar diretamente no número de horas trabalhadas, afetando a produtividade e as receitas."
+  ],
+  "explicacao": [
+   "A redução da jornada de trabalho impõe desafios logísticos e financeiros para as empresas.",
+   "Os empreendedores precisam ajustar escalas e contratos, o que demanda planejamento estratégico.",
+   "A nova regulamentação e suas implicações para turnos e pagamentos precisam ser analisadas para evitar prejuízos."
+  ],
+  "materia": "O relógio está correndo: faltam oito dias para o fim da escala 6x1 como regra geral no Brasil. Mas o País está preparado para trabalhar menos sem comprometer a produtividade? Enquanto os trabalhadores conquistam mais tempo de descanso, as empresas precisam reorganizar operações sem reduzir salários. Para o governo, os possíveis impactos sobre o emprego, os preços e a atividade econômica também entram na conta. E quem vai pagar o preço se essa transição não funcionar? A nove dias do Natal, o Brasil enfrentará o primeiro grande teste dessa transformação. Faltam oito dias para o fim da escala 6×1 como regra geral no Brasil. Em 16 de dezembro, a jornada máxima semanal passará de 44 para 42 horas, sem redução salarial. Os trabalhadores terão direito a dois dias de repouso semanal remunerado. A nove dias do Natal, as empresas precisarão reorganizar escalas, revisar contratos e dimensionar equipes para atender à demanda dos consumidores. Enquanto isso, o Supremo Tribunal Federal (STF) analisa questionamentos sobre a constitucionalidade da reforma e de sua regulamentação. O Brasil está preparado? Desde a promulgação da Emenda Constitucional nº 141, em 16 de outubro, três atos complementaram a regulamentação: o Decreto nº 13.173 e as portarias do Ministério do Trabalho e Emprego (MTE) nº 2.041 e nº 2.141. O calendário geral estabelece dois marcos: Nas duas etapas, a Constituição assegura a manutenção dos salários, inclusive dos pisos salariais. “As empresas precisam trabalhar com as duas datas de mudança desde já. Não basta adequar a jornada para 42 horas em dezembro e deixar a discussão das 40 horas para o ano seguinte”, afirma Victor Hugo Brait, advogado associado do Barroso Advogados Associados e especialista em Direito do Trabalho . Em 12 de novembro, o ministro Flávio Dino concedeu decisão cautelar que manteve o calendário da transição, mas estabeleceu ajustes na implementação das novas regras. Na ADI 8051, a Confederação Nacional da Indústria (CNI) questiona a constitucionalidade do Decreto nº 13.173 e da Portaria nº 2.041. A entidade argumenta que o Executivo extrapolou seu poder regulamentar. Em 2 de dezembro, Dino solicitou esclarecimentos ao governo federal e determinou o julgamento conjunto das quatro ações relacionadas ao tema. O ministro também manteve a eficácia das cautelares de novembro. Uma delas permite distribuir as 42 horas semanais em cinco jornadas de 8h24, sem adicional sobre os 24 minutos excedentes à oitava hora. A medida vale caso não haja acordo ou convenção coletiva até 15 de dezembro. Para Gustavo Ramos, advogado e sócio do escritório Mauro Menezes & Advogados , a regulamentação reforça a segurança jurídica da transição. “Em menos de duas semanas, o Executivo disciplinou a aplicação da Emenda em dois atos. Isso mostra que não havia lacunas a serem supridas pelo Judiciário”, afirma. A avaliação do advogado, contudo, não encerra a controvérsia jurídica. A validade dos dispositivos questionados ainda será examinada pelo Supremo. A regulamentação assegura dois períodos de descanso de 24 horas consecutivas cada, não necessariamente em dias seguidos. Um deles deverá ocorrer preferencialmente aos domingos. Permanece obrigatório o intervalo mínimo de 11 horas entre jornadas, previsto no artigo 66 da CLT. O limite ordinário é de oito horas diárias, ressalvados os regimes compensatórios autorizados. “A negociação coletiva será fundamental para compatibilizar as necessidades de funcionamento das empresas com os novos direitos dos trabalhadores”, afirma Mourival Boaventura Ribeiro, advogado trabalhista e sócio da Boaventura Ribeiro Advogados . No comércio, o repouso semanal deverá coincidir com o domingo pelo menos uma vez a cada três semanas. Nas demais atividades, preferencialmente uma vez a cada quatro semanas. Para as trabalhadoras que exercem atividades aos domingos, permanece a exigência de revezamento quinzenal, conforme o artigo 386 da CLT. A distribuição excepcional dos descansos deverá assegurar a média de do",
+  "numeros": [
+   {
+    "valor": "2000",
+    "rotulo": "horas a menos de trabalho por semana em dezembro de 2027"
+   },
+   {
+    "valor": "44",
+    "rotulo": "carga horária anterior"
+   },
+   {
+    "valor": "42",
+    "rotulo": "nova carga horária semanal"
+   }
+  ],
+  "fonte": "Consumidor Moderno",
+  "categoria": "Leis e economia",
+  "publico": [
+   "Empresários",
+   "Comércio local"
+  ],
+  "dor": "Receio de não conseguir atender a demanda nas datas festivas.",
+  "angulo": "A reorganização necessária e a regulamentação recente mostram como um planejamento eficaz e uma boa gestão de marketing digital são cruciais para atravessar esse período desafiador.",
+  "gancho": "Preparado para a *nova jornada de trabalho*?",
+  "ideias": [
+   "Como se adaptar à nova jornada de trabalho?",
+   "O impacto da redução de horas na sua empresa",
+   "Dicas para gerenciar a equipe na transição"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "calendario",
+  "potencial": 5,
+  "status": "nova",
+  "coletadoEm": "2026-12-08T18:37:04-03:00",
+  "url": "https://consumidormoderno.com.br/fim-escala-6x1-brasil-esta-preparado/",
+  "publicadoEm": "2026-12-08T17:01:31-03:00",
+  "data": "2026-12-08",
+  "id": "2026-12-08-vpr-13"
+ },
+ {
+  "segmento": "vpr",
   "titulo": "Arezzo se lança no TikTok Shop e amplia vendas",
   "resumo": "A Arezzo estréia no TikTok Shop, buscando aumentar as vendas e expandir sua atuação no social commerce para outras marcas do grupo. Em 2027, transmissões ao vivo nas lojas serão integradas.",
   "fatos": [
@@ -697,6 +1011,298 @@
   "publicadoEm": "2026-12-07T23:31:34-03:00",
   "data": "2026-12-07",
   "id": "2026-12-08-vpr-01"
+ },
+ {
+  "segmento": "trader",
+  "titulo": "Fim da escala 6x1 afeta o custo das transportadoras",
+  "resumo": "Com o fim da escala 6x1, as transportadoras podem ver um aumento de até 18% em seus gastos operacionais, impactando também os serviços prestados.",
+  "fatos": [
+   "O fim da escala 6x1 foi decidido por novas orientações trabalhistas.",
+   "As transportadoras são as principais afetadas por essa mudança.",
+   "Os custos operacionais podem aumentar até 18% devido à necessidade de contratação adicional.",
+   "Essa mudança ocorre em um cenário de pressão sobre as margens de lucro.",
+   "Empresários precisarão ajustar suas finanças para lidar com o novo cenário."
+  ],
+  "explicacao": [
+   "A mudança na escala de trabalho impacta diretamente as transportadoras, que enfrentam aumento de custos.",
+   "Essa decisão foi motivada por novas diretrizes do trabalho, visando melhores condições para os operadores.",
+   "As empresas que dependem do transporte precisarão rever suas estratégias para evitar impactos financeiros.",
+   "O aumento dos gastos pode ser repassado para o consumidor final, aumentando o custo de vida.",
+   "Esperamos que profissionais entendam como o mercado financeiro pode ajudá-los a diversificar suas fontes de renda."
+  ],
+  "materia": "TecMundo Jornal do Carro E-Investidor Pulsa Paladar Descubra Assine Novo Entrar",
+  "numeros": [
+   {
+    "valor": "18%",
+    "rotulo": "aumento nos gastos das transportadoras"
+   }
+  ],
+  "fonte": "Estadão",
+  "categoria": "Negócios",
+  "publico": [
+   "Empresários",
+   "Autônomos"
+  ],
+  "dor": "Aumento de custo e redução da margem de lucro",
+  "angulo": "Com o cenário atual de incertezas, aprender sobre o mercado financeiro pode oferecer uma alternativa para equilibrar as finanças.",
+  "gancho": "Como o *fim da escala 6x1* impacta você?",
+  "ideias": [
+   "Como o fim da escala 6x1 afeta sua empresa?",
+   "Gestão de custos: adaptação ao novo cenário",
+   "Aprenda a diversificar sua renda!"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels"
+  ],
+  "cena": "calendario",
+  "potencial": 4,
+  "status": "nova",
+  "coletadoEm": "2026-12-08T18:37:04-03:00",
+  "url": "https://www.estadao.com.br/em-alta/jornal-do-carro/estradao/frete-mais-caro-fim-da-escala-6x1-pode-elevar-em-ate-18-o-gasto-das-transportadoras/",
+  "publicadoEm": "2026-12-08T17:07:03-03:00",
+  "data": "2026-12-08",
+  "id": "2026-12-08-trader-16"
+ },
+ {
+  "segmento": "trader",
+  "titulo": "Fim da escala 6x1: frete pode subir até 18%",
+  "resumo": "O fim da escala 6x1 pode aumentar em até 18% o gasto das transportadoras, exigindo adaptações e impactando preços no setor. A redução da jornada afetará principalmente o transporte rodoviário.",
+  "fatos": [
+   "A Emenda Constitucional 141/2026 foi promulgada em 16 de outubro, garantindo dois dias de descanso e reduzindo a jornada de trabalho de 44 para 40 horas.",
+   "As transportadoras estimam um aumento entre 13% e 18% nas despesas com mão de obra devido às novas escalas.",
+   "A pesquisa da CNT revelou que 65,1% das transportadoras têm dificuldades para encontrar motoristas, com 44,6% das empresas com vagas abertas.",
+   "Estudos da CNT apontam necessidade de 240 mil trabalhadores adicionais para manter os serviços se a jornada for reduzida.",
+   "A implementação gradual iniciará em 15 de dezembro de 2026, com a jornada caindo para 42 horas, e de novo em dezembro de 2027, para 40 horas."
+  ],
+  "explicacao": [
+   "A redução da jornada e o aumento dos dias de descanso visam melhorar as condições de trabalho, mas trazem um impacto financeiro significativo.",
+   "As transportadoras precisarão adaptar suas operações, o que pode levar a contratações extras e aumento de custos operacionais.",
+   "Essas mudanças podem resultar em reajustes nos preços do frete, afetando diversos setores que dependem do transporte rodoviário."
+  ],
+  "materia": "O fim da escala 6x1 pode aumentar entre 13% e 18% os gastos das transportadoras brasileiras com mão de obra. A estimativa é da Associação Nacional do Transporte de Cargas e Logística (NTC&Logística). Segundo a entidade, a redução da jornada vai exigir mudanças nas escalas e pode pressionar o preço do frete. A preocupação surge após a promulgação da Emenda Constitucional 141/2026, em 16 de outubro, que garante dois dias de descanso semanal remunerado e reduz gradualmente a jornada máxima de 44 para 40 horas, sem corte de salários. Para manter o volume de entregas, algumas transportadoras podem precisar contratar e treinar mais profissionais, ampliar equipes de cobertura ou recorrer a horas extras, aponta a organização. Essas adaptações aumentam as despesas com salários, encargos, benefícios e recrutamento. A NTC&Logística ressalta que os percentuais foram estimados pelas transportadoras consultadas e variam conforme o perfil de cada operação. O aumento de até 18% se refere ao gasto com pessoal, e não significa que o frete ficará 18% mais caro. O problema é que o setor já tem dificuldade para contratar caminhoneiros. Como mostrou o Estradão , pesquisa da Confederação Nacional do Transporte (CNT) apontou que 65,1% das transportadoras tinham dificuldade para encontrar motoristas e que 44,6% das empresas de transporte rodoviário de cargas estavam com vagas abertas. Outro estudo da CNT estimou que a redução da jornada poderia elevar os custos com pessoal em 8,6% e exigir cerca de 240 mil trabalhadores adicionais para manter os serviços contínuos no cenário analisado. As projeções da CNT e da NTC&Logística são diferentes porque foram feitas com metodologias e premissas próprias. Em entrevista anterior ao Estradão , Gislaine Zorzin, diretora administrativa da Zorzin Logística e diretora institucional da Associação Brasileira de Transporte e Logística de Produtos Perigosos (ABTLP), relatou que sua empresa tinha cerca de 20 caminhões parados por falta de motoristas. \"A gente vai precisar de um efetivo maior para atender as operações e esse efetivo não existe já hoje para atender as operações que a gente tem andando\", afirmou. Segundo a NTC&Logística, as despesas adicionais podem levar as transportadoras a renegociar os valores cobrados dos clientes. O impacto vai depender do tipo de serviço, do peso da mão de obra nos custos operacionais e das condições de cada contrato. A entidade alerta que eventuais reajustes podem atingir outras atividades econômicas, já que o transporte rodoviário participa de diferentes etapas da produção e da distribuição de mercadorias. Ainda não há, porém, estimativa de quanto o frete pode subir. A nova jornada será implementada aos poucos. A partir de 15 de dezembro de 2026, o limite semanal cai de 44 para 42 horas, com dois dias de descanso remunerado. Em dezembro de 2027, passa para 40 horas, sem redução salarial. No caso dos caminhoneiros com carteira assinada, as regras ainda precisam ser compatibilizadas com a Lei do Motorista (Lei 13.103/2015), que estabelece condições específicas para tempo de direção, intervalos e repouso. Em entrevista exclusiva ao Estradão , o ministro dos Transportes, George Santoro, afirmou que essa adequação pode ocorrer por meio de acordos coletivos ou de normas infraconstitucionais. Diante do cenário, a NTC&Logística recomenda que transportadoras e clientes planejem com antecedência as mudanças nas escalas e nos contratos, para preservar a continuidade das operações e evitar que a redução da jornada comprometa os prazos de entrega. Para poder interagir com todos comentários, faça Login na sua conta Terra Os comentários são de responsabilidade exclusiva de seus autores e não representam a opinião deste site. Se achar algo que viole os termos de uso, denuncie.",
+  "numeros": [
+   {
+    "valor": "18%",
+    "rotulo": "aumento estimado do gasto com mão de obra"
+   },
+   {
+    "valor": "240 mil",
+    "rotulo": "caminhoneiros adicionais necessários"
+   },
+   {
+    "valor": "44 para 40",
+    "rotulo": "redução de horas na jornada de trabalho"
+   }
+  ],
+  "fonte": "Terra",
+  "categoria": "Emprego e renda",
+  "publico": [
+   "Autônomos",
+   "Empresários",
+   "Profissionais liberais"
+  ],
+  "dor": "custos crescentes podem comprometer a margem de lucro",
+  "angulo": "Com o aumento dos custos, aprender sobre investimento e o mercado financeiro pode ser uma alternativa interessante para diversificar sua renda e escapar dessas amarras.",
+  "gancho": "O *fim da escala 6x1* e suas consequências",
+  "ideias": [
+   "Aumento de custos: o que esperar?",
+   "Como se preparar para o novo cenário?",
+   "Impactos do fim da escala 6x1 no seu negócio"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "funil",
+  "potencial": 4,
+  "status": "nova",
+  "coletadoEm": "2026-12-08T18:37:04-03:00",
+  "url": "https://www.terra.com.br/noticias/frete-mais-caro-fim-da-escala-6x1-pode-elevar-em-ate-18-o-gasto-das-transportadoras,0a7638e5f6b45b30f8381285acc444afe2ana898.html",
+  "publicadoEm": "2026-12-08T17:11:00-03:00",
+  "data": "2026-12-08",
+  "id": "2026-12-08-trader-15"
+ },
+ {
+  "segmento": "trader",
+  "titulo": "Como o fim da escala 6x1 impacta seu bolso",
+  "resumo": "Os consumidores gaúchos podem enfrentar aumentos de até 15% nos preços de bares e restaurantes devido ao fim da escala 6x1. Essa medida traz desafios para empresários e consumidores.",
+  "fatos": [
+   "Uma pesquisa da Abrasel revelou que 92% dos bares e restaurantes gaúchos devem aumentar os preços.",
+   "70% desses estabelecimentos estimam reajustes entre 5% e 15%.",
+   "A pesquisa foi realizada entre 18 e 25 de novembro e divulgada em 4 de dezembro.",
+   "Em outubro, apenas 38% dos estabelecimentos registraram lucro e 26% tiveram prejuízo.",
+   "77% dos empresários manifestam preocupações sobre o futuro de seus negócios."
+  ],
+  "explicacao": [
+   "O fim da escala 6x1 impõe novos desafios financeiros aos estabelecimentos.",
+   "Empresários precisam ajustar suas operações e repassar custos aos consumidores.",
+   "O aumento potencial nos preços reflete a dificuldade das empresas em manter a lucratividade.",
+   "Essa situação pode afetar os hábitos de consumo, levando pessoas a buscar alternativas além dos restaurantes."
+  ],
+  "materia": "Pesquisa da Abrasel aponta que 92% dos estabelecimentos gaúchos deverão ou provavelmente deverão reajustar valores para compensar os impactos da mudança na jornada de trabalho Sair para comer, frequentar um bar ou pedir comida por delivery poderá pesar mais no bolso dos consumidores gaúchos nos próximos meses. Uma pesquisa da Associação Brasileira de Bares e Restaurantes (Abrasel) no Rio Grande do Sul aponta que 92% dos empresários do setor deverão ou provavelmente deverão aumentar os preços para compensar os impactos do fim da escala 6×1 . Consumidores podem sentir no bolso o custo da alimentação em restaurantes, bares e lancherias Foto: Imagem gerada por IA Entre os estabelecimentos que projetam reajustes, 70% estimam aumentos entre 5% e 15%. O levantamento foi realizado entre 18 e 25 de novembro e divulgado pela entidade no dia 4 de dezembro. Além do repasse aos consumidores, os empresários avaliam outras medidas para adequar o funcionamento dos negócios à nova jornada. Segundo a pesquisa, 59% pretendem reorganizar escalas e turnos das equipes, enquanto 26% planejam reduzir os dias ou horários de atendimento. Outros 23% consideram investir em tecnologia e automação. A necessidade de mudanças ocorre em um cenário de dificuldades financeiras para o segmento. Em outubro, apenas 38% dos bares e restaurantes gaúchos registraram lucro. Outros 36% trabalharam em equilíbrio financeiro, enquanto 26% fecharam o mês no prejuízo. O presidente da Abrasel no Rio Grande do Sul, Leonardo Dorneles, avalia que a situação financeira das empresas limita a capacidade de absorver novos custos. “A retomada do fluxo em outubro não se traduziu em maior lucro no RS, revelando um setor no limite financeiro. O fim da escala 6×1 encarece a operação e forçará o repasse aos preços, esbarrando em um consumidor endividado”, destaca. De acordo com o proprietário de uma tradicional lancheria de Novo Hamburgo, Fernando Lenz, o faturamento de dezembro costuma ser cerca de 25% superior ao dos demais meses do ano. Em janeiro, a diferença fica em torno de 20%. Para atender à demanda, o estabelecimento costuma reforça a equipe com trabalhadores freelancers. Neste ano, porém, a organização das escalas também precisa considerar as mudanças na jornada de trabalho. Lenz afirma que a empresa está estruturando os horários para dezembro e janeiro e admite preocupação com os custos da operação. A dificuldade está em manter o atendimento nos períodos de maior movimento sem comprometer o equilíbrio financeiro do negócio. O empresário também avalia que o aumento das despesas deverá chegar, ao menos em parte, ao consumidor. Ele pondera, no entanto, que nem todo o custo pode ser repassado, já que os estabelecimentos precisam considerar o preço praticado pela concorrência e o poder de compra dos clientes. Para Lenz, a mudança na jornada pode alterar também os hábitos dos consumidores. Com dois dias de folga, avalia, parte dos trabalhadores poderá procurar outras opções de lazer e consumo, inclusive fora do próprio estabelecimento. Ainda assim, considera que o repasse de preços será necessário para manter a empresa em funcionamento. “A empresa precisa ter lucro, senão não adianta. A empresa não vai conseguir se manter. Então a ideia é, infelizmente, aumentar também e repassar esse preço para o consumidor”, afirma. A pesquisa também aponta dificuldades dos empresários para se adaptar às mudanças na jornada de trabalho. Apenas 26% afirmam conhecer bem as novas regras. Enquanto 64% ainda avaliam como organizar a operação, 19% já definiram como proceder e 13% sequer começaram a estudar as possibilidades de adaptação. A preocupação com o futuro dos negócios aparece em 77% dos entrevistados. Desse grupo, 52% têm dúvidas, mas pretendem continuar buscando alternativas, enquanto 25% estão desanimados e pensam em encerrar as atividades. Outros 17% permanecem otimistas e 2% afirmam que vão fechar o negócio. Entre as estratégias consideradas, a reorganização das escalas aparece como uma das",
+  "numeros": [
+   {
+    "valor": "92",
+    "rotulo": "percentual de empresários que devem aumentar preços"
+   },
+   {
+    "valor": "70%",
+    "rotulo": "percentual de aumento estimado entre 5% e 15%"
+   },
+   {
+    "valor": "38%",
+    "rotulo": "percentual de estabelecimentos que registraram lucro"
+   }
+  ],
+  "fonte": "abc+",
+  "categoria": "Custo de vida",
+  "publico": [
+   "Empresários",
+   "CLT",
+   "Profissionais liberais",
+   "Autônomos",
+   "Aposentados"
+  ],
+  "dor": "aumento dos preços pode comprometer o orçamento familiar",
+  "angulo": "Aprender sobre o mercado financeiro pode abrir alternativas de renda além do salário, ajudando a enfrentar essas mudanças.",
+  "gancho": "*Você está preparado para os aumentos?*",
+  "ideias": [
+   "Entenda como o fim da escala 6x1 afetará seu bolso",
+   "Dicas para lidar com os aumentos de preços em restaurantes",
+   "Como diversificar sua renda em tempos de alta"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "loja",
+  "potencial": 4,
+  "status": "nova",
+  "coletadoEm": "2026-12-08T18:37:04-03:00",
+  "url": "https://www.abcmais.com/economia/fim-da-escala-6x1-pode-elevar-precos-de-bares-e-restaurantes-em-ate-15-no-rs/",
+  "publicadoEm": "2026-12-08T18:04:18-03:00",
+  "data": "2026-12-08",
+  "id": "2026-12-08-trader-14"
+ },
+ {
+  "segmento": "trader",
+  "titulo": "Nova proposta de impostos afeta 537 mil produtores rurais",
+  "resumo": "O governo propõe tributar rendimentos acima de R$ 600 mil no IR, impactando 537 mil produtores. A medida pode afetar o financiamento rural devido ao novo IOF sobre letras de crédito.",
+  "fatos": [
+   "A proposta tributária visa quem tem rendimentos acima de R$ 600 mil por ano.",
+   "Impactará aproximadamente 537 mil produtores rurais no Brasil, que representam 55% dos que entregam Imposto de Renda.",
+   "A medida foi apresentada em um pacote de ajuste fiscal pelo governo em 7 de dezembro de 2026.",
+   "O IOF pode ser cobrado sobre Letras de Crédito do Agronegócio, afetando o financiamento do setor.",
+   "A CNA alerta que isso pode diminuir a atratividade de títulos no mercado financiador."
+  ],
+  "explicacao": [
+   "A proposta de tributar rendimentos mais altos é uma estratégia vista pelo governo para aumentar a arrecadação.",
+   "Produtores que utilizam deduções no Imposto de Renda sentirão o impacto da mudança e poderão ter menos margem financeira.",
+   "A incidência do IOF em letras de crédito pode desestimular investimentos e dificultar o acesso ao crédito necessário para safra.",
+   "Essa situação pode levar muitos produtores a repensarem suas estratégias de financiamento e investimento no agronegócio."
+  ],
+  "materia": "08/12/2026 17h52 Atualizado 08/12/2026 17h52 A proposta do governo federal para tributar os rendimentos acima de R$ 600 mil dos produtores rurais no Imposto de Renda deve impactar 537 mil pessoas, de acordo com estimativa da Confederação da Agricultura e Pecuária do Brasil (CNA). A entidade afirmou que a medida vai aumentar a arrecadação tributária sobre o setor agropecuário. “Especificamente para os produtores rurais, a proposta visa tributar os rendimentos acima de R$ 600.000 por ano, justamente para aqueles produtores que se utilizam da dedução da dos 20% da receita bruta do desconto simplificado do Imposto de Renda , ou dos prejuízos acumulados dos anos anteriores. Essa medida deve impactar aproximadamente 537.000 produtores rurais de todo o Brasil, o que corresponde a 55% dos produtores de todo o Brasil que entregam Imposto de Renda ”, disse Renato Conchon, coordenador do Núcleo Econômico da CNA, em vídeo divulgado nesta terça-feira (8/12).. O novo pacote de ajuste fiscal apresentado pelo Executivo na segunda-feira (7/12) ainda pode gerar reflexos negativos no financiamento do setor. Isso porque a proposta prevê a incidência de Imposto sobre Operações Financeiras (IOF) sobre títulos atualmente incentivados, como as Letras de Crédito do Agronegócio (LCAs), principais fontes de recursos para as linhas tradicionais de crédito rural e para a aquisição de Cédulas de Produto Rural (CPRs) emitidas pelos produtores. “A cobrança do IOF sobre as letras de crédito do agronegócio e outros instrumentos financeiros deve prejudicar a atratividade desses papéis no mercado financiador e isso deve impactar com a redução dos volumes financiados, dos volumes disponíveis aos produtores rurais para financiar a sua safra”, avaliou Conchon. Quer voltar a navegar no site do Valor econômico? O novo pacote de ajuste fiscal apresentado pelo governo pode gerar reflexos negativos no financiamento do setor agropecuário, afirma a CNA Instabilidades também atingem áreas do Sudeste, Centro-Oeste e Norte A expansão ocorre em um momento em que a companhia já opera no limite da capacidade de produção de fertilizantes sólidos em Rio Grande (RS) e Ponta Grossa (PR) Cotações do milho e do trigo fecharam queda nesta sessão Consórcio coordenado pela Embrapa registrou, até o momento, 80 ocorrências confirmadas da doença em lavouras comerciais Meta é chegar a um número de aproximadamente 9 mil toneladas nos produtos da produtos da linha Climate Choice Açúcar e suco de laranja encerraram a sessão com quedas nas cotações A medida trata da renegociação de dívidas rurais de produtores afetados por adversidades climáticas ou movimentos de preços no mercado Resultados obtidos no norte de Minas Gerais mostram que o uso de ajuda no controle de doenças Pauta dividie produtores rurais, tradings, cerealistas e revendas de insumos de um lado e o movimento cooperativista de outro",
+  "numeros": [
+   {
+    "valor": "600 mil",
+    "rotulo": "rendimento tributável no IR"
+   },
+   {
+    "valor": "537 mil",
+    "rotulo": "produtores impactados"
+   }
+  ],
+  "fonte": "Globo Rural",
+  "categoria": "Impostos",
+  "publico": [
+   "Autônomos",
+   "Profissionais liberais",
+   "Empresários"
+  ],
+  "dor": "medo de perda de lucro e financiamento rural",
+  "angulo": "Entender essas mudanças pode levar você a buscar conhecimento e alternativas para diversificar sua renda além do salário.",
+  "gancho": "*A nova proposta de imposto* e seus impactos",
+  "ideias": [
+   "O que muda com o novo imposto para produtores?",
+   "Entenda os impactos do IOF sobre o crédito rural",
+   "Como a proposta tributária afetará seu negócio?"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Stories"
+  ],
+  "cena": "imposto",
+  "potencial": 5,
+  "status": "nova",
+  "coletadoEm": "2026-12-08T18:37:04-03:00",
+  "url": "https://globorural.globo.com/economia/noticia/2026/12/proposta-para-tributar-rendimentos-acima-de-r-600-mil-dos-produtores-no-ir-deve-impactar-537-mil-pessoas.ghtml",
+  "publicadoEm": "2026-12-08T17:52:25-03:00",
+  "data": "2026-12-08",
+  "id": "2026-12-08-trader-13"
+ },
+ {
+  "segmento": "trader",
+  "titulo": "Novo pacote fiscal afeta 537 mil produtores rurais",
+  "resumo": "O novo pacote fiscal do governo impactará 55% dos produtores rurais que declaram imposto de renda, impondo novos tributos e reduzindo a atratividade de investimentos. Isso pode pegar muitos de surpresa.",
+  "fatos": [
+   "O novo pacote fiscal foi anunciado pelo governo federal em 7 de novembro de 2023.",
+   "A proposta afetará 537 mil produtores rurais, ou 55% dos que declaram Imposto de Renda no Brasil.",
+   "Os produtores de alta renda, com rendimentos acima de R$ 600 mil anuais, sofrerão nova tributação.",
+   "A arrecadação estimada para 2027 é de R$ 6 bilhões apenas da cobrança aos produtores.",
+   "A nova cobrança de IOF afetará títulos de investimento como LCI e LCA, anteriormente isentos.",
+   "O impacto total do pacote, incluindo outras medidas, pode chegar a R$ 161,2 bilhões em 2027."
+  ],
+  "explicacao": [
+   "O novo pacote fiscal é uma tentativa do governo de equilibrar as contas públicas e aumentar a arrecadação.",
+   "Mudanças nos tributos sobre a renda dos produtores rurais podem levar à diminuição do financiamento para as safras.",
+   "Com a cobrança de IOF e novos impostos, o custo de operação pode aumentar significativamente, afetando a lucratividade."
+  ],
+  "materia": "MIlho pronto para colheita. — Foto: Wenderson Araujo/Trilux/CNA Adicione o g1 como Fonte Preferida no Google O novo pacote fiscal apresentado pelo governo federal deve afetar 537 mil produtores rurais, o equivalente a 55% dos que declaram Imposto de Renda (IR) no país. A projeção é da Confederação da Agricultura e Pecuária do Brasil ( CNA ). Em vídeo divulgado à imprensa nesta terça-feira (8), o coordenador do Núcleo Econômico da entidade, Renato Conchon, explicou que a proposta prevê a tributação de rendimentos superiores a R$ 600 mil por ano. 📱Favorite o g1 no Google e acompanhe as principais notícias do dia Segundo ele, a medida deve atingir esses produtores, que utilizam a dedução simplificada de 20% da receita bruta no IR ou abatem prejuízos acumulados em anos anteriores. \"Deve impactar aproximadamente 537 mil produtores rurais de todo o Brasil, o que corresponde a 55% dos produtores de todo o Brasil que entrega o Imposto de Renda\", afirmou. O governo federal anunciou na segunda-feira (7) um novo pacote de ajuste fiscal para equilibrar as contas públicas. A proposta prevê a contenção de despesas e o aumento de receitas, com impacto positivo estimado em R$ 100,4 bilhões em 2027 . Considerando também as medidas aprovadas pelo Congresso Nacional em novembro , o impacto total previsto chega a R$ 161,2 bilhões no mesmo ano. Entre as medidas previstas, está o aumento de tributos sobre bancos , big techs , produtores rurais de alta renda e alguns títulos de investimento . Em 2025, o governo Lula (PT) aprovou a criação de um imposto mínimo progressivo, de até 10%, sobre rendas anuais a partir de R$ 600 mil , para compensar a ampliação da faixa de isenção do Imposto de Renda. Durante a tramitação no Congresso, porém, os produtores rurais de alta renda foram excluídos da cobrança , por uma mudança incluída pelo então relator na Câmara, Arthur Lira (PP-AL), eleito senador em outubro. Agora, o governo quer reverter essa exclusão , com uma arrecadação estimada em R$ 6 bilhões em 2027 e R$ 25,4 bilhões até 2030. O novo pacote fiscal também prevê a cobrança de Imposto sobre Operações Financeiras (IOF) sobre títulos de investimento como as Letras de Crédito Imobiliário (LCI) e as Letras de Crédito do Agronegócio (LCA), atualmente isentas desse tributo e do IR. As LCAs são investimentos de renda fixa que ajudam a financiar atividades do agronegócio. Na prática, o investidor empresta dinheiro a um banco, que direciona os recursos ao setor. Segundo o governo, a cobrança será estabelecida por decreto presidencial, com uma alíquota equivalente à tributação de 5% de Imposto de Renda. A medida valerá apenas para novas aplicações, sem atingir os investimentos já existentes. A CNA, porém, alerta que a mudança pode prejudicar o financiamento da atividade rural. Na avaliação de Renato Conchon, a cobrança deve reduzir a atratividade desses investimentos e, consequentemente, o volume de recursos disponíveis para os produtores financiarem suas safras. \"A cobrança do IOF sobre as letras de crédito do agronegócio e outros instrumentos financeiros deve prejudicar a atratividade desses papéis no mercado financiador\", afirmou. De segunda a sábado, as notícias que você não pode perder diretamente no seu e-mail. Para se inscrever, entre ou crie uma conta Globo gratuita. Vinicius Drumond, herdeiro do bicheiro Luizinho Drumond, é assassinado em shopping no Rio Arsenal anuncia renovação de contrato com Declan Rice 'Se Não Eu, Quem Vai Fazer Você Feliz?': primeiro trailer de filme de Chorão destaca química de Loreto e Nanda Marques Roubo e tráfico lideram internações de adolescentes no Brasil; veja dados Motta diz que ajuste pode ser votado amanhã, cobra poderes e fala em cortar 'na carne' Frustração com pacote faz dólar subir e fechar a R$ 5,72; bolsa cai Polícia apura por que bicheiro estava sem escolta e carro blindado ao ser morto Suspeito atirou em Drummond pelas costas e fugiu em um Kwid Morte aumenta lista de execuções do jogo do bicho; relembre 'Pablo Es",
+  "numeros": [
+   {
+    "valor": "100,4 bilhões",
+    "rotulo": "impacto positivo estimado do pacote até 2027"
+   },
+   {
+    "valor": "6 bilhões",
+    "rotulo": "arrecadação estimada da nova tributação em 2027"
+   },
+   {
+    "valor": "537 mil",
+    "rotulo": "produtores rurais afetados"
+   }
+  ],
+  "fonte": "G1",
+  "categoria": "Impostos",
+  "publico": [
+   "Empresários",
+   "Profissionais liberais",
+   "Autônomos"
+  ],
+  "dor": "impacto negativo na lucratividade e nos investimentos",
+  "angulo": "Com as mudanças na tributação, aprender sobre o mercado financeiro se torna essencial para escapar das amarras do salário fixo e ampliar as opções de renda.",
+  "gancho": "novo *pacote fiscal* pode surpreender produtores",
+  "ideias": [
+   "Aumento de impostos: o que esperar?",
+   "Como o novo pacote fiscal pode afetar sua renda?",
+   "Invista no futuro: como escapar das amarras fiscais!"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "imposto",
+  "potencial": 5,
+  "status": "nova",
+  "coletadoEm": "2026-12-08T18:37:04-03:00",
+  "url": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/08/cna-novo-pacote-fiscal.ghtml",
+  "publicadoEm": "2026-12-08T17:55:42-03:00",
+  "data": "2026-12-08",
+  "id": "2026-12-08-trader-12"
  },
  {
   "segmento": "trader",

@@ -1,15 +1,14 @@
 {
  "trader": {
-  "ultimaColeta": "2026-12-08T04:19:49-03:00",
-  "novas": 7,
+  "ultimaColeta": "2026-12-08T18:37:04-03:00",
+  "novas": 5,
   "atualizadas": 0,
   "status": "ok",
-  "mensagem": "7 pauta(s) nova(s): Reforma tributária eleva custos para contadores e empresas; Mudança vai encarecer financiamentos e afetar empregos; Novo PL pode aumentar impostos e custos de grandes empresas.",
-  "falhas": [
-   "Google Notícias 'Senado aprova empresas' (HTTPError)"
-  ],
+  "mensagem": "5 pauta(s) nova(s): Novo pacote fiscal afeta 537 mil produtores rurais; Nova proposta de impostos afeta 537 mil produtores rurais; Como o fim da escala 6x1 impacta seu bolso.",
+  "falhas": [],
   "manual": false,
   "historico": [
+   "2026-12-08T18:37:04-03:00",
    "2026-12-08T04:19:49-03:00",
    "2026-12-08T01:45:19-03:00",
    "2026-12-07T20:25:20-03:00",
@@ -20,21 +19,19 @@
    "2026-12-05T19:33:24-03:00",
    "2026-12-05T15:29:24-03:00",
    "2026-12-05T00:11:20-03:00",
-   "2026-12-04T19:56:25-03:00",
-   "2026-12-04T15:29:21-03:00"
+   "2026-12-04T19:56:25-03:00"
   ]
  },
  "vpr": {
-  "ultimaColeta": "2026-12-08T04:19:49-03:00",
-  "novas": 7,
+  "ultimaColeta": "2026-12-08T18:37:04-03:00",
+  "novas": 5,
   "atualizadas": 0,
   "status": "ok",
-  "mensagem": "7 pauta(s) nova(s): Como a IA transforma o varejo em crise; Varejistas enfrentam desafios financeiros sem antecipação; Cabana Burger: R$ 15 milhões em reformas e 12 novas lojas.",
-  "falhas": [
-   "Google Notícias 'PEGN empreendedor' (HTTPError)"
-  ],
+  "mensagem": "5 pauta(s) nova(s): Fim da escala 6×1: o que os empresários precisam saber; Endividamento avança: o que isso significa para seu negócio?; Natal movimentará R$ 57,5 bilhões no varejo brasileiro.",
+  "falhas": [],
   "manual": false,
   "historico": [
+   "2026-12-08T18:37:04-03:00",
    "2026-12-08T04:19:49-03:00",
    "2026-12-08T01:45:19-03:00",
    "2026-12-07T20:25:20-03:00",
@@ -45,8 +42,7 @@
    "2026-12-05T19:33:24-03:00",
    "2026-12-05T15:29:24-03:00",
    "2026-12-05T00:11:20-03:00",
-   "2026-12-04T19:56:25-03:00",
-   "2026-12-04T15:29:21-03:00"
+   "2026-12-04T19:56:25-03:00"
   ]
  }
 }
