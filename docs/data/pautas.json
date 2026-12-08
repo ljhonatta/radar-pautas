@@ -1,6 +1,407 @@
 [
  {
   "segmento": "vpr",
+  "titulo": "Arezzo se lança no TikTok Shop e amplia vendas",
+  "resumo": "A Arezzo estréia no TikTok Shop, buscando aumentar as vendas e expandir sua atuação no social commerce para outras marcas do grupo. Em 2027, transmissões ao vivo nas lojas serão integradas.",
+  "fatos": [
+   "Arezzo é o projeto-piloto de vendas em redes sociais da Arezzo&Co.",
+   "As vendas através do TikTok Shop começaram recentemente como uma referência para outras grifes do grupo.",
+   "Em março de 2027, vendedoras poderão realizar transmissões ao vivo em lojas.",
+   "A Arezzo possui 730 franquias e faturou R$ 1,3 bilhão em 12 meses.",
+   "A estratégia busca ampliar as vendas sem competir com lojas físicas, mas integrá-las ao novo canal.",
+   "As transmissões irão permitir ajustar decisão de estoques baseando-se nas reações das consumidoras."
+  ],
+  "explicacao": [
+   "A Arezzo decidiu explorar o TikTok Shop para diversificar suas fontes de receita e se adaptar às novas formas de consumo.",
+   "Ao integrar redes sociais no processo de vendas, a Arezzo busca potencializar sua estrutura comercial existente.",
+   "Transmissões ao vivo ajudarão a entender melhor os desejos dos consumidores, otimizando decisões sobre produtos e estoque.",
+   "A estratégia se alinha à necessidade de inovação no varejo, que enfrenta mudanças constantes no comportamento do consumidor.",
+   "O sucesso nesta abordagem poderá trazer maior eficiência e crescimento para a empresa, impactando sua operação como um todo."
+  ],
+  "materia": "Alexandre Birman, CEO da Arezzo. (Foto: Divulgação) A Arezzo tornou-se o projeto-piloto da estratégia de vendas pelas redes sociais da Arezzo&Co. Após estrear no TikTok Shop, a marca servirá de referência para a expansão do modelo às demais grifes de calçados do grupo. Em entrevista à Bloomberg Línea, Alexandre Birman, CEO da companhia, afirmou que a iniciativa busca ampliar as vendas e aproveitar a estrutura comercial existente, com disciplina de rentabilidade. A próxima etapa começa em março de 2027, quando as vendedoras poderão realizar transmissões ao vivo nas próprias lojas, inclusive em horários de menor movimento. O grupo também pretende formar uma comunidade de criadores de conteúdo. “Temos uma força de vendas que conhece profundamente nossos produtos, entende de moda e tem uma relação muito próxima com nossas consumidoras”, disse Birman. A Arezzo reúne 730 franquias, que faturaram R$ 1,3 bilhão em 12 meses. A proposta é integrar o novo canal à operação física. “Nossa operação de social commerce não nasce como um canal que compete com as nossas lojas físicas, mas como uma oportunidade de potencializar uma estrutura comercial que já temos”, afirmou o executivo. Segundo ele, as transmissões também permitem acompanhar a reação das consumidoras e utilizar essas informações nas decisões sobre produtos e estoques. A estreia apresentou uma linha de Tabi, calçado com o dedão separado, em uma transmissão de três horas. “É um produto com uma identidade de moda muito forte, que divide opiniões e naturalmente estimula a produção de conteúdo”, disse Birman. Para o CEO, o formato tem potencial de gerar desejo e converter vendas sem depender de descontos, embora as taxas da plataforma e as comissões de afiliados exijam atenção às margens. O movimento acompanha a reorganização societária anunciada pelo grupo, cuja conclusão depende de aprovações previstas para 2027. Para Birman, a avaliação da estratégia digital deverá considerar seu efeito sobre toda a operação. “O sucesso dessa estratégia não estará necessariamente em quanto o digital representa do nosso faturamento, mas em quanto ele contribui para o crescimento e a eficiência da companhia como um todo”, afirmou. Receita adicional, produtividade da rede e conquista de clientes orientarão os próximos passos. O LIDE utiliza cookies para melhorar a sua experiência, de acordo com a nossa Política de Privacidade , ao continuar navegando, você concorda com estas condições.",
+  "numeros": [
+   {
+    "valor": "730",
+    "rotulo": "franquias da Arezzo"
+   },
+   {
+    "valor": "R$ 1,3 bilhão",
+    "rotulo": "faturamento em 12 meses"
+   },
+   {
+    "valor": "2027",
+    "rotulo": "ano para transmissões ao vivo"
+   }
+  ],
+  "fonte": "Revista LIDE",
+  "categoria": "Varejo",
+  "publico": [
+   "Comércio local",
+   "Empresários"
+  ],
+  "dor": "perder vendas se não se adaptar às mudanças do mercado",
+  "angulo": "A integração de estratégias digitais pode levar sua empresa a novos níveis, ao mesmo tempo que requer planejamento e inovação.",
+  "gancho": "Como *o TikTok pode potencializar suas vendas*?",
+  "ideias": [
+   "TikTok: nova era de vendas para o varejo",
+   "A Arezzo e o futuro das vendas online",
+   "Por que seu negócio precisa do social commerce?"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "loja",
+  "potencial": 3,
+  "status": "nova",
+  "coletadoEm": "2026-12-08T04:19:49-03:00",
+  "url": "https://www.noticias.lide.com.br/noticias-lide/setores-produtivos/arezzo-estreia-no-tiktok-shop-e-birman-planeja-levar-modelo-as-demais-marcas-de-calcados",
+  "publicadoEm": "2026-12-07T18:28:39-03:00",
+  "data": "2026-12-07",
+  "id": "2026-12-08-vpr-12"
+ },
+ {
+  "segmento": "vpr",
+  "titulo": "Mudanças no consumo: tendências que afetam seu negócio",
+  "resumo": "A parceria entre TudoGostoso e iFood traz uma nova forma de consumo, conectando receitas a compras. Empresários precisam se adaptar a essas inovações para não perder oportunidades.",
+  "fatos": [
+   "O site TudoGostoso se uniu ao iFood para facilitar a compra de ingredientes.",
+   "Os consumidores podem adicionar ingredientes diretamente ao carrinho do iFood Mercado.",
+   "A ferramenta é acessível exclusivamente via navegadores de celular.",
+   "Os usuários podem escolher o mercado ou atacado, comparar preços e prazos de entrega.",
+   "A parceria inclui um espaço dedicado do TudoGostoso no aplicativo do iFood, com receitas e sugestões de pratos."
+  ],
+  "explicacao": [
+   "Essa parceria responde à demanda dos consumidores por mais praticidade na cozinha.",
+   "Agora, quem busca receitas pode comprar os ingredientes de maneira ágil e direta.",
+   "Essa inovação pode impactar as vendas de empresas do setor alimentício que não se adaptarem a essas novas ferramentas."
+  ],
+  "materia": "Quem procura uma receita no TudoGostoso poderá comprar os ingredientes sem precisar montar uma lista de supermercado . O site de culinária e o iFood fecharam uma parceria que conecta as receitas ao iFood Mercado. Com isso, os produtos necessários para preparar cada prato podem ser enviados diretamente ao carrinho de compras do aplicativo. Exclusiva para acesso via navegadores de celular, a ferramenta permite que o consumidor escolha o mercado ou atacado de sua preferência, com possibilidade de adicionar ou deletar produtos conforme a necessidade, comparar preços, tempo de entrega e escolher o varejista que mais se adequar. “A jornada de quem quer cozinhar esbarra na falta de tempo ou de um ingrediente na despensa. Ao unir o TudoGostoso ao iFood, conectamos a inspiração do conteúdo com a praticidade da compra. É a união inédita de duas gigantes para simplificar a jornada das pessoas, levando a receita direto para a mesa de um jeito muito mais simples.”, explica Antoine Clauzel, diretor-geral de Marcas e Conteúdo da Webedia Brasil. A parceria também prevê um espaço do TudoGostoso dentro do aplicativo do iFood. A área terá uma seleção de receitas e sugestões de pratos para os consumidores que navegam pela seção de mercado. “O iFood quer resolver o dia a dia do brasileiro e cozinhar é uma delas. Com a opção da entrega Turbo, possibilitamos que as pessoas recebam o ingrediente necessário na hora em que estão cozinhando e a parceria com o TudoGostoso é mais um passo dessa estratégia que aposta na aproximação do conteúdo e autoridade da TudoGostoso com a conveniência e rapidez da nossa entrega”, destaca Paula Ritto, vice-presidente de Marketplace do iFood. Leia diariamente as notícias mais impactantes sobre varejo, consumo, franquias, shopping center e foodservice, entre outros temas, no Brasil e no mundo.",
+  "numeros": [
+   {
+    "valor": "1",
+    "rotulo": "parceria entre TudoGostoso e iFood"
+   }
+  ],
+  "fonte": "Mercado & Consumo",
+  "categoria": "Consumo",
+  "publico": [
+   "Comércio local",
+   "Restaurantes"
+  ],
+  "dor": "Perda de clientes ao não acompanhar inovações de consumo",
+  "angulo": "A nova conexão entre receitas e compras demonstra a importância de um bom site e gestão de redes sociais para qualquer empresário neste cenário.",
+  "gancho": "Conheça a *nova era do consumo*",
+  "ideias": [
+   "Adaptando-se às novas formas de compra",
+   "Sua empresa preparada para a era digital?",
+   "A importância da inovação no varejo"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "celular",
+  "potencial": 3,
+  "status": "nova",
+  "coletadoEm": "2026-12-08T04:19:49-03:00",
+  "url": "https://mercadoeconsumo.com.br/07/12/2026/ecommerce/tudogostoso-conecta-receitas-ao-carrinho-de-compras-do-ifood/",
+  "publicadoEm": "2026-12-07T18:17:20-03:00",
+  "data": "2026-12-07",
+  "id": "2026-12-08-vpr-11"
+ },
+ {
+  "segmento": "vpr",
+  "titulo": "Avanço dos carros eletrificados no Brasil e suas implicações",
+  "resumo": "A crescente venda de carros eletrificados no Brasil mostra um cenário de mudança no mercado. Empresários devem se adaptar a essa nova demanda e inovar em suas estratégias.",
+  "fatos": [
+   "1 em cada 5 carros novos vendidos no Brasil é eletrificado, representando 21,5% de todos os veículos leves licenciados em outubro de 2026.",
+   "4.048 dos 5.570 municípios brasileiros já possuem carros eletrificados, correspondendo a cerca de 73% das cidades.",
+   "Entre as unidades emplacadas em outubro, 42.713 foram com recarga externa, incluindo 21.657 carros 100% elétricos e 21.056 híbridos plug-in.",
+   "A venda de híbridos flex teve um aumento de quase 296% em relação ao ano anterior.",
+   "O mercado automotivo em geral cresceu 12,62% até outubro de 2026."
+  ],
+  "explicacao": [
+   "O crescimento no mercado de veículos eletrificados reflete uma mudança no comportamento do consumidor e na oferta das montadoras.",
+   "A diversificação de modelos e a concorrência aumentaram a disponibilidade e a demanda por esses veículos em diferentes regiões do Brasil.",
+   "Apesar do avanço, a falta de infraestrutura e planejamento para viagens longas ainda são barreiras para a adoção em cidades menores."
+  ],
+  "materia": "1 em cada 5 carros novos vendidos no Brasil é eletrificado; entenda avanço Os carros elétricos e híbridos vêm ganhando cada vez mais espaço nas ruas brasileiras, e prova disso são os números recentemente divulgados pela Associação Brasileira do Veículo Elétrico (ABVE). Segundo a instituição, 4.048 dos 5.570 municípios brasileiros já têm carros do tipo , conforme registros obtidos entre janeiro e outubro. O resultado corresponde a cerca de 73% das cidades do país e supera em 974 localidades o total registrado ao longo em 2025, o que mostra que a eletromobilidade vem ganhando espaço que vai além das grandes metrópoles. Em outubro de 2026, o mercado nacional emplacou 54.486 veículos leves eletrificados , volume equivalente a 21,5% de todos os carros leves novos licenciados no período. O avanço se deve à combinação de fatores como a chegada de novas montadoras, a maior concorrência e diversificação de modelos adaptados às diferentes necessidades dos motoristas. Carros elétricos no Brasil No total comercializado em outubro, os modelos com recarga externa representaram aproximadamente 78% da demanda e chegaram ao total de 42.713 unidades. Os automóveis 100% elétricos (BEV) somaram 21.657 emplacamentos, enquanto os híbridos plug-in (PHEV) atingiram o recorde mensal de 21.056 registros. Os híbridos convencionais somaram 11.773 unidades, com destaque para os híbridos flex, nome dado àqueles que combinam motores elétricos ao abastecimento com etanol ou gasolina . Essa tecnologia somou 6.967 emplacamentos no mês, registrando salto de quase 296% frente a outubro do ano passado por dispensar pontos de recarga externa. Apesar do crescimento, a expansão para cidades menores ainda encontra barreiras como a disponibilidade de eletropostos públicos e necessidade de planejamento para viagens longas. Em um cenário em que o mercado automotivo geral cresceu 12,62% até outubro segundo a Fenabrave, o ritmo da eletrificação nos próximos anos depende da ampliação da rede de recarga e da oferta de modelos mais acessíveis. Já se perguntou quanto custa o km rodado no carro elétrico mais econômico do Brasil?",
+  "numeros": [
+   {
+    "valor": "21,5%",
+    "rotulo": "vendas de carros eletrificados em outubro"
+   },
+   {
+    "valor": "296%",
+    "rotulo": "crescimento na venda de híbridos flex"
+   }
+  ],
+  "fonte": "Canaltech",
+  "categoria": "Varejo",
+  "publico": [
+   "Empresários",
+   "Comércio local",
+   "Indústria"
+  ],
+  "dor": "perda de mercado para concorrentes que se adaptam",
+  "angulo": "O crescimento dos carros eletrificados exige uma adaptação na comunicação e nos serviços que a sua empresa oferece. Mantenha-se relevante nesse mercado em transformação.",
+  "gancho": "*Aumento expressivo* nos carros eletrificados!",
+  "ideias": [
+   "Eletrificação: O futuro do mercado automotivo!",
+   "Como se adaptar às mudanças do setor automotivo?",
+   "Sua empresa já está pronta para a internet das coisas?"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "funil",
+  "potencial": 3,
+  "status": "nova",
+  "coletadoEm": "2026-12-08T04:19:49-03:00",
+  "url": "https://canaltech.com.br/carros/1-em-cada-5-carros-novos-vendidos-no-brasil-e-eletrificado-entenda-avanco/",
+  "publicadoEm": "2026-12-07T15:04:00-03:00",
+  "data": "2026-12-07",
+  "id": "2026-12-08-vpr-10"
+ },
+ {
+  "segmento": "vpr",
+  "titulo": "Natal 2026: E-commerce revela desafios e oportunidades",
+  "resumo": "O e-commerce deve faturar R$ 33,34 bilhões no Natal de 2026, mas com queda no ticket médio. A mudança de comportamento do consumidor exige estratégias de marketing mais agressivas.",
+  "fatos": [
+   "O e-commerce deve faturar R$ 33,34 bilhões no Natal de 2026, alta de 24,3%.",
+   "Serão cerca de 50,19 milhões de pedidos, avanço de 31,1% em relação a 2025.",
+   "O ticket médio cai de R$ 700,70 para R$ 664,30.",
+   "As vendas totais para o varejo no Natal estão projetadas em R$ 85 bilhões.",
+   "Apenas 37,6% das pequenas e médias empresas esperavam aumentar vendas na Black Friday deste ano."
+  ],
+  "explicacao": [
+   "O aumento nas vendas do e-commerce é impulsionado pela praticidade e comparação de preços.",
+   "A antecipação das compras na Black Friday altera a dinâmica de vendas, exigindo planejamento apurado das empresas.",
+   "Com a pressão de juros altos e orçamentos familiares comprometidos, o consumidor pesquisa mais por preços competitivos."
+  ],
+  "materia": "O comércio eletrônico deve faturar R$ 33,34 bilhões no Natal de 2026, alta de 24,3% sobre o ano anterior. A projeção é da Associação Brasileira de Inteligência Artificial e E-commerce (Abiacom). Ela cobre de 23 de novembro, início da semana da Black Friday, até 25 de dezembro. No entanto, o volume de pedidos cresce mais que o faturamento. A entidade estima 50,19 milhões de pedidos, contra 38,27 milhões em 2025, avanço de 31,1%. Ou seja, o ticket médio projetado recua, de R$ 700,70 para R$ 664,30. No varejo como um todo, as vendas de Natal já foram projetadas em R$ 85 bilhões . Por outro lado, o número de 2025 merece atenção. Os R$ 26,82 bilhões usados como base são a projeção que a própria entidade divulgou para aquele Natal . Ou seja, é projeção sobre projeção, e não comparação com resultado apurado. Além disso, os percentuais repetem quase exatamente os de outra projeção da Abiacom. Em outubro, a entidade estimou R$ 16,6 bilhões na semana da Black Friday . Naquela conta, o faturamento subia 24,4%, os pedidos 31,2% e o ticket médio caía 5,2%. A entidade não detalhou a metodologia em nenhuma das duas. A direção, por outro lado, acompanha o que os balanços da temporada já mostraram. Na sexta-feira da data, o setor movimentou R$ 5,45 bilhões . Também ali o volume subiu mais que o valor por compra. Esse desenho aparece em medições de metodologias diferentes ao longo de novembro. Em todas elas, o consumidor fez mais pedidos de valor menor, em vez de concentrar o orçamento em compras maiores. Na leitura da entidade, a comparação de preços sustenta a migração para o online. “O consumidor está cada vez mais habituado a comprar pela internet, não apenas pela comodidade, mas também pela facilidade de comparar preços, encontrar produtos e escolher as melhores condições de compra”, afirma Fernando Mansano, presidente da Abiacom. Para ele, a antecipação é a mudança de comportamento mais relevante. “Muitos consumidores aproveitam a Black Friday para antecipar os presentes. Para as empresas, isso exige planejamento de estoque, preços competitivos e, principalmente, uma logística eficiente”, diz. Ainda assim, do lado de quem vende a leitura não é uniforme. A Serasa Experian apontou que apenas 37,6% das pequenas e médias empresas esperavam vender mais na Black Friday deste ano. Além disso, a Abiacom cita juros elevados e orçamento familiar comprometido. Segundo a entidade, isso leva o consumidor a pesquisar mais e a buscar alternativas de menor preço, inclusive entre produtos similares de fabricantes diferentes. Entre as categorias que a entidade espera ver em alta estão eletrônicos, moda e beleza.",
+  "numeros": [
+   {
+    "valor": "33,34 bilhões",
+    "rotulo": "faturamento do e-commerce em 2026"
+   },
+   {
+    "valor": "50,19 milhões",
+    "rotulo": "número de pedidos projetados"
+   },
+   {
+    "valor": "664,30",
+    "rotulo": "ticket médio projetado"
+   }
+  ],
+  "fonte": "E-Commerce Brasil",
+  "categoria": "Varejo",
+  "publico": [
+   "Empresários",
+   "Comércio local",
+   "Prestadores de serviço",
+   "Profissionais liberais"
+  ],
+  "dor": "aumento da concorrência e queda nas vendas",
+  "angulo": "Entender as novas tendências de consumo é essencial para se preparar e se destacar no mercado. Um planejamento eficaz com marketing digital é crucial.",
+  "gancho": "*Mudança de comportamento do consumidor* em 2026",
+  "ideias": [
+   "Preparando sua empresa para o Natal 2026",
+   "Como o e-commerce pode alavancar suas vendas",
+   "A importância do marketing digital nas vendas de Natal"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels"
+  ],
+  "cena": "funil",
+  "potencial": 4,
+  "status": "nova",
+  "coletadoEm": "2026-12-08T04:19:49-03:00",
+  "url": "https://www.ecommercebrasil.com.br/noticias/natal-abiacom-projeta-r-3334-bi-e-menor-valor-gasto-no-e-commerce",
+  "publicadoEm": "2026-12-07T18:41:32-03:00",
+  "data": "2026-12-07",
+  "id": "2026-12-08-vpr-09"
+ },
+ {
+  "segmento": "vpr",
+  "titulo": "Cabana Burger: R$ 15 milhões em reformas e 12 novas lojas",
+  "resumo": "O Cabana Burger reformula sua marca e planeja abrir novas unidades até 2027, com um investimento de R$ 15 milhões. As mudanças visam elevar o faturamento em até 25%.",
+  "fatos": [
+   "Cabana Burger vai investir R$ 15 milhões em reformas de lojas até 2027.",
+   "Cada reforma está estimada em R$ 500 mil.",
+   "A rede prevê abrir 12 novas lojas, priorizando São Paulo e Rio de Janeiro.",
+   "O faturamento projetado para 2026 é de R$ 150 milhões.",
+   "Este rebranding foi desenvolvido ao longo de um ano pela agência HardCuore."
+  ],
+  "explicacao": [
+   "A reformulação da marca tem como foco a produção própria dos burgers, com a criação da Cabana Kitchen em 2021.",
+   "Esse centro de produção responde por cerca de 90% dos ingredientes usados nas unidades.",
+   "Com o rebranding, o Cabana Burger busca atrair mais consumidores, criando uma nova identidade visual relacionada ao outdoor."
+  ],
+  "materia": "O Cabana Burger , rede brasileira de hamburguerias, apresenta um novo posicionamento de marca sob o conceito “a gente faz aqui”, que destaca a produção própria e o preparo dos burgers nas unidades. A rede prevê reformar todas as lojas ao longo de 2027, com investimento de até R$ 15 milhões, estimado em R$ 500 mil por unidade, e projeta elevar o faturamento entre 15% e 25%. Em comemoração aos dez anos de atuação, a mudança acompanha o crescimento da marca, que projeta faturamento de R$ 150 milhões em 2026. O conceito “a gente faz aqui” está ligado à estrutura de produção própria da rede, que ganhou um reforço em 2021 com a criação da Cabana Kitchen, sua Cozinha Central, responsável pela produção de grande parte dos ingredientes utilizados nas lojas. Uma dessas estruturas fica em Santana de Parnaíba (SP) e responde por cerca de 90% dos itens usados nas unidades. O rebranding é assinado pela HardCuore, agência de design e branding, e foi desenvolvido ao longo de um ano, com estudos quantitativos e qualitativos. A identidade visual incorpora referências ao universo outdoor e inclui ícones de batata, sorvete e hambúrguer, em alusão aos produtos preparados pela rede. O projeto também apresenta um novo personagem, um esquilo que aparece pontualmente na comunicação. O cardápio reúne hambúrgueres das linhas smash e signature, acompanhamentos como a Truffle Fries, milk-shakes e sobremesas. A rede também oferece receitas especiais e permite substituir a carne tradicional por uma opção vegetariana. Entre os ingredientes utilizados está a carne Wagyu, certificada pela Associação Brasileira dos Criadores de Bovinos das Raças Wagyu . O Cabana encerra o ano com 30 unidades e planeja abrir ao menos 12 novas lojas em 2027, com prioridade para São Paulo e Rio de Janeiro. A expansão prevê tanto unidades próprias quanto franquias operadas por parceiros regionais. Leia diariamente as notícias mais impactantes sobre varejo, consumo, franquias, shopping center e foodservice, entre outros temas, no Brasil e no mundo.",
+  "numeros": [
+   {
+    "valor": "R$ 15 milhões",
+    "rotulo": "investimento em reformas"
+   },
+   {
+    "valor": "12",
+    "rotulo": "novas lojas planejadas"
+   },
+   {
+    "valor": "R$ 150 milhões",
+    "rotulo": "faturamento projetado em 2026"
+   }
+  ],
+  "fonte": "Mercado & Consumo",
+  "categoria": "Varejo",
+  "publico": [
+   "Restaurantes",
+   "Comércio local",
+   "Prestadores de serviço"
+  ],
+  "dor": "temor de perder relevância em um mercado competitivo",
+  "angulo": "Com as mudanças e a expansão, os empresários precisam repensar sua presença digital e marketing para acompanhar essa nova fase do mercado.",
+  "gancho": "Descubra como *a nova fase do Cabana Burger* impacta",
+  "ideias": [
+   "Transformação no varejo: a nova fase do Cabana Burger",
+   "Investimento em marketing: a chave para a expansão",
+   "Rebranding e vendas: lições do Cabana Burger"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "loja",
+  "potencial": 4,
+  "status": "nova",
+  "coletadoEm": "2026-12-08T04:19:49-03:00",
+  "url": "https://mercadoeconsumo.com.br/07/12/2026/noticias/cabana-burger-preve-abrir-12-lojas-e-investir-r-15-milhoes-em-reformas/",
+  "publicadoEm": "2026-12-07T17:18:51-03:00",
+  "data": "2026-12-07",
+  "id": "2026-12-08-vpr-08"
+ },
+ {
+  "segmento": "vpr",
+  "titulo": "Varejistas enfrentam desafios financeiros sem antecipação",
+  "resumo": "O Banco Topázio e a Ticket facilitam a antecipação de recebíveis, beneficiando ao menos cem mil estabelecimentos. Essa solução é crucial para o fluxo de caixa em tempos de incerteza financeira.",
+  "fatos": [
+   "O Banco Topázio e a Ticket movimentaram centenas de milhões em transações com antecipação de recebíveis.",
+   "A solução atende a supermercados, postos de combustíveis, restaurantes, farmácias e serviços automotivos.",
+   "Mais de 100 mil estabelecimentos estão credenciados para utilizar a antecipação de recebíveis.",
+   "Em agosto de 2026, 31,9% dos postos de combustíveis estavam em recuperação judicial.",
+   "Esses postos têm 22 vezes mais chances de colapsar financeiramente em comparação com outros negócios."
+  ],
+  "explicacao": [
+   "A antecipação de recebíveis foi criada para atender a necessidade de fluxo de caixa dos comerciantes.",
+   "Muitos varejistas enfrentam desafios devido ao descompasso entre os prazos de recebimento e pagamento.",
+   "Essa modalidade permite que eles tenham acesso a recursos imediatos, essencial para manter a operação."
+  ],
+  "materia": "O Banco Topázio e a Ticket, empresa de benefícios e meios de pagamento da Edenred, movimentaram centenas de milhões de transações por meio de uma solução de antecipação de recebíveis voltada a estabelecimentos comerciais. A iniciativa atende negócios de diferentes segmentos do varejo e de serviços, como supermercados, postos de combustíveis, restaurantes, farmácias e serviços automotivos. A solução está disponível para estabelecimentos credenciados à Ticket Log e à Ticket Serviços e é integrada às maquininhas de cartão e ao fluxo financeiro utilizado pelos comerciantes. Com a modalidade, os varejistas podem antecipar os valores de suas vendas, obtendo recursos antes dos prazos convencionais de recebimento. “Ao oferecer a antecipação de recebíveis aos comerciantes credenciados, facilitamos o acesso a recursos financeiros de forma simples e ágil. A parceria com o Banco Topázio amplia as possibilidades de gestão financeira dos estabelecimentos, proporcionando maior liquidez, flexibilidade no fluxo de caixa e fortalecimento do capital de giro”, destaca Luiz Marciel Lauermann, Superintendente de Produtos do Banco Topázio. A iniciativa busca atender a uma necessidade recorrente desses negócios: equilibrar os prazos de entrada e saída de recursos. Em supermercados e postos de combustíveis, por exemplo, as vendas realizadas com cartões podem ter recebimento posterior, enquanto parte dos compromissos com fornecedores exige pagamento imediato. Capital de giro pressiona supermercados e postos Nos postos de combustíveis, a diferença entre os prazos de recebimento e pagamento é um dos fatores que pressionam o fluxo de caixa. Enquanto boa parte dos consumidores paga com cartão de crédito, os estabelecimentos geralmente precisam quitar as compras junto às distribuidoras à vista. Um levantamento do Monitor RGF-BIZDOC, publicado em agosto de 2026, apontou crescimento de 31,9% no número de postos de combustíveis em recuperação judicial em um ano. O estudo também identificou que esses estabelecimentos têm 22 vezes mais chances de entrar em colapso financeiro do que outros tipos de lojas. Nos supermercados, a necessidade de comprar mercadorias em grandes volumes e a reposição frequente de produtos também exigem capital de giro. Segundo pesquisa da Associação Brasileira de Supermercados ( Abras ), a margem líquida média do setor no Brasil varia de 1,5% a 3%. De acordo com Vinícius Farias, head Comercial Nacional PJ do Banco Topázio, a volatilidade dos preços dos combustíveis também afeta o planejamento financeiro dos postos. Já no varejo alimentar, o prazo de validade das mercadorias e o intervalo entre a compra dos produtos e o recebimento das vendas estão entre os fatores que pressionam o caixa. “Nos supermercados, a variedade e o volume de produtos exigem um planejamento financeiro rigoroso. Quando o supermercadista precisa pagar o fornecedor à vista ou em prazos curtos, mas recebe do consumidor final em várias parcelas, gera-se um descompasso no caixa. A antecipação de recebíveis surge exatamente para calibrar esse fluxo, permitindo que o comerciante mantenha o estoque abastecido sem comprometer a saúde financeira do negócio”, afirma. Imagem: Pexels O post Banco Topázio e Ticket movimentam milhões com antecipação de recebíveis apareceu primeiro em Mercado&Consumo .",
+  "numeros": [
+   {
+    "valor": "31,9%",
+    "rotulo": "postos em recuperação judicial"
+   },
+   {
+    "valor": "22",
+    "rotulo": "vezes mais chances de colapso financeiro"
+   }
+  ],
+  "fonte": "Mercado & Consumo",
+  "categoria": "Varejo",
+  "publico": [
+   "Empresários",
+   "Comércio local",
+   "Restaurantes"
+  ],
+  "dor": "perda de receitas e colapso financeiro iminente",
+  "angulo": "Investir em marketing digital pode ser a chave para equilibrar sua gestão financeira e garantir vendas constantes, mesmo diante de desafios econômicos.",
+  "gancho": "*Antecipação de recebíveis*: solução que pode salvar seu negócio",
+  "ideias": [
+   "Como evitar colapso financeiro no varejo",
+   "A importância da antecipação de recebíveis para restaurantes",
+   "Gestão financeira: o que você precisa saber"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "calendario",
+  "potencial": 4,
+  "status": "nova",
+  "coletadoEm": "2026-12-08T04:19:49-03:00",
+  "url": "https://mercadoeconsumo.com.br/07/12/2026/meios-de-pagamento/banco-topazio-e-ticket-movimentam-milhoes-com-antecipacao-de-recebiveis/",
+  "publicadoEm": "2026-12-07T16:53:32-03:00",
+  "data": "2026-12-07",
+  "id": "2026-12-08-vpr-07"
+ },
+ {
+  "segmento": "vpr",
+  "titulo": "Como a IA transforma o varejo em crise",
+  "resumo": "O varejo brasileiro enfrenta uma crise sem precedentes, apesar do crescimento do faturamento. As dívidas acumuladas afetam marcas tradicionais e exigem novas estratégias de marketing e gestão.",
+  "fatos": [
+   "Casas Bahia, GPA, Toky, St. Marche e Marabraz estão em recuperação judicial com dívidas que somam R$ 23,6 bilhões.",
+   "986 varejistas já estão em recuperação judicial, um aumento de 20,4% em relação ao ano anterior.",
+   "O faturamento do varejo cresceu de R$ 795 bilhões em 2020 para R$ 1,3 trilhão em 2025.",
+   "82% das famílias brasileiras estão endividadas e 30% do orçamento é para o serviço da dívida.",
+   "O uso de ferramentas de IA chegou a 80% entre os brasileiros, sendo que 46% utilizam para buscar produtos."
+  ],
+  "explicacao": [
+   "O aumento das dívidas e a elevada taxa de juros têm pressionado as operações dos varejistas, que não conseguem sustentar a estrutura de capital.",
+   "Apesar do crescimento do faturamento, a ineficiência operacional, somada ao endividamento das famílias, acaba gerando perdas para os varejistas.",
+   "A IA agora transforma a experiência de compra, influenciando decisões e criando um novo cenário competitivo para o varejo."
+  ],
+  "materia": "O ano de 2026 entra para a história do varejo brasileiro como o ano em que nomes que pareciam inabaláveis estremeceram. Em agosto, a Casas Bahia pediu recuperação judicial para reestruturar R$ 17,3 bilhões em dívidas. Antes e depois dela vieram GPA (R$ 4,5 bilhões), Toky (R$ 1,1 bilhão), St. Marche (R$ 600 milhões) e Marabraz (R$ 140 milhões). Os grandes casos são só a parte visível. Ao fim do primeiro semestre, 986 varejistas estavam em recuperação judicial no País, 20,4% a mais do que um ano antes, segundo o Monitor da RGF , com base em dados da Receita Federal. O dado mais inquietante, porém, é outro. O faturamento do varejo cresceu pelo nono ano seguido e passou de R$ 795 bilhões em 2020 para R$ 1,3 trilhão em 2025, e o comércio eletrônico avançou 15,3% no último ano. As empresas não estão quebrando por falta de clientes. Estão quebrando porque a conta não fecha: estrutura de capital pesada, custo de dívida alto e operações que deixaram de gerar caixa suficiente para sustentar o tamanho que têm. O pano de fundo macroeconômico explica parte da pressão. A Selic chegou a 15% ao ano em junho de 2025 e ficou nesse patamar por nove meses. O primeiro corte veio só em março de 2026 e, depois de cinco reduções, a taxa parou em 13,75%, mantida pelo Copom em novembro . Do lado do consumidor, 82% das famílias estão endividadas, segundo a CNC, e o serviço da dívida consome perto de 30% da renda, segundo o Banco Central. Crédito caro para a empresa e orçamento apertado para o cliente formam uma combinação que não perdoa ineficiência. Seria confortável atribuir tudo aos juros e esperar o ciclo virar, mas, por baixo da conjuntura, há mudanças estruturais que não vão se desfazer quando a Selic cair. O consumidor transita entre canais : 77,7% dos brasileiros combinam canais físicos e digitais nas compras do lar, e 64,5% consultam preços sempre ou com frequência antes de comprar (Neogrid e Opinion Box, agosto de 2026). Quando não encontram o produto, 43,4% procuram a mesma marca em outro estabelecimento. Ou seja, a fidelidade é à marca, não ao ponto de venda. O físico e o digital se fundiram. Hoje, 30% dos consumidores combinam loja e e-commerce na mesma compra, e só 17% fazem toda a jornada na loja física, segundo a Fiserv Insights 2026. A loja deixa de ser só lugar de transação e passa a disputar espaço nas funções de relacionamento, experiência, retirada e marca, num modelo cada vez mais phygital. A Inteligência Artificial entrou na decisão de compra. Hoje, 80% dos brasileiros usam alguma ferramenta de IA no dia a dia, e 46% desses usuários recorrem a ela para pesquisar produtos antes de comprar, segundo dados do Fbiz e On The Go, 2026. Não por acaso, a IA foi o tema central da NRF 2026 . A concorrência não é mais só a loja ao lado. As plataformas asiáticas, como Shopee, Shein, AliExpress, Temu e TikTok Shop, passaram de 32% para 41,5% de participação no e-commerce brasileiro, segundo relatório da EY e da Klavi. Disputam o mesmo cliente, na mesma cidade, sem pagar o mesmo aluguel. O resultado é que o papel de cada loja dentro de uma rede está sendo redefinido, quer a empresa decida sobre isso, quer não. Em tempos assim, a reação mais comum é ordenar as lojas pelo resultado e agir sobre as últimas da fila. É rápido, parece objetivo e quase sempre está incompleto. E se a loja com o pior resultado estiver em uma cidade que comporta o dobro do que ela vende? E se a loja do meio da tabela estiver perdendo resultado mais rápido do que qualquer outra? E se a loja que não dá lucro existir para outra coisa, como construir marca, testar um formato ou escoar estoque? O que o macroambiente impõe às redes não é descobrir quais lojas estão no fim da fila. São duas perguntas mais difíceis: o que fazer com cada loja e por quê? E o que acontece com a rede inteira quando se mexe em uma loja ou em outra? A segunda costuma ser esquecida. Uma rede não é a soma de lojas independentes. As lojas dividem a mesma estrutura de custos, e o que uma deixa de pagar rec",
+  "numeros": [
+   {
+    "valor": "86,5",
+    "rotulo": "milhões de reais em dívidas acumuladas entre as lojas"
+   },
+   {
+    "valor": "30",
+    "rotulo": "percentual de renda das famílias brasileiras para o serviço da dívida"
+   }
+  ],
+  "fonte": "Mercado & Consumo",
+  "categoria": "Varejo",
+  "publico": [
+   "Empresários",
+   "Comércio local",
+   "Prestadores de serviço",
+   "Indústria"
+  ],
+  "dor": "Empresários perdem clientes e vendas por ineficiência",
+  "angulo": "Entender a importância de uma estratégia de marketing e gestão digital é crucial para a sobrevivência de empresas no varejo atual.",
+  "gancho": "Descubra como a *IA pode salvar seu varejo*",
+  "ideias": [
+   "A crise do varejo e a necessidade de inovação",
+   "Como a inteligência artificial pode transformar seu negócio",
+   "Estratégias de marketing para tempos de crise"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels"
+  ],
+  "cena": "loja",
+  "potencial": 5,
+  "status": "nova",
+  "coletadoEm": "2026-12-08T04:19:49-03:00",
+  "url": "https://mercadoeconsumo.com.br/08/12/2026/artigos/redes-de-lojas-sob-pressao-o-que-a-ia-revela-que-o-ranking-de-resultado-nao-conta/",
+  "publicadoEm": "2026-12-08T03:03:47-03:00",
+  "data": "2026-12-08",
+  "id": "2026-12-08-vpr-06"
+ },
+ {
+  "segmento": "vpr",
   "titulo": "BYD corta preço e muda jogo no setor automotivo",
   "resumo": "A BYD reduz preços e torna o SUV elétrico Yuan Pro mais competitivo, alcançando R$ 162.990. Essa estratégia pode impactar a percepção do consumidor e as vendas no varejo e e-commerce.",
   "fatos": [
@@ -296,6 +697,389 @@
   "publicadoEm": "2026-12-07T23:31:34-03:00",
   "data": "2026-12-07",
   "id": "2026-12-08-vpr-01"
+ },
+ {
+  "segmento": "trader",
+  "titulo": "Fim da escala 6x1 traz desafios para empresas",
+  "resumo": "A transição do modelo 6x1 para novas escalas exige ajustes nos serviços. A gestão vai além da aplicação de novos horários; deve envolver uma análise detalhada de cada operação.",
+  "fatos": [
+   "O fim da jornada 6x1 traz desafios para empresas que operam aos sete dias da semana.",
+   "É necessário garantir cobertura de postos e a qualidade do atendimento.",
+   "A mudança demanda uma avaliação de cada contrato, considerando as especificidades de hospitais, condomínios e outras operações.",
+   "Uma má gestão na transição pode sobrecarregar trabalhadores e afetar a qualidade dos serviços.",
+   "Modificar escalas pode aumentar os custos das operações, exigindo diálogo entre prestadoras e contratantes."
+  ],
+  "explicacao": [
+   "A mudança na jornada de trabalho é uma resposta a novas demandas do mercado, buscando maior flexibilidade.",
+   "Na prática, isso significa que as empresas precisarão redesenhar suas operações, o que pode levar a custos adicionais.",
+   "É essencial que as empresas revisem a distribuição de tarefas para evitar sobrecarga de trabalho e garantir um atendimento de qualidade."
+  ],
+  "materia": "Adequar a jornada sem interromper o atendimento envolve rever turnos, cobertura de postos e distribuição de tarefas. Especialista analisa os desafios da transição para operações de limpeza e apoio e explica por que a adaptação precisa ir além da troca de escalas. A possível mudança na jornada de trabalho, com o fim da escala 6x1, traz um desafio para as empresas que precisam manter suas atividades nos sete dias da semana. Em operações de limpeza, conservação e serviços de apoio, a redução dos dias trabalhados exige mais do que montar novas escalas. É preciso garantir profissionais em todos os postos, manter a qualidade do atendimento e evitar a sobrecarga das equipes. Para Tatiana Bretas, sócia da Facility Group, empresa de terceirização de serviços, a transição deve partir de uma avaliação detalhada de cada contrato. Isso porque um hospital, um condomínio, uma indústria e um empreendimento comercial têm necessidades diferentes, tanto nos horários de funcionamento quanto no número de profissionais. “Não basta retirar um dia de trabalho da escala e distribuir as horas restantes de qualquer maneira. É preciso entender como cada operação funciona, quais são os horários de maior demanda, quantas pessoas são necessárias em cada posto e como garantir que não haja interrupção dos serviços. A organização precisa partir da realidade de cada contrato”, explica. Um dos principais pontos de atenção é a cobertura dos postos. Serviços de limpeza, portaria e apoio operacional não podem simplesmente parar em determinados períodos. Por isso, a reorganização pode incluir a criação de novos turnos, a redistribuição de profissionais, a revisão de horários e, dependendo da demanda, o aumento das equipes. Além da cobertura, é preciso rever a distribuição das tarefas. Quando a carga horária muda e as atividades continuam as mesmas, existe o risco de concentrar o trabalho em menos tempo. Isso prejudica o desempenho dos profissionais e o padrão de entrega esperado pelo contratante. “Uma equipe bem dimensionada faz diferença no resultado. Se a empresa não revisar as atividades e o tempo necessário para executá-las, pode acabar transferindo a pressão da mudança para os trabalhadores. O objetivo deve ser encontrar um formato que respeite a jornada, mantenha a cobertura dos serviços e preserve a qualidade da operação”, afirma. A transição também tem impacto financeiro. Contratar mais profissionais, reorganizar equipes e adequar os contratos pode alterar os custos das operações. Nesse cenário, o diálogo entre prestadoras de serviços e contratantes ganha importância, para que as mudanças sejam avaliadas com antecedência e incorporadas às condições de atendimento. A gestão de pessoas tem papel central nesse processo. Mudanças de horário afetam a rotina dos trabalhadores e exigem comunicação clara, preparo das lideranças e acompanhamento durante a implantação. Conhecer as particularidades de cada equipe também ajuda a identificar dificuldades e a ajustar o funcionamento dos serviços sem prejudicar o ambiente de trabalho. “Qualquer alteração na jornada precisa ser acompanhada de perto. É importante ouvir os profissionais, preparar as lideranças e observar como os novos horários estão funcionando na prática. A adaptação não acontece apenas no papel; ela depende de uma gestão presente e de decisões que considerem as pessoas e as necessidades da operação”, destaca. Para as empresas do setor de facilities, antecipar esse movimento pode ser decisivo. Mapear contratos, revisar o dimensionamento das equipes, identificar horários críticos e estudar diferentes modelos de escala ajudam a reduzir imprevistos e dão mais segurança à transição. Mais do que mudar a distribuição dos dias trabalhados, o fim da escala 6x1 exige rever a forma como os serviços contínuos são organizados. O desafio será conciliar as novas regras da jornada com a continuidade do atendimento, a sustentabilidade financeira dos contratos e as condições de trabalho das equipes. Fonte — Tatiana Bretas, s",
+  "numeros": [],
+  "fonte": "SEGS Portal Nacional",
+  "categoria": "Emprego e renda",
+  "publico": [
+   "Empresários",
+   "CLT",
+   "Autônomos"
+  ],
+  "dor": "Perda de controle sobre turnos e satisfação do cliente.",
+  "angulo": "Entender como a gestão de pessoas e a adaptação de escalas no trabalho impactam diretamente no seu negócio é a chave para buscar novas possibilidades de renda.",
+  "gancho": "*Mudanças nas escalas* podem afetar seu negócio!",
+  "ideias": [
+   "Desafios com o fim da escala 6x1",
+   "Como a nova jornada impacta seu negócio?",
+   "Reorganização de equipes: o que considerar?"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels"
+  ],
+  "cena": "calendario",
+  "potencial": 3,
+  "status": "nova",
+  "coletadoEm": "2026-12-08T04:19:49-03:00",
+  "url": "https://www.segs.com.br/seguros/460647-fim-da-jornada-6x1-desafia-empresas-a-reorganizar-escalas-em-servicos-essenciais",
+  "publicadoEm": "2026-12-07T18:12:31-03:00",
+  "data": "2026-12-07",
+  "id": "2026-12-08-trader-11"
+ },
+ {
+  "segmento": "trader",
+  "titulo": "Fim da escala 6x1: desafios para empresários",
+  "resumo": "O fim da escala 6x1 pode trazer novos desafios para a realidade das empresas, afetando custos e operações. É importante que empresários se adaptem às mudanças no mercado.",
+  "fatos": [
+   "A mudança na escala de trabalho 6x1 impacta diretamente a gestão de pessoal.",
+   "As empresas precisam se adaptar para manter a eficiência operacional.",
+   "A nova realidade exige planejamento para equilibrar custos e produtividade."
+  ],
+  "explicacao": [
+   "O fim da escala 6x1 surge como uma necessidade para atender às novas demandas do mercado de trabalho.",
+   "Essa adaptação traz à tona a importância de um bom planejamento estratégico financeiro.",
+   "Empresários precisam estar atentos às mudanças para não impactar negativamente seus negócios."
+  ],
+  "materia": "",
+  "numeros": [],
+  "fonte": "Sala da Notícia",
+  "categoria": "Emprego e renda",
+  "publico": [
+   "Empresários",
+   "CLT"
+  ],
+  "dor": "Dificuldade em manter a lucratividade com novas escalas.",
+  "angulo": "Entender as novas realidades do mercado pode levar a soluções financeiras mais flexíveis, sem depender só do salário.",
+  "gancho": "A *nova escala* é um desafio para empresários.",
+  "ideias": [
+   "Adapte-se à nova realidade do trabalho",
+   "Como a mudança na escala pode impactar seu negócio",
+   "Desafios empresariais com o fim da escala 6x1"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels"
+  ],
+  "cena": "calendario",
+  "potencial": 3,
+  "status": "nova",
+  "coletadoEm": "2026-12-08T04:19:49-03:00",
+  "url": "https://portal.saladanoticia.com.br/noticia/84892/o-fim-da-escala-6x1-tambem-precisa-caber-na-realidade-das-empresas",
+  "publicadoEm": "2026-12-08T02:10:18-03:00",
+  "data": "2026-12-08",
+  "id": "2026-12-08-trader-10"
+ },
+ {
+  "segmento": "trader",
+  "titulo": "Fim da escala 6x1: o que isso significa?",
+  "resumo": "A nova regulamentação da escala de trabalho traz insegurança jurídica, impactando a remuneração dos trabalhadores. Entenda como essa mudança pode afetar sua renda.",
+  "fatos": [
+   "A Emenda Constitucional 141/2026 extinguiu a escala 6x1, mas a transição trouxe insegurança jurídica.",
+   "O Decreto 13.173/2026 fixou os divisores em 210 para 42 horas e 200 para 40 horas semanais.",
+   "Essa fórmula, por repetição, gera incoerência se comparada à semana de cinco dias úteis e o novo descanso.",
+   "O divisor de 210 eleva o salário-hora em 4,8%, mas com riscos de ações trabalhistas.",
+   "A decisão sobre a constitucionalidade do decreto ainda depende de julgamento no Supremo Tribunal Federal."
+  ],
+  "explicacao": [
+   "A regulamentação da nova jornada de trabalho pela Emenda Constitucional trouxe desafios legais para empresas e trabalhadores.",
+   "Os divisores estipulados pelo Decreto 13.173/2026 podem não refletir a realidade da jornada atual de cinco dias úteis.",
+   "Esse cenário de incertezas pode impactar a remuneração dos trabalhadores, tornando a renda menos previsível."
+  ],
+  "materia": "A regulamentação da Emenda Constitucional 141/2026 , que extinguiu a escala 6x1 , pretendia dar segurança à transição. O resultado, porém, é a insegurança jurídica às vésperas de 16 de dezembro. Entendo que seguir na íntegra o decreto que a regulamentou não é a melhor opção. E explico. O Decreto 13.173/2026 fixou os divisores 210, para a jornada de 42 horas, e 200, para a de 40. O divisor é o número de horas remuneradas pelo salário mensal, e os do decreto repetem a fórmula antiga: jornada semanal dividida por seis e multiplicada por 30. O fator seis, porém, vinha da semana de seis dias úteis e um único repouso. Com a emenda, o segundo dia de descanso passa a ser repouso, e não dia útil não trabalhado. Com cinco dias úteis e seguindo a fórmula da CLT, os divisores seriam 252 (42h ÷ 5d × 30d) e 240 (40h ÷ 5d × 30d). Otavio Calvet, em artigo no Veritae , mostrou que o 210 só fecha com uma jornada de 35 horas semanais, e não com as 42 horas da transição. Decreto não pode mudar o que a lei fixou, e por isso pode vir a ser declarado inconstitucional. Há também incoerência. Ao reduzir o divisor de 220 para 210, o decreto eleva o salário-hora em cerca de 4,8% (10% na etapa de 40 horas). Já a portaria do Ministério do Trabalho paga os dois repousos com o valor que antes cabia a um só e retira dos trabalhadores parte do que a Emenda concedeu. Até o julgamento das ações sobre a emenda no Supremo Tribunal Federal (ADI 8.041 e ADI 8.042), não há certeza sobre o divisor nem sobre o cálculo do repouso. A liminar do ministro Flávio Dino vedou aumento e redução de salários e ressalvou que regras fixadas por decreto poderiam ser contestadas na Justiça. Mas a decisão ainda depende do plenário. Nesse cenário, defendo que a posição mais ajustada é mudar o mínimo possível agora: seguir a portaria, mesmo com a ressalva de que ela contraria a emenda, e só em parte o decreto, mantendo o divisor vigente. Isso porque, se uma empresa aplicar o 210, o novo valor integra o contrato e fica protegido pela proibição de reduzir salário. Se o Supremo adotar outro critério depois, a empresa não terá como recuar juridicamente. O risco de ações cobrando diferenças não deve ser desconsiderado, mas é mensurável e provisionável, diferentemente de um aumento irreversível. A Emenda Constitucional 141/2026 optou por ampliar o descanso sem alterar o salário. A tradução dessa escolha em números cabe ao Supremo. Até lá, as empresas devem acompanhar o julgamento e preservar margem para correções. Advogado trabalhista desde 1997, mestre em Direito do Trabalho pela PUC-SP Dexco investe em experiências proprietárias e celebra os 80 anos da Deca em 2027 Qual é a avaliação de analistas sobre a nova etapa do ajuste fiscal do governo? Venda da Raízen mobiliza 18 bancos e deve movimentar R$ 40 bilhões Gustavo Franco: ‘Pacote fiscal de hoje não tem a cara do que espero que será a gestão de Trabuco’ Prêmio Estados Mais 2026 consagra São Paulo no topo e expõe avanços em outras unidades da Federação",
+  "numeros": [
+   {
+    "valor": "4,8%",
+    "rotulo": "aumento no salário-hora"
+   },
+   {
+    "valor": "210 e 200",
+    "rotulo": "divisores estabelecidos"
+   }
+  ],
+  "fonte": "Estadão Economia",
+  "categoria": "Emprego e renda",
+  "publico": [
+   "CLT",
+   "Autônomos",
+   "Profissionais liberais",
+   "Aposentados"
+  ],
+  "dor": "preocupação com redução de salários e insegurança no emprego",
+  "angulo": "Entender essa nova estrutura do trabalho é essencial para buscar alternativas de renda no mercado financeiro e não depender apenas do emprego.",
+  "gancho": "Por que *a nova escala pode impactar seu salário*?",
+  "ideias": [
+   "Nova jornada 6x1: entenda as mudanças!",
+   "Seu salário pode ser afetado pela nova lei!",
+   "Aumentos salariais em risco: saiba mais!"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "funil",
+  "potencial": 3,
+  "status": "nova",
+  "coletadoEm": "2026-12-08T04:19:49-03:00",
+  "url": "https://www.estadao.com.br/economia/fim-da-escala-6x1-por-que-e-melhor-nao-seguir-na-integra-o-decreto/",
+  "publicadoEm": "2026-12-07T22:00:00-03:00",
+  "data": "2026-12-07",
+  "id": "2026-12-08-trader-09"
+ },
+ {
+  "segmento": "trader",
+  "titulo": "Corte de gastos pode afetar seu bolso e negócios",
+  "resumo": "O Centrão articula para incluir o Judiciário no novo pacote de ajuste fiscal, afetando diversos setores com possíveis cortes e impostos. Fique atento às mudanças e como elas podem impactar sua renda.",
+  "fatos": [
+   "O pacote de ajuste fiscal foi apresentado no dia 7 de novembro de 2023.",
+   "Há proposta de corte de 30% em despesas administrativas e emendas parlamentares.",
+   "Aumento da CSLL para bancos será de 25%.",
+   "Tributação de 5% sobre LCIs e LCAs foi sugerida, mas enfrenta resistência.",
+   "Economia prevista com cortes é de R$ 17,2 bilhões em 2024."
+  ],
+  "explicacao": [
+   "Busca-se equilibrar as contas públicas e o Judiciário também deve contribuir.",
+   "As medidas podem resultar em cortes de repasses que afetam serviços essenciais.",
+   "Mudanças podem gerar aumento do custo de vida e afetar empresários, autônomos e aposentados."
+  ],
+  "materia": "Gostaria de receber as principais notÃ­cias do Brasil e do mundo? Gostaria de receber as principais notÃ­cias do Brasil e do mundo? Acesse seus artigos salvos em Minha Folha , sua Ã¡rea personalizada Acesse os artigos do assunto seguido na Minha Folha , sua Ã¡rea personalizada Gostaria de receber as principais notÃ­cias do Brasil e do mundo? VocÃª tem 7 acessos por dia para dar de presente. Qualquer pessoa que nÃ£o Ã© assinante poderÃ¡ ler. Assinantes podem liberar 7 acessos por dia para conteÃºdos da Folha. Uma ala do centrÃ£o jÃ¡ articula alterar o pacote de ajuste fiscal apresentado nesta segunda-feira (7) pelo governo do presidente Luiz InÃ¡cio Lula da Silva (PT) com o objetivo de incluir o JudiciÃ¡rio nas medidas de cortes de gastos. O grupo reclama que o sacrifÃ­cio ficou concentrado no Executivo e no Legislativo, enquanto o JudiciÃ¡rio passou ileso na proposta de reequilÃ­brio das contas pÃºblicas desenhada pelo Planalto. O foco serÃ¡ incluir o fim dos supersalÃ¡rios e medidas contra penduricalhos no serviÃ§o pÃºblico, concentrados principalmente no JudiciÃ¡rio. HaverÃ¡ um primeiro esforÃ§o do centrÃ£o para convencer o governo a incluir essas iniciativas no pacote, mas caso o Planalto nÃ£o tope, o grupo apresentarÃ¡ propostas de alteraÃ§Ã£o no texto. O lÃ­der do Republicanos na CÃ¢mara, Augusto Coutinho (Republicanos-PE), cobrou um esforÃ§o dos TrÃªs Poderes. \"Vemos o governo cortando na prÃ³pria carne, a questÃ£o das emendas pode enfrentar resistÃªncia, mas entendo que o Congresso tambÃ©m precisa fazer sua parte. Faltou o sacrifÃ­cio do JudiciÃ¡rio\", disse Ã Folha . Fazem parte do pacote medidas de contenÃ§Ã£o como uma trava Ã expansÃ£o dos gastos sujeitos ao arcabouÃ§o, corte de 30% em despesas administrativas, aumento da CSLL (ContribuiÃ§Ã£o Social sobre o Lucro LÃ­quido) sobre bancos para 25% , corte de 30% em emendas parlamentares e corte nos fundos eleitoral e partidÃ¡rio, alÃ©m de um decreto presidencial para cobranÃ§a de IOF (Imposto sobre OperaÃ§Ãµes Financeiras) sobre LCAs (Letras de CrÃ©dito do AgronegÃ³cio ) e LCIs (Letras de CrÃ©dito ImobiliÃ¡rio). Sob reserva, lÃ­deres do centrÃ£o afirmam que haverÃ¡ uma resistÃªncia inicial ao corte de emendas, principalmente da CÃ¢mara. Apesar disso, eles consideram que serÃ¡ possÃ­vel aprovar a medida a partir da confirmaÃ§Ã£o da entrada de parlamentares no governo. O cÃ¡lculo Ã© que a reduÃ§Ã£o das emendas atingirÃ¡ todos os congressistas igualmente, incluindo o PL , que terÃ¡ 121 deputados na prÃ³xima legislatura. Para os lÃ­deres do centrÃ£o, os recursos perdidos poderÃ£o ser recuperados por meio de aliados que comandarÃ£o ministÃ©rios. Dessa forma, quem aderir Ã base governista terÃ¡ vantagem sobre a oposiÃ§Ã£o. Para esses parlamentares, Lula estÃ¡ num momento de forÃ§a polÃ­tica. A reeleiÃ§Ã£o, junto com a perspectiva de mais participaÃ§Ã£o de polÃ­ticos de centro no prÃ³ximo governo, deixou o Congresso com mais disposiÃ§Ã£o de apoiÃ¡-lo, ainda que as medidas sejam consideradas duras. Segundo anunciado pela equipe econÃ´mica nesta segunda (7), as medidas de ajuste serÃ£o encaminhadas por meio de uma PEC (proposta de emenda Ã ConstituiÃ§Ã£o) e um projeto de lei, que dependerÃ£o do aval do Congresso Nacional , alÃ©m de um decreto presidencial. Elas sÃ£o complementares ao chamado plano Moretti , aprovado em novembro. A PEC vai comeÃ§ar a tramitar pelo Senado , enquanto o projeto de lei vai ter inÃ­cio na CÃ¢mara. O pacote foi criticado por congressistas de oposiÃ§Ã£o, como o senador Efraim Filho (PL-PB). Para o congressista, o discurso do governo de ajuste fiscal destoa da prÃ¡tica, que seria de aumento da mÃ¡quina pÃºblica, e as medidas de contenÃ§Ã£o de gastos ficaram aquÃ©m do esperado. \"Estamos Ã beira de uma recessÃ£o e o foco do governo Ã© aumentar imposto, o foco Ã© na arrecadaÃ§Ã£o. As medidas de corte certamente terÃ£o uma tramitaÃ§Ã£o mais rÃ¡pida do que os aumentos de impostos\", disse Ã Folha. A respeito do IOF sobre LCAs e LCIs, Efraim afirma que o governo",
+  "numeros": [
+   {
+    "valor": "30%",
+    "rotulo": "corte em despesas administrativas"
+   },
+   {
+    "valor": "R$ 17,2 bilhões",
+    "rotulo": "economia prevista"
+   }
+  ],
+  "fonte": "Folha Mercado",
+  "categoria": "Impostos",
+  "publico": [
+   "Empresários",
+   "CLT",
+   "Profissionais liberais",
+   "Autônomos",
+   "Aposentados"
+  ],
+  "dor": "aumento de impostos e cortes no orçamento é preocupante",
+  "angulo": "Com o cenário fiscal mudando, aprender a operar no mercado financeiro pode ser a chave para diversificação de renda, evitando amarras da dependência do salário.",
+  "gancho": "*Cortes de gastos e novos impostos* você precisa saber!",
+  "ideias": [
+   "Entenda os impactos dos cortes fiscais",
+   "Como o ajuste afetará seu negócio?",
+   "Prepare-se para o novo pacote de impostos"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "imposto",
+  "potencial": 4,
+  "status": "nova",
+  "coletadoEm": "2026-12-08T04:19:49-03:00",
+  "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/centrao-articula-incluir-judiciario-em-novo-pacote-de-ajuste-fiscal-e-resiste-a-tributacao-de-lci-e-lca.shtml",
+  "publicadoEm": "2026-12-07T23:00:00-03:00",
+  "data": "2026-12-07",
+  "id": "2026-12-08-trader-08"
+ },
+ {
+  "segmento": "trader",
+  "titulo": "Novo PL pode aumentar impostos e custos de grandes empresas",
+  "resumo": "Governo propõe taxa sobre big techs e eleva CSLL de bancos, impactando finanças no Brasil. O projeto visa arrecadar R$ 7 bilhões em 2027.",
+  "fatos": [
+   "O PL 6.155 foi apresentado pelo líder do governo na Câmara, Paulo Pimenta, em 7 de dezembro de 2026.",
+   "A proposta estabelece um imposto de 5% sobre a receita de empresas digitais com faturamento acima de € 750 milhões.",
+   "Os bancos terão a CSLL elevada de 20% para 25%, com impacto de R$ 7 bilhões em 2027.",
+   "Medidas do pacote fiscal visam controle de gastos públicos, com uma estimativa de impacto total de R$ 161,2 bilhões até 2027.",
+   "A nova Cide-Digital visa arrecadar fundos para saúde mental e fortalecimento do jornalismo, com duração de vinculação de 5 anos."
+  ],
+  "explicacao": [
+   "O projeto apresentado busca adequar a tributação ao crescimento das grandes empresas de serviços digitais no Brasil.",
+   "A elevação do CSLL para os bancos é uma tentativa de aumentar a tributação sob setores considerados lucrativos.",
+   "Essas mudanças podem aumentar os custos operacionais dessas empresas, que possivelmente repassariam os custos ao consumidor.",
+   "Com a arrecadação, o governo pretende investir em políticas sociais, mas o impacto no setor privado pode ser significativo.",
+   "A nova Cide-Digital também estabelece regras rígidas para compensação de perdas tributárias, trazendo resultados a longo prazo."
+  ],
+  "materia": "Arrecadação vai para saúde mental e fortalecimento do jornalismo; proposta também aumenta a CSLL dos bancos de 20% para 25% O líder do Governo na Câmara dos Deputados, Paulo Pimenta (PT-RS), apresentou nesta 2ª feira (7.dez.2026) o PL (projeto de lei) 6.155 de 2026, que cria um imposto de 5% sobre a receita de grandes empresas de serviços digitais . A arrecadação será destinada a políticas de proteção no ambiente digital, promoção da saúde mental e fortalecimento do jornalismo. O texto também eleva de 20% para 25% a alíquota da CSLL (Contribuição Social sobre o Lucro Líquido) dos bancos e permite que instituições financeiras usem perdas com empréstimos não pagos para abater tributos futuros. Segundo estimativas do Executivo, o projeto terá impacto de R$ 7 bilhões em 2027 e poderá alcançar R$ 29,6 bilhões até 2030. Leia a íntegra do projeto (PDF – 191 kB). A proposta faz parte do novo pacote fiscal do governo Luiz Inacio Lula da Silva (PT) anunciado nesta 2ª feira (7.dez.2026). O conjunto de medidas visa a conter o crescimento dos gastos públicos, com mudanças em despesas administrativas, em emendas parlamentares e nos fundos Partidário e Eleitoral, além de mecanismos de controle de benefícios sociais e previdenciários. O impacto estimado das novas medidas é de R$ 100,4 bilhões em 2027, sendo R$ 78,4 bilhões associados à PEC (Proposta de Emenda à Constituição) e R$ 22 bilhões a projetos de lei e decreto. Considerando também as medidas já anunciadas, o governo estima um impacto total de R$ 161,2 bilhões em 2027 e de R$ 645,9 bilhões até 2030. A proposta integra o esforço do governo para adequar a tributação à economia digital e assegurar o direito do Brasil de arrecadar sobre as atividades econômicas realizadas em seu mercado, inclusive quando as empresas têm sede no exterior. A principal medida é a criação da Cide-Digital (Contribuição de Intervenção no Domínio Econômico sobre Serviços Digitais), que incidirá sobre a receita bruta mensal de empresas que exploram publicidade digital , intermediam bens, serviços e conteúdos ou comercializam dados de usuários. A cobrança será aplicada a empresas com receita bruta global igual ou superior a € 750 milhões (cerca de R$ 4,6 bilhões na cotação desta 2ª feira), desde que também tenham faturamento de pelo menos R$ 100 milhões com serviços digitais prestados a usuários no Brasil ou com a exploração de dados de pessoas localizadas no país. O cálculo dos limites considerará a receita conjunta das empresas de um mesmo grupo econômico. A proposta alcança atividades como venda de espaços publicitários, direcionamento e impulsionamento de conteúdo, marketplaces, lojas de aplicativos, redes sociais e plataformas de compartilhamento de conteúdo. Também inclui a transmissão, cessão, licenciamento e comercialização de informações coletadas de usuários. Ficam de fora da cobrança os serviços financeiros e de pagamento regulados pelo Banco Central ou pela CVM (Comissão de Valores Mobiliários), as telecomunicações e a venda direta de bens e serviços pelo próprio fornecedor. O texto também exclui a publicidade veiculada em plataformas cuja finalidade principal seja a disponibilização de conteúdo jornalístico produzido sob responsabilidade editorial própria. A arrecadação da Cide-Digital será destinada a políticas de proteção de crianças e adolescentes no ambiente digital , proteção de dados pessoais e combate a fraudes, golpes e organizações criminosas na internet. O projeto também estabelece que os recursos poderão financiar ações de promoção da saúde mental, digitalização dos serviços públicos do SUS (Sistema Único de Saúde) e fortalecimento do pluralismo e da diversidade no ambiente digital, incluindo a sustentabilidade econômica do jornalismo. A vinculação dos recursos terá prazo de 5 anos. O dinheiro poderá ser aplicado diretamente pela União, transferido a Estados, ao Distrito Federal e a municípios ou destinado a projetos por meio de parcerias com organizações da sociedade civil e instituições pú",
+  "numeros": [
+   {
+    "valor": "5%",
+    "rotulo": "imposto sobre big techs"
+   },
+   {
+    "valor": "25%",
+    "rotulo": "novo CSLL dos bancos"
+   },
+   {
+    "valor": "R$ 7 bilhões",
+    "rotulo": "impacto em 2027"
+   }
+  ],
+  "fonte": "Poder360",
+  "categoria": "Impostos",
+  "publico": [
+   "Empresários",
+   "CLT",
+   "Profissionais liberais",
+   "Autônomos"
+  ],
+  "dor": "Aumento de custos e incertezas nos negócios",
+  "angulo": "Com o aumento da carga tributária, empresários e profissionais se verão desafiados a encontrar novas fontes de renda, podendo recorrer ao aprendizado do mercado financeiro como alternativa.",
+  "gancho": "Como esse *novo imposto* impacta seu bolso?",
+  "ideias": [
+   "Aumento de impostos: como isso te afeta?",
+   "O impacto da Cide-Digital no seu negócio",
+   "Tributação elevada: uma oportunidade ou um desafio?"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "imposto",
+  "potencial": 4,
+  "status": "nova",
+  "coletadoEm": "2026-12-08T04:19:49-03:00",
+  "url": "https://www.poder360.com.br/poder-congresso/governo-apresenta-pl-que-taxa-big-techs-e-eleva-tributo-dos-bancos/",
+  "publicadoEm": "2026-12-07T23:54:19-03:00",
+  "data": "2026-12-07",
+  "id": "2026-12-08-trader-07"
+ },
+ {
+  "segmento": "trader",
+  "titulo": "Mudança vai encarecer financiamentos e afetar empregos",
+  "resumo": "O governo planeja cobrar IOF sobre títulos de investimentos imobiliários, o que pode encarecer financiamentos e gerar perda de empregos no setor.",
+  "fatos": [
+   "O decreto prevê a cobrança de IOF sobre novos investimentos em títulos como CRI e LCI.",
+   "A alíquota de IOF será equivalente a 5% de imposto de renda sobre rendimentos.",
+   "Setor imobiliário estima perda de mais de 600 mil empregos diretos e indiretos.",
+   "Aumento de 70 pontos básicos na taxa de juros final para compradores de imóveis.",
+   "A medida poderá levar a uma perda de arrecadação de R$ 2 bilhões em impostos."
+  ],
+  "explicacao": [
+   "A proposta do governo visa aumentar a arrecadação através da cobrança de IOF em investimentos que até então eram isentos.",
+   "Essa cobrança impacta diretamente o custo dos financiamentos imobiliários, encarecendo a compra de imóveis.",
+   "Com isso, a demanda por imóveis pode cair, resultando em demissões no setor imobiliário e na construção civil."
+  ],
+  "materia": "SÃ£o Paulo O pacote fiscal do governo Lula (PT) prevÃª um decreto presidencial para cobrar IOF (Imposto sobre OperaÃ§Ãµes Financeiras) sobre novas aplicaÃ§Ãµes em tÃ­tulos incentivados, hoje isentos de imposto de renda para pessoas fÃ­sicas, como CRI (Certificados de RecebÃ­veis ImobiliÃ¡rios), CRA (Certificados de RecebÃ­veis do AgronegÃ³cio), LCI (Letra de CrÃ©dito ImobiliÃ¡rio) e LCA (Letra de CrÃ©dito do AgronegÃ³cio). A ideia do ministro da Fazenda, Dario Durigan , Ã© que a cobranÃ§a de IOF seja equivalente Ã aplicaÃ§Ã£o de uma alÃ­quota de 5% de imposto de renda sobre os rendimentos dos tÃ­tulos incentivados. Hoje, esses papÃ©is tÃªm alÃ­quota zero de IOF apÃ³s 30 dias de aplicaÃ§Ã£o. A possÃ­vel medida virou alvo de crÃ­ticas do setor imobiliÃ¡rio, que prevÃª a reduÃ§Ã£o dos incentivos para compra de imÃ³veis com o encarecimento dos juros de financiamento e, por consequÃªncia, a perda de mais de 600 mil postos de trabalho diretos e indiretos no setor, segundo estimtiva da Abrainc (AssociaÃ§Ã£o Brasileira de Incorporadoras ImobiliÃ¡rias) . \"Isso vem na hora errada, porque vai ter um aumento para o comprador do imÃ³vel de 70 pontos bÃ¡sicos, ou seja, 0,7% na taxa de juros final. Vamos tirar da ordem de 1,4 milhÃ£o de pessoas a chance de comprar um imÃ³vel\", diz Luiz FranÃ§a, presidente da Abrainc. Segundo as contas da Abrainc, a medida do governo, nos moldes anunciados nesta segunda-feira (7), nÃ£o terÃ¡ eficÃ¡cia. \"Com esse IOF, o governo vai arrecadar R$ 1,8 bilhÃ£o, mas vai perder de impostos diretos, indiretos e induzidos R$ 2 bilhÃµes. A medida Ã© totalmente neutra e ainda haverÃ¡ uma perda direta, indireta e induzida de 611.000 empregos. Ou seja, nÃ£o Ã© nada bom, nada positivo para a economia nacional\", afirma FranÃ§a. \"A medida tem um impacto danoso, pois a taxa de financiamento imobiliÃ¡rio em vÃ¡rios bancos jÃ¡ se encontra em patamares bastante elevados.\" FranÃ§a diz que o governo deveria restringir o lastro da LCI, como dedicÃ¡-lo somente para financiamento imobiliÃ¡rio para aquisiÃ§Ã£o de imÃ³veis residenciais. Segundo ele, uma medida como essa teria impacto no volume, mas nÃ£o impossibilitaria o atendimento aos interessados em comprar o imÃ³vel. A Letra de CrÃ©dito ImobiliÃ¡rio Ã© um tÃ­tulo de renda fixa usado para financiamento imobiliÃ¡rio em que o banco emite os papÃ©is e o dinheiro captado serve de lastro para operaÃ§Ãµes de crÃ©dito imobiliÃ¡rio, como compra de imÃ³veis, construÃ§Ã£o e reformas. Como Ã© isenta do imposto de renda para pessoas fÃ­sicas, isso ajuda o banco a atrair investidores e, assim, manter recursos para o financiamento de imÃ³veis. A participaÃ§Ã£o do LCI associada ao LGI (Letras ImobiliÃ¡rias Garantidas) no funding imobiliÃ¡rio do SBPE (Sistema Brasileiro de PoupanÃ§a e EmprÃ©stimo) cresceu nos Ãºltimos anos, passando de 21%, em 2021, para 58% atualmente, segundo a Abrainc. A expansÃ£o desse tipo de investimento ocorreu em meio Ã perda de atratividade da poupanÃ§a frente a outros tÃ­tulos de renda fixa. Para Jorge Cury, presidente do Secovi-SP, a medida precisa ser discutida com os setores afetados. \"Essa, infelizmente, nÃ£o Ã© uma saÃ­da boa. Mas nÃ³s estamos atentos a isso e estamos tentando evitar. Vai ser uma batalha muito difÃ­cil porque o governo tem a caneta e pode fazer da maneira que ele quiser\", diz ele em entrevista Ã Folha . \"O IOF Ã© um instrumento muito cruel, porque ele realmente nÃ£o Ã© no seu rendimento, ele pode ser emitido na saÃ­da. AlÃ©m disso, tem que ficar claro que isso vai ser encarecido. O emissor da LCI, quando captar o dinheiro, vai repassar esse custo ao consumidor. [...] Isso vai ser repassado imediatamente no financiamento\", complementa o executivo, que tambÃ©m Ã© presidente do conselho de administraÃ§Ã£o da incorporadora Trisul. Criada em 2011 pela estatal e produtores de etanol, Logum tem prejuÃ­zo acumulado de R$ 2,04 bilhÃµes AcrÃ©scimo serÃ¡ necessÃ¡rio para compensar os custos de adaptaÃ§Ã£o, segundo 71% dos entrevistados em levantamento da IOB E",
+  "numeros": [
+   {
+    "valor": "611.000",
+    "rotulo": "empregos perdidos"
+   },
+   {
+    "valor": "5",
+    "rotulo": "percentual de IOF sobre rendimentos"
+   }
+  ],
+  "fonte": "Folha Mercado",
+  "categoria": "Emprego e renda",
+  "publico": [
+   "Empresários",
+   "CLT",
+   "Autônomos"
+  ],
+  "dor": "perda de empregos e dificuldades na compra de imóveis",
+  "angulo": "Entender as mudanças no mercado financeiro é essencial para quem deseja se desvincular de empregos tradicionais e ter mais controle sobre sua renda.",
+  "gancho": "*Mudanças no mercado* impactam sua renda agora!",
+  "ideias": [
+   "Como as novas regras afetam seu financiamento?",
+   "Aposentados também podem sofrer com essas mudanças.",
+   "O que o aumento do IOF significa para você?"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "imposto",
+  "potencial": 5,
+  "status": "nova",
+  "coletadoEm": "2026-12-08T04:19:49-03:00",
+  "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/financas/2026/12/mercado-imobiliario-projeta-perda-de-empregos-e-mais-dificuldade-para-financiamento-com-medida-do-ajuste-fiscal.shtml",
+  "publicadoEm": "2026-12-08T04:00:00-03:00",
+  "data": "2026-12-08",
+  "id": "2026-12-08-trader-06"
+ },
+ {
+  "segmento": "trader",
+  "titulo": "Reforma tributária eleva custos para contadores e empresas",
+  "resumo": "Contadores devem aumentar preços devido à reforma tributária, com 71% dos profissionais prevendo ajustes. A demanda por serviços contábeis vai crescer em 2027, mas a adaptação é desafiadora.",
+  "fatos": [
+   "71% dos contadores vão aumentar preços para adaptar-se à reforma tributária.",
+   "91% esperam maior demanda por serviços contábeis em 2027.",
+   "26% se consideram preparados para a transição em 2027.",
+   "72% dos clientes optaram pelo recolhimento unificado dos tributos.",
+   "53% avaliam a reforma de forma positiva, mas 41% têm opiniões negativas."
+  ],
+  "explicacao": [
+   "A reforma tributária exige adaptações que encarecem os serviços contábeis. Com novas regras, a demanda aumenta, mas muitos contadores se sentem despreparados.",
+   "Em 2027, a implementação completa da reforma provocará mudanças significativas, mas a maioria das empresas ainda não está pronta.",
+   "Os contadores devem se preparar para o papel de orientadores, ajudando clientes a entender as novas exigências tributárias."
+  ],
+  "materia": "Gostaria de receber as principais notÃ­cias do Brasil e do mundo? Gostaria de receber as principais notÃ­cias do Brasil e do mundo? Acesse seus artigos salvos em Minha Folha , sua Ã¡rea personalizada Acesse os artigos do assunto seguido na Minha Folha , sua Ã¡rea personalizada Gostaria de receber as principais notÃ­cias do Brasil e do mundo? Reforma tributÃ¡ria para leigos e especialistas; com apoio de MaisProgresso.org VocÃª tem 7 acessos por dia para dar de presente. Qualquer pessoa que nÃ£o Ã© assinante poderÃ¡ ler. Assinantes podem liberar 7 acessos por dia para conteÃºdos da Folha. Os escritÃ³rios de contabilidade precisarÃ£o aumentar os preÃ§os de seus serviÃ§os para compensar os custos de adaptaÃ§Ã£o Ã reforma tributÃ¡ria , segundo 71% dos profissionais entrevistados em levantamento da IOB, empresa de tecnologia tributÃ¡ria. O estudo, realizado de setembro a novembro de 2026 com 353 profissionais do setor, mostra que a mudanÃ§a no sistema tributÃ¡rio deve ampliar a demanda por serviÃ§os contÃ¡beis e de consultoria tributÃ¡ria, mas tambÃ©m exigir investimentos em treinamento, tecnologia e atualizaÃ§Ã£o das equipes. A expectativa de maior procura pelos serviÃ§os Ã© compartilhada por 91% dos profissionais consultados. Para 70% deles, a demanda serÃ¡ significativamente maior em 2027, ano em que a reforma comeÃ§a a produzir impactos mais amplos na rotina das empresas . O percentual Ã© o mais alto desde o inÃ­cio da sÃ©rie histÃ³rica do levantamento: em 2024, 59,5% esperavam aumento da demanda; em 2025, eram 82%. O crescimento da procura estÃ¡ relacionado Ã necessidade de adaptaÃ§Ã£o das empresas Ã s novas regras de tributaÃ§Ã£o sobre o consumo. A reforma prevÃª a substituiÃ§Ã£o gradual de tributos atuais por dois novos, a CBS (ContribuiÃ§Ã£o sobre Bens e ServiÃ§os), de competÃªncia federal, e o IBS (Imposto sobre Bens e ServiÃ§os), de competÃªncia compartilhada entre estados e municÃ­pios. A mudanÃ§a exige revisÃ£o de processos fiscais, sistemas de gestÃ£o e estratÃ©gias tributÃ¡rias. Apesar da expectativa de aumento dos negÃ³cios, a preparaÃ§Ã£o dos escritÃ³rios ainda Ã© um desafio. Apenas 26% dos entrevistados se consideram preparados para 2027. A maioria, 55%, afirma estar parcialmente preparada, enquanto 19% se considera pouco ou nada preparada. \"A reforma coloca o profissional de contabilidade no centro das decisÃµes das empresas. Mas uma demanda maior exige entrega com seguranÃ§a, e isso depende de preparo da equipe e de informaÃ§Ã£o confiÃ¡vel\", afirma Jorge Santos Carneiro, presidente da IOB. Entre as medidas adotadas para enfrentar a transiÃ§Ã£o, o treinamento das equipes aparece em primeiro lugar, citado por 70% dos participantes. Na sequÃªncia estÃ£o a atualizaÃ§Ã£o de sistemas e softwares, mencionada por 57%, a orientaÃ§Ã£o dos clientes sobre os impactos da reforma, com 51%, e a realizaÃ§Ã£o de simulaÃ§Ãµes tributÃ¡rias, com 46%. Apenas 8% afirmam que ainda nÃ£o adotaram nenhuma medida. O cenÃ¡rio de preparaÃ§Ã£o Ã© ainda mais preocupante entre os clientes. Segundo 76% dos profissionais entrevistados, a maioria das empresas do Simples Nacional atendidas por seus escritÃ³rios ainda nÃ£o estÃ¡ preparada para as mudanÃ§as previstas para 2027. Outros 10,7% afirmam que apenas parte dos clientes estÃ¡ pronta, enquanto 9,6% consideram que a maioria jÃ¡ se adaptou. Os demais 3,7% nÃ£o souberam responder. A escolha do modelo de recolhimento tambÃ©m aparece como um ponto de atenÃ§Ã£o. De acordo com a pesquisa, 72% dos contadores afirmam que a maioria de seus clientes optou pelo recolhimento unificado dos tributos, enquanto 10% dizem que a maior parte escolheu o modelo hÃ­brido. Outros 18% nÃ£o souberam responder. Segundo dados da Receita Federal , mais de 1 milhÃ£o de contribuintes haviam feito a opÃ§Ã£o pelo regime hÃ­brido atÃ© 29 de outubro de 2026. A diferenÃ§a entre os dois modelos Ã© relevante para as empresas do Simples Nacional. No recolhimento unificado, os tributos abrangidos pelo regime continuam sendo pagos por",
+  "numeros": [
+   {
+    "valor": "71",
+    "rotulo": "percentual que aumentará preços"
+   },
+   {
+    "valor": "26",
+    "rotulo": "percentual que se considera preparado"
+   },
+   {
+    "valor": "53",
+    "rotulo": "percentual que avaliou reforma positivamente"
+   }
+  ],
+  "fonte": "Folha Mercado",
+  "categoria": "Impostos",
+  "publico": [
+   "Empresários",
+   "CLT",
+   "Autônomos"
+  ],
+  "dor": "aumento nos custos operacionais e de serviços",
+  "angulo": "Dominar o mercado financeiro pode ajudar a equilibrar as finanças em tempos de alta de custos com contabilidade e reforma tributária.",
+  "gancho": "os preços estão subindo, você está preparado?",
+  "ideias": [
+   "Prepare-se para a nova realidade tributária",
+   "Aumento de custos? Conheça novas formas de renda",
+   "Reforma tributária pode afetar seu bolso!"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "imposto",
+  "potencial": 5,
+  "status": "nova",
+  "coletadoEm": "2026-12-08T04:19:49-03:00",
+  "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/blogs/que-imposto-e-esse/2026/12/contadores-terao-que-aumentar-precos-por-conta-da-reforma-tributaria-aponta-estudo.shtml",
+  "publicadoEm": "2026-12-08T04:00:00-03:00",
+  "data": "2026-12-08",
+  "id": "2026-12-08-trader-05"
  },
  {
   "segmento": "trader",
