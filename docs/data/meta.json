@@ -1,16 +1,14 @@
 {
  "trader": {
-  "ultimaColeta": "2026-12-08T22:35:23-03:00",
-  "novas": 6,
+  "ultimaColeta": "2026-12-09T03:15:00-03:00",
+  "novas": 4,
   "atualizadas": 0,
   "status": "ok",
-  "mensagem": "6 pauta(s) nova(s): Fim da escala 6x1 pode aumentar custos de transporte; Indústrias planejam aumentar preços; consumidores sentirão impacto; Novos impostos podem impactar seu bolso e negócios.",
-  "falhas": [
-   "Agência Senado (ConnectTimeout)",
-   "Google Notícias 'reforma tributária empresas' (HTTPError)"
-  ],
+  "mensagem": "4 pauta(s) nova(s): Acordo no Congresso reduz cortes e aumenta impostos; Novo pacote fiscal: quem paga a conta?; A nova PEC que pode beneficiar contratos governamentais.",
+  "falhas": [],
   "manual": false,
   "historico": [
+   "2026-12-09T03:15:00-03:00",
    "2026-12-08T22:35:23-03:00",
    "2026-12-08T18:37:04-03:00",
    "2026-12-08T04:19:49-03:00",
@@ -21,21 +19,19 @@
    "2026-12-06T15:20:25-03:00",
    "2026-12-05T23:50:16-03:00",
    "2026-12-05T19:33:24-03:00",
-   "2026-12-05T15:29:24-03:00",
-   "2026-12-05T00:11:20-03:00"
+   "2026-12-05T15:29:24-03:00"
   ]
  },
  "vpr": {
-  "ultimaColeta": "2026-12-08T22:35:23-03:00",
-  "novas": 5,
+  "ultimaColeta": "2026-12-09T03:15:00-03:00",
+  "novas": 7,
   "atualizadas": 0,
   "status": "ok",
-  "mensagem": "5 pauta(s) nova(s): CIDE-Digital: impacto no seu negócio e no bolso do consumidor; Como a nova CIDE-Digital pode afetar seu negócio; Taxa sobre big techs: impacto nas vendas e negócios.",
-  "falhas": [
-   "Consumidor Moderno (RuntimeError)"
-  ],
+  "mensagem": "7 pauta(s) nova(s): Receita publicitária no Brasil vai a R$ 113 bi até 2026; WhatsApp e a IA: libere espaço e otimize seu celular; Governo acelera mudanças fiscais impactando negócios e vendas.",
+  "falhas": [],
   "manual": false,
   "historico": [
+   "2026-12-09T03:15:00-03:00",
    "2026-12-08T22:35:23-03:00",
    "2026-12-08T18:37:04-03:00",
    "2026-12-08T04:19:49-03:00",
@@ -46,8 +42,7 @@
    "2026-12-06T15:20:25-03:00",
    "2026-12-05T23:50:16-03:00",
    "2026-12-05T19:33:24-03:00",
-   "2026-12-05T15:29:24-03:00",
-   "2026-12-05T00:11:20-03:00"
+   "2026-12-05T15:29:24-03:00"
   ]
  }
 }
