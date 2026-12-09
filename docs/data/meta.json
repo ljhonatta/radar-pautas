@@ -1,13 +1,17 @@
 {
  "trader": {
-  "ultimaColeta": "2026-12-08T18:37:04-03:00",
-  "novas": 5,
+  "ultimaColeta": "2026-12-08T22:35:23-03:00",
+  "novas": 6,
   "atualizadas": 0,
   "status": "ok",
-  "mensagem": "5 pauta(s) nova(s): Novo pacote fiscal afeta 537 mil produtores rurais; Nova proposta de impostos afeta 537 mil produtores rurais; Como o fim da escala 6x1 impacta seu bolso.",
-  "falhas": [],
+  "mensagem": "6 pauta(s) nova(s): Fim da escala 6x1 pode aumentar custos de transporte; Indústrias planejam aumentar preços; consumidores sentirão impacto; Novos impostos podem impactar seu bolso e negócios.",
+  "falhas": [
+   "Agência Senado (ConnectTimeout)",
+   "Google Notícias 'reforma tributária empresas' (HTTPError)"
+  ],
   "manual": false,
   "historico": [
+   "2026-12-08T22:35:23-03:00",
    "2026-12-08T18:37:04-03:00",
    "2026-12-08T04:19:49-03:00",
    "2026-12-08T01:45:19-03:00",
@@ -18,19 +22,21 @@
    "2026-12-05T23:50:16-03:00",
    "2026-12-05T19:33:24-03:00",
    "2026-12-05T15:29:24-03:00",
-   "2026-12-05T00:11:20-03:00",
-   "2026-12-04T19:56:25-03:00"
+   "2026-12-05T00:11:20-03:00"
   ]
  },
  "vpr": {
-  "ultimaColeta": "2026-12-08T18:37:04-03:00",
+  "ultimaColeta": "2026-12-08T22:35:23-03:00",
   "novas": 5,
   "atualizadas": 0,
   "status": "ok",
-  "mensagem": "5 pauta(s) nova(s): Fim da escala 6×1: o que os empresários precisam saber; Endividamento avança: o que isso significa para seu negócio?; Natal movimentará R$ 57,5 bilhões no varejo brasileiro.",
-  "falhas": [],
+  "mensagem": "5 pauta(s) nova(s): CIDE-Digital: impacto no seu negócio e no bolso do consumidor; Como a nova CIDE-Digital pode afetar seu negócio; Taxa sobre big techs: impacto nas vendas e negócios.",
+  "falhas": [
+   "Consumidor Moderno (RuntimeError)"
+  ],
   "manual": false,
   "historico": [
+   "2026-12-08T22:35:23-03:00",
    "2026-12-08T18:37:04-03:00",
    "2026-12-08T04:19:49-03:00",
    "2026-12-08T01:45:19-03:00",
@@ -41,8 +47,7 @@
    "2026-12-05T23:50:16-03:00",
    "2026-12-05T19:33:24-03:00",
    "2026-12-05T15:29:24-03:00",
-   "2026-12-05T00:11:20-03:00",
-   "2026-12-04T19:56:25-03:00"
+   "2026-12-05T00:11:20-03:00"
   ]
  }
 }
