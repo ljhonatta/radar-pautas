@@ -1,38 +1,19 @@
 {
  "trader": {
-  "ultimaColeta": "2026-12-09T21:24:30-03:00",
-  "novas": 7,
+  "ultimaColeta": "2026-12-10T03:02:20-03:00",
+  "novas": 4,
   "atualizadas": 0,
   "status": "ok",
-  "mensagem": "7 pauta(s) nova(s): Brasil pode ter maior imposto digital do mundo; Reforma tributária impacta seu bolso já em 2027; Novos impostos podem encarecer serviços digitais e delivery.",
-  "falhas": [],
-  "manual": false,
-  "historico": [
-   "2026-12-09T21:24:30-03:00",
-   "2026-12-09T03:15:00-03:00",
-   "2026-12-08T22:35:23-03:00",
-   "2026-12-08T18:37:04-03:00",
-   "2026-12-08T04:19:49-03:00",
-   "2026-12-08T01:45:19-03:00",
-   "2026-12-07T20:25:20-03:00",
-   "2026-12-06T23:55:53-03:00",
-   "2026-12-06T19:33:58-03:00",
-   "2026-12-06T15:20:25-03:00",
-   "2026-12-05T23:50:16-03:00",
-   "2026-12-05T19:33:24-03:00"
-  ]
- },
- "vpr": {
-  "ultimaColeta": "2026-12-09T21:24:30-03:00",
-  "novas": 6,
-  "atualizadas": 0,
-  "status": "ok",
-  "mensagem": "6 pauta(s) nova(s): Estagflação: O que empresários precisam saber; Nova alíquota da CBS pode impactar seu negócio; Juros altos: impacto direto nas vendas e negócios.",
+  "mensagem": "4 pauta(s) nova(s): Mudanças na escala 6x1 impactam descanso e salário; PEC altera folgas na jornada 6x1 para trabalhadores; Mudanças na escala de trabalho afetam custo para empresários.",
   "falhas": [
-   "Google Notícias 'Google anúncios pequenas empresas' (HTTPError)"
+   "Google Notícias 'imposto de renda' (HTTPError)",
+   "Google Notícias 'desemprego IBGE' (HTTPError)",
+   "Google Notícias 'inflação IPCA' (HTTPError)",
+   "Google Notícias 'Câmara aprova projeto trabalhador' (HTTPError)"
   ],
   "manual": false,
   "historico": [
+   "2026-12-10T03:02:20-03:00",
    "2026-12-09T21:24:30-03:00",
    "2026-12-09T03:15:00-03:00",
    "2026-12-08T22:35:23-03:00",
@@ -43,8 +24,30 @@
    "2026-12-06T23:55:53-03:00",
    "2026-12-06T19:33:58-03:00",
    "2026-12-06T15:20:25-03:00",
-   "2026-12-05T23:50:16-03:00",
-   "2026-12-05T19:33:24-03:00"
+   "2026-12-05T23:50:16-03:00"
+  ]
+ },
+ "vpr": {
+  "ultimaColeta": "2026-12-10T03:02:20-03:00",
+  "novas": 7,
+  "atualizadas": 0,
+  "status": "ok",
+  "mensagem": "7 pauta(s) nova(s): CIDE-Digital pode impactar gravemente empresas e consumidores; Imposto de 5% pode afetar big techs e seu bolso; Desafios na concorrência de pagamentos e o impacto no seu negócio.",
+  "falhas": [],
+  "manual": false,
+  "historico": [
+   "2026-12-10T03:02:20-03:00",
+   "2026-12-09T21:24:30-03:00",
+   "2026-12-09T03:15:00-03:00",
+   "2026-12-08T22:35:23-03:00",
+   "2026-12-08T18:37:04-03:00",
+   "2026-12-08T04:19:49-03:00",
+   "2026-12-08T01:45:19-03:00",
+   "2026-12-07T20:25:20-03:00",
+   "2026-12-06T23:55:53-03:00",
+   "2026-12-06T19:33:58-03:00",
+   "2026-12-06T15:20:25-03:00",
+   "2026-12-05T23:50:16-03:00"
   ]
  }
 }
