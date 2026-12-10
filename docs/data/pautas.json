@@ -1,6 +1,238 @@
 [
  {
   "segmento": "vpr",
+  "titulo": "Você sabe quanto custa um cliente novo na sua loja?",
+  "resumo": "Análise do custo de aquisição de clientes revela que lojas físicas podem ser mais lucrativas do que se imagina. Entenda como isso impacta seu negócio.",
+  "fatos": [
+   "As vendas nas mesmas lojas cresceram cerca de 2%, abaixo da inflação.",
+   "Os aluguéis tiveram ganho real, sugerindo lojas menos produtivas pagando mais caro.",
+   "A abertura de uma loja pode elevar as vendas online em até 20%.",
+   "O custo de aquisição de clientes na Meta subiu 58,9% entre 2017 e 2022.",
+   "O fechamento de uma loja pode levar a uma queda de 11,5% nas vendas online."
+  ],
+  "explicacao": [
+   "A suposta ineficiência das lojas pode ser corrigida ao avaliar o impacto delas nas vendas digitais.",
+   "Um novo modelo de negociação entre lojistas e shopping precisa ser adoptado.",
+   "Informações sobre vendas omnicanal e dados de fluxo são fundamentais para redefinir o custo de ocupação."
+  ],
+  "materia": "Os balanços do terceiro trimestre mostraram um descompasso que já vinha se desenhando. Segundo relatório do BTG Pactual, as vendas dos lojistas nas mesmas lojas cresceram cerca de 2%, abaixo da inflação, enquanto os aluguéis tiveram ganho real. Lida isoladamente, essa conta sugere lojas menos produtivas pagando mais caro pelo ponto. Ela deixa de fora, porém, uma parte crescente do que a loja física entrega e que nunca passa pelo caixa. A Renner deu um número a esse efeito nesta semana. Ao anunciar a abertura de 20 lojas em dezembro , a vice-presidente de Produto e Operações, Fabiana Taccola, afirmou que a primeira loja em uma cidade eleva entre 10% e 20% as vendas online da marca naquela localidade. A pesquisa The Halo Effect III, do International Council of Shopping Centers (ICSC), chegou a uma conclusão parecida no mercado americano: a abertura de uma loja aumenta em quase 7% as vendas online da marca na região, índice que sobe para 13,9% entre as marcas emergentes que vendem diretamente ao consumidor. O fechamento produz o efeito inverso, com queda de 11,5%. A loja vende no caixa e vende também pelo celular de quem passou por ela. A pergunta que pouca gente faz na mesa de negociação é quem se apropria dessa segunda venda. O contrato típico de shopping combina um aluguel mínimo com um percentual sobre o faturamento da loja. Quando a cliente experimenta uma fragrância na boutique e conclui a compra no aplicativo dois dias depois, a receita entra no e-commerce da marca e, em muitos contratos, fica fora da base do aluguel percentual. O shopping ofereceu o espaço, o fluxo, o estacionamento e a segurança, mas não participa do resultado. A boutique da YSL Beauty , recém-inaugurada em São Paulo, a primeira da marca na América do Sul, atua justamente em uma categoria em que a experimentação pesa muito na decisão e em que esse caminho entre a loja e o digital tende a ser frequente. O efeito mais delicado aparece nos indicadores. Se parte da venda migra para o digital, o faturamento registrado na loja cresce menos e o custo de ocupação, que relaciona aluguel e encargos às vendas, sobe. No relatório do shopping, aquela operação passa a parecer cara para o lojista e pouco produtiva para o empreendimento. Uma administração que olhe só para esse número corre o risco de renegociar ou substituir justamente a loja que mais gera clientes para a marca na região. O erro também acontece na direção contrária, quando o lojista usa o mesmo indicador para pedir desconto em uma operação que, somados todos os canais, está entre as mais rentáveis da sua rede. Uma resposta discutida há anos no setor é trazer o e-commerce para dentro do contrato, com cláusulas que incluem pedidos retirados na loja ou entregues em endereços da área de influência. Na prática, a negociação esbarra em dois obstáculos. O lojista resiste a abrir dados de canais que considera seus, e o shopping raramente tem como verificar o que recebe. Sem informação confiável, a cláusula acaba virando motivo de atrito em vez de solução. Há um segundo valor que quase nunca entra na análise de um contrato. Desde a pandemia, conquistar um cliente no digital ficou muito mais caro. Um estudo da Hypr, elaborado a partir dos relatórios para investidores das plataformas, calculou que o custo de aquisição de clientes na Meta subiu 58,9% entre 2017 e 2022 e, no Google, 97,7%. Nos Estados Unidos, a SimplicityDX estimou que o prejuízo médio de uma marca a cada cliente novo conquistado no e-commerce passou de US$ 9 em 2013 para US$ 29 em 2022, diferença explicada quase toda pelo custo de aquisição e pelas devoluções. Enquanto isso, a loja física recebe todos os dias pessoas que entram por conta própria, experimentam o produto e, muitas vezes, deixam um contato, seja o CPF na nota, o cadastro no aplicativo ou a adesão ao programa de fidelidade. Cada uma delas é um potencial cliente que, no digital, a marca teria de comprar em leilão. Ainda assim, esse número raramente aparece em uma negociação de aluguel. ",
+  "numeros": [
+   {
+    "valor": "58,9%",
+    "rotulo": "aumento no custo de aquisição na Meta"
+   },
+   {
+    "valor": "11,5%",
+    "rotulo": "queda nas vendas online com fechamento de lojas"
+   },
+   {
+    "valor": "$29",
+    "rotulo": "prejuízo médio por cliente no e-commerce em 2022"
+   }
+  ],
+  "fonte": "Mercado & Consumo",
+  "categoria": "Varejo",
+  "publico": [
+   "Empresários",
+   "Comércio local"
+  ],
+  "dor": "Desconhecimento sobre o valor de cada cliente conquistado.",
+  "angulo": "Esse cenário destaca a importância de uma gestão eficaz de marketing e da presença digital, essencial para a competitividade no varejo.",
+  "gancho": "Quanto *custa* um cliente novo na sua loja?",
+  "ideias": [
+   "Por que uma loja física é essencial para o e-commerce?",
+   "Entenda os custos ocultos de cada cliente adquirido.",
+   "Como aumentar suas vendas aproveitando a experiência do cliente?"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels"
+  ],
+  "cena": "loja",
+  "potencial": 3,
+  "status": "nova",
+  "coletadoEm": "2026-12-10T07:02:26-03:00",
+  "url": "https://mercadoeconsumo.com.br/10/12/2026/artigos/quanto-custa-um-cliente-novo-na-sua-loja-quase-ninguem-sabe/",
+  "publicadoEm": "2026-12-10T03:03:41-03:00",
+  "data": "2026-12-10",
+  "id": "2026-12-10-vpr-11"
+ },
+ {
+  "segmento": "vpr",
+  "titulo": "Mudanças fiscais exigem preparação imediata das empresas",
+  "resumo": "A transição para a Contribuição sobre Bens e Serviços (CBS) terá início em janeiro de 2027, mas desafios operacionais e incertezas permanecem, exigindo que as empresas se preparem urgentemente.",
+  "fatos": [
+   "A alíquota da nova CBS foi aprovada em 10,5%, mas depende da votação final no Senado até 15 de dezembro.",
+   "Se não aprovada, a alíquota provisória de 11,3% será aplicada.",
+   "Entidades setoriais estão elaborando orientações para ajudar as empresas na adaptação.",
+   "780 mil empresas apresentam falhas no destaque da CBS segundo a Receita Federal.",
+   "Custos operacionais podem aumentar em decorrência de erros no recolhimento e crédito tributário."
+  ],
+  "explicacao": [
+   "A reforma tributária traz incertezas que impactam diretamente o fluxo de caixa das empresas.",
+   "A transição da CBS a partir de 2027 vem com um regime tributário que promete simplificação, mas na prática traz complexidade.",
+   "A falta de tempo para testes e a necessidade de adaptação dos sistemas aumentam o risco de penalidades e erros fiscais."
+  ],
+  "materia": "A aprovação de uma alíquota menor para a CBS reduz parte da pressão sobre as empresas, mas não elimina os desafios operacionais, as dúvidas regulatórias e os riscos da transição que começa em 2027 Comissão de Assuntos Econômicos (CAE) do Senado aprovou alíquota de referência de 10,5% para o novo tributo federal A transição para a Contribuição sobre Bens e Serviços (CBS), que substituirá o PIS e a Cofins em 2027, enfrenta desafios significativos. A Comissão de Assuntos Econômicos do Senado aprovou uma alíquota de 10,5%, mas a decisão final depende da votação em plenário até 15 de dezembro. Caso contrário, a alíquota provisória de 11,3% será aplicada. A falta de tempo para testes nos sistemas e a incerteza sobre a capacidade das empresas de se adaptarem geram preocupações. Entidades setoriais, como o Secovi-SP, preparam orientações para ajudar na transição, mas alertam sobre riscos de erros que podem resultar em penalidades. A implementação do split payment, que visa combater a sonegação, também é questionada, pois sua eficácia não está garantida. Além disso, há ações no STF pedindo adiamentos, mas especialistas acreditam que a suspensão total da reforma é improvável. A situação exige que as empresas se preparem, mesmo diante da incerteza. * Resumo gerado por inteligência artificial e revisado pelos jornalistas do NeoFeed A saga da transição para a Contribuição sobre Bens e Serviços ( CBS ), que substituirá o PIS e a Cofins a partir de 1º de janeiro de 2027, como parte da reforma tributária, ganhou mais um capítulo. O novo episódio veio com a aprovação, no âmbito da Comissão de Assuntos Econômicos (CAE) do Senado, da alíquota de referência de 10,5% para o novo tributo federal na quarta-feira, 9 de dezembro. A definição do índice era apenas um dos elementos da equação que vem tirando o sono dos CFOs e das empresas neste fim de ano. A aprovação desse patamar, entretanto, ainda não significa um sinal verde. Ele só virá com a votação em plenário no Senado e com o martelo batido até 15 de dezembro. Caso contrário, passará a valer provisoriamente o índice de 11,3% calculado anteriormente pelo Tribunal de Contas da União (TCU). Seja qual for o desfecho, esse roteiro não encerra as discussões sobre a capacidade das empresas virarem essa chave em tão pouco tempo e, por consequência, segue alimentando os debates – e as batalhas na esfera judicial – em busca de um adiamento dessa transição. O coro com esse último argumento ganhou peso, inclusive, com declarações recentes de Bernard Appy. Ex-secretário extraordinário da Reforma Tributária e principal arquiteto do projeto, ele defendeu publicamente postergar a entrada em vigor da CBS por nove meses, por falta de testes nos sistemas. “A definição da alíquota a menos de um mês do início da cobrança evidencia uma contradição”, diz Celso Guigem, diretor de impostos do grupo Crowe Macro. “A reforma tem como um de seus principais objetivos proporcionar segurança jurídica, previsibilidade e simplificação. Mas, neste momento de transição, está produzindo o efeito contrário.” Essa corrida contra o tempo já está levando entidades setoriais a prepararem “manuais de sobrevivência” para não paralisar as operações logo na primeira semana útil de janeiro. É o caso do Secovi-SP, que reúne incorporadoras, construtoras e administradoras de imóveis. “Não somos contra a reforma, é um avanço para o País, mas esse início está muito difícil”, diz Jorge Cury Neto , presidente do Secovi-SP. “Faltou um período efetivo de testes. Muitas empresas têm tantas dúvidas que correm o risco de não conseguirem calcular e recolher corretamente na largada.” No setor, um dos entraves está no Cadastro Imobiliário Brasileiro (CIB), o código criado pela Receita Federal para identificar cada imóvel do País. Boa parte dos municípios ainda não aderiu ao sistema, o que dificulta o cálculo automático para que as empresas apurem os créditos na venda das unidades. Diante desse cenário, o Secovi-SP vai enviar na próxima semana uma orientaçã",
+  "numeros": [
+   {
+    "valor": "780 mil",
+    "rotulo": "empresas com falhas no destaque da CBS"
+   }
+  ],
+  "fonte": "NeoFeed",
+  "categoria": "Leis e economia",
+  "publico": [
+   "Empresários",
+   "Indústria",
+   "Comércio local"
+  ],
+  "dor": "prejuízos financeiros por erros na transição tributária",
+  "angulo": "Com a introdução da CBS, empresários devem se atentar às mudanças e se preparar, evidenciando a necessidade de serviços de assessoria e gestão tributária.",
+  "gancho": "Prepare sua empresa para a *nova CBS*",
+  "ideias": [
+   "CBS: Você está preparado?",
+   "Mudanças Fiscais: O que sua empresa precisa saber",
+   "Alíquota nova, desafios maiores!"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "calendario",
+  "potencial": 3,
+  "status": "nova",
+  "coletadoEm": "2026-12-10T07:02:26-03:00",
+  "url": "https://neofeed.com.br/economia/na-reforma-tributaria-a-cbs-fica-menor-mas-a-dor-de-cabeca-permanece/",
+  "publicadoEm": "2026-12-09T20:44:25-03:00",
+  "data": "2026-12-09",
+  "id": "2026-12-10-vpr-10"
+ },
+ {
+  "segmento": "vpr",
+  "titulo": "Taxação de streamings: impacto nos negócios digitais",
+  "resumo": "O Senado aprovou nova taxação de serviços de streaming com impacto direto na receita das empresas. Entenda como isso afeta os negócios e o que pode mudar no mercado digital.",
+  "fatos": [
+   "O Senado aprovou a regulamentação de serviços de streaming e plataformas de vídeo no Brasil em 9 de outubro.",
+   "A nova cobrança poderá chegar a 3% da receita bruta anual de serviços como Netflix e Prime Video.",
+   "Para plataformas de compartilhamento de vídeos como o YouTube, a alíquota será de 0,8%.",
+   "As alíquotas serão progressivas, e empresas poderão abater até 60% investindo em conteúdos brasileiros independentes.",
+   "As novas regras incluem uma cota de 2% de conteúdo nacional, aumentando gradualmente até 10% em dez anos.",
+   "Descumprimentos podem resultar em multas de R$ 10 mil a R$ 50 milhões e até suspensão do credenciamento.",
+   "A fiscalização ficará a cargo da Ancine e Receita Federal."
+  ],
+  "explicacao": [
+   "Essa regulamentação surge em um contexto de pressão para aumentar a presença de produções nacionais nas plataformas.",
+   "O impacto financeiro pode ser significativo para empresas, afetando sua rentabilidade e estratégias de mercado.",
+   "Com a nova taxação, recursos financeiros devem ser redirecionados, levando empresas a buscarem profissionais de marketing para otimizar suas operações."
+  ],
+  "materia": "O Senado aprovou, nesta quarta-feira (9), o projeto de lei que regulamenta serviços de streaming e plataformas de compartilhamento de vídeos no Brasil . A proposta estabelece uma nova cobrança sobre a receita das empresas, cria cotas para produções nacionais nos catálogos e determina regras para dar mais visibilidade a esse conteúdo. O texto segue agora para sanção do presidente Luiz Inácio Lula da Silva (PT). A votação ocorreu em turno único e de forma simbólica. O projeto aprovado é resultado de uma combinação entre versões que passaram pelo Senado , em 2024, e pela Câmara dos Deputados , em 2025. A proposta foi relatada pelo senador Eduardo Gomes (PL/TO) e recebeu regime de urgência antes de ser analisada pelo plenário. Uma das principais mudanças é a criação de uma nova modalidade da Contribuição para o Desenvolvimento da Indústria Cinematográfica Nacional (Condecine). A cobrança poderá chegar a 3% da receita bruta anual de serviços de vídeo sob demanda e televisão pela internet, como Netflix, Prime Video e Disney+. Para plataformas de compartilhamento de vídeos, como YouTube, o limite será de 0,8%. A regulamentação também alcança empresas estrangeiras que oferecem serviços a usuários brasileiros. A receita obtida com publicidade entra no cálculo da contribuição. Quanto as plataformas terão de pagar? As alíquotas serão progressivas, de acordo com o faturamento das empresas. Para serviços de vídeo sob demanda e televisão por aplicativo, a cobrança será de até 3%. Já as plataformas de compartilhamento de conteúdo audiovisual terão alíquota máxima de 0,8%; O projeto permite que serviços de vídeo sob demanda e televisão pela internet abatam até 60% da contribuição por meio de investimentos em licenciamento ou pré-licenciamento de obras brasileiras independentes e formação de profissionais. Na prática, a alíquota efetiva máxima desses serviços poderá cair para 1,2%; O benefício não vale para plataformas de compartilhamento, como o YouTube. Também foi retirada a possibilidade de usar os abatimentos para financiar produções próprias das empresas, mecanismo que havia sido incluído na versão aprovada pela Câmara; A proposta ainda prevê desconto de 50% na Condecine para serviços cujo catálogo tenha mais da metade de conteúdo audiovisual brasileiro; A fiscalização ficará a cargo da Agência Nacional do Cinema (Ancine), com participação da Receita Federal na cobrança dos valores. O descumprimento das obrigações poderá resultar em advertências e multas de R$ 10 mil a R$ 50 milhões por infração. Em situações previstas no projeto, também poderá haver suspensão ou cancelamento do credenciamento das empresas. Catálogos terão de reservar espaço para obras brasileiras Outra mudança importante para o público é a obrigação de ampliar gradualmente a presença de produções nacionais nos serviços de vídeo sob demanda. A exigência começará em 2% do catálogo, um ano após a publicação da lei. O percentual aumentará 1,6 ponto percentual por ano até alcançar 10%. Pelo menos metade da cota deverá ser preenchida por obras brasileiras independentes. O texto também estabelece exceções. Serviços com menos de 200 mil usuários registrados no Brasil e plataformas cuja temática seja incompatível com a obrigação poderão ficar dispensados da reserva de catálogo. Há ainda uma alternativa para o cumprimento da cota, baseada na oferta de mais de 700 obras brasileiras, observadas as condições previstas no projeto. As plataformas também terão de dar visibilidade às produções nacionais em suas interfaces. Isso inclui buscas, recomendações, seções específicas e espaços de destaque na página inicial, respeitando os sistemas de recomendação personalizados. Senado já aprovou o PL; falta a sanção presidencial – Imagem: Thiago Domingues Vieira / Shutterstock Leia mais: Teaser de Shrek 5 levanta dúvidas sobre uso de inteligência artificial Novo trailer de Harry Potter mostra cenas inéditas; assista! Frank Miller, ícone dos quadrinhos e autor de “Sin City” e “O Cavaleiro das Tr",
+  "numeros": [
+   {
+    "valor": "3%",
+    "rotulo": "taxa máxima sobre serviços de streaming"
+   },
+   {
+    "valor": "0,8%",
+    "rotulo": "taxa sobre plataformas de compartilhamento de vídeos"
+   },
+   {
+    "valor": "10%",
+    "rotulo": "percentual final de reserva de conteúdos nacionais"
+   }
+  ],
+  "fonte": "Olhar Digital",
+  "categoria": "Leis e economia",
+  "publico": [
+   "Empresários",
+   "Comércio local",
+   "Prestadores de serviço"
+  ],
+  "dor": "Receita afetada por novas taxas e regulamentações",
+  "angulo": "Entender as novas leis é essencial para ajustar estratégias e garantir a competitividade no mercado. A VPR Vision Prime pode ajudar a otimizar sua presença online e minimizar impactos.",
+  "gancho": "Impacto da *taxação de streamings* nos negócios",
+  "ideias": [
+   "Como a nova taxação altera o mercado de streaming",
+   "Entenda a necessidade de adaptação frente a mudanças legais",
+   "Melhore suas estratégias com as novas regras de streaming"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "calendario",
+  "potencial": 4,
+  "status": "nova",
+  "coletadoEm": "2026-12-10T07:02:26-03:00",
+  "url": "https://olhardigital.com.br/2026/12/09/cinema-e-streaming/senado-aprova-taxacao-de-streamings-veja-o-que-muda/",
+  "publicadoEm": "2026-12-09T21:33:14-03:00",
+  "data": "2026-12-09",
+  "id": "2026-12-10-vpr-09"
+ },
+ {
+  "segmento": "vpr",
+  "titulo": "Novo imposto digital pode afetar negócios locais",
+  "resumo": "A criação do CIDE-Digital pode impactar empresas de tecnologia no Brasil, levantando preocupações sobre aumentos de preços e a saúde financeira de setores dependentes de serviços digitais.",
+  "fatos": [
+   "O Projeto de Lei 6.155/2026 foi aprovado na Câmara dos Deputados, com 361 votos a favor.",
+   "A nova taxa, chamada CIDE-Digital, é de 5% sobre a receita bruta de serviços digitais.",
+   "A previsão de arrecadação é de R$ 7 bilhões até 2027, afetando big techs com receita bruta de R$ 100 milhões no Brasil.",
+   "Entidades do setor de tecnologia criticam a medida, alertando sobre os impactos econômicos em empresas menores e outros segmentos.",
+   "Regulamentações adicionais podem elevar a carga tributária das big techs para até 8%."
+  ],
+  "explicacao": [
+   "A criação do CIDE-Digital visa aumentar a arrecadação fiscal, afetando diretamente empresas de tecnologia.",
+   "As big techs não serão as únicas impactadas; empresas dependentes de seus serviços também poderão enfrentar custos maiores.",
+   "A pressão por aumentos de preços pode prejudicar vários setores, desde o varejo até serviços de streaming e publicidade digital."
+  ],
+  "materia": "Projeto aprovado na Câmara nesta terça-feira (09/12) é criticado por entidades do setor de tecnologia (ilustração: Vitor Pádua/Tecnoblog) Resumo IA O Projeto de Lei 6155/2026, aprovado na Câmara dos Deputados, propõe a criação do CIDE-Digital, uma contribuição de 5% sobre a receita bruta de serviços digitais no Brasil, estimada em R$ 7 bilhões em 2027. O imposto atingirá big techs com receita bruta de R$ 100 milhões no Brasil e R$ 750 milhões globalmente, incluindo Google, Meta, Apple e outras, mas exclui marketplaces, conforme o relator Claudio Cajado. Entidades do setor de tecnologia criticam a medida, argumentando que pode afetar não apenas as big techs, mas também empresas menores e diversos setores que dependem de suas tecnologias, e sugerem estudos de impacto econômico antes da implementação. Gerado com IA e revisado pela redação Entidades representantes das empresas de tecnologia no Brasil publicaram um manifesto contrário à aprovação da CIDE-Digital, a Contribuição Sobre Domínio Eletrônico. O novo imposto faz parte do pacote de ajustes fiscais propostos pelo deputado Paulo Pimenta (PT-RS), líder do governo na Câmara dos Deputados. Na noite desta terça-feira (09/12), o texto-base do PL 6.155/2026 foi aprovado com 361 votos a favor. Agora ele segue para o Senado. Divulgado mais cedo, o manifesto pedia o adiamento da votação do novo PL. O documento também sugeriu audiências públicas e estudos de impacto econômico, alegando que a receita mínima indicada como corte da nova taxa poderia atingir desde bancos até grupos de mídia, além de empresas e startups nacionais de tecnologia. A nova taxação prevê uma cobrança de 5% sobre a receita bruta de serviços digitais no país, valor que está estimado em R$ 7 bilhões já para 2027. Entram na conta empresas com receita bruta de R$ 100 milhões no Brasil e 750 milhões de euros a nível global. Segundo o relator do Projeto de Lei, deputado Claudio Cajado (PP-BA), marketplaces não estão incluídos no novo imposto. O que é a novaCIDE-Digital? O governo tem buscado novas formas de arrecadação com as mais recentes propostas de ajuste fiscal enviadas ao Congresso. Com o PL 6.155/2026, empresas de tecnologia passam a ter uma contribuição maior ao funcionar por aqui. A CIDE-Digital prevê 5% da arrecadação total sobre serviços digitais no Brasil. Considerando os valores mínimos de renda bruta estabelecidos pelo texto aprovado nesta terça na Câmara, empresas como Google, Meta, Apple, OpenAI e Anthropic, entre muitas outras, devem ser incluídas. Big techs podem ter contribuição maior no Brasil a partir de 2027 (ilustração: Vitor Pádua/Tecnoblog) Segundo o manifesto assinado por instituições como a Associação Brasileira das Empresas de Software (ABES), entre outras, a conta pode chegar mesmo a companhias menores. Isso porque, com um aumento nos preços de serviços oferecidos por esses grandes nomes do mercado, qualquer negócio dependente de suas tecnologias pode ser afetado. Uma das empresas que faz coro à crítica à CIDE é o Mercado Livre, que se posicionou por meio de seu vice-presidente executivo de commerce na América Latina e líder da operação no Brasil, Fernando Yunes. Ao site Brazil Journal , o executivo afirmou ser injusta a inclusão dos marketplaces nessa proposta. Yunes também disse que todo o planejamento de investimentos e contratações para 2027 está comprometido. Segundo ele, “o governo diz que o tributo é em cima de empresas puramente digitais, com poucos funcionários e que não pagam impostos”, o que não seria o caso do e-commerce. Mesmo assim, adverte que a inclusão de plataformas como MeLi deve resultar em preços mais altos para os consumidores. Durante a aprovação do PL na Câmara, o relator Claudio Cajado reafirmou que marketplaces não serão incluídos no novo imposto. O que propõe o manifesto Uma das sugestões era o adiamento da votação do PL 6.155/2026, mas o texto-base já foi aprovado pela Câmara nesta terça. Ainda assim, pode haver mudanças em alguns trechos antes da versão final en",
+  "numeros": [
+   {
+    "valor": "5%",
+    "rotulo": "imposto sobre receita bruta"
+   },
+   {
+    "valor": "R$ 7 bilhões",
+    "rotulo": "previsão de arrecadação em 2027"
+   },
+   {
+    "valor": "361",
+    "rotulo": "votos a favor na Câmara"
+   }
+  ],
+  "fonte": "Tecnoblog",
+  "categoria": "Leis e economia",
+  "publico": [
+   "Empresários",
+   "Comércio local",
+   "Prestadores de serviço"
+  ],
+  "dor": "aumento de custos e impacto nas vendas",
+  "angulo": "Diante da nova tributação, os empresários precisam repensar suas estratégias de marketing e como atingir seus consumidores.",
+  "gancho": "*Aumento de impostos*? Entenda como isso impactará seu negócio!",
+  "ideias": [
+   "Nova tributação: O que muda para seu negócio?",
+   "5% a mais nas suas despesas? Saiba como se adaptar!",
+   "Impactos da CIDE-Digital no setor tecnológico"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "imposto",
+  "potencial": 5,
+  "status": "nova",
+  "coletadoEm": "2026-12-10T07:02:26-03:00",
+  "url": "https://tecnoblog.net/noticias/entidades-criticam-criacao-do-novo-imposto-digital/",
+  "publicadoEm": "2026-12-10T06:44:40-03:00",
+  "data": "2026-12-10",
+  "id": "2026-12-10-vpr-08"
+ },
+ {
+  "segmento": "vpr",
   "titulo": "Como o excesso de estímulos afeta seu negócio",
   "resumo": "O comportamento do consumidor está mudando, e muitas marcas ainda não perceberam. Compreender essas mudanças é fundamental para evitar a perda de vendas.",
   "fatos": [
@@ -414,6 +646,247 @@
   "publicadoEm": "2026-12-10T00:42:31-03:00",
   "data": "2026-12-10",
   "id": "2026-12-10-vpr-01"
+ },
+ {
+  "segmento": "trader",
+  "titulo": "Modelo de trabalho da Mercedes pode impactar o Brasil",
+  "resumo": "O acordo que suspende a jornada de 35 horas na Alemanha pode incentivar mudanças no Brasil, diante da necessidade de empresas adaptarem-se à competitividade. A mensagem é clara: tempo é dinheiro.",
+  "fatos": [
+   "A Mercedes, junto ao sindicato IG Metall, decidiu suspender a jornada de trabalho de 35 horas semanais.",
+   "Os trabalhadores aceitarão 2,5 horas a mais por semana sem remuneração, em troca de 7 bilhões de euros em investimentos.",
+   "Este acordo vale por cinco anos, visando evitar o fechamento de fábricas na Alemanha.",
+   "Quase 12 mil empregos na indústria alemã foram perdidos mensalmente nos últimos 12 meses.",
+   "Empresas como Ford, Volkswagen e BMW estão cortando milhares de vagas de trabalho."
+  ],
+  "explicacao": [
+   "A decisão foi tomada em resposta à queda de produtividade e crescente pressão competitiva.",
+   "Muitas empresas enfrentam altos custos com mão de obra e energia, impulsionando mudanças nas jornadas de trabalho.",
+   "A possibilidade de investir mais após flexibilizar jornadas pode inspirar modelos empresariais similares, potencialmente afetando o mercado brasileiro."
+  ],
+  "materia": "Frankfurt | Financial Times O acordo entre a Mercedes e o sindicato IG Metall para suspender a jornada semanal de 35 horas poderÃ¡ virar um modelo para reativar os investimentos em todo o combalido setor industrial da Alemanha , afirmam economistas. O acordo, pelo qual os trabalhadores aceitarÃ£o uma jornada mais longa sem remuneraÃ§Ã£o adicional em troca de compromissos de investimento da Mercedes , representa um claro afastamento de dÃ©cadas de negociaÃ§Ãµes coletivas voltadas Ã reduÃ§Ã£o da jornada de trabalho na maior economia da Europa . O antigo modelo tem sofrido pressÃ£o devido Ã queda da produtividade, enquanto as empresas alemÃ£s enfrentam custos estruturalmente elevados com mÃ£o de obra e energia e uma concorrÃªncia cada vez maior de empresas chinesas nos mercados de exportaÃ§Ã£o. O acordo da Mercedes ocorre em meio a um debate mais amplo na Europa sobre o aumento da jornada de trabalho. O chanceler Friedrich Merz tem pedido repetidamente que os alemÃ£es trabalhem mais para recuperar a competitividade do paÃ­s. Na FranÃ§a, o Senado apoiou no mÃªs passado uma proposta para estudar a ampliaÃ§Ã£o da jornada legal de 35 para 37 horas semanais. Alguns analistas veem agora o acordo da Mercedes como um possÃ­vel primeiro passo para reverter o declÃ­nio industrial, ao proporcionar Ã s empresas mais margem financeira para investir na Alemanha. \"O acordo da Mercedes Ã© um farol para a Alemanha\", afirmou Ferdinand DudenhÃ¶ffer, diretor do Center Automotive Research. \"Ele mostra que os sindicatos estÃ£o dispostos a sacrificar princÃ­pios considerados intocÃ¡veis para proteger o futuro da indÃºstria.\" O acordo tambÃ©m em meio ao acirramento de disputas trabalhistas em outras empresas, inclusive na Volkswagen . O poderoso sindicato IG Metall sofre ataques tanto de administraÃ§Ãµes que tentam reduzir custos quanto de sindicatos alternativos de direita que vÃªm conquistando apoio entre os trabalhadores. A Alemanha perdeu, em mÃ©dia, quase 12 mil empregos industriais por mÃªs no perÃ­odo de um ano atÃ© setembro, segundo estatÃ­sticas oficiais, e economistas esperam uma queda semelhante no prÃ³ximo ano. Somente na semana passada, a Ford decidiu encerrar a produÃ§Ã£o em sua fÃ¡brica de ColÃ´nia, que produzia automÃ³veis havia quase um sÃ©culo, enquanto Volkswagen e BMW cortam dezenas de milhares de postos de trabalho. A Mercedes e os representantes dos trabalhadores concordaram no Ãºltimo sÃ¡bado (5) que os funcionÃ¡rios trabalharÃ£o 2,5 horas adicionais por semana, sem remuneraÃ§Ã£o extra, em troca de um investimento de mais de 7 bilhÃµes de euros nas fÃ¡bricas alemÃ£s. O acordo terÃ¡ duraÃ§Ã£o de cinco anos. A decisÃ£o ocorre apÃ³s meses de negociaÃ§Ãµes, durante os quais a empresa ameaÃ§ou fechar fÃ¡bricas e suspendeu temporariamente os investimentos em seu mercado domÃ©stico. \"Lutamos muito, mas, no fim, alcanÃ§amos nosso objetivo mais importante: nenhum fechamento de fÃ¡brica na Alemanha\", afirmou Ergun LÃ¼mali, presidente do conselho de trabalhadores da Mercedes, em comunicado conjunto. \"Com este acordo, estamos criando as bases para investir de forma direcionada em nossas fÃ¡bricas alemÃ£s, elevÃ¡-las a um novo patamar tecnolÃ³gico e posicionÃ¡-las da melhor maneira possÃ­vel para a competiÃ§Ã£o global do futuro\", disse Michael Schiebe, integrante do conselho executivo da Mercedes. O acordo em nÃ­vel empresarial foi viabilizado por um entendimento anterior entre o IG Metall e a associaÃ§Ã£o patronal SÃ¼dwestmetall, que permite Ã s empresas desviarem temporariamente dos padrÃµes estabelecidos nas negociaÃ§Ãµes coletivas em troca de compromissos de investimento. \"Estou confiante de que em breve veremos muitos outros exemplos\", afirmou Peter Sebastian Krause, presidente e principal negociador da SÃ¼dwestmetall. Bernd Fitzenberger, diretor do Instituto de Pesquisa do Emprego da Alemanha, ressaltou a importÃ¢ncia histÃ³rica do novo acordo: enquanto, em crises anteriores, os fabricantes alemÃ£es procuravam reter trabalhadores qualifi",
+  "numeros": [
+   {
+    "valor": "7 bilhões de euros",
+    "rotulo": "investimentos da Mercedes"
+   },
+   {
+    "valor": "2,5 horas",
+    "rotulo": "aumento de jornada por semana"
+   },
+   {
+    "valor": "5 anos",
+    "rotulo": "duração do acordo"
+   }
+  ],
+  "fonte": "Folha Mercado",
+  "categoria": "Trabalho",
+  "publico": [
+   "Empresários",
+   "CLT",
+   "Profissionais liberais",
+   "Autônomos",
+   "Aposentados"
+  ],
+  "dor": "Dependência de trabalho fixo e sem flexibilidade",
+  "angulo": "Aprender sobre o mercado financeiro pode abrir portas para uma nova forma de gerar renda, livre das amarras do emprego tradicional.",
+  "gancho": "Trabalhar mais horas para *manter empregos*?",
+  "ideias": [
+   "O impacto da jornada flexível na sua renda",
+   "Trabalho e investimento: onde você fica?",
+   "A nova era do emprego: adaptar ou ficar para trás"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "funil",
+  "potencial": 3,
+  "status": "nova",
+  "coletadoEm": "2026-12-10T07:02:26-03:00",
+  "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/acordo-da-mercedes-para-suspender-jornada-semanal-de-35-horas-oferece-modelo-para-a-industria-alema.shtml",
+  "publicadoEm": "2026-12-10T04:00:00-03:00",
+  "data": "2026-12-10",
+  "id": "2026-12-10-trader-08"
+ },
+ {
+  "segmento": "trader",
+  "titulo": "Fim da escala 6x1: mudanças impactam trabalhadores",
+  "resumo": "Mudanças nas regras da jornada de trabalho podem afetar muitos profissionais. Com isso, a flexibilidade no uso do tempo de trabalho vai ser uma nova realidade.",
+  "fatos": [
+   "O governo está propondo flexibilidade nas regras em relação à jornada de trabalho.",
+   "Mudanças foram incluídas como 'jabuti' em projeto de lei.",
+   "A proposta pode impactar CLT, autônomos e profissionais liberais."
+  ],
+  "explicacao": [
+   "As mudanças visam oferecer mais flexibilidade na organização do trabalho, permitindo novas formas de jornada.",
+   "Isso pode resultar em menos dependência de escalas fixas, como a 6x1.",
+   "Para os trabalhadores, isso traz a possibilidade de mais liberdade, porém pode gerar insegurança quanto à renda."
+  ],
+  "materia": "",
+  "numeros": [],
+  "fonte": "UOL Economia",
+  "categoria": "Emprego e renda",
+  "publico": [
+   "CLT",
+   "Profissionais liberais",
+   "Autônomos"
+  ],
+  "dor": "Perda de segurança e previsibilidade na rotina de trabalho",
+  "angulo": "Entender essas mudanças é essencial para quem busca alternativas de renda sem amarras da escala fixa.",
+  "gancho": "Novas regras nas *jornadas de trabalho*",
+  "ideias": [
+   "A importância da flexibilidade no trabalho",
+   "Como se adaptar às novas regras do governo",
+   "Gerenciando seu tempo: além da escala 6x1"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "calendario",
+  "potencial": 4,
+  "status": "nova",
+  "coletadoEm": "2026-12-10T07:02:26-03:00",
+  "url": "https://economia.uol.com.br/noticias/redacao/2026/12/09/governo-inclui-jabuti-e-propoe-flexibilizacao-de-regras-do-fim-da-6x1.ghtm",
+  "publicadoEm": "2026-12-10T03:23:11-03:00",
+  "data": "2026-12-10",
+  "id": "2026-12-10-trader-07"
+ },
+ {
+  "segmento": "trader",
+  "titulo": "Mudanças fiscais e seu impacto no bolso dos brasileiros",
+  "resumo": "A aprovação do projeto de ajuste fiscal traz novas tributações que podem impactar diretamente cidadãos e empresas, assim como na arrecadação do governo. Entenda o que muda para você.",
+  "fatos": [
+   "A Câmara dos Deputados aprovou um projeto de ajuste fiscal com 361 votos a 122.",
+   "O projeto inclui a elevação da tributação sobre bancos e a nova contribuição para big techs.",
+   "A cobrança de Imposto de Renda sobre Letras de Crédito Imobiliário (LCI) e do Agronegócio (LCA) começa em 1º de janeiro de 2027.",
+   "A expectativa é arrecadar R$ 4 bilhões em 2027 e R$ 16,9 bilhões até 2030 com essa medida.",
+   "A alíquota da Contribuição Social sobre o Lucro Líquido (CSLL) dos bancos foi elevada de 20% para 25%.",
+   "A nova Cide-Digital incidirá sobre empresas com receita anual de 750 milhões de euros ou R$ 100 milhões no Brasil.",
+   "O Sistema S terá sua parcela de arrecadação aumentada de 3,5% para 7% a partir de 2027."
+  ],
+  "explicacao": [
+   "O projeto foi criado para aumentar a arrecadação fiscal do governo, afetando diretamente a tributação de bancos e grandes empresas de tecnologia.",
+   "Novas alíquotas e cobranças devem gerar mais receitas, mas também podem impactar o custo de vida e a saúde financeira de muitos brasileiros.",
+   "Com a inclusão de impostos sobre aplicações financeiras como LCI e LCA, as pessoas precisarão se adaptar às novas regras para maximizar seus investimentos.",
+   "Além disso, as mudanças no Sistema S visam incrementar a arrecadação das entidades que oferecem serviços de capacitação e assistência, afetando como os recursos são geridos."
+  ],
+  "materia": "BRASÍLIA - A Câmara dos Deputados aprovou nesta quarta-feira, 9, o projeto com medidas de arrecadação que integra o pacote de ajuste fiscal do governo Lula . O texto eleva a tributação sobre bancos, institui uma nova contribuição para big techs e a cobrança de Imposto de Renda sobre títulos hoje isentos. A proposta vai ao Senado. Na votação de destaques, os deputados barraram um “jabuti” que autorizava a fabricação e a comercialização de cigarros eletrônicos - os chamados “vapes” - destinados à exportação. O texto-base foi aprovado por 361 votos a 122, com duas abstenções. O presidente da Câmara, Hugo Motta (Republicanos-PB), tentou submeter a proposta a votação simbólica – ou seja, sem o registro individual dos votos dos deputados –, mas a oposição pediu a votação nominal. O projeto busca aumentar a arrecadação do governo e tramita paralelamente a uma Proposta de Emenda à Constituição (PEC) que tenta equilibrar as contas públicas ao estabelecer gatilhos para limitar o crescimento das despesas. A PEC está sendo analisada pelo Senado na noite desta quarta. O projeto é de autoria do deputado Paulo Pimenta (PT-RS), líder do governo na Câmara. O relator, Cláudio Cajado (PP-BA), incluiu em seu parecer um “jabuti” muito parecido com o que Pimenta tentou aprovar na medida provisória (MP) de renegociação das dívidas rurais. A expectativa era arrecadar até R$ 13,7 bilhões em 2027 e R$ 58,1 bilhões até 2030. O trecho, no entanto, foi retirado na votação de um destaque do PSB. O relatório de Cajado resgatava um dispositivo do jabuti da MP que submete os vapes ao regime de regulação sanitária federal, além de prever que o Poder Executivo definirá os requisitos para o registro desses produtos para comercialização no Brasil. O texto permitia ainda que a fabricação, a industrialização, o armazenamento, a distribuição e a comercialização desses produtos, quando destinados exclusivamente à exportação, ocorram mediante cadastro simplificado. O relator fixava um prazo de 60 dias para que o Executivo regulamente a fabricação, a importação, a exportação, a comercialização e a fiscalização desses produtos, abrindo caminho para a liberação da venda no mercado brasileiro. Em 2024, a Agência Nacional de Vigilância Sanitária (Anvisa) manteve a proibição dos cigarros eletrônicos. A norma proíbe a fabricação, a importação, a comercialização, a distribuição, o armazenamento, o transporte e a propaganda de todos os dispositivos eletrônicos para fumar. Ao justificar a inclusão de cigarros eletrônicos no texto, Cajado afirmou que era para refletir “a vida como ela é”. “Hoje o país está inundado de mecanismos contrabandeados, esses vapes, esses cigarros eletrônicos, vindos de países sem o mínimo controle sanitário, e nós estamos colocando a previsibilidade de um governo, em 60 dias, poder regulamentar e, a partir daí, poder cobrar tributos que podem chegar entre R$ 7,8 a R$ 23 bilhões, porque são dados que nós não temos como nos precisar”, disse. “Por isso, essa banda larga, já que não existe controle e é a vida como ela é. A juventude está utilizando desses cigarros eletrônicos de forma absolutamente descontrolada, comprometendo a saúde desses jovens.” Cajado também incluiu no parecer a cobrança de Imposto de Renda de 5% na fonte sobre os rendimentos recebidos por pessoas físicas de cinco tipos de aplicações financeiras hoje isentas: Letras de Crédito Imobiliário (LCI), Letras de Crédito do Agronegócio (LCA), Certificados de Recebíveis Imobiliários (CRI), Certificados de Recebíveis do Agronegócio (CRA) e Letras Imobiliárias Garantidas (LIG). A medida deve gerar arrecadação de R$ 4 bilhões em 2027 e R$ 16,9 bilhões até 2030. Segundo o parecer, a cobrança começará em 1º de janeiro de 2027, mas o texto prevê a manutenção da isenção dos títulos emitidos e integralizados até 31 de dezembro de 2026, mesmo que sejam negociados posteriormente no mercado secundário. Cajado preservou a isenção de IR sobre os rendimentos das aplicações realizadas por fundos de investim",
+  "numeros": [
+   {
+    "valor": "361 a 122",
+    "rotulo": "votos na Câmara"
+   },
+   {
+    "valor": "4 bilhões",
+    "rotulo": "arrecadação prevista em 2027 com IR sobre LCI e LCA"
+   },
+   {
+    "valor": "16,9 bilhões",
+    "rotulo": "arrecadação até 2030 com IR sobre LCI e LCA"
+   },
+   {
+    "valor": "25%",
+    "rotulo": "nova alíquota da CSLL dos bancos"
+   },
+   {
+    "valor": "7%",
+    "rotulo": "nova alíquota do Sistema S"
+   }
+  ],
+  "fonte": "Estadão Economia",
+  "categoria": "Impostos",
+  "publico": [
+   "Empresários",
+   "CLT",
+   "Profissionais liberais",
+   "Autônomos",
+   "Aposentados"
+  ],
+  "dor": "Mais impostos e incerteza financeira para todos",
+  "angulo": "Com as novas solicitações fiscais, depender somente do salário pode se tornar cada vez mais arriscado. Aprender sobre o mercado financeiro oferece a liberdade de gerar renda já!",
+  "gancho": "Veja como *os impostos vão impactar seu bolso*",
+  "ideias": [
+   "A nova taxa também afeta investimentos",
+   "Nova tributação: como se preparar?",
+   "Ajustes fiscais: o que você precisa saber"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "imposto",
+  "potencial": 4,
+  "status": "nova",
+  "coletadoEm": "2026-12-10T07:02:26-03:00",
+  "url": "https://www.estadao.com.br/economia/camara-aprova-texto-base-de-projeto-que-tributa-bancos-e-big-techs-e-cobra-ir-de-lci-e-lca/",
+  "publicadoEm": "2026-12-09T22:21:06-03:00",
+  "data": "2026-12-09",
+  "id": "2026-12-10-trader-06"
+ },
+ {
+  "segmento": "trader",
+  "titulo": "Aumento de impostos pode agravar custo do financiamento imobiliário",
+  "resumo": "O governo propõe tributar as LCIs, elevando juros do financiamento. Classe média, já pressionada, pode ser a mais afetada, dificultando a compra da casa própria.",
+  "fatos": [
+   "Proposta do governo inclui tributação sobre Letras de Crédito Imobiliário (LCIs), anteriormente isentas de IR e IOF.",
+   "Mudança pode elevar os juros dos financiamentos imobiliários em até 1 ponto percentual.",
+   "Até 1,4 milhão de pessoas podem ser excluídas do acesso ao crédito imobiliário devido ao aumento dos juros.",
+   "Em média, cada ponto percentual adicional de juros exige entre 5% e 7% a mais de renda familiar para financiar um imóvel.",
+   "A tributação de 5% sobre as LCIs elevaria os juros em pelo menos 0,7 ponto percentual, segundo a Abrainc."
+  ],
+  "explicacao": [
+   "A proposta surge em um pacote do governo para ajustar as contas públicas, visando a tributação de arrecadação.",
+   "As LCIs são negativas para quem precisa comprar um imóvel, pois se tornarão menos atrativas para investidores.",
+   "Com a elevação dos juros, a renda mínima exigida para financiamentos também cresce, dificultando o acesso da classe média."
+  ],
+  "materia": "Proposta de tributar títulos, hoje isentos de IR e IOF, volta à pauta e pode elevar os juros do financiamento imobiliário, especialmente para a classe média O novo pacote de medidas do governo para colocar as contas públicas nos eixos deve incluir uma proposta de tributação das Letras de Crédito Imobiliário (LCIs), atualmente isentas de Imposto de Renda (IR) e Imposto sobre Operações Financeiras ( IOF ). Embora ainda não haja detalhes, nem uma decisão sobre o assunto, entidades do setor imobiliário alertam que a medida pode ter efeitos que vão além dos investimentos: o custo do financiamento imobiliário também pode subir. Isso porque as LCIs são uma das fontes de recursos utilizadas pelos bancos para financiar a compra de imóveis . Caso a tributação reduza a atratividade desses títulos para os investidores, as instituições financeiras podem enfrentar custos maiores de captação (ou seja, precisarão pagar mais) e repassar parte dessa diferença às taxas cobradas nos financiamentos. Para quem investe, a mudança também pode diminuir a rentabilidade líquida das LCIs, que têm a isenção de impostos como um de seus principais atrativos. No caso da proposta do governo, a isenção de IR deve se manter, mas as LCIs ficariam sujeitas a uma alíquota de IOF. Dados compilados pela Associação Brasileira das Entidades de Crédito Imobiliário e Poupança (Abecip) mostram que, em outubro de 2026, as LCIs somavam R$ 555 bilhões em recursos destinados ao financiamento imobiliário, ante R$ 484 bilhões um ano antes, uma alta de cerca de 14%. Atualmente, esses títulos já representam 20% das fontes de financiamento imobiliário no país, atrás apenas do Sistema Brasileiro de Poupança e Empréstimo (SBPE), com 27%, e do Fundo de Garantia do Tempo de Serviço (FGTS), também com 27%, segundo a entidade. R$ 399 bi a caminho da conta; como usar a 2ª parcela do 13º salário, que tem de ser paga até o dia 18 A proibição das bets funcionou? 97% dos jogadores recuam e fatia que gastava mais de R$ 300 por mês despenca A LCI é um título de renda fixa emitido por bancos. Na prática, o investidor empresta dinheiro à instituição financeira, que utiliza os recursos para financiar atividades do setor imobiliário. Em troca, recebe uma remuneração, geralmente atrelada a um percentual do CDI ou a uma taxa prefixada. Esse mecanismo é importante porque a poupança, historicamente uma das principais fontes de recursos para o crédito habitacional, perdeu força na captação nos últimos anos. Com isso, os bancos passaram a diversificar suas fontes de financiamento, recorrendo também a instrumentos privados, como as LCIs. Atualmente, esses títulos são isentos de Imposto de Renda. A proposta que deve integrar o novo pacote, ainda em elaboração, prevê a cobrança de IOF, com uma alíquota que teria impacto equivalente a uma tributação de 5%. Embora as LCIs sejam conhecidas por financiar imóveis acima do teto do Sistema Financeiro da Habitação (SFH), que financia imóveis de até R$ 2,25 milhões, com juros de até 12% ao ano, os bancos também passaram a utilizar esses recursos, em conjunto com o dinheiro da poupança, para ampliar a oferta de crédito dentro do próprio sistema. Segundo Jorge Cury, presidente do Sindicato das Empresas de Compra, Venda, Locação e Administração de Imóveis Residenciais e Comerciais de São Paulo (Secovi-SP), as LCIs são uma fonte importante de financiamento para a classe média, \"que já está bastante oprimida neste momento com a perda de poder aquisitivo\". Cury explica que os bancos passaram a combinar recursos captados por meio das LCIs com o dinheiro da poupança, em uma composição que o mercado chama de blend . A estratégia permite reunir fontes de financiamento com custos diferentes para viabilizar a concessão de crédito em um momento em que a demanda continua forte e os recursos da poupança vêm caindo. Atualmente, segundo o executivo, a taxa média de captação das LCIs está em torno de 14% ao ano. Quando combinada com recursos da poupança, que têm custo menor, a médi",
+  "numeros": [
+   {
+    "valor": "5%",
+    "rotulo": "alíquota proposta de IOF"
+   },
+   {
+    "valor": "1,4 milhões",
+    "rotulo": "pessoas excluídas do crédito imobiliário"
+   },
+   {
+    "valor": "0,7 ponto",
+    "rotulo": "elevação nos juros do financiamento"
+   }
+  ],
+  "fonte": "Seu Dinheiro",
+  "categoria": "Custo de vida",
+  "publico": [
+   "CLT",
+   "Profissionais liberais",
+   "Autônomos",
+   "Empresários",
+   "Aposentados"
+  ],
+  "dor": "perder acesso a financiamentos devido a juros altos",
+  "angulo": "Com as mudanças, você pode perceber que depender apenas de salário é arriscado. Aprender sobre investimentos pode te ajudar a gerar renda e adquirir patrimônio mesmo em tempos difíceis.",
+  "gancho": "*Financiamento imobiliário em risco* com novas tributações",
+  "ideias": [
+   "Como o aumento de impostos pode afetar sua casa própria",
+   "Tributação de LCIs: o impacto no seu financiamento",
+   "Juros em alta: como se preparar para a compra do imóvel"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Stories"
+  ],
+  "cena": "loja",
+  "potencial": 5,
+  "status": "nova",
+  "coletadoEm": "2026-12-10T07:02:26-03:00",
+  "url": "https://www.seudinheiro.com/2026/financas-pessoais/lcis-na-mira-do-governo-conta-do-fim-da-isencao-pode-chegar-a-quem-sonha-com-a-casa-propria-laml/",
+  "publicadoEm": "2026-12-10T07:00:00-03:00",
+  "data": "2026-12-10",
+  "id": "2026-12-10-trader-05"
  },
  {
   "segmento": "trader",
