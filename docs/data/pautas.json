@@ -1,6 +1,560 @@
 [
  {
   "segmento": "vpr",
+  "titulo": "Reforma fiscal e jornada: impacto nas micro e pequenas empresas",
+  "resumo": "A presidente da ACB, Isabela Suarez, alerta sobre os desafios impostos pela reforma tributária e a redução de jornada, afetando diretamente micro e pequenas empresas que representam 70% da economia baiana.",
+  "fatos": [
+   "Isabela Suarez, presidente da ACB, fez alerta em Salvador sobre reformas fiscais.",
+   "As micro e pequenas empresas representam 70% da economia baiana.",
+   "A reforma tributária e a redução de jornada têm impacto negativo sem transição.",
+   "Ela comentou sobre a necessidade de previsibilidade nas mudanças.",
+   "Defendeu atualização dos limites de faturamento do Simples Nacional e MEI.",
+   "Alertou que um ambiente empresarial custoso compromete a formalização e o acesso ao crédito."
+  ],
+  "explicacao": [
+   "A reforma fiscal proposta traz insegurança para pequenos empreendedores devido à falta de transição nas mudanças.",
+   "A imediata redução da jornada de trabalho pode prejudicar negócios que dependem intensamente da mão de obra.",
+   "A dificuldade em manter negócios formais, devido ao encarecimento da operação, pode levar à exclusão social."
+  ],
+  "materia": "​ Presidente da ACB destaca que pequenos negócios representam 70% da economia baiana, cobra revisão do teto do Simples Nacional e do MEI e associa ambiente empresarial à formalidade ​A presidente da Associação Comercial da Bahia (ACB), Isabela Suarez, alertou na noite desta quinta-feira (10), em Salvador, para as dificuldades enfrentadas pelo setor produtivo diante das indefinições da reforma tributária e da implementação imediata da redução da jornada de trabalho sem período de transição. Em entrevista concedida durante a primeira edição do Prêmio ACB Melhores do Ano 2026 , no bairro do Comércio, ela ressaltou que o peso dessas mudanças recai principalmente sobre os micro e pequenos empreendedores. ​ “Porque se engana quem acha que o impacto, né, de todas essas reformas ele recai apenas sobre o grande. Não, recai sobretudo em cima do micro e do pequeno, que representa 70%, né, da economia baiana e uma fatia bastante significativa da economia brasileira” , afirmou Isabela Suarez. ​A dirigente empresarial pontuou que, embora a redução de jornada seja uma demanda legítima, sua aplicação abrupta penaliza setores intensivos em mão de obra e exige previsibilidade. Ela também defendeu o alívio da carga tributária e a atualização dos limites de faturamento do Simples Nacional e do Microempreendedor Individual (MEI). ​ “Seria excelente se a gente tivesse um pouco mais tempo para poder fazer a redução de jornada. A gente entende que ela é necessária, esse é um pleito, já deveria ter acontecido, mas ela não pode acontecer sem nenhuma previsibilidade” , declarou. ​Para Isabela Suarez, o encarecimento da atividade econômica desestimula a formalização de trabalhadores e empresas, comprometendo o acesso ao crédito e a inclusão social. “Na medida em que o ambiente empresarial ele se torna custoso, ele se torna difícil, isso impacta na formalidade. E aí a gente sabe o quanto a formalidade é necessária para que se conquiste dignidade humana. Um ambiente empresarial frágil ele certamente impactará na justiça social” , concluiu.",
+  "numeros": [
+   {
+    "valor": "70",
+    "rotulo": "porcentagem da economia baiana representada por micro e pequenas empresas"
+   }
+  ],
+  "fonte": "Política ao Ponto",
+  "categoria": "Leis e economia",
+  "publico": [
+   "Empresários",
+   "Comércio local",
+   "Prestadores de serviço"
+  ],
+  "dor": "Medos das altas taxas e mudanças repentinas sem aviso.",
+  "angulo": "A pressão da reforma fiscal pode ser um sinal para empresários buscarem um planejamento sólido e consultoria especializada para garantir a sustentabilidade no mercado.",
+  "gancho": "Impacto da *reforma fiscal* nas pequenas empresas!",
+  "ideias": [
+   "Como a reforma tributária afeta seu negócio",
+   "Dicas para se adaptar à nova jornada de trabalho",
+   "Entenda a importância de um site e gestão de redes"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "calendario",
+  "potencial": 4,
+  "status": "nova",
+  "coletadoEm": "2026-12-11T04:53:33-03:00",
+  "url": "https://politicaaoponto.com.br/isabela-suarez-alerta-para-impacto-da-reforma-fiscal-e-da-reducao-de-jornada-sem-transicao-nas-micro-e-pequenas-empresas/",
+  "publicadoEm": "2026-12-10T19:43:07-03:00",
+  "data": "2026-12-10",
+  "id": "2026-12-11-vpr-04"
+ },
+ {
+  "segmento": "vpr",
+  "titulo": "Varejo enfrenta pior novembro desde a pandemia",
+  "resumo": "O varejo teve uma queda de 3,2% em novembro, indicando uma longa sequência de retrações. Os empresários enfrentam um cenário desafiador, mesmo com a Black Friday.",
+  "fatos": [
+   "O Índice Cielo do Varejo Ampliado (ICVA) mostrou uma queda de 3,2% em novembro.",
+   "Esse é o 18º mês consecutivo de queda no varejo.",
+   "Apesar das promoções da Black Friday, todas as regiões do Brasil registraram retração.",
+   "O setor de Serviços teve desempenho positivo, principalmente em Turismo e Transporte.",
+   "Em outubro, o varejo já havia recuado 3,9% em termos reais."
+  ],
+  "explicacao": [
+   "As vendas no varejo continuam a cair, refletindo um cenário econômico desafiador para os empresários.",
+   "As promoções da Black Friday não foram suficientes para reverter a tendência negativa.",
+   "A desaceleração da queda indica que o mercado pode estar tentando estabilizar, mas isso ainda não se concretiza nas vendas."
+  ],
+  "materia": "Valter Campanato/ABr Adicione como sua fonte de notícias no Google Receba as últimas notícias por WhatsApp Apesar da Black Friday, o varejo registrou o pior novembro desde a pandemia e recuou 3,2% na 18ª queda mensal seguida, aponta o Índice Cielo do Varejo Ampliado (ICVA). Mesmo com as promoções da Black Friday, o comércio registrou retração em todas as regiões do país. O destaque positivo ficou com o setor de Serviços, impulsionado principalmente pelo desempenho de Turismo e Transporte. Mas o resultado indicou uma desaceleração no ritmo de queda do varejo em relação a outubro, quando as vendas recuaram 3,9% em termos reais. Leia também Economia Faturamento Varejo chega ao Natal pressionado por endividamento; lojistas reclamam de efeito das bets Economia Consumidor Papel higiênico é sucesso de vendas da Black Friday deste ano; entenda motivo Economia Balanço Black Friday movimenta R$ 5,4 bi em compras online, alta de 3% em relação a 2025",
+  "numeros": [
+   {
+    "valor": "3,2%",
+    "rotulo": "queda no varejo em novembro"
+   },
+   {
+    "valor": "18",
+    "rotulo": "meses consecutivos de queda"
+   },
+   {
+    "valor": "3,9%",
+    "rotulo": "queda em outubro"
+   }
+  ],
+  "fonte": "Bem Paraná",
+  "categoria": "Varejo",
+  "publico": [
+   "Comércio local",
+   "Empresários"
+  ],
+  "dor": "aumento das vendas, pressão nos resultados financeiros",
+  "angulo": "Essa situação no varejo reforça a importância de estratégias eficazes de marketing, como gestão de redes e tráfego pago, para ajudar a aumentar as vendas.",
+  "gancho": "Varejo em crise: *descubra como sobreviver*",
+  "ideias": [
+   "Apostamos na Black Friday, mas e agora?",
+   "Varejo em queda: como se adaptar?",
+   "Estratégias de marketing em tempos difíceis"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "loja",
+  "potencial": 4,
+  "status": "nova",
+  "coletadoEm": "2026-12-11T04:53:33-03:00",
+  "url": "https://www.bemparana.com.br/noticias/economia/varejo-tem-pior-novembro-desde-a-pandemia-apesar-da-black-friday/",
+  "publicadoEm": "2026-12-10T22:00:00-03:00",
+  "data": "2026-12-10",
+  "id": "2026-12-11-vpr-03"
+ },
+ {
+  "segmento": "vpr",
+  "titulo": "Sua empresa precisa de IA para não ficar para trás",
+  "resumo": "A adoção de Inteligência Artificial está crescendo entre empresas, mas entender como utilizá-la é crucial. Dados de qualidade e análise adequada são fundamentais para decisões eficazes.",
+  "fatos": [
+   "Em 2025, 17% das empresas brasileiras usaram IA, subindo de 13% em 2024.",
+   "Nas grandes empresas, a adoção de IA passou de 38% para 50%.",
+   "Globalmente, 88% das organizações utilizam IA em alguma função.",
+   "52,6% dos profissionais já usam ferramentas de IA no trabalho, com 78,6% reportando ganho de produtividade.",
+   "A preparação de análises de crédito simples com IA reduziu o tempo de 30 para 10 minutos, uma diminuição de 67%.",
+   "90% dos usuários são autenticados instantaneamente em soluções de autenticação."
+  ],
+  "explicacao": [
+   "A adoção de IA nas empresas aumentou, mas o foco está em como utilizá-la efetivamente.",
+   "A qualidade dos dados e a capacidade analítica são cruciais para decisões de negócios.",
+   "A integração de dados, tecnología e inteligência analítica permite que as empresas tomem decisões mais informadas.",
+   "Focar na aplicação da IA e na governança é essencial para resultados eficazes.",
+   "A inteligência analítica ajuda a transformar dados em informações valiosas para cada área da empresa."
+  ],
+  "materia": "Início ▸ Post Patrocinado ▸ serasa experian ▸ Como saber quais respostas da IA valem para o seu negócio? Com a IA cada vez mais presente nas empresas, a diferença está em saber quais respostas ajudam a decidir melhor, e isso começa por dados confiáveis e contexto analítico A Inteligência Artificial (IA) ganhou espaço nas operações das empresas brasileiras. Segundo a pesquisa TIC Empresas 2025, do Cetic.br , 17% das companhias utilizaram algum tipo de IA em 2025, ante 13% em 2024. Entre as grandes empresas, a adoção passou de 38% para 50%. No cenário global, o relatório S tate of AI 2025, da McKinsey , apontou que 88% das organizações já utilizavam IA em pelo menos uma função de negócio. Com a tecnologia mais presente, a pergunta muda de lugar. A IA responde em segundos. O que ficou mais difícil é saber quais dessas respostas realmente ajudam a tomar a decisão. A IA lê grandes volumes de informação, reconhece padrões e automatiza tarefas em um ritmo que poucas equipes acompanham. Só que uma resposta pode chegar em segundos e, mesmo assim, não servir para a decisão em jogo. Quando os dados estão incompletos, inconsistentes ou desatualizados, a análise sai comprometida, por mais avançada que seja a tecnologia. O dia a dia dos profissionais ajuda a ilustrar o ponto. Um levantamento da Serasa Experian com 1.081 pessoas mostrou que 52,6% já usam ferramentas de IA no trabalho. Entre elas, 78,6% relatam ganho de produtividade ou economia de tempo, mas só 26,5% dizem ter recebido treinamentos e orientações da empresa. Você já deve ter ouvido falar em Inteligência Analítica: o conjunto de métodos, modelos e processos que organiza, interpreta e contextualiza dados. Com recursos como estatística, modelos preditivos e machine learning, ela identifica relações entre variáveis e transforma números em informação que faz sentido para cada decisão de negócio. A Inteligência Artificial amplia essa capacidade, com processamento, automação e análises em escala. É dessa combinação que a Serasa Experian, a maior datatech do Brasil, tira respostas confiáveis das suas soluções, chamando-a de IA². A companhia reúne dados, tecnologia, capacidade analítica e conhecimento de mercado para que o que a IA entrega venha acompanhado de contexto. “A inteligência artificial está cada vez mais acessível e presente nas empresas. Nesse cenário, apenas adotar a tecnologia já não é suficiente para gerar diferenciação. O valor está na forma como ela é aplicada e, principalmente, na qualidade dos dados, no contexto e na inteligência analítica que sustentam seu uso. É essa combinação que queremos evidenciar com IA² e que traduz uma competência que a Serasa Experian vem construindo há décadas”, afirma Giovana Giroto, executiva-chefe de Marketing e vice-presidente da unidade de Marketing Solutions da Serasa Experian. Cada área de negócio faz uma pergunta diferente. As soluções partem da mesma base para responder a todas. Marketing. Quem trabalha com mídia conhece o custo de falar com a audiência errada. Com dados e Inteligência Analítica, as soluções de Marketing ajudam a compreender públicos, identificar consumidores e empresas com maior propensão de compra e orientar segmentação e ativação, com menos desperdício de mídia. Em campanhas de mídia, o resultado pode ser de até 50% mais eficiência. Crédito. Conceder crédito exige olhar além do cliente, para o contexto em que ele está. Informações cadastrais, financeiras e comportamentais ajudam a avaliar perfis e riscos, da concessão à gestão de carteiras. Na Mesa IA, a preparação de análises de crédito de menor complexidade passou de cerca de 30 minutos para 10 minutos ou menos, uma redução de até 67% no tempo. Prevenção à Fraude. Barrar a fraude sem barrar o cliente legítimo é o equilíbrio que todo negócio digital busca. Diferentes sinais ajudam a identificar comportamentos suspeitos e autenticar pessoas, com menos fricção na jornada. Nas soluções de autenticação, 90% dos usuários são autenticados instantaneamente. Agronegó",
+  "numeros": [
+   {
+    "valor": "38 a 50",
+    "rotulo": "crescimento na adoção de IA entre grandes empresas"
+   },
+   {
+    "valor": "30 a 10",
+    "rotulo": "minutos para análises de crédito com IA"
+   },
+   {
+    "valor": "52,6",
+    "rotulo": "% de profissionais que usam IA"
+   }
+  ],
+  "fonte": "Meio & Mensagem",
+  "categoria": "Inteligência artificial",
+  "publico": [
+   "Empresários",
+   "Comércio local",
+   "Prestadores de serviço",
+   "Profissionais liberais",
+   "Indústria"
+  ],
+  "dor": "temor de não aproveitar melhores oportunidades de negócios",
+  "angulo": "Com a IA se tornando cada vez mais presente, entender sua aplicação é essencial para líderes que buscam melhorias e eficiência em suas operações.",
+  "gancho": "como a IA pode *transformar seu negócio*",
+  "ideias": [
+   "Aumento da adoção de IA: o que isso significa?",
+   "Como dados de qualidade influenciam sua decisão empresarial",
+   "A importância da análise para o sucesso da IA nas empresas"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "calendario",
+  "potencial": 4,
+  "status": "nova",
+  "coletadoEm": "2026-12-11T04:53:33-03:00",
+  "url": "https://www.meioemensagem.com.br/patrocinado/serasa-experian/como-saber-quais-respostas-da-ia-valem-para-o-seu-negocio",
+  "publicadoEm": "2026-12-11T00:00:11-03:00",
+  "data": "2026-12-11",
+  "id": "2026-12-11-vpr-02"
+ },
+ {
+  "segmento": "vpr",
+  "titulo": "Big techs agora enfrentam nova taxa que pode impactar seu negócio",
+  "resumo": "A Câmara dos Deputados aprovou uma nova taxa de 5% para big techs, que pode afetar o custo das operações digitais no Brasil e, consequentemente, os preços para consumidores e empresas.",
+  "fatos": [
+   "A Câmara aprovou a Cide-Digital, com alíquota de 5% sobre a receita bruta de big techs.",
+   "Essa taxa é parte do pacote de ajuste fiscal do governo federal e precisa da sanção do presidente Lula.",
+   "O projeto visa gerar R$ 18 bilhões em arrecadação adicional em 2027.",
+   "As taxas vão afetar publicidade digital, intermediação de bens e serviços, e exploração de dados de usuários.",
+   "A alíquota pode ser reduzida para 1,25% para serviços considerados essenciais.",
+   "Mudanças também aumentarão a CSLL dos bancos, de 20% para 25%."
+  ],
+  "explicacao": [
+   "A nova taxa foi criada para aumentar a arrecadação do governo, diante da necessidade de ajuste fiscal.",
+   "Com a taxação sobre as receitas digitais, as empresas precisarão repensar seus preços para manter margens de lucro.",
+   "Além disso, a alteração nas regras fiscais para os bancos e investimentos pode complicar mais o cenário econômico."
+  ],
+  "materia": "A Câmara dos Deputados aprovou, na madrugada desta sexta-feira (11), as alterações feitas pelo Senado no projeto de lei que cria uma nova contribuição sobre grandes empresas de tecnologia no Brasil, as chamadas big techs. A proposta integra o pacote de ajuste fiscal do governo federal e agora segue para sanção do presidente Luiz Inácio Lula da Silva (PT), que poderá aprovar ou vetar trechos do texto. O projeto de lei 6.155/2026 estabelece a Contribuição de Intervenção no Domínio Econômico sobre Serviços Digitais (Cide-Digital), com alíquota geral de 5% sobre a receita bruta obtida no Brasil por grandes plataformas digitais. A medida também aumenta a tributação dos bancos e encerra benefícios fiscais de determinadas aplicações financeiras. A votação desta madrugada foi necessária porque o Senado havia modificado o texto aprovado inicialmente pelos deputados, na quarta-feira (9). Na nova análise, a Câmara aprovou seis alterações de mérito feitas pelos senadores e rejeitou outras três propostas. Segundo o governo federal, o conjunto de medidas deve gerar aproximadamente R$ 18 bilhões em arrecadação adicional em 2027. Como vai funcionar a taxação das big techs? A principal novidade do projeto para o setor de tecnologia é a criação da Cide-Digital. A contribuição terá alíquota de 5% sobre a receita bruta de grandes empresas em atividades digitais realizadas no Brasil; A cobrança alcança atividades, como publicidade digital, intermediação de bens e serviços por plataformas e exploração econômica de dados de usuários. Para entrar na regra, as empresas precisam atender aos critérios de faturamento global e receita obtida no mercado brasileiro previstos no projeto; O texto também estabelece algumas exceções. Receitas de publicidade em serviços de conteúdo digital licenciados, intermediação de atividades físicas e de bem-estar e serviços de segurança da informação e cibernética, quando forem a atividade principal da empresa, ficam de fora da contribuição; No caso de marketplaces, como Amazon, Mercado Livre e Shopee, a cobrança incide apenas sobre a remuneração das plataformas, sem incluir os valores repassados aos vendedores e prestadores de serviços. Uma das mudanças aprovadas pelo Senado e mantidas pela Câmara permite reduzir em até 75% a alíquota da Cide-Digital. Com isso, a contribuição pode cair de 5% para 1,25%. Inicialmente, o benefício estava relacionado ao uso intensivo de trabalhadores formalmente contratados no Brasil. Os senadores ampliaram a possibilidade de desconto para empresas que prestam serviços considerados essenciais, mesmo que não atendam ao critério de contratação de mão de obra. A definição de quais atividades serão consideradas essenciais dependerá de regulamentação do governo. A alteração pode beneficiar plataformas de transporte e outros serviços digitais, dependendo dos critérios que forem estabelecidos. Leia mais: Parlamentares dos EUA detonam Jensen Huang após nova audiência sigilosa Taxa nas big techs e lei do streaming podem atrasar lançamentos no Brasil? Regulação de big techs: o cenário no Brasil e no mundo Deputados aprovaram texto que veio do Senado na madrugada desta sexta-feira (11) – Imagem: Diego Grandi/Shutterstock Projeto também aumenta impostos dos bancos Além da contribuição sobre as plataformas digitais, o projeto eleva a alíquota da Contribuição Social sobre o Lucro Líquido (CSLL) cobrada dos bancos, de 20% para 25%. Outra mudança envolve o aproveitamento de créditos tributários acumulados por instituições financeiras em razão de perdas com empréstimos inadimplentes. Após alterações feitas pelo Senado, a possibilidade de utilização desse mecanismo ficou restrita às perdas relacionadas ao crédito rural. Investimentos também terão mudanças O texto aprovado também prevê a cobrança de 5% de Imposto de Renda sobre rendimentos de determinadas aplicações financeiras que atualmente contam com isenção, incluindo títulos ligados aos setores imobiliário e do agronegócio. Entre os investimentos afetados",
+  "numeros": [
+   {
+    "valor": "R$ 18 bilhões",
+    "rotulo": "arrecadação estimada em 2027"
+   },
+   {
+    "valor": "5%",
+    "rotulo": "alíquota da Cide-Digital"
+   }
+  ],
+  "fonte": "Olhar Digital",
+  "categoria": "Leis e economia",
+  "publico": [
+   "Empresários",
+   "Comércio local",
+   "Prestadores de serviço",
+   "Profissionais liberais"
+  ],
+  "dor": "aumento de custos e perda de competitividade",
+  "angulo": "A necessidade de adaptação às novas taxas pode levar empresas a reconsiderar suas estratégias digitais e de marketing, tornando seus negócios menos competitivos sem um planejamento adequado.",
+  "gancho": "*Aumento na taxação* pode impactar seu negócio",
+  "ideias": [
+   "Como a nova taxa pode afetar seu e-commerce",
+   "Big techs: o que muda para o seu negócio?",
+   "Estratégias para manter a competitividade em tempos de impostos altos"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "calendario",
+  "potencial": 4,
+  "status": "nova",
+  "coletadoEm": "2026-12-11T04:53:33-03:00",
+  "url": "https://olhardigital.com.br/2026/12/11/pro/camara-aprova-taxacao-de-big-techs-e-projeto-segue-para-sancao-de-lula/",
+  "publicadoEm": "2026-12-11T00:42:53-03:00",
+  "data": "2026-12-11",
+  "id": "2026-12-11-vpr-01"
+ },
+ {
+  "segmento": "trader",
+  "titulo": "Governos tentam mudança na escala 6x1",
+  "resumo": "A busca por uma sessão extra no STF visa reavaliar a escala 6x1. Essa mudança impacta a rotina de muitos trabalhadores e pode afetar negócios.",
+  "fatos": [
+   "O ministro Dino pediu uma sessão extra no STF.",
+   "O objetivo é retomar o julgamento sobre a escala de trabalho 6x1.",
+   "Essa escala afeta a vida de muitos trabalhadores e suas famílias."
+  ],
+  "explicacao": [
+   "A escala 6x1, que prevê um dia de folga a cada seis trabalhados, tem sido amplamente debatida.",
+   "Com a possibilidade de alteração, muitos funcionários podem ter suas rotinas impactadas.",
+   "Para trabalhadores e empresários, essa incerteza gera ansiedade quanto à organização do trabalho e finanças."
+  ],
+  "materia": "",
+  "numeros": [],
+  "fonte": "UOL Notícias",
+  "categoria": "Emprego e renda",
+  "publico": [
+   "CLT",
+   "Autônomos",
+   "Profissionais liberais"
+  ],
+  "dor": "a perda de estabilidade na rotina de trabalho",
+  "angulo": "Com as mudanças na escala de trabalho, a dependência do salário fixo se torna arriscada. Aprender sobre o mercado financeiro é uma solução para aumentar a renda.",
+  "gancho": "*Incertezas na escala de trabalho* afetam o seu bolso",
+  "ideias": [
+   "B3: a saída para a instabilidade no emprego",
+   "Como a mudança da escala 6x1 pode impactar sua renda",
+   "O que você precisa saber sobre trabalho e investimentos"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "calendario",
+  "potencial": 4,
+  "status": "nova",
+  "coletadoEm": "2026-12-11T04:53:33-03:00",
+  "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/10/dino-pede-sessao-extra-no-stf-para-retomar-julgamento-da-escala-6x1.ghtm",
+  "publicadoEm": "2026-12-10T22:32:38-03:00",
+  "data": "2026-12-10",
+  "id": "2026-12-11-trader-06"
+ },
+ {
+  "segmento": "trader",
+  "titulo": "Impacto do ajuste fiscal nas finanças pessoais",
+  "resumo": "A nova taxação sobre big techs e bancos pode aumentar impostos que afetam diretamente o bolso do contribuinte. É vital entender como isso impacta a renda e os negócios.",
+  "fatos": [
+   "A Câmara aprovou um projeto de lei de ajuste fiscal que eleva tributos principalmente sobre big techs e bancos.",
+   "A criação de uma contribuição tributária para big techs e o aumento da CSLL dos bancos de 20% para 25% está na proposta.",
+   "A receita da União deve aumentar em R$ 18 bilhões em 2027 com essas medidas.",
+   "Mudanças no Imposto de Renda afetarão títulos do setor imobiliário e do agronegócio.",
+   "O projeto inclui a alíquota da Cide-Digital, que entrará em vigor quatro meses após a publicação da lei."
+  ],
+  "explicacao": [
+   "O ajuste fiscal foi necessário devido à necessidade de aumentar a arrecadação e melhorar as contas públicas.",
+   "As novas taxas podem impactar diretamente os preços para o consumidor e a modalidade de operação dos bancos.",
+   "Os trabalhadores que dependem de um salário fixo podem ver sua renda comprometida, pois muitos custos podem aumentar.",
+   "Empresários devem estar cientes, pois o aumento dos impostos pode resultar em maiores custos operacionais.",
+   "No geral, a proposta reflete uma intenção governamental de compensar perdas e buscar maior arrecadação mediante novos tributos."
+  ],
+  "materia": "10/12/2026 23h50 Atualizado 11/12/2026 00h18 A Câmara aprovou e concluiu a votação do projeto de lei que reúne as medidas de aumento da arrecadação do novo pacote de ajuste fiscal do governo do presidente Luiz Inácio Lula da Silva (PT). Agora, o texto segue para a sanção presidencial. A proposta prevê a criação de uma contribuição tributária para big techs, a elevação da taxação de bancos , além da cobrança de Imposto de Renda sobre títulos incentivados dos setores imobiliário e do agronegócio. O que muda: Entenda as principais medidas do pacote fiscal aprovado pelo Congresso Posição: PEC do ajuste fiscal: veja como votou cada deputado e partido Entenda: Por que o mercado se frustrou com o pacote fiscal? Analistas respondem Com a aprovação, a receita da União deve ganhar um reforço de R$ 18 bilhões em 2027, abaixo das estimativas iniciais do governo, de R$ 22 bilhões. O pacote fiscal, junto com a proposta de emenda à Constituição (PEC) que trata das medidas de despesas, deve contribuir com cerca de R$ 88 bilhões para melhoria das contas públicas no ano que vem. Na proposta original, o impacto total seria de R$ 100,4 bilhões. O texto teve de voltar à Câmara, casa em que a discussão foi iniciada, porque sofreu alterações no Senado. Das três mudanças feitas pelos senadores, no entanto, o deputado Cláudio Cajado (PP-BA), relator do projeto, aceitou apenas uma. O Senado incluiu a cobrança de 5% de IR, na fonte e de forma definitiva, sobre o que os fundos imobiliários (FII) e os do agronegócio (Fiagro) ganharem com esses títulos, com a mesma regra de transição. Isso foi mantido na Câmara. Os senadores ainda ampliaram o desconto da contribuição das plataformas para serviços considerados essenciais, restringiu ao crédito rural o mecanismo que permite aos bancos transformar perdas com calotes em créditos tributários. Cajado rejeitou essas duas mudanças. Mais cedo, os senadores também aprovaram a proposta de emenda à Constituição (PEC) que reúne as medidas de contenção de despesas do pacote fiscal, após um acordo entre governo e oposição. O texto-base foi aprovado na Câmara, que irá concluir a votação na sexta-feira. Em relação ao projeto original do governo, houve também modificações relevantes já na primeira passagem do texto pela Câmara. Uma das principais mudanças foi a retirada da parcela isenta da renda da atividade rural do cálculo do imposto mínimo cobrado de pessoas físicas que ganham mais de R$ 600 mil por ano. A medida respondia por R$ 6 bilhões da arrecadação originalmente esperada pelo governo em 2027. Outra medida aprovada foi o aumento de 3,5% para 7% da parcela retida pela Receita Federal na arrecadação das contribuições destinadas a oito entidades do Sistema S, como Sesi, Senai, Sesc e Senac. A mudança amplia a fatia dos recursos que fica com a União, sem elevar o valor pago pelas empresas. Também foi substituída a cobrança de Imposto sobre Operações Financeiras (IOF) sobre títulos incentivados, que seria feita por decreto, pela incidência de Imposto de Renda de 5% sobre os rendimentos de papéis atualmente isentos para pessoas físicas: as Letras de Crédito Imobiliário (LCI) e do Agronegócio (LCA), os Certificados de Recebíveis Imobiliários (CRI) e do Agronegócio (CRA) e as Letras Imobiliárias Garantidas (LIG). A alíquota geral a Cide-Digital será de 5%. Nos marketplaces, a contribuição incidirá apenas sobre a remuneração da plataforma, sem considerar os valores repassados a vendedores e prestadores de serviços. Empresas que empregam um grande contingente de trabalhadores com carteira assinada no Brasil ou que prestam serviços considerados essenciais poderão ter a alíquota reduzida em até 75%, chegando a 1,25%, conforme regulamentação. Ficaram fora da cobrança os serviços de intermediação de atividades físicas e de bem-estar, os serviços de segurança cibernética quando forem a atividade principal da empresa, as receitas já submetidas à Cide-Tecnologia e a publicidade veiculada em conteúdo próprio licenciado, como o de se",
+  "numeros": [
+   {
+    "valor": "R$ 18 bilhões",
+    "rotulo": "aumento da arrecadação em 2027"
+   },
+   {
+    "valor": "25%",
+    "rotulo": "nova alíquota da CSLL dos bancos"
+   }
+  ],
+  "fonte": "O GLOBO",
+  "categoria": "Impostos",
+  "publico": [
+   "Empresários",
+   "CLT",
+   "Autônomos",
+   "Aposentados"
+  ],
+  "dor": "aumento da carga tributária e impactos no custo de vida",
+  "angulo": "Com o ajuste fiscal, depender apenas de um salário pode se tornar arriscado. Aprender a lidar com o mercado financeiro pode ser uma solução viável para aumentar a renda.",
+  "gancho": "*Ajuste fiscal* pode apertar seu bolso",
+  "ideias": [
+   "O que muda com o novo imposto?",
+   "Aumento da carga tributária: como se preparar?",
+   "Como o ajuste fiscal pode impactar sua renda?"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "imposto",
+  "potencial": 4,
+  "status": "nova",
+  "coletadoEm": "2026-12-11T04:53:33-03:00",
+  "url": "https://oglobo.globo.com/economia/noticia/2026/12/10/ajuste-fiscal-camara-aprova-projeto-que-taxa-big-techs-e-aumenta-tributo-de-bancos.ghtml",
+  "publicadoEm": "2026-12-10T23:50:51-03:00",
+  "data": "2026-12-10",
+  "id": "2026-12-11-trader-05"
+ },
+ {
+  "segmento": "trader",
+  "titulo": "Aumento de impostos: como isso afeta seu bolso?",
+  "resumo": "O Senado aprovou um projeto para aumentar impostos sobre bancos e grandes empresas de tecnologia. Essa mudança pode impactar a economia e os negócios de forma geral.",
+  "fatos": [
+   "O Senado aprovou um projeto que prevê aumento de impostos.",
+   "A medida ocorre em um momento de pressão fiscal sobre o governo.",
+   "Bancos e grandes empresas de tecnologia são os principais afetados."
+  ],
+  "explicacao": [
+   "O aumento de impostos visa arrecadar mais recursos para o estado, que enfrenta dificuldades financeiras.",
+   "Na prática, bancos e empresas podem repassar esses custos ao consumidor, aumentando o custo de produtos e serviços.",
+   "Isso pode afetar diretamente o bolso de trabalhadores e empreendedores, tornando a necessidade de diversificar fontes de renda ainda mais urgente."
+  ],
+  "materia": "",
+  "numeros": [],
+  "fonte": "Blog Antenado",
+  "categoria": "Impostos",
+  "publico": [
+   "Empresários",
+   "CLT",
+   "Profissionais liberais",
+   "Autônomos",
+   "Aposentados"
+  ],
+  "dor": "Aumento de custos que impacta seu dia a dia.",
+  "angulo": "Com o aumento dos impostos, empresários e trabalhadores devem buscar alternativas para equilibrar o orçamento, explorando o mercado financeiro como uma opção viável.",
+  "gancho": "*Aumento de impostos* pode impactar seu bolso!",
+  "ideias": [
+   "Como os impostos afetam seu dia a dia?",
+   "Diversifique sua renda em tempos de crise!",
+   "Entenda o impacto do aumento de impostos nos negócios."
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels"
+  ],
+  "cena": "imposto",
+  "potencial": 5,
+  "status": "nova",
+  "coletadoEm": "2026-12-11T04:53:33-03:00",
+  "url": "https://blogantenado.com/senado-aprova-projeto-que-aumenta-impostos-sobre-bancos-e-grandes-empresas-de-tecnologia/",
+  "publicadoEm": "2026-12-10T20:37:56-03:00",
+  "data": "2026-12-10",
+  "id": "2026-12-11-trader-04"
+ },
+ {
+  "segmento": "trader",
+  "titulo": "Aumento de tributos impacta o mercado financeiro",
+  "resumo": "Senado aprova projeto que aumenta a tributação sobre bancos e empresas de tecnologia. Isso pode afetar o custo de vida e a margem de lucro de empresários.",
+  "fatos": [
+   "O Senado aprovou um projeto de ajuste fiscal do governo Lula.",
+   "O projeto prevê aumento da tributação sobre bancos.",
+   "Inclui uma nova contribuição para big techs."
+  ],
+  "explicacao": [
+   "A medida visa aumentar a arrecadação do governo, impactando o setor financeiro.",
+   "A tributação maior pode resultar em custos adicionais que serão repassados aos consumidores.",
+   "Empresários precisam se preparar para um cenário de menor margem de lucro devido ao aumento de impostos."
+  ],
+  "materia": "",
+  "numeros": [],
+  "fonte": "Instagram",
+  "categoria": "Impostos",
+  "publico": [
+   "Empresários",
+   "CLT",
+   "Profissionais liberais",
+   "Autônomos",
+   "Aposentados"
+  ],
+  "dor": "Perda de margem de lucro e aumento de custos.",
+  "angulo": "Entender o mercado financeiro pode ajudar a driblar os efeitos dos altos impostos.",
+  "gancho": "*Aumentos de impostos podem* afetar seu bolso!",
+  "ideias": [
+   "Como os impostos afetam seus negócios?",
+   "Ajuste fiscal: o que muda para você?",
+   "O impacto da tributação no mercado financeiro"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "imposto",
+  "potencial": 5,
+  "status": "nova",
+  "coletadoEm": "2026-12-11T04:53:33-03:00",
+  "url": "https://www.google.com/search?q=AJUSTE+FISCAL+%7C+O+Senado+aprovou+nesta+quinta-feira%2C+10%2C+o+projeto+que+integra+o+pacote+de+ajuste+fiscal+do+governo+Lula+e+que+prev%C3%AA+aumento+da+tributa%C3%A7%C3%A3o+sobre+bancos%2C+uma+nova+contribui%C3%A7%C3%A3o+para+big+techs+e+a+cobran%C3%A7a+d+Instagram",
+  "urlBusca": true,
+  "publicadoEm": "2026-12-10T22:50:07-03:00",
+  "data": "2026-12-10",
+  "id": "2026-12-11-trader-03"
+ },
+ {
+  "segmento": "trader",
+  "titulo": "Cobranças na Amazônia impactam transporte e negócios locais",
+  "resumo": "As transportadoras enfrentam fiscalização por taxa adicional de seca que chega a R$ 18 mil por contêiner. O aumento dos custos compromete o comércio e a Zona Franca de Manaus.",
+  "fatos": [
+   "Transportadoras estão cobrando até R$ 18 mil por contêiner devido à seca dos rios na Amazônia.",
+   "A sobretaxa é três vezes o valor normal do frete, que é de R$ 6.100 nos primeiros meses de 2025.",
+   "A Antaq agora exige autorização prévia para essas cobranças, com prazo de 30 dias para justificação.",
+   "Das dez transportadoras avaliadas, apenas três conseguiram autorização para suas taxas de seca até 13 de novembro.",
+   "A cobrança impacta o fornecimento à Zona Franca de Manaus, que depende de componentes industriais.",
+   "Em outubro de 2026, o nível do Rio Negro estava em 16,97 metros, maior que em 2023 e 2024."
+  ],
+  "explicacao": [
+   "As transportadoras estão justificando as novas taxas devido aos custos gerados pela baixa do nível dos rios.",
+   "Como consequência, grandes embarcações não conseguem operar em sua capacidade máxima, aumentando os custos.",
+   "A situação preocupa não apenas o abastecimento local, mas também o escoamento de produtos para o resto do país.",
+   "Com a fiscalização da Antaq, os valores podem ser reduzidos ou mesmo barrados se não forem justificados.",
+   "Essa instabilidade nos custos de frete reforça a necessidade de diversificação de renda para empresários e autônomos."
+  ],
+  "materia": "BrasÃ­lia Alguns dos maiores grupos de transporte marÃ­timo do mundo tentam impor cobranÃ§as adicionais de milhares de reais por contÃªiner transportado na AmazÃ´nia neste ano, sob a justificativa de aumento dos custos de operaÃ§Ã£o provocado pela seca dos rios . Os valores anunciados pelas empresas, conforme informaÃ§Ãµes reunidas pela Folha , chegaram a superar R$ 18 mil por contÃªiner, mesmo em um ano de estiagem, atÃ© agora, menos severa do que aquelas registradas em 2023 e 2024. Levantamento da Antaq (AgÃªncia Nacional de Transportes AquaviÃ¡rios) aponta que o frete mÃ©dio de um contÃªiner de 40 pÃ©s transportado entre portos brasileiros com destino a Manaus saÃ­a por R$ 6.100 entre janeiro e agosto de 2025. Ou seja, o valor da sobretaxa chega ao triplo do praticado normalmente. A taxa de seca nÃ£o Ã© um tributo, mas uma cobranÃ§a adicional ao frete feita pelas empresas de navegaÃ§Ã£o aos seus clientes, como indÃºstrias e comerciantes. Quando o nÃ­vel dos rios baixa, grandes embarcaÃ§Ãµes podem ficar impedidas de chegar a Manaus com sua capacidade normal de carga. As empresas precisam reduzir a quantidade de contÃªineres transportados por viagem ou recorrer a operaÃ§Ãµes alternativas, como a transferÃªncia de mercadorias para embarcaÃ§Ãµes menores. Neste ano, a Antaq passou a submeter essa cobranÃ§a a um sistema de autorizaÃ§Ã£o prÃ©via. Cabe Ã s transportadoras definir quanto pretendem cobrar e apresentar Ã agÃªncia, com antecedÃªncia mÃ­nima de 30 dias, informaÃ§Ãµes que justifiquem os valores. O Ã³rgÃ£o pode rejeitar ou autorizar as cobranÃ§as, ou impor condiÃ§Ãµes a elas, alÃ©m de determinar sua revisÃ£o ou suspensÃ£o. RelatÃ³rio tÃ©cnico da Antaq obtido pela reportagem reÃºne as anÃ¡lises dos pedidos de cobranÃ§a da taxa de seca feitos Ã agÃªncia. Das dez transportadoras avaliadas atÃ© 13 de novembro, apenas trÃªs conseguiram autorizaÃ§Ã£o para instituir suas prÃ³prias taxas de seca. Outras trÃªs foram autorizadas somente a repassar aos clientes os valores cobrados por transportadoras brasileiras contratadas para operar na regiÃ£o. As quatro restantes tiveram seus pedidos rejeitados. Entre as companhias que conseguiram autorizaÃ§Ã£o para realizar cobranÃ§as, houve reduÃ§Ãµes superiores a R$ 10 mil por contÃªiner e atÃ© a eliminaÃ§Ã£o integral da sobretaxa, apÃ³s fiscalizaÃ§Ã£o. Questionada pela Folha , a Antaq confirmou ter identificado indÃ­cios de cobranÃ§as irregulares envolvendo trÃªs transportadoras neste ano, mas nÃ£o revelou os nomes das empresas. \"Diante de indÃ­cios de cobranÃ§as sem homologaÃ§Ã£o ou em perÃ­odos incompatÃ­veis com as condiÃ§Ãµes estabelecidas em 2026, foram realizados encaminhamentos Ã fiscalizaÃ§Ã£o envolvendo trÃªs transportadores\", afirmou a agÃªncia. A Antaq informou que nÃ£o possui os valores arrecadados pelas empresas com as sobretaxas nos anos de 2023, 2024 e 2025. A falta de informaÃ§Ãµes das transportadoras em 2024 levou Ã abertura de processos na agÃªncia que podem resultar em puniÃ§Ãµes. A cobranÃ§a tem sido alvo de reclamaÃ§Ãµes do comÃ©rcio amazonense, que questiona o anÃºncio das sobretaxas antes mesmo de haver restriÃ§Ãµes Ã navegaÃ§Ã£o. O aumento dos custos de transporte preocupa nÃ£o sÃ³ pelo impacto no abastecimento local, mas tambÃ©m pelos reflexos na Zona Franca de Manaus, que precisa receber componentes industriais e fazer o escoamento de produtos ao restante do paÃ­s. A empresa Mercosul Line, que integra o grupo francÃªs CMA CGM, apresentou Ã agÃªncia duas faixas de cobranÃ§a extra. A primeira, de R$ 5.957 por contÃªiner, seria aplicada entre 21 de setembro e 4 de outubro. A segunda, de R$ 18.254 por contÃªiner, estava prevista para vigorar entre 5 de outubro e 31 de dezembro. A Antaq rejeitou a primeira cobranÃ§a e autorizou a segunda em carÃ¡ter preliminar, restrita a operaÃ§Ãµes que envolvam a utilizaÃ§Ã£o de pÃ­er flutuante e barcaÃ§as em Itacoatiara (AM), municÃ­pio usado como alternativa para a movimentaÃ§Ã£o de cargas destinadas a Manaus. Depois, a Mercosul Line",
+  "numeros": [
+   {
+    "valor": "18 mil",
+    "rotulo": "taxa de seca por contêiner"
+   },
+   {
+    "valor": "6.100",
+    "rotulo": "frete padrão de um contêiner"
+   }
+  ],
+  "fonte": "Folha Mercado",
+  "categoria": "Negócios",
+  "publico": [
+   "Empresários",
+   "CLT",
+   "Autônomos"
+  ],
+  "dor": "aumento de custos no transporte e no abastecimento",
+  "angulo": "Entender as mudanças no transporte é essencial para evitar prejuízos em seu negócio. Conhecer o mercado financeiro pode ser uma alternativa para diversificar renda.",
+  "gancho": "impacto da *taxa de seca* no bolso",
+  "ideias": [
+   "Taxas abusivas: como se proteger?",
+   "O que fazer diante do aumento de custos?",
+   "Mercado financeiro: um caminho para sair da crise"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels"
+  ],
+  "cena": "loja",
+  "potencial": 5,
+  "status": "nova",
+  "coletadoEm": "2026-12-11T04:53:33-03:00",
+  "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/infraestrutura/2026/12/transportadoras-na-amazonia-viram-alvo-de-fiscalizacao-por-taxa-de-seca-de-ate-r-18-mil-por-conteiner.shtml",
+  "publicadoEm": "2026-12-10T23:00:00-03:00",
+  "data": "2026-12-10",
+  "id": "2026-12-11-trader-02"
+ },
+ {
+  "segmento": "trader",
+  "titulo": "Fim da isenção de IR para títulos começa em 2027",
+  "resumo": "Aprovado novo Imposto de Renda para novas emissões de títulos isentos. A isenção permanece apenas para títulos emitidos até dezembro de 2026.",
+  "fatos": [
+   "O Congresso aprovou a cobrança de 5% de IR para novas emissões de títulos de renda fixa a partir de 1º de janeiro de 2027.",
+   "Os títulos isentos até dezembro de 2026 incluem LCIs, LCAs, CRIs, CRAs e LIGs.",
+   "A mudança foi aprovada pela Câmara na quarta-feira (9) e alterada pelo Senado na quinta-feira (10).",
+   "Os fundos imobiliários também passarão a pagar 5% de IR sobre os rendimentos desses títulos a partir de 2027.",
+   "As LCDs e debêntures incentivadas continuarão isentas de tributação.",
+   "O imposto será retido na fonte no momento da aplicação, com alíquota de 5% sobre os rendimentos."
+  ],
+  "explicacao": [
+   "A mudança ocorreu como parte de um pacote fiscal do governo e visa melhorar a arrecadação.",
+   "Os investidores que querem garantir a isenção precisam emitir e integralizar os papéis até 31 de dezembro de 2026.",
+   "A nova legislação traz maior clareza sobre a tributação, evitando incertezas que existiam anteriormente sobre a taxação."
+  ],
+  "materia": "Investidores que aplicam em títulos de renda fixa isentos de Imposto de Renda têm até 31 de dezembro para continuar aproveitando o benefício. A regra está no projeto de lei que o Congresso terminou de votar na madrugada desta sexta-feira (11) e que ainda vai à sanção presidencial. Pelo texto, os rendimentos de novas emissões desses papéis passam a pagar 5% de IR a partir de 1º de janeiro de 2027, enquanto os títulos emitidos e integralizados até o fim deste ano mantêm a isenção. O imposto vale para LCIs (Letras de Crédito Imobiliário), LCAs (Letras de Crédito do Agronegócio) , CRIs (Certificados de Recebíveis Imobiliários), CRAs (Certificados de Recebíveis do Agronegócio) e LIGs (Letras Imobiliárias Garantidas). O texto faz parte do pacote fiscal do governo . A Câmara aprovou o projeto na quarta-feira (9), e o Senado o alterou na quinta-feira (10) . Na votação final, os deputados aceitaram a mudança dos senadores para os fundos imobiliários e do agronegócio. Como fica a tributação A cobrança atinge as pessoas físicas, justamente o público que hoje tem a isenção. O imposto será retido na fonte, com alíquota de 5% sobre os rendimentos. Para continuar isento, o título precisa cumprir duas condições até 31 de dezembro de 2026. Ele deve ter sido emitido, ou seja, criado e colocado à venda pelo banco ou pela empresa, e integralizado, que é o momento em que o investidor efetivamente paga pela aplicação. Na prática, quem quiser garantir a isenção em um papel novo precisa concluir a aplicação ainda neste ano. Quem já tem esses títulos na carteira não é afetado. Os papéis que cumprirem as duas condições seguem isentos mesmo se forem vendidos depois no mercado secundário, o que preserva a isenção também para quem comprar esses títulos de outro investidor no ano que vem. Fundos imobiliários e Fiagros A principal mudança feita na reta final da tramitação atinge os FIIs (Fundos de Investimento Imobiliário) e os Fiagros . Na primeira versão aprovada pela Câmara, as aplicações desses fundos em LCI, LCA, CRI, CRA e LIG ficavam fora da cobrança. O Senado criou uma regra própria para eles, mantida pelos deputados na votação final. Os rendimentos que FIIs e Fiagros recebem desses títulos passam a pagar 5% de IR retido na fonte, de forma definitiva, também apenas no caso de papéis emitidos e integralizados a partir de 2027. O texto aprovado ressalva que a mudança não altera a isenção dos rendimentos distribuídos por esses fundos aos cotistas pessoas físicas. Assim, o imposto incide sobre o que o fundo ganha com os títulos, e não sobre o rendimento pago ao cotista. Quem continua isento As LCDs (Letras de Crédito do Desenvolvimento) continuam isentas. As debêntures incentivadas , que estavam na lista de papéis atingidos no anúncio do governo na segunda-feira (7) , também não aparecem entre os títulos tributados no projeto. Imposto previsto em lei A versão aprovada muda o desenho apresentado pela equipe econômica no início da semana. A proposta inicial era cobrar IOF (Imposto sobre Operações Financeiras) por decreto, com efeito equivalente a 5% de IR, o que deixava em aberto como e quando a cobrança começaria. O relator na Câmara, deputado Claudio Cajado (PP-BA), levou a cobrança para dentro do projeto como Imposto de Renda. Para o investidor, a diferença é que as regras ficam definidas em lei, com data de início e transição claras. Janela até o fim do ano Para o mercado, a tributação já era tratada como inevitável. “A gente já está trabalhando com esse cenário de tributação, seja qual for, dos títulos isentos de renda fixa. Já é uma realidade”, afirmou Mayara Rodrigues, analista de renda fixa da XP, em painel do Onde Investir InfoMoney 2027 na noite de quarta-feira, horas antes da votação na Câmara. A analista espera procura maior por títulos isentos até o fim do ano. Segundo ela, movimento semelhante ocorreu durante a tramitação da Medida Provisória 1.303 , editada em junho de 2025 com a mesma alíquota de 5% para novas emissões, que perdeu a valida",
+  "numeros": [
+   {
+    "valor": "5",
+    "rotulo": "alíquota de IR"
+   },
+   {
+    "valor": "31 de dezembro de 2026",
+    "rotulo": "prazo para garantir isenção"
+   },
+   {
+    "valor": "2027",
+    "rotulo": "ano de início da cobrança"
+   }
+  ],
+  "fonte": "InfoMoney",
+  "categoria": "Impostos",
+  "publico": [
+   "Empresários",
+   "CLT",
+   "Profissionais liberais",
+   "Autônomos",
+   "Aposentados"
+  ],
+  "dor": "perda da isenção pode impactar investimentos",
+  "angulo": "Entender essas mudanças é fundamental para quem deseja investir e se proteger das variações do mercado financeiro.",
+  "gancho": "Atenção! *Novas regras de tributos* para investimentos!",
+  "ideias": [
+   "Como a nova tributação impacta seus investimentos?",
+   "Prepare-se! Mudanças na isenção de IR estão chegando.",
+   "Você sabe como garantir isenção em seus títulos?"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "calendario",
+  "potencial": 5,
+  "status": "nova",
+  "coletadoEm": "2026-12-11T04:53:33-03:00",
+  "url": "https://www.infomoney.com.br/onde-investir/fim-dos-isentos-como-ficam-lci-lca-e-outros-titulos-com-novo-ir-de-5/",
+  "publicadoEm": "2026-12-11T02:15:09-03:00",
+  "data": "2026-12-11",
+  "id": "2026-12-11-trader-01"
+ },
+ {
+  "segmento": "vpr",
   "titulo": "Varejo enfrenta dificuldades mesmo com Black Friday",
   "resumo": "O varejo registrou seu pior desempenho em novembro desde a pandemia, mesmo com a Black Friday. Empresários precisam se adaptar para melhorar suas vendas.",
   "fatos": [
@@ -17543,61 +18097,6 @@
  },
  {
   "segmento": "vpr",
-  "titulo": "A necessidade de estratégias de marketing na indústria farmacêutica",
-  "resumo": "A nova caneta emagrecedora da Althaia destaca a necessidade de um marketing eficaz. O lançamento ocorrerá em um mercado em expansão, que exige agilidade na comunicação e estratégias de venda.",
-  "fatos": [
-   "A Althaia, farmacêutica em Atibaia (SP), recebeu aprovação da Anvisa para a caneta emagrecedora Moduclick.",
-   "A previsão de disponibilidade do produto nas farmácias é para 2026.",
-   "O mercado de fármacos GLP-1 cresceu 70% em um ano, movimentando R$ 14,8 bilhões.",
-   "O medicamento será oferecido em três concentrações diferentes, conforme prescrição médica.",
-   "A Anvisa também aprovou um medicamento oral da classe GLP-1, o Wegovy, que agora pode ser administrado em forma de comprimido."
-  ],
-  "explicacao": [
-   "O crescimento do mercado de fármacos para emagrecimento representa uma oportunidade para empresas como a Althaia. Com a chegada da caneta em 2026, a marca precisa se preparar para um marketing que comunique eficácia e inovação.",
-   "Com a alta competitividade no setor, é vital que a Althaia utilize estratégias robustas de marketing digital e promoção para garantir a visibilidade do produto.",
-   "A comunicação constante com os consumidores e a gestão eficiente das redes sociais e anúncios serão cruciais para maximizar o impacto do lançamento e acelerar as vendas no varejo."
-  ],
-  "materia": "A Althaia, indústria farmacêutica brasileira com sede em Atibaia (SP), obteve aprovação da Agência Nacional de Vigilância Sanitária ( Anvisa ) para o registro do Moduclick, caneta emagrecedora à base de semaglutida indicada para o tratamento da obesidade. O aval confirma os requisitos de segurança, eficácia e qualidade do medicamento. Com previsão de chegada às farmácias ainda em 2026, o medicamento marca a entrada da Althaia no mercado de fármacos da classe GLP-1. A companhia divulgará posteriormente informações sobre preços, apresentações comerciais e distribuição. Moduclick “Identificamos nesse mercado uma oportunidade de colocar nossa experiência e nossa capacidade de inovação a serviço de uma necessidade concreta da população”, afirma Jairo Yamamoto, CEO do Grupo Althaia. O medicamento estará disponível em três concentrações: 1,34 mg/mL, 2,27 mg/mL e 3,20 mg/mL, que contemplam diferentes etapas do tratamento, conforme prescrição médica. A entrada da Althaia nessa categoria ocorre em um momento de expansão do mercado brasileiro de GLP-1 . Nos 12 meses encerrados em outubro de 2026, o segmento movimentou R$ 14,8 bilhões no varejo farmacêutico, alta de aproximadamente 70% em relação ao mesmo período do ano anterior, segundo dados da IQVIA. Com 16 anos de atuação, mais de 200 produtos entre medicamentos e suplementos e presença em mais de 74 mil farmácias no Brasil, o Grupo Althaia pretende utilizar sua estrutura comercial e de distribuição para ampliar a disponibilidade do medicamento em diferentes regiões do País. Medicamento oral Em paralelo, a Anvisa aprovou o registro da versão oral do Wegovy (semaglutida) , medicamento da classe dos GLP-1. Até então, o produto estava disponível no Brasil apenas em solução injetável para administração subcutânea. O produto é indicado para o tratamento da obesidade e do sobrepeso (associado a comorbidades) em adultos, como complemento a uma dieta saudável e à prática de atividade física. O medicamento é o primeiro agonista do hormônio glucagon tipo 1 (GLP-1) em formato oral aprovado para uso no País. A nova apresentação prevê administração de comprimidos uma vez ao dia, com escalonamento progressivo de dosagem, iniciando com 1,5 miligramas (mg) e avançando para 4 mg e 9 mg, até atingir a dose diária de manutenção recomendada, fixada em 25 mg. Imagens: Divulgação O post Farmacêutica brasileira obtém aval da Anvisa para vender caneta emagrecedora apareceu primeiro em Mercado&Consumo .",
-  "numeros": [
-   {
-    "valor": "R$ 14,8 bilhões",
-    "rotulo": "movimentação do mercado GLP-1"
-   },
-   {
-    "valor": "70%",
-    "rotulo": "crescimento em relação ao ano anterior"
-   }
-  ],
-  "fonte": "Mercado & Consumo",
-  "categoria": "Varejo",
-  "publico": [
-   "Indústria",
-   "Comércio local"
-  ],
-  "dor": "perda de participação no emergente mercado de emagrecimento",
-  "angulo": "A crescente concorrência evidencia a necessidade de estratégias de marketing e gerenciamento de presença digital para captar a atenção do público-alvo.",
-  "gancho": "Prepare-se: *o mercado de emagrecimento* vem crescendo!",
-  "ideias": [
-   "Como o marketing pode garantir a presença no mercado?",
-   "A importância de estar visível no varejo farmacêutico",
-   "Prepare-se para a nova onda do emagrecimento!"
-  ],
-  "formatos": [
-   "Carrossel",
-   "Reels",
-   "Stories"
-  ],
-  "cena": "funil",
-  "potencial": 3,
-  "status": "nova",
-  "coletadoEm": "2026-12-01T07:16:13-03:00",
-  "url": "https://mercadoeconsumo.com.br/30/11/2026/economia/farmaceutica-brasileira-obtem-aval-da-anvisa-para-vender-caneta-emagrecedora/",
-  "publicadoEm": "2026-11-30T16:44:22-03:00",
-  "data": "2026-11-30",
-  "id": "2026-12-01-vpr-11"
- },
- {
-  "segmento": "vpr",
   "titulo": "A importância da IA no setor financeiro para negócios",
   "resumo": "A adoção da inteligência artificial no setor financeiro vai além da experimentação, visando a eficiência operacional e resultados mensuráveis. Entender essa integração é crucial para a competitividade dos negócios.",
   "fatos": [
@@ -17648,111 +18147,6 @@
   "publicadoEm": "2026-12-01T06:00:00-03:00",
   "data": "2026-12-01",
   "id": "2026-12-01-vpr-10"
- },
- {
-  "segmento": "vpr",
-  "titulo": "Carrefour inova com compras *via IA*, mas e você?",
-  "resumo": "O Carrefour se tornou o primeiro varejista de alimentos do Brasil a integrar compras via inteligência artificial com o Google. Essa decisão pode impactar seu negócio.",
-  "fatos": [
-   "O Carrefour lançou o Modo IA do Google em 30 de novembro, permitindo compras via conversa.",
-   "Clientes descrevem o que desejam comprar e a IA monta o carrinho automaticamente.",
-   "A ferramenta oferece alternativas caso um item esteja indisponível.",
-   "A nova função está disponível apenas em regiões atendidas pelo e-commerce do Carrefour.",
-   "O Sam's Club e o Atacadão terão a função até início de 2027.",
-   "70% dos consumidores brasileiros já usam IA semanalmente ou diariamente para serviços."
-  ],
-  "explicacao": [
-   "A adoção da IA pelo Carrefour reflete uma tendência crescente no varejo que busca atender a demanda dos consumidores por experiências mais personalizadas.",
-   "A integração com ferramentas de IA pode otimizar as compras, facilitando o processo e tornando-o mais eficiente.",
-   "Se sua empresa não acompanhar essa tendência, corre o risco de perder clientes para concorrentes que oferecem inovação."
-  ],
-  "materia": "A integração com o Modo IA do Google permite montar o carrinho de compras só com uma conversa. O Carrefour passou a oferecer, na segunda-feira (30 de novembro), compras por inteligência artificial integradas ao Modo IA da Busca do Google. A rede se tornou a primeira varejista de alimentos do Brasil conectada à ferramenta, que monta o carrinho a partir de uma conversa. O Google tinha anunciado a parceria na quarta-feira (25 de novembro), durante o evento Casa Verão, em São Paulo. A integração usa o recurso Apps Conectados do Modo IA do Google no Brasil , que vincula serviços de empresas à conversa com a inteligência artificial. O cliente descreve o que precisa comprar, da lista do mês aos ingredientes de uma receita ou até o cardápio de uma festa. A ferramenta monta um carrinho com preços e estoque da loja que atende o endereço cadastrado. Antes de fechar o pedido, dá para ajustar quantidades, trocar marcas e excluir produtos que o cliente já tem em casa. Se um item estiver indisponível, o sistema sugere alternativas. A compra é concluída fora do Modo IA, no aplicativo ou no site do Carrefour, com escolha entre entrega e retirada em loja. No primeiro acesso, o cliente precisa fazer login e autorizar a conexão entre os serviços. \"Com essa nova integração, o cliente diz o que quer fazer e o carrinho se monta sozinho\", disse Aydes Marques, diretor de dados (CDO) do Grupo Carrefour Brasil, na segunda-feira (30 de novembro). A integração vale, por enquanto, só para as regiões já atendidas pelo e-commerce do Carrefour. A previsão é chegar ao Sam's Club e ao Atacadão no início de 2027. O Carrefour também aderiu ao Universal Commerce Protocol (UCP) , padrão aberto do Google para agentes de IA fazerem compras online. A Walmart já usa o mesmo sistema. O movimento faz parte de uma aposta maior do Google em tornar as respostas de IA um novo canal de vendas no Brasil , à medida que a busca tradicional perde espaço. \"A Busca faz o trabalho pesado de cruzar informações e preparar tudo para você\", diz Leonardo Marassi, gerente de parcerias estratégicas do Google. Segundo pesquisa do Google com a Netquest, 70% dos consumidores brasileiros de serviços já usam IA semanalmente ou todos os dias, mas a decisão final de compra continua sendo do usuário , não da máquina. Um levantamento anterior já mostrava que quase metade dos brasileiros usa IA para decidir compras online . O cliente descreve o que precisa no Modo IA do Google, e a ferramenta monta um carrinho com preços e estoque da loja que atende seu endereço. Fora do Modo IA, no aplicativo ou site do Carrefour, com escolha entre entrega e retirada em loja. Não. Vale só nas regiões já atendidas pelo e-commerce do Carrefour; Sam's Club e Atacadão devem ganhar a função no início de 2027. Sim. No primeiro acesso, o cliente faz login na conta do Carrefour e autoriza a conexão entre os serviços. Sim, a Walmart também aderiu ao Universal Commerce Protocol, o mesmo padrão adotado pelo Carrefour. Encontrou um erro nesta matéria? Avise a redação . Se você selecionar o trecho errado antes de clicar, ele vai junto. Mande sua pergunta sobre esta matéria. Nossa redação responde e você recebe um e-mail quando a resposta for publicada aqui. Acesse sua conta TV Sim e participe da conversa Projeto liga dutos de Goiás a Rondonópolis e cria rota reversa para etanol Comissão rejeitou o cabotegravir por 10 votos a 3 após impasse sobre preço Polícia Civil apura causa da morte de Verônica Rodrigues em Lagoa Santa BCM negocia financiamento do projeto Ema antes de regra americana de 2027 Regra, criada em 2025, vale para turismo, negócios e trânsito por até 30 dias Praia Grande, Santos e Guarujá concentram as maiores projeções da região para o verão 2026/2027. As importações saltaram de 176,1 mil para 1,007 milhão de toneladas entre 2023 e 2025, segundo a Secex. O texto amplia os poderes do Cade sobre Google, Meta, Amazon e outras gigantes da tecnologia.",
-  "numeros": [
-   {
-    "valor": "70",
-    "rotulo": "percentual de consumidores usando IA semanalmente"
-   }
-  ],
-  "fonte": "TV Sim Brasil",
-  "categoria": "Varejo",
-  "publico": [
-   "Empresários",
-   "Comércio local",
-   "Prestadores de serviço"
-  ],
-  "dor": "perder clientes para concorrentes mais inovadores",
-  "angulo": "Entender como a inovação em compras pode impactar suas vendas é fundamental para não ficar para trás no mercado.",
-  "gancho": "Você está preparado para essa *nova era de compras*?",
-  "ideias": [
-   "Você já pensou em automatizar suas vendas?",
-   "Como a IA pode transformar seu negócio?",
-   "O futuro das compras já chegou, e você?"
-  ],
-  "formatos": [
-   "Carrossel",
-   "Reels",
-   "Stories"
-  ],
-  "cena": "celular",
-  "potencial": 4,
-  "status": "nova",
-  "coletadoEm": "2026-12-01T07:16:13-03:00",
-  "url": "https://tvsimbrasil.com.br/brasil/tecnologia/noticia/2026/11/30/carrefour-1o-varejista-alimentos-brasil-compras-ia",
-  "publicadoEm": "2026-11-30T20:22:47-03:00",
-  "data": "2026-11-30",
-  "id": "2026-12-01-vpr-09"
- },
- {
-  "segmento": "vpr",
-  "titulo": "Mudança na inflação irá afetar seu negócio",
-  "resumo": "Em 2027, o cálculo da inflação oficial mudará, impactando o perfil de consumo das famílias. Isso pode alterar sua estratégia de vendas e atender melhor aos novos hábitos dos consumidores.",
-  "fatos": [
-   "A partir de 2027, novas regras serão implementadas no cálculo da inflação oficial.",
-   "Serão incluídos produtos como vacinas, tablets e isotônicos neste cálculo.",
-   "O IBGE anunciou a mudança em 30 de outubro de 2023.",
-   "A pesquisa de orçamentos de 77 mil lares resultou nas alterações.",
-   "O grupo de transportes terá um peso maior, de 20,88% para 22,20% do total."
-  ],
-  "explicacao": [
-   "O objetivo das mudanças é refletir os novos padrões de consumo da população brasileira.",
-   "Com mais tecnologia no cálculo, o impacto no consumo de produtos eletrônicos e saúde será maior.",
-   "Empresas precisam adaptar suas estratégias de vendas para atender essa nova realidade de consumo."
-  ],
-  "materia": "A partir de 2027, a inflação oficial passará por mudanças no cálculo, de forma que reflita melhor o perfil de consumo das famílias brasileiras. Entrarão no índice as variações de preços de produtos de tecnologia, e sairão gastos com correios e armarinho, por exemplo. As mudanças foram anunciadas nesta segunda-feira, 30, pelo Instituto Brasileiro de Geografia e Estatística ( IBGE ), responsável pela divulgação mensal do Índice Nacional de Preços ao Consumidor Amplo (IPCA), conhecido como inflação oficial e usado pelo Banco Central para acompanhamento da meta de inflação. O Índice Nacional de Preços ao Consumidor ( INPC ), inflação de referência utilizada no cálculo do reajuste anual do salário mínimo e de diversas categorias, também passará por atualização. O IBGE explica que as mudanças ocorrem periodicamente “para adequar os índices de inflação às transformações nos padrões de consumo da população brasileira”. A última alteração aconteceu em janeiro de 2020. “A nova estrutura incorpora mudanças observadas nos gastos das famílias, refletindo as transformações do consumo da população que vão desde os hábitos alimentares até a popularização de novas tecnologias”, explica o IBGE. Orçamento das famílias Para chegar à conclusão de quais mudanças foram aplicadas no índice, o IBGE leva em consideração a Pesquisa de Orçamentos Familiares (POF), do próprio instituto, que entrevistou mais de 77 mil domicílios em todo o País, e foi divulgada na última sexta-feira (27). O levantamento revelou que as despesas com alimentação e assistência à saúde ganharam espaço no orçamento das famílias brasileiras, ou seja, passaram a representar uma parcela maior dos gastos. A POF, que tem como referência os anos 2024 e 2025, havia sido realizada pela última vez em 2017-2018. Menos produtos e serviços Com a nova metodologia, o IBGE alterou a quantidade de subitens que compõem os índices. Subitem é o grau mais detalhado de gasto do cidadão, isto é, corresponde aos produtos e serviços pesquisados. Por exemplo, no grupo “alimentação e bebidas” há o subgrupo “alimentação no domicílio”. Dentro desse subgrupo está o item “cereais, leguminosas e oleaginosas” que contém o subitem “arroz”. Com a alteração na virada do ano, o IPCA passará de 377 para 353 subitens. O número final é o saldo da movimentação na cesta de compras, uma vez que o IBGE incluiu 25 subitens, mas retirou 49. No INPC, o número de subitens passa de 367 para 360. Ao todo entraram 39 elementos, mas foram dispensados 46. Entra e sai Entre os produtos e serviços que passarão a ser incluídos no cálculo dos índices estão acessórios para telefone celular, tablets, vacinas, energéticos e isotônicos, motocicletas usadas, açaí e conserto de ar-condicionado. No sentido oposto, perderam relevância nos gastos das famílias e deixam de ser pesquisados os custos de correios, plano de telefonia fixa, artigos de armarinho, instrumento musical, material de caça e pesca, revistas e autoescola. Onde o bolso sente mais A atualização do IPCA com base na POF 2024-2025 faz com que o grupo transportes, o de maior peso no bolso do brasileiro, aumente sua relevância, passando de 20,88% para 22,20% da cesta de consumo mensal. Na sequência figura o grupo alimentação, que aumentou de 18,96% para 21,55%. Veja a lista completa de novos pesos por grupo no IPCA: Transportes: 22,20% Alimentação e Bebidas: 21,55% Habitação: 15,03% Saúde e Cuidados Pessoais: 14,96% Despesas Pessoais: 8,60% Educação: 5,98% Comunicação: 4,76% Vestuário: 3,48% Artigos de Residência: 3,44% Em relação aos subitens do IPCA, o plano de saúde passa a ter o maior peso entre os produtos e serviços pesquisados, com peso de 5,95%. Na metodologia anterior, ocupava a quinta posição, com 3,63%. A gasolina, que tinha o maior peso (5,08%), agora é o segundo subitem de maior representatividade, com 4,97%. Top 5 subitens (produtos e serviços) de maior peso no novo IPCA: Plano de saúde: 5,95% Gasolina: 4,97% Aluguel residencial: 4,64% Refeição: 4,30% Energia elétrica",
-  "numeros": [
-   {
-    "valor": "77 mil",
-    "rotulo": "domicílios pesquisados"
-   }
-  ],
-  "fonte": "Mercado & Consumo",
-  "categoria": "Consumo",
-  "publico": [
-   "Comércio local",
-   "Empresários",
-   "Prestadores de serviço",
-   "Profissionais liberais"
-  ],
-  "dor": "Perder relevância no mercado devido a mudanças de consumo",
-  "angulo": "Para se manter à frente, é vital que empresários compreendam e se adaptem às novas demandas do mercado.",
-  "gancho": "Seu negócio pronto para a *nova inflação*?",
-  "ideias": [
-   "Como se adaptar à nova inflação?",
-   "Mudanças no consumo: o que esperar?",
-   "Ajuste sua estratégia para 2027!"
-  ],
-  "formatos": [
-   "Carrossel",
-   "Reels"
-  ],
-  "cena": "calendario",
-  "potencial": 4,
-  "status": "nova",
-  "coletadoEm": "2026-12-01T07:16:13-03:00",
-  "url": "https://mercadoeconsumo.com.br/30/11/2026/economia/inflacao-tera-vacinas-tablets-e-isotonicos-no-calculo-a-partir-de-2027/",
-  "publicadoEm": "2026-11-30T16:00:40-03:00",
-  "data": "2026-11-30",
-  "id": "2026-12-01-vpr-08"
  },
  {
   "segmento": "vpr",
@@ -17811,360 +18205,6 @@
   "publicadoEm": "2026-12-01T06:43:19-03:00",
   "data": "2026-12-01",
   "id": "2026-12-01-vpr-07"
- },
- {
-  "segmento": "vpr",
-  "titulo": "13º salário: alívio de dívidas ou compras de Natal?",
-  "resumo": "O 13º salário pode movimentar R$ 399,1 bilhões, mas a inadimplência recorde pressiona as escolhas dos consumidores entre quitar dívidas e gastar no varejo. Entenda o cenário atual.",
-  "fatos": [
-   "O 13º salário tem potencial de movimentar R$ 399,1 bilhões em 2026.",
-   "84,6 milhões de consumidores estão inadimplentes, devendo R$ 611 bilhões.",
-   "31% dos beneficiários do 13º salário pretendem poupar ou investir.",
-   "A intenção de quitar dívidas aumentou de 14% em 2025 para 23% em 2026.",
-   "Em agosto de 2026, os juros do rotativo do cartão estavam em 15,18% ao mês."
-  ],
-  "explicacao": [
-   "O 13º salário chega em meio a um cenário de alta inadimplência, o que afeta diretamente as decisões dos consumidores.",
-   "Embora previsto um grande fluxo de dinheiro, muitos optam por usar esse montante para quitar dívidas e despesas essenciais.",
-   "A atuação do varejo deve considerar essas prioridades, adaptando suas estratégias de marketing para essa nova realidade econômica."
-  ],
-  "materia": "O 13º salário tem potencial de movimentar R$ 399,1 bilhões na economia brasileira em 2026. Entretanto, o benefício chega em um cenário de inadimplência recorde: 84,6 milhões de consumidores acumulam R$ 611 bilhões em dívidas. Enquanto o varejo aposta nas vendas de Natal, cresce a intenção dos brasileiros de utilizar a renda adicional para quitar débitos. Os juros elevados também influenciam essa decisão. Quanto desse dinheiro chegará efetivamente ao comércio? E como a recuperação financeira das famílias poderá influenciar o consumo em 2027? Confira a análise. De um lado, o varejo espera que o 13º salário impulsione as vendas de Natal. Do outro, milhões de brasileiros precisam reorganizar suas finanças. Entre presentes, dívidas e despesas de janeiro, o consumidor enfrenta uma decisão que poderá repercutir no seu orçamento ao longo de 2027. Nesta segunda-feira (30), termina o prazo para o pagamento da primeira parcela do 13º salário aos trabalhadores com vínculo empregatício. Entretanto, a chegada dessa renda adicional não significa, necessariamente, maior disponibilidade de recursos para novas compras. Segundo o Departamento Intersindical de Estatística e Estudos Socioeconômicos (Dieese) , o benefício tem potencial de movimentar R$ 399,1 bilhões na economia brasileira em 2026 . O montante equivale a aproximadamente 2,9% do Produto Interno Bruto (PIB). O levantamento contabiliza cerca de 99,7 milhões de beneficiários. Do total de recursos, 72% destinam-se aos trabalhadores do mercado formal e 28% aos aposentados e pensionistas. A projeção contempla os pagamentos realizados ao longo de todo o ano, inclusive as antecipações. Portanto, não corresponde exclusivamente aos recursos que entrarão em circulação em novembro e dezembro. Pesquisa divulgada em 27 de novembro pela Confederação Nacional de Dirigentes Lojistas (CNDL) e pelo SPC Brasil revela diferentes prioridades para o 13º salário. Entre os entrevistados que recebem o benefício, 31% pretendem poupar ou investir. Enquanto isso, 29% planejam comprar presentes de Natal e 24% pretendem utilizar o dinheiro nas comemorações de fim de ano. Por outro lado, a intenção de quitar dívidas em atraso passou de 14%, em 2025, para 23%, em 2026. Além disso, 83% dos entrevistados que recebem o benefício afirmam que essa renda influencia seus gastos de fim de ano. A CNDL e o SPC Brasil realizaram o levantamento em parceria com a Offerwise, entre 28 de setembro e 7 de outubro. A pesquisa abrangeu as 27 capitais brasileiras. Os resultados indicam que o varejo disputa recursos com a necessidade de reorganização financeira das famílias. Assim, as compras de Natal dividem espaço com compromissos assumidos anteriormente. O 13º salário chega em um momento particularmente desafiador para o orçamento familiar. Segundo o Mapa da Inadimplência e Negociação de Dívidas da Serasa , o Brasil registrou 84,6 milhões de consumidores inadimplentes em outubro de 2026 . O contingente representa 51,32% da população adulta. Além disso, o estoque de dívidas negativadas alcançou R$ 611 bilhões, com crescimento de aproximadamente 2,3% em relação a setembro. Já o valor médio devido por consumidor chegou a R$ 7.225,61 . Outubro marcou o 22º mês consecutivo de crescimento da inadimplência no País. Nesse contexto, parte da renda adicional poderá retornar ao sistema financeiro por meio da quitação ou da renegociação de débitos. Outra parcela poderá atender às despesas essenciais das famílias. Consequentemente, o volume de recursos associado ao 13º salário não representa uma garantia de crescimento proporcional das vendas no varejo. A decisão sobre o destino do 13º salário também envolve um conceito econômico: o custo de oportunidade. Na prática, ele representa o benefício ao qual uma pessoa renuncia quando escolhe determinada alternativa. Thaísa Durso, especialista em finanças pessoais da Rico , explica que a decisão entre investir e quitar dívidas exige uma comparação. O consumidor precisa avaliar o rendimento líquido das a",
-  "numeros": [
-   {
-    "valor": "399,1 bilhões",
-    "rotulo": "movimentação do 13º salário em 2026"
-   },
-   {
-    "valor": "84,6 milhões",
-    "rotulo": "consumidores inadimplentes"
-   }
-  ],
-  "fonte": "Consumidor Moderno",
-  "categoria": "Consumo",
-  "publico": [
-   "Comércio local",
-   "Indústria"
-  ],
-  "dor": "Receio de não diversificar o uso do 13º salário.",
-  "angulo": "O cenário atual mostra a necessidade de planejamento financeiro e marketing adaptativo para compreender a nova dinâmica de consumo.",
-  "gancho": "*Quais as prioridades do consumidor?* Descubra como o 13º",
-  "ideias": [
-   "Prioridades financeiras no Natal",
-   "Impacto do 13º salário no consumo",
-   "Estratégias para o varejo em tempos de dívidas"
-  ],
-  "formatos": [
-   "Carrossel",
-   "Reels",
-   "Stories"
-  ],
-  "cena": "calendario",
-  "potencial": 3,
-  "status": "nova",
-  "coletadoEm": "2026-12-01T03:22:05-03:00",
-  "url": "https://consumidormoderno.com.br/13-salario-dividas-compras-natal/",
-  "publicadoEm": "2026-11-30T15:23:33-03:00",
-  "data": "2026-11-30",
-  "id": "2026-12-01-vpr-06"
- },
- {
-  "segmento": "vpr",
-  "titulo": "Mudança nos gastos do brasileiro impacta negócios",
-  "resumo": "A nova pesquisa do IBGE mostra como os gastos com moradia e alimentação limitam o poder de compra das famílias, afetando as estratégias de marketing das empresas.",
-  "fatos": [
-   "57,1% das despesas das famílias que ganham até dois salários mínimos vão para moradia e alimentação.",
-   "A despesa média mensal total das famílias brasileiras chegou a R$ 7.977,43 em 2024-2025.",
-   "Alimentação no domicílio concentra 80,1% das despesas alimentares entre famílias de baixa renda.",
-   "Os gastos com medicamentos são 3,6% do orçamento total nas famílias de menor renda.",
-   "A participação de gastos com assistência à saúde subiu de 8% para 9,6% entre 2017-2018."
-  ],
-  "explicacao": [
-   "As famílias brasileiras estão enfrentando elevados compromissos financeiros com moradia e alimentação, o que limita suas opções de consumo e impacta o mercado.",
-   "Essas mudanças nos hábitos de consumo exigem que empresas ajustem suas estratégias de marketing para atender à nova realidade de poder aquisitivo.",
-   "O aumento nas despesas voltadas à saúde e alimentação indica um comportamento do consumidor que pode ser influenciado por preços e promoções."
-  ],
-  "materia": "Alimentação e saúde ganharam espaço no orçamento das famílias brasileiras. A nova Pesquisa de Orçamentos Familiares (POF), do IBGE, revela como a renda influencia os hábitos de consumo e limita o poder de escolha. Entre as famílias que ganham até dois salários mínimos, morar e comer comprometem 57,1% das despesas totais. O brasileiro mudou a forma de gastar dinheiro. Há cinco décadas, a alimentação representava 33,9% das despesas de consumo das famílias. Hoje, essa participação é de 19,6%, uma redução de 14,3 pontos percentuais. A transformação, no entanto, não significa necessariamente que comer ficou mais barato ou que o consumidor ganhou maior liberdade financeira. Outras necessidades passaram a disputar espaço no orçamento doméstico , enquanto a renda continua determinando o que as famílias podem consumir. Apesar dessa redução histórica, a alimentação voltou a ganhar peso no orçamento total das famílias. Dados da Pesquisa de Orçamentos Familiares (POF) 2024-2025 , do Instituto Brasileiro de Geografia e Estatística (IBGE) , mostram que essa participação passou de 13,1% para 14% na comparação com 2017-2018. A assistência à saúde registrou o maior avanço entre os grupos de despesas apresentados, passando de 8% para 9,6%. Na direção contrária, habitação, transporte, educação e outras despesas de consumo perderam participação no orçamento familiar. A despesa média mensal total das famílias brasileiras chegou a R$ 7.977,43 em 2024-2025, com diferenças expressivas entre as áreas urbanas (R$ 8.402,01) e rurais (R$ 4.886,31). A capacidade de consumo dos brasileiros varia significativamente conforme a faixa de renda. Entre as famílias que ganham até dois salários mínimos, habitação e alimentação comprometem, juntas, 57,1% do orçamento total. Entre aquelas com rendimentos superiores a 25 salários mínimos, essa proporção é de 27,2%. A habitação permanece como a principal despesa das famílias brasileiras. As diferenças entre as faixas de renda aparecem nos gastos com aluguel, que representam 18,2% do orçamento das famílias de menor rendimento, contra 9,5% entre as de maior renda. Em serviços e taxas relacionados à habitação, essa proporção é de 12,3% e 2,9%, respectivamente. São despesas sobre as quais o consumidor tem menor flexibilidade. Diferentemente da compra de uma roupa ou de um eletrodoméstico, o pagamento do aluguel e das contas domésticas dificilmente pode ser adiado sem consequências. Essa realidade ajuda a explicar a relevância do preço, das promoções e das condições de pagamento nas decisões de compra das famílias com menor poder aquisitivo. Entre as famílias que ganham até dois salários mínimos, a alimentação no domicílio concentra 80,1% das despesas com alimentos. Entre aquelas com rendimentos superiores a 25 salários mínimos, essa participação cai para 50%. Para supermercados, restaurantes e serviços de alimentação, os números evidenciam a existência de diferentes perfis de demanda, nos quais o consumo de refeições fora de casa está associado ao poder aquisitivo das famílias. Carnes, vísceras e pescados representam o principal componente da despesa com alimentação no domicílio, respondendo por 20,5% dos gastos nessa categoria. O peso desses produtos ajuda a entender por que oscilações nos preços das proteínas podem influenciar as decisões de compra dos consumidores. A desigualdade de renda também se manifesta na composição dos gastos com assistência à saúde . Entre os brasileiros que ganham até dois salários mínimos, os medicamentos representam 3,6% do orçamento total e concentram cerca de 45% das despesas com saúde. Já entre as famílias com rendimentos superiores a 25 salários mínimos, os remédios correspondem a 1,6% do orçamento e a 16,7% dos gastos nessa categoria. Na contratação de planos e seguros de saúde, a relação se inverte. Entre as famílias de maior renda, esses serviços comprometem 6% do orçamento total e representam 63% das despesas com saúde. Na faixa de menor rendimento, os percentuais são de 1,6% e 20%, ",
-  "numeros": [
-   {
-    "valor": "57,1%",
-    "rotulo": "despesas com moradia e alimentação"
-   },
-   {
-    "valor": "R$ 7.977,43",
-    "rotulo": "despesa média mensal das famílias"
-   },
-   {
-    "valor": "80,1%",
-    "rotulo": "despesas alimentares entre famílias de baixa renda"
-   },
-   {
-    "valor": "3,6%",
-    "rotulo": "gastos com medicamentos de famílias de menor renda"
-   }
-  ],
-  "fonte": "Consumidor Moderno",
-  "categoria": "Consumo",
-  "publico": [
-   "Empresários",
-   "Comércio local",
-   "Prestadores de serviço",
-   "Indústria"
-  ],
-  "dor": "As famílias limitam suas escolhas de consumo essenciais.",
-  "angulo": "Entender as novas despesas possibilita a criação de estratégias de marketing mais eficazes, atendendo melhor ao consumidor.",
-  "gancho": "Descubra como *mudar a abordagem pode ajudar*",
-  "ideias": [
-   "Explorando os novos hábitos de consumo",
-   "Como adaptar suas estratégias frente a novas realidades?",
-   "Entendendo o orçamento do consumidor brasileiro"
-  ],
-  "formatos": [
-   "Carrossel",
-   "Reels"
-  ],
-  "cena": "funil",
-  "potencial": 3,
-  "status": "nova",
-  "coletadoEm": "2026-12-01T03:22:05-03:00",
-  "url": "https://consumidormoderno.com.br/orcamento-familias-brasileiras-habitos-consumo/",
-  "publicadoEm": "2026-11-30T16:47:08-03:00",
-  "data": "2026-11-30",
-  "id": "2026-12-01-vpr-05"
- },
- {
-  "segmento": "vpr",
-  "titulo": "Vendas da Black Friday frustram expectativas do varejo",
-  "resumo": "A Black Friday de 2026 registrou resultados abaixo do esperado, pressionando as vendas de Natal. Fatores como dívidas altas e poucas ofertas impactaram negativamente o desempenho do comércio digital.",
-  "fatos": [
-   "A Black Friday de 2026, nos dias 27 e 28 de novembro, teve vendas fracas.",
-   "O dia principal teve crescimento de 3%, mas ainda abaixo das expectativas.",
-   "No segundo dia, as vendas caíram 1,1%.",
-   "Alta dívida e escassez de ofertas foram os principais fatores que afetaram as vendas.",
-   "Nos últimos cinco anos, três edições da Black Friday tiveram desempenhos frustrantes.",
-   "O varejo está atento às projeções de vendas para o Natal após esse resultado."
-  ],
-  "explicacao": [
-   "O desempenho insatisfatório da Black Friday deste ano, com vendas abaixo do esperado, é indicativo de problemas financeiros enfrentados pelos consumidores.",
-   "As dívidas elevadas limitam o poder de compra, enquanto a baixa oferta de descontos gera desinteresse nas compras.",
-   "Esse cenário exige que os empresários do varejo se preparem melhor para a temporada de vendas de fim de ano."
-  ],
-  "materia": "ACIA ARAÇATUBA - Todos os Direitos Reservados Rights Reserved. O comércio digital registrou dois dias de vendas fracas na Black Friday de 2026, com resultados abaixo das estimativas do setor. A sexta-feira, 27 de novembro, e o sábado, 28 de novembro, ficaram aquém do esperado, segundo informações divulgadas em 30 de novembro. Dívida alta e poucas ofertas afetaram a data, e o desempenho eleva a atenção do varejo para as vendas de Natal. A sexta-feira, dia central da Black Friday, e o sábado seguinte foram classificados como dois dias fracos de venda. O balanço se refere ao comércio digital, e as vendas ficaram abaixo do que o setor estimava para o período. A informação foi publicada em 30 de novembro e atualizada na mesma data, pela manhã. O resultado ganha relevo porque a Black Friday costuma ser tratada pelo varejo como um marco do calendário comercial de fim de ano. Neste ano, o desempenho dos dois primeiros dias não correspondeu ao que se projetava. O quadro serve de referência para empresários e comerciantes que acompanham o ritmo das vendas antes do Natal. O dia principal do evento, a sexta-feira, 27 de novembro, teve crescimento de 3%. Apesar da alta, o resultado permaneceu abaixo das estimativas feitas para o comércio digital. Ou seja, houve avanço nominal, mas insuficiente diante do que o mercado esperava. No sábado, 28 de novembro, o movimento foi diferente: as vendas registraram queda de 1,1%. Com isso, o segundo dia do evento também ficou aquém das projeções do setor. Os dois dados, lidos em conjunto, ajudam a dimensionar o desempenho fraco apontado no balanço. Entre os fatores que afetaram a data, o material destaca o nível elevado de endividamento e a escassez de ofertas. A dívida alta é apontada como um dos elementos que pesaram sobre a Black Friday de 2026. As poucas ofertas, por sua vez, aparecem como o segundo ponto de pressão sobre o desempenho do evento. Os dois fatores são citados de forma conjunta como influência sobre o resultado das vendas. Para o comércio, a combinação ajuda a entender por que os dias de maior expectativa do calendário não alcançaram as estimativas. O balanço não atribui peso individual a cada um deles. Merece destaque o fato de que, nos últimos cinco anos de evento, três tiveram desempenhos frustrantes. Entre eles estão as edições de 2022 e de 2023. A Black Friday de 2026 se soma, assim, a uma sequência em que o resultado ficou abaixo do esperado com frequência. Esse histórico ajuda a situar o desempenho deste ano em perspectiva. Em um intervalo de cinco edições, a maior parte teve resultado considerado insatisfatório. Para o varejo, o dado reforça a necessidade de acompanhar com cautela as projeções feitas para a data. O setor ainda espera os números consolidados de novembro, que permitirão uma avaliação mais completa do período. Por ora, o retrato disponível se limita ao dia principal, com alta de 3%, e ao sábado, com queda de 1,1%. Os dados do mês completo devem mostrar se o desempenho fraco dos dois dias se confirma no fechamento. Enquanto isso, o varejo observa o ritmo das vendas com os olhos voltados ao Natal. O resultado da Black Friday, somado à dívida alta e à baixa oferta de promoções, compõe o cenário com que empresários e comerciantes iniciam a reta final do ano. A avaliação definitiva dependerá dos números ainda por divulgar. A Associação Comercial e Industrial de Araçatuba (ACIA), fundada em 1929 e reconhecida de utilidade pública em 1949, é uma entidade civil sem fins lucrativos e de duração ilimitada. Com sede em Araçatuba/SP, tem como missão apoiar, unir, defender, educar e representar comerciantes, industriais, empresários, profissionais liberais, prestadores de serviços e demais setores empresariais da região.",
-  "numeros": [
-   {
-    "valor": "3%",
-    "rotulo": "crescimento nas vendas da Black Friday"
-   },
-   {
-    "valor": "1,1%",
-    "rotulo": "queda nas vendas no sábado seguinte"
-   }
-  ],
-  "fonte": "Acia Araçatuba",
-  "categoria": "Varejo",
-  "publico": [
-   "Empresários",
-   "Comércio local",
-   "Prestadores de serviço"
-  ],
-  "dor": "Perda de vendas e de oportunidades de faturamento",
-  "angulo": "Os resultados ruins da Black Friday mostram a urgência de um planejamento de marketing e gestão das vendas eficaz para o Natal.",
-  "gancho": "A Black Friday foi *desastrosa para as vendas*!",
-  "ideias": [
-   "Preparação para o Natal: aprenda com a Black Friday",
-   "Como melhorar suas vendas após uma Black Friday fraca",
-   "O que a Black Friday nos ensina para o futuro"
-  ],
-  "formatos": [
-   "Carrossel",
-   "Reels",
-   "Stories"
-  ],
-  "cena": "calendario",
-  "potencial": 3,
-  "status": "nova",
-  "coletadoEm": "2026-12-01T03:22:05-03:00",
-  "url": "https://aciara.com.br/black-friday-fraca-pressiona-vendas-de-natal-no-varejo/",
-  "publicadoEm": "2026-11-30T21:07:53-03:00",
-  "data": "2026-11-30",
-  "id": "2026-12-01-vpr-04"
- },
- {
-  "segmento": "vpr",
-  "titulo": "Atacado cresce, mas vende para menos lojas",
-  "resumo": "O setor atacadista registrou crescimento no faturamento, enquanto o número de pontos de venda diminui. Isso impacta diretamente as opções disponíveis para os consumidores.",
-  "fatos": [
-   "Entre janeiro e outubro, o faturamento do atacado cresceu 4,6% em comparação a 2025.",
-   "O número de pontos de venda atendidos caiu 4,8% no acumulado do ano.",
-   "O ticket médio por loja subiu 9,8%, impulsionando o crescimento do setor.",
-   "Em outubro, as vendas caíram 3,1% em relação ao mesmo mês de 2025.",
-   "O mês de outubro apresentou recuo de 5,5% no volume e 7% no número de pontos atendidos."
-  ],
-  "explicacao": [
-   "Apesar do crescimento no faturamento, o setor de atacado enfrenta desafios com a redução do número de lojas atendidas.",
-   "Isso pode ser reflexo do fechamento de pequenos comércios e da concentração de compras em redes maiores.",
-   "Menos pontos de venda resultam em opções limitadas para os consumidores, impactando a competitividade de preços."
-  ],
-  "materia": "Os números do atacado sobem, mas a vitrine não. Entre janeiro e outubro, o setor faturou mais, embora tenha atendido menos pontos de venda e visto outubro recuar justamente às portas do fim de ano. Por trás do crescimento, o Termômetro ABAD revela quem está comprando, quem ficou pelo caminho e o quanto do avanço se deve ao preço. O atacado distribuidor se aproxima do fim de 2026 com saldo positivo, mas com um sinal que merece atenção: o setor está vendendo mais para menos clientes. Segundo a edição mais recente do Termômetro ABAD – Inteligência de Mercado , produzido pela Associação Brasileira de Atacadistas e Distribuidores (ABAD) em parceria com a NielsenIQ/Mtrix , as vendas do canal indireto cresceram 4,6% entre janeiro e outubro, na comparação com o mesmo período de 2025. O levantamento acompanha mensalmente mais de 2,6 mil distribuidores e atacadistas, que atendem mais de 1,1 milhão de pontos de venda em todo o País. Porém, o dado que mais chama atenção não é o crescimento, mas a base de clientes. O número de pontos de venda atendidos caiu 4,8% no acumulado do ano. Ao mesmo tempo, o ticket médio por loja subiu 9,8%, e foi o principal motor do resultado. Em outras palavras, quem continua comprando do atacado está comprando mais, mas há menos gente comprando. O estudo não detalha os motivos, mas o movimento pode refletir o fechamento de pequenos comércios, a concentração das compras em redes maiores ou uma seleção mais rigorosa de clientes por parte dos distribuidores. Para o consumidor, o efeito aparece na ponta: menos opções de compra perto de casa, sobretudo nos bairros que dependem do pequeno varejo. A composição do crescimento também diz muito. Dos 4,6%, o volume comercializado avançou apenas 1,4%, enquanto o preço médio subiu 3,2%. Segundo a ABAD, os números desconsideram os efeitos da inflação. Na prática, o setor fatura mais vendendo quase a mesma quantidade de produtos. O mês de outubro destoou do restante do ano. As vendas caíram 3,1% em relação ao mesmo mês de 2025, com recuo de 5,5% no volume e de 7% no número de pontos de venda atendidos. Só o preço médio (+2,6%) e o ticket médio por loja (+4,2%) ficaram no azul. O varejo alimentar segue como o segmento mais forte, com crescimento acumulado de 6,3% nas vendas. O resultado veio do avanço do volume (+1,9%), do preço médio (+4,2%) e, de novo, do ticket médio por loja (+11,1%). O Norte liderou o crescimento do faturamento (+9,4%), seguido por Nordeste (+7,9%), Sudeste (+5,8%), Centro-Oeste (+5,6%) e Sul (+2,6%). O estudo analisou mais de 412 mil pontos de venda do segmento. Os números da ABAD sinalizam um setor que cresce mais pelo preço do que pelo volume, e quem sente na ponta é o consumidor, com menos variedade e preços menos competitivos . O desafio do atacado distribuidor em 2027 é mostrar que consegue crescer sem depender apenas de reajustes e de clientes maiores. Isso passa por voltar a tratar o pequeno varejo como parceiro, com crédito, sortimento ajustado e atendimento, porque é dessa relação que depende a prateleira do bairro. A capilaridade sempre foi o principal trunfo do canal indireto, e perder pontos de venda é perder justamente aquilo que o diferencia e que facilita o dia a dia de quem compra perto de casa. Todos os dias, matérias exclusivas sobre a jornada do consumidor, tendências e comportamento. É rapidinho.",
-  "numeros": [
-   {
-    "valor": "4,6%",
-    "rotulo": "crescimento do faturamento"
-   },
-   {
-    "valor": "4,8%",
-    "rotulo": "queda de pontos de venda"
-   },
-   {
-    "valor": "9,8%",
-    "rotulo": "aumento do ticket médio"
-   }
-  ],
-  "fonte": "Consumidor Moderno",
-  "categoria": "Varejo",
-  "publico": [
-   "Comércio local",
-   "Empresários"
-  ],
-  "dor": "diminuição das opções de compra e aumento de preços",
-  "angulo": "A diminuição do número de lojas requer uma gestão estratégica em marketing e vendas para alcançar novos clientes e manter a competitividade.",
-  "gancho": "O que fazer com *menos opções de compra*?",
-  "ideias": [
-   "Entenda as mudanças no atacado",
-   "Como atrair mais clientes com menos lojas?",
-   "A importância da presença online para o varejo"
-  ],
-  "formatos": [
-   "Carrossel",
-   "Reels"
-  ],
-  "cena": "funil",
-  "potencial": 4,
-  "status": "nova",
-  "coletadoEm": "2026-12-01T03:22:05-03:00",
-  "url": "https://consumidormoderno.com.br/atacado-varejo-alimentar-lojas/",
-  "publicadoEm": "2026-11-30T16:16:37-03:00",
-  "data": "2026-11-30",
-  "id": "2026-12-01-vpr-03"
- },
- {
-  "segmento": "vpr",
-  "titulo": "Como queda de preços afeta suas vendas",
-  "resumo": "A Chevrolet reduziu o preço do Onix Plus 2027 em R$ 14 mil, trazendo reflexos diretos ao mercado. Essa estratégia pode impactar sua concorrência e, consequentemente, suas vendas.",
-  "fatos": [
-   "O preço do Onix Plus 2027 caiu de R$ 112.790 para R$ 98.790.",
-   "Esse desconto de R$ 14 mil é válido apenas para compras à vista.",
-   "A oferta é por tempo limitado, terminando na próxima terça-feira.",
-   "O preço pode variar de acordo com o estado.",
-   "O desconto não se aplica a vendas diretas para taxistas e produtores rurais."
-  ],
-  "explicacao": [
-   "A redução de preços é uma estratégia da Chevrolet para aumentar as vendas e girar os estoques.",
-   "Isso pode afetar diretamente a concorrência, fazendo com que outras montadoras reajustem suas ofertas.",
-   "Para empresários do varejo, esses movimentos de preço podem gerar alteração na percepção de valor e demanda do consumidor."
-  ],
-  "materia": "Chevrolet derruba preços do Onix Plus 1.0 2027, mas é por tempo limitado Quem procura um sedan para chamar de seu não pode perder a oferta do Chevrolet Onix Plus, que agora sai R$ 14 mil mais barato ; assim, o compacto cai do valor sugerido de R$ 112.790 para R$ 98.790 para clientes que o comprarem à vista nas concessionárias participantes. Mas é preciso correr, já que a oferta vale só até terça (1º). A condição especial vale para os exemplares zero-quilômetro em estoque do ano/modelo 2026/2027, na configuração 5A69AV (pacote R8A) e pintura Azul Boreal. Vale lembrar que os preços podem variar por estado e o desconto não se acumula com vendas diretas da fábrica , como aquelas voltadas a taxistas e produtores rurais. Como é o Onix Plus 1.0 Sob o capô, a versão de entrada usa o motor 1.0 flex aspirado de três cilindros, que entrega até 82 cv de potência e 10,6 kgfm de torque com etanol ; na gasolina, a potência é de 78 cv e o torque fica em 9,6 kgfm. O propulsor trabalha sempre acoplado a um câmbio manual de seis velocidades. Mesmo sendo a configuração mais acessível da linha, o sedan traz de série seis airbags, controles de estabilidade e tração, assistente de partida em rampa e ganchos Isofix e Top Tether. O pacote inclui ainda ar-condicionado, direção elétrica progressiva, câmera de ré, chave presencial com partida por botão e vidros elétricos nas quatro portas com função um toque. Na cabine, o destaque fica para a central multimídia MyLink de 8” com espelhamento sem fio para Android Auto e Apple CarPlay , Bluetooth para dois celulares simultâneos e Wi-Fi embarcado. O modelo soma também painel digital TFT de 3,5 polegadas, comandos no volante e duas entradas USB dianteiras, dos tipos A e C. Antes de fechar negócio, aproveite para conferir as diferenças entre o antigo e o novo Chevrolet Onix !",
-  "numeros": [
-   {
-    "valor": "R$ 14 mil",
-    "rotulo": "desconto no Onix Plus"
-   },
-   {
-    "valor": "R$ 98.790",
-    "rotulo": "novo preço do Onix Plus"
-   }
-  ],
-  "fonte": "Canaltech",
-  "categoria": "Varejo",
-  "publico": [
-   "Comércio local",
-   "Indústria",
-   "Prestadores de serviço"
-  ],
-  "dor": "perda de competitividade frente a descontos e promoções",
-  "angulo": "A mudança de preços no setor automotivo destaca a importância de um marketing ativo para captar e reter clientes diante de concorrência intensa.",
-  "gancho": "*Queda de preços surpreendente* e os reflexos para o",
-  "ideias": [
-   "Impactos da queda de preços nas vendas",
-   "Como reagir à concorrência agressiva",
-   "Dicas de marketing para o setor varejista em crise"
-  ],
-  "formatos": [
-   "Carrossel",
-   "Reels",
-   "Stories"
-  ],
-  "cena": "alta",
-  "potencial": 5,
-  "status": "nova",
-  "coletadoEm": "2026-12-01T03:22:05-03:00",
-  "url": "https://canaltech.com.br/carros/chevrolet-derruba-precos-do-onix-plus-10-2027-mas-e-por-tempo-limitado/",
-  "publicadoEm": "2026-11-30T17:00:00-03:00",
-  "data": "2026-11-30",
-  "id": "2026-12-01-vpr-02"
- },
- {
-  "segmento": "vpr",
-  "titulo": "Impactos da Lei dos Postes nos negócios do Brasil",
-  "resumo": "O temor de vetos à Lei dos Postes pode causar insegurança nas telecomunicações e na energia, afetando diretamente as operações comerciais e os custos com a infraestrutura.",
-  "fatos": [
-   "A Lei dos Postes foi aprovada após sete anos de tramitação.",
-   "Setores de energia e telecomunicações temem que vetos reintroduzam o 'posteiro obrigatório'.",
-   "A sanção deve ocorrer até o dia 10 de dezembro.",
-   "Cerca de 53 milhões de postes são ocupados irregularmente por 20 mil provedores de internet.",
-   "Empresas poderão perder concessões por ocupação irregular de postes, que é considerada infração grave.",
-   "A Aneel e a Anatel devem adequar regulamentações após a sanção."
-  ],
-  "explicacao": [
-   "A Lei dos Postes busca organizar o uso de cabos nas redes de energia e telecomunicações.",
-   "Com a sanção, as operadoras precisarão regularizar cabos instalados sem contrato, além de enfrentar penalidades por irregularidades.",
-   "Isso pode impactar diretamente os custos operacionais e a segurança das empresas que dependem dessa infraestrutura.",
-   "A incerteza em torno dos possíveis vetos também gera insegurança nas negócios envolvidos."
-  ],
-  "materia": "A poucos dias do prazo final para sanção, setores temem que corte de trechos pelo Planalto reative decreto de 2024 responsável por criar uma terceirizada para gerir o compartilhamento de fios Às vésperas da sanção da \"Lei dos Postes\" pelo presidente Lula, o setor de energia e telecomunicações teme que vetos ao projeto possam reintroduzir a figura do \"posteiro obrigatório\", uma empresa terceirizada para administrar o compartilhamento de cabos nos postes. O projeto, que levou sete anos para ser aprovado, mantém a propriedade dos postes com as distribuidoras de energia, mas estabelece regras mais claras para o uso. Embora o Congresso tenha afastado a obrigatoriedade do \"posteiro\", um veto poderia reativar um decreto de 2024 que previa sua atuação. A lei, aguardada para disciplinar o emaranhado de fios nos postes, exige que a Aneel e a Anatel ajustem suas regulamentações. Se sancionada, a lei permitirá que operadoras de telecomunicações regularizem cabos instalados sem contrato e estabelece penalidades para ocupação irregular de postes. Seis entidades do setor pedem a sanção integral da lei para garantir o sistema de compartilhamento. * Resumo gerado por inteligência artificial e revisado pelos jornalistas do NeoFeed Brasília - Às vésperas da sanção pelo presidente Luiz Inácio Lula da Silva (PT) da chamada \"Lei dos Postes\", aprovada no Congresso em novembro, já existe um temor nos bastidores do mercado de energia e telecomunicações de que possíveis vetos ao projeto de lei ressuscitem a temida figura do \"posteiro obrigatório\", apurou o NeoFeed . Durante a tramitação da proposta no Legislativo, que levou sete anos, o maior temor de distribuidoras de energia e operadoras de telecomunicações era de que a nova lei obrigasse a contratação do chamado \"posteiro\". Trata-se de uma empresa terceirizada que passaria a administrar o compartilhamento de cabos nos postes, mas que não existe hoje no mercado. Atualmente, as companhias de energia são donas dos postes e os alugam para as empresas de telefonia, o que foi mantido pelo projeto de lei, mas a partir de critérios e regras mais claras. Deputados e senadores afastaram esse risco da obrigatoriedade do posteiro, mas fontes do setor admitem que caso Lula vete a lei em alguns pontos, na prática volta a valer um decreto de 2024, assinado pelo próprio presidente da República e pelo ministro Alexandre Silveira (Minas e Energia), prevendo a atuação do chamado \"posteiro\". Lula tem até 10 de dezembro (quinta-feira da semana que vem) para sancionar a lei. A lei era muito aguardada como tentativa de disciplinar o problema crônico do emaranhado de fios nos postes de eletricidade hoje no País e, por isso mesmo, foi amplamente comemorada pelas empresas. Esse decreto em questão exigia uma regulação pela Aneel (energia elétrica) e Anatel (telecomunicações), o que até hoje não aconteceu. As duas agências reguladoras vêm discutindo sobre o compartilhamento dos postes desde 2018. Dias antes do Senado finalmente aprovar o \"PL dos Postes\" e pôr fim ao assunto, a Aneel chegou a iniciar debate a respeito, mas o assunto acabou saindo de pauta. Como explicaram fontes ao NeoFeed , pela hierarquia das normas, como a lei está acima de um decreto, valerá o que está na lei após a sua publicação. Com a sanção da lei, tanto Aneel quanto a Anatel precisarão ajustar a proposta regulatória sobre os postes de energia. Como aprovada pelo Congresso, a lei determina que a partir de um período de cinco anos o \"posteiro\" poderá atuar no mercado somente nos casos em que as concessionárias de energia descumprirem regras de seus contratos. Ainda assim, pairam dúvidas nas empresas que operam na área. Nos últimos dias, seis entidades empresariais que representam as distribuidoras, as teles (operadoras de telefonia) e os provedores de internet soltaram um manifesto pedindo que Lula sancione integralmente a lei, cuja aprovação pelo Congresso foi comemorada por esses segmentos da economia. O documento alega que, \"retirar qualquer um\" dos d",
-  "numeros": [
-   {
-    "valor": "53 milhões",
-    "rotulo": "postes ocupados irregularmente"
-   },
-   {
-    "valor": "20 mil",
-    "rotulo": "provedores de internet"
-   },
-   {
-    "valor": "10 de dezembro",
-    "rotulo": "prazo para sanção da lei"
-   }
-  ],
-  "fonte": "NeoFeed",
-  "categoria": "Leis e economia",
-  "publico": [
-   "Empresários",
-   "Comércio local",
-   "Prestadores de serviço",
-   "Profissionais liberais",
-   "Indústria"
-  ],
-  "dor": "insegurança e custos altos com a ocupação irregular",
-  "angulo": "A sanção da Lei dos Postes é um chamado para a gestão eficiente das infraestruturas, que pode incluir serviços de marketing e automação para garantir a regularização e competitividade.",
-  "gancho": "Os riscos da *Lei dos Postes* para o seu",
-  "ideias": [
-   "Como a Lei dos Postes impacta seu e-commerce?",
-   "5 dicas para regularizar sua ocupação de postes",
-   "Entenda os riscos da ocupação irregular de postes"
-  ],
-  "formatos": [
-   "Carrossel",
-   "Reels",
-   "Stories"
-  ],
-  "cena": "calendario",
-  "potencial": 5,
-  "status": "nova",
-  "coletadoEm": "2026-12-01T03:22:05-03:00",
-  "url": "https://neofeed.com.br/poder/o-fantasma-do-posteiro-eletricas-e-teles-temem-vetos-de-lula-a-lei-dos-postes/",
-  "publicadoEm": "2026-11-30T20:46:38-03:00",
-  "data": "2026-11-30",
-  "id": "2026-12-01-vpr-01"
  },
  {
   "segmento": "trader",
@@ -18385,112 +18425,6 @@
  },
  {
   "segmento": "trader",
-  "titulo": "Mudanças na jornada de trabalho afetam o bolso",
-  "resumo": "Governo determina novas regras para jornada de trabalho com impacto no custo das empresas. Prazo para atualização no eSocial termina em janeiro de 2027.",
-  "fatos": [
-   "Empresas têm até 15 de janeiro de 2027 para atualizar as jornadas no eSocial.",
-   "As novas regras começam a valer em 16 de dezembro de 2026.",
-   "Limitada a jornada semanal passa de 44 para 42 horas inicialmente.",
-   "Trabalhadores terão direito a dois dias de descanso remunerado por semana.",
-   "Novas regras serão aplicadas também para jornadas de 40 horas semanais.",
-   "Auditores orientarão as empresas nos primeiros 90 dias de fiscalização."
-  ],
-  "explicacao": [
-   "As mudanças na jornada de trabalho visam melhorar as condições do trabalhador, reduzindo horas e aumentando dias de descanso.",
-   "Isso pode gerar novas adaptações no ambiente empresarial, especialmente para empresas que precisam repensar suas operações.",
-   "A nova legislação traz reforço para que empresários adequem suas rotinas e custos, sem redução de salário, o que gera oportunidades no mercado financeiro."
-  ],
-  "materia": "Governo estabelece prazo para empresas atualizarem jornadas após fim da escala 6x1 Por: Metro1 no dia 30 de novembro de 2026 às 17:17 Atualizado: no dia 30 de novembro de 2026 às 17:56 As empresas terão até 15 de janeiro de 2027 para atualizar no eSocial as informações sobre a jornada de trabalho dos funcionários. Os novos códigos para registrar as escalas estarão disponíveis a partir desta terça-feira (1º). As mudanças começam a valer em 16 de dezembro deste ano. Na primeira etapa, o limite da jornada semanal cai de 44 para 42 horas, e os trabalhadores passam a ter direito a dois dias de descanso remunerado por semana. A previsão é que a carga horária seja reduzida novamente em 16 de dezembro de 2027, quando passará a ser de 40 horas semanais. A mudança não poderá resultar em redução salarial. A nova regra também permite que acordos e convenções coletivas estabeleçam uma distribuição diferente dos dias de folga ao longo do mês. Nesse caso, deverá ser mantida a média de dois dias de descanso por semana, além de pelo menos uma folga a cada seis dias trabalhados consecutivamente. Para quem trabalha em turnos ininterruptos de revezamento, a jornada será de seis horas por dia, salvo quando houver negociação coletiva para estabelecer outro horário. Já na escala 12x36, a compensação ou o pagamento de horas extras será necessário quando a média mensal de trabalho ultrapassar o limite semanal previsto na Constituição. As mudanças também valem para quem já trabalha até 40 horas por semana. Esses funcionários passam a ter direito aos dois dias de descanso remunerado, e as empresas deverão atualizar os dados dos contratos no eSocial. Nos primeiros 90 dias de cada etapa, a fiscalização do trabalho seguirá o modelo de dupla visita. Nesse período, os auditores deverão orientar as empresas antes de aplicar penalidades, nos casos em que esse procedimento se aplica. O prazo será contado separadamente: a partir de 16 de dezembro de 2026, na primeira etapa, e de 16 de dezembro de 2027, quando a jornada máxima semanal será reduzida de 42 para 40 horas. 📲 Clique aqui para fazer parte do novo canal da Metropole no WhatsApp.",
-  "numeros": [
-   {
-    "valor": "44 para 42",
-    "rotulo": "horas semanais iniciais"
-   },
-   {
-    "valor": "15 de janeiro de 2027",
-    "rotulo": "prazo de atualização"
-   },
-   {
-    "valor": "90",
-    "rotulo": "dias de orientação para fiscalização"
-   }
-  ],
-  "fonte": "Rádio Metrópole",
-  "categoria": "Trabalho",
-  "publico": [
-   "Empresários",
-   "CLT",
-   "Autônomos"
-  ],
-  "dor": "A pressão financeira com novas exigências trabalhistas.",
-  "angulo": "Adaptar-se às novas regras pode ser desafiador, mas aprender sobre o mercado financeiro oferece uma alternativa de renda sem depender apenas do emprego tradicional.",
-  "gancho": "Nova jornada de trabalho: *o que isso significa para",
-  "ideias": [
-   "Mudanças na jornada de trabalho e seu impacto financeiro",
-   "Empresas precisam se adaptar: veja como",
-   "Novo cenário trabalhista: conheça suas opções"
-  ],
-  "formatos": [
-   "Carrossel",
-   "Reels",
-   "Stories"
-  ],
-  "cena": "calendario",
-  "potencial": 3,
-  "status": "nova",
-  "coletadoEm": "2026-12-01T03:22:05-03:00",
-  "url": "https://www.metro1.com.br/noticias/brasil/192196,governo-estabelece-prazo-para-empresas-atualizarem-jornadas-apos-fim-da-escala-6x1",
-  "publicadoEm": "2026-11-30T17:17:00-03:00",
-  "data": "2026-11-30",
-  "id": "2026-12-01-trader-03"
- },
- {
-  "segmento": "trader",
-  "titulo": "Regulamentação do fim da escala 6x1 está a caminho",
-  "resumo": "Novas portarias sobre o fim da escala 6x1 devem ser divulgadas esta semana. O impacto se reflete em diversas categorias de trabalho.",
-  "fatos": [
-   "O ministro anunciou que novas portarias para regulamentar o fim da escala 6x1 serão divulgadas em breve.",
-   "A medida afeta principalmente trabalhadores de setores que adotam essa escala.",
-   "A expectativa é que a nova regulamentação traga mudanças significativas no mercado de trabalho."
-  ],
-  "explicacao": [
-   "O fim da escala 6x1 visa trazer mais flexibilidade ao trabalhador, que poderá ter mais controle sobre sua jornada.",
-   "Essa mudança pode impactar o cotidiano de quem depende desse modelo, favorecendo a busca por alternativas",
-   "Aprender sobre o mercado financeiro se torna crucial para diversificar fontes de renda, minimizando riscos."
-  ],
-  "materia": "",
-  "numeros": [],
-  "fonte": "JOTA Info",
-  "categoria": "Emprego e renda",
-  "publico": [
-   "CLT",
-   "Autônomos",
-   "Profissionais liberais"
-  ],
-  "dor": "tentar sobreviver somente com salário é arriscado",
-  "angulo": "Com a nova regulamentação, as amarras do trabalho tradicional podem ser rompidas, e entender o mercado financeiro pode abrir novas oportunidades.",
-  "gancho": "Descubra como *a nova jornada de trabalho* pode afetar",
-  "ideias": [
-   "O que muda com o fim da escala 6x1?",
-   "4 motivos para entender o mercado financeiro agora",
-   "Como a nova portaria pode transformar sua carreira"
-  ],
-  "formatos": [
-   "Carrossel",
-   "Reels",
-   "Stories"
-  ],
-  "cena": "calendario",
-  "potencial": 3,
-  "status": "nova",
-  "coletadoEm": "2026-12-01T03:22:05-03:00",
-  "url": "https://www.jota.info/trabalho/ministro-diz-que-novas-portarias-para-regulamentar-fim-da-escala-6x1-saem-nesta-semana",
-  "publicadoEm": "2026-11-30T19:00:48-03:00",
-  "data": "2026-11-30",
-  "id": "2026-12-01-trader-02"
- },
- {
-  "segmento": "trader",
   "titulo": "Novo eSocial e Fim da Escala 6x1",
   "resumo": "A partir de agora, o eSocial exigirá que as empresas informem a jornada semanal e os dias de folga dos funcionários, impactando diretamente na rotina de trabalho.",
   "fatos": [
@@ -18544,576 +18478,5 @@
   "publicadoEm": "2026-12-01T00:00:00-03:00",
   "data": "2026-12-01",
   "id": "2026-12-01-trader-01"
- },
- {
-  "segmento": "vpr",
-  "titulo": "Queda na confiança empresarial: como isso afeta seu negócio?",
-  "resumo": "A confiança empresarial caiu pelo quinto mês consecutivo, impactando perspectivas de investimentos e consumo. Entenda como isso pode afetar seu negócio e a necessidade de adaptação ao mercado.",
-  "fatos": [
-   "O Índice de Confiança Empresarial recuou 1,9 ponto em novembro, totalizando 86,7 pontos.",
-   "Essa foi a quinta queda consecutiva do índice, atingindo o menor nível desde junho de 2020.",
-   "A percepção sobre o futuro se deteriorou com o Índice de Expectativas Empresariais caindo 3,6 pontos, chegando a 84 pontos.",
-   "O otimismo com a demanda nos próximos três meses caiu 2,4 pontos, para 83,9 pontos.",
-   "Empresas enfrentam aumento de crédito restrito e pressão no orçamento das famílias, impactando suas decisões."
-  ],
-  "explicacao": [
-   "A queda na confiança empresarial reflete um ambiente econômico desafiador, com juros mais altos e crédito restrito.",
-   "Essa situação pode levar as empresas a reverem seus investimentos e estratégias de expansão, impactando a economia como um todo.",
-   "A relação entre a saúde financeira das famílias e o desempenho das empresas se intensifica, resultando em consumidores mais cautelosos."
-  ],
-  "materia": "A confiança empresarial recuou pelo quinto mês consecutivo em novembro, enquanto as expectativas dos empresários atingiram o menor nível desde junho de 2020, segundo a FGV IBRE. A desaceleração da demanda, as restrições de crédito e a pressão sobre o orçamento das famílias ampliam o pessimismo do setor produtivo, cenário que pode comprometer investimentos, contratações e a recuperação do consumo nos próximos meses. O empresariado brasileiro está mais pessimista em relação aos próximos meses. O Índice de Confiança Empresarial (ICE) , do Instituto Brasileiro de Economia da Fundação Getulio Vargas (FGV IBRE ), recuou 1,9 ponto em novembro, para 86,7 pontos, registrando a quinta queda consecutiva . Mais do que uma avaliação negativa sobre o desempenho atual dos negócios, o resultado aponta para uma preocupação crescente com a capacidade de recuperação da economia. A deterioração das expectativas ocorre em um cenário no qual empresas e consumidores enfrentam desafios semelhantes: crédito mais restrito, incertezas sobre a trajetória dos juros e menor capacidade de consumo . Essa combinação pode levar o setor produtivo a rever investimentos, contratações e estratégias de expansão, comprometendo o ritmo da atividade econômica nos próximos meses. Na métrica de médias móveis trimestrais, que suaviza oscilações pontuais e permite identificar tendências, o índice recuou 1,3 ponto, em sua quarta queda consecutiva. “A confiança empresarial recuou novamente em novembro, com destaque para a piora expressiva das expectativas em relação aos próximos meses. A desaceleração da demanda, em um contexto de crédito mais restrito e de pressão sobre o orçamento das famílias, somou-se à deterioração, ao longo de novembro, das expectativas de mercado para juros, câmbio e inflação”, avalia Aloisio Campelo Jr., pesquisador do FGV IBRE. O dado mais preocupante da pesquisa está na percepção dos empresários sobre o futuro. Enquanto o Índice da Situação Atual Empresarial (ISA-E) teve queda de apenas 0,1 ponto, para 89,5 pontos, o Índice de Expectativas Empresariais (IE-E) recuou 3,6 pontos, chegando a 84 pontos, o menor patamar desde junho de 2020, quando a economia enfrentava os efeitos da pandemia de Covid-19. A diferença entre os dois indicadores ajuda a compreender o atual momento da economia brasileira. Embora a avaliação das condições atuais dos negócios tenha apresentado pouca variação em novembro, a percepção sobre o futuro sofreu uma deterioração significativa. O indicador que mede o otimismo com a demanda nos próximos três meses caiu 2,4 pontos, para 83,9 pontos. Já as expectativas em relação à evolução dos negócios nos próximos seis meses recuaram 4,7 pontos, para 84,4 pontos. Na prática, o risco é que as empresas antecipem decisões defensivas diante da perspectiva de uma demanda mais fraca, mesmo antes de uma deterioração mais intensa de seus resultados financeiros. A perda de confiança empresarial também expõe a relação entre a saúde financeira das famílias e o desempenho das empresas . Com o orçamento doméstico pressionado e condições de financiamento menos favoráveis, o consumidor tende a selecionar melhor suas compras, adiar despesas de maior valor e priorizar gastos essenciais. Para o varejo, esse movimento pode representar um desafio adicional: sustentar o volume de vendas sem comprometer as margens de lucro . A necessidade de estimular o consumo pode ampliar a pressão por descontos, promoções e condições diferenciadas de pagamento, justamente em um ambiente de crédito mais restritivo. A preocupação já aparece na percepção dos empresários sobre a demanda atual, cujo indicador recuou 0,3 ponto, para 91,1 pontos. A satisfação com a situação dos negócios, por sua vez, permaneceu estável em 87,9 pontos. Além das condições de consumo, a previsibilidade da política econômica será um fator relevante para as decisões empresariais. Segundo Campelo, a definição do futuro ministro da Fazenda, no fim de novembro, reduziu o pessimismo nos mercados finance",
-  "numeros": [
-   {
-    "valor": "86,7",
-    "rotulo": "Índice de Confiança Empresarial"
-   },
-   {
-    "valor": "84",
-    "rotulo": "Índice de Expectativas Empresariais"
-   },
-   {
-    "valor": "3,6",
-    "rotulo": "queda nas expectativas empresariais"
-   }
-  ],
-  "fonte": "Consumidor Moderno",
-  "categoria": "Leis e economia",
-  "publico": [
-   "Empresários",
-   "Comércio local",
-   "Indústria"
-  ],
-  "dor": "perda de vendas e dificuldade em se adaptar à nova economia",
-  "angulo": "Com a incerteza no mercado, empresários precisam se preparar com marketing digital e estratégias adaptativas, como sites eficazes e gestão de redes sociais.",
-  "gancho": "A *confiança empresarial* e sua relação com o sucesso",
-  "ideias": [
-   "Confiança em queda: o que fazer?",
-   "Como a economia atual afeta seu negócio?",
-   "Adapte-se ou fique para trás no mercado"
-  ],
-  "formatos": [
-   "Carrossel",
-   "Reels",
-   "Stories"
-  ],
-  "cena": "calendario",
-  "potencial": 3,
-  "status": "nova",
-  "coletadoEm": "2026-11-30T19:58:08-03:00",
-  "url": "https://consumidormoderno.com.br/confianca-empresarial-queda-novembro/",
-  "publicadoEm": "2026-11-30T17:20:30-03:00",
-  "data": "2026-11-30",
-  "id": "2026-11-30-vpr-05"
- },
- {
-  "segmento": "vpr",
-  "titulo": "Energia nuclear e IA: uma nova expectativa?",
-  "resumo": "O interesse pela energia nuclear voltou com a IA, mas ainda não há novos projetos. O futuro de Angra 3 é decisivo para o Brasil.",
-  "fatos": [
-   "O governo autorizou um crédito suplementar de R$ 290 milhões para Angra 3.",
-   "As big techs se mostram dispostas a financiar tecnologias nucleares.",
-   "A conclusão da Angra 3 poderá indicar o futuro da energia nuclear no Brasil.",
-   "Chris Gadomski afirma que o entusiasmo atual não se traduziu em novos projetos.",
-   "IA e segurança energética renovam discussões sobre a matriz elétrica mundial."
-  ],
-  "explicacao": [
-   "A energia nuclear resurge nas discussões globais, impulsionada por interesse e necessidade de segurança energética.",
-   "No Brasil, a decisão sobre Angra 3 é crucial: concluir a obra pode significar um futuro para a energia nuclear.",
-   "O investimento de big techs pode acelerar inovações, mas a conversão desse entusiasmo em ações concretas ainda é uma incerteza."
-  ],
-  "materia": "Em entrevista ao NeoFeed , Chris Gadomski, professor da NYU, explica por que o entusiasmo ainda não se traduziu em novos projetos e o que está em jogo com Angra 3 Governo federal autorizou crédito suplementar de R$ 290 milhões para Angra 3 O avanço da inteligência artificial (IA) e a preocupação com a segurança energética estão trazendo a energia nuclear de volta ao debate sobre a matriz elétrica global. No entanto, Chris Gadomski, professor da NYU e analista da BloombergNEF, afirma que o entusiasmo atual não se traduziu em novos projetos de construção, apesar do interesse crescente. As big techs estão mais dispostas a financiar tecnologias nucleares inovadoras para atender à demanda de seus data centers. No Brasil, a decisão sobre a conclusão ou abandono da usina Angra 3 é crucial, pois abandonar o projeto poderia sinalizar a falta de futuro para a energia nuclear no país. Gadomski defende que a energia nuclear deve ser vista como uma alternativa às fontes renováveis, capaz de oferecer confiabilidade no fornecimento de eletricidade. Para um verdadeiro renascimento nuclear, é necessário que o interesse se converta em novos projetos na América do Norte e do Sul, o que ainda não está acontecendo. * Resumo gerado por inteligência artificial e revisado pelos jornalistas do NeoFeed O avanço da inteligência artificial (IA) e a crescente preocupação dos países com a segurança energética estão colocando a energia nuclear novamente no centro das discussões sobre o futuro da matriz elétrica mundial. Mas, apesar do interesse renovado por essa fonte de energia, ainda é cedo para falar em um renascimento da indústria nuclear. Essa é a avaliação de Chris Gadomski, professor do Center for Global Affairs da Universidade de Nova York (NYU), onde leciona sobre economia e financiamento da energia, além de ser analista-chefe global de energia nuclear da BloombergNEF. Segundo ele, o entusiasmo em torno do setor ainda não se traduziu em um “renascimento” do segmento, após anos de fechamento de usinas. “Existe um enorme interesse pelo setor de energia nuclear, e isso se manifesta de diferentes maneiras, mas isso ainda não se traduziu em novos projetos de construção”, diz Gadomski em entrevista ao NeoFeed . Uma das novidades deste ciclo é a entrada das big techs , que, diferentemente das concessionárias de energia, estão mais dispostas a assumir riscos e financiar tecnologias ainda não comprovadas comercialmente para garantir o fornecimento de eletricidade para seus data centers. Nesse contexto, o Brasil tem uma decisão estratégica a tomar: concluir ou abandonar as obras de Angra 3. O governo federal autorizou, em 19 de novembro de 2026, um crédito suplementar de R$ 290 milhões para a Eletronuclear honrar compromissos contratuais relacionados a Angra 3 . Mas não representa uma decisão sobre a retomada das obras da usina, cujo futuro ainda depende de uma deliberação do Conselho Nacional de Política Energética (CNPE). Na avaliação de Gadomski, a discussão deveria ir além dos custos de construção da usina e considerar os benefícios econômicos e tecnológicos do desenvolvimento de uma indústria nuclear no país. “Se decidir abandoná-la, estará essencialmente dizendo que a energia nuclear não tem futuro no Brasil”, afirma o especialista. O professor, que esteve no País no começo do mês para participar da Nuclear Legacy 2026, evento anual promovido pela Associação Brasileira para o Desenvolvimento de Atividades Nucleares (Abdan), defende que a energia nuclear seja vista não como uma concorrente das fontes renováveis , mas como uma alternativa capaz de reduzir a exposição dos países a eventos climáticos e às oscilações dos preços dos combustíveis fósseis. Leia, a seguir, os principais trechos da entrevista: Temos observado um interesse renovado pela energia nuclear em todo o mundo. Estamos diante do início de um renascimento nuclear ou ainda existe uma distância entre o entusiasmo do mercado e os investimentos efetivos? Não gosto de usar o termo “renascimento",
-  "numeros": [
-   {
-    "valor": "290 milhões",
-    "rotulo": "crédito para Angra 3"
-   }
-  ],
-  "fonte": "NeoFeed",
-  "categoria": "Leis e economia",
-  "publico": [
-   "Empresários",
-   "Indústria"
-  ],
-  "dor": "futuro incerto da energia nuclear pode afetar negócios",
-  "angulo": "O desfecho de Angra 3 pode impactar diretamente a estabilidade energética, refletindo nas operações das empresas e no mercado.",
-  "gancho": "Renascimento nuclear: *Angra 3 em jogo!*",
-  "ideias": [
-   "IA e energia nuclear: o que vem por aí?",
-   "Angra 3: decisão pode mudar tudo!",
-   "Futuro da energia no Brasil: nuclear ou renovável?"
-  ],
-  "formatos": [
-   "Carrossel",
-   "Reels",
-   "Stories"
-  ],
-  "cena": "imposto",
-  "potencial": 3,
-  "status": "nova",
-  "coletadoEm": "2026-11-30T19:58:08-03:00",
-  "url": "https://neofeed.com.br/economia/ia-reacende-o-interesse-pela-energia-nuclear-mas-nao-e-suficiente-para-um-renascimento-da-matriz/",
-  "publicadoEm": "2026-11-30T17:02:27-03:00",
-  "data": "2026-11-30",
-  "id": "2026-11-30-vpr-04"
- },
- {
-  "segmento": "vpr",
-  "titulo": "E-commerce em alta: Black Friday 2026 movimenta R$ 11,66 bilhões",
-  "resumo": "O e-commerce brasileiro teve um crescimento de 4,4% durante a Black Friday 2026, com R$ 11,66 bilhões em vendas. A situação financeira das famílias deve ser analisada.",
-  "fatos": [
-   "O e-commerce gerou R$ 11,66 bilhões entre 26 e 29 de novembro de 2026, um aumento de 4,4% sobre 2025.",
-   "Foram vendidos 63,4 milhões de produtos durante esse período, com um crescimento de 5%.",
-   "A Black Friday (27) foi o dia com maior faturamento, atingindo R$ 5,46 bilhões, alta de 3%.",
-   "A Black Week movimentou R$ 17,7 bilhões, um crescimento de 8,2% em comparação ao ano anterior.",
-   "O endividamento das famílias brasileiras chegou a 81,6% em outubro, impactando o consumo."
-  ],
-  "explicacao": [
-   "O crescimento do e-commerce foi impulsionado por promoções e pela troca de produtos mais procurados, como beleza e eletrodomésticos.",
-   "A análise do comportamento do consumidor mostra que, apesar do crescimento, a participação nos eventos de vendas foi menor do que as projeções históricas.",
-   "O aumento do endividamento pode indicar uma prudência nas compras, levando lojas a repensarem suas estratégias de marketing e vendas."
-  ],
-  "materia": "Os quatro dias de promoções movimentaram R$ 11,66 bi para o comércio online, segundo pesquisa da Confi. Eletrodomésticos continuaram como os itens mais procurados, mas produtos de beleza e perfumaria registraram maior crescimento, 27,8% O e-commerce nacional movimentou R$ 11,66 bilhões nos quatro dias da Black Friday 2026, entre quinta-feira (26) e domingo (29), crescimento de 4,4% em relação ao mesmo período de 2025. Foram vendidos 63,4 milhões de produtos, alta de 5%. Os dados são de um estudo da Confi, por meio da sua solução de inteligência de mercado Neotrust, em parceria com o E-commerce Brasil. A sexta-feira (27), principal dia da Black Friday, concentrou R$ 5,46 bilhões em faturamento, alta de 3% sobre o ano anterior, e permaneceu como o maior dia de vendas, resultado equivalente a 4,6 dias de vendas normais, considerando a média diária de janeiro a outubro deste ano. Em 2025, essa proporção havia sido de 5,2 dias. A quinta-feira (26) apresentou o maior crescimento entre os quatro dias do evento, com faturamento de R$ 2,94 bilhões, avanço de 16,1%. No sábado (28), as vendas somaram R$ 1,86 bilhão, queda de 1,1%, enquanto o domingo (29) registrou R$ 1,41 bilhão, recuo de 3,9%. Black Week e 11.11 - A Black Week, entre segunda-feira (23) e domingo (29), movimentou R$ 17,7 bilhões, crescimento de 8,2%. Já a semana do 11.11 foi a que apresentou maior avanço no mês, com alta de 23,1%. A data, isoladamente, registrou R$ 3,79 bilhões em vendas, 44,6% acima de 2025. No mês - No acumulado de 1º de novembro até o dia 29, o faturamento do setor chegou a R$ 52,3 bilhões, avanço de 12,8% na comparação anual, enquanto o número de pedidos cresceu 31,3%, para 176 milhões. “Novembro, como um todo, cresceu próximo do esperado, mas a participação dos quatro dias do evento foi menor do que a indicada pelo histórico considerado para elaborar nossas projeções. O endividamento das famílias brasileiras, que atingiu recorde de 81,6% em outubro, também pode ter influenciado no resultado”, analisa Pedro Chiamulera, CEO da Confi. O faturamento acumulado em novembro veio acompanhado de um aumento expressivo no volume de compras. O tíquete médio, por outro lado, ficou em R$ 296,87, recuo de 14,1%. Segmentos - Entre os departamentos, Beleza e Perfumaria registrou o maior crescimento nos quatro dias da Black Friday, com alta de 27,8%. O resultado levou a categoria da sétima para a quinta posição no ranking de faturamento, avanço de duas colocações. No ranking, Games também ganhou duas posições, passando do 13º para o 11º lugar, com crescimento de 11,7%. Esporte e Lazer avançou 11,6% e manteve a sexta posição. Ar e Ventilação cresceu 9,1%, subindo do nono para o sétimo lugar. Eletrodomésticos permaneceu na liderança da lista entre os departamentos, com alta de 5,8%. Eletrônicos, apesar da queda de 16,5%, manteve a segunda posição. Informática teve retração de 14,8% e caiu da quinta para a nona colocação. O comportamento das subcategorias indica os produtos mais comprados pelos consumidores nestes departamentos. Body spray e desodorante tiveram o maior avanço, de 276%, seguidos por lava e seca (+41,6%), perfume feminino (+34,7%), tênis esportivo (+22,1%), consoles de videogame (+15%) e geladeiras (+12,5%). Na outra ponta, televisores registraram queda de 21,2%, com retração nas cinco regiões do país. Regiões - O Sudeste respondeu por 58,1% do faturamento da Black Friday e registrou crescimento de 7,2%, acima da média nacional de 4,4%. A região também avançou 39,8% no 11.11 e 13,8% no acumulado de novembro. O Norte teve o segundo melhor resultado na Black Friday, com alta de 4,7%. A região apresentou o maior crescimento no 11.11, de 68,8%, e avanço de 15,9% em novembro. No Nordeste, as vendas cresceram 1,1% durante a Black Friday, enquanto o 11.11 avançou 56,3% e o acumulado do mês, 11,5%. No Sul, as altas foram de 1% na Black Friday, 47% no 11.11 e 12,1% em novembro. O Centro-Oeste foi a única região a apresentar retração durante os quatro dias do event",
-  "numeros": [
-   {
-    "valor": "11,66 bi",
-    "rotulo": "faturamento da Black Friday 2026"
-   },
-   {
-    "valor": "4,4%",
-    "rotulo": "crescimento em relação a 2025"
-   },
-   {
-    "valor": "81,6%",
-    "rotulo": "endividamento das famílias"
-   }
-  ],
-  "fonte": "DComercio",
-  "categoria": "Leis e economia",
-  "publico": [
-   "Comércio local",
-   "Prestadores de serviço",
-   "Profissionais liberais",
-   "Indústria"
-  ],
-  "dor": "Medo de perder vendas por falta de presença online.",
-  "angulo": "A análise do cenário de vendas destaca a importância do marketing digital e uma boa gestão das redes para acompanhar as tendências do consumidor.",
-  "gancho": "Por que *seus concorrentes estão vendendo mais?*",
-  "ideias": [
-   "E-commerce em alta: você está pronto?",
-   "A importância do marketing digital na Black Friday!",
-   "De olho no comportamento do consumidor em 2026."
-  ],
-  "formatos": [
-   "Carrossel",
-   "Reels",
-   "Stories"
-  ],
-  "cena": "calendario",
-  "potencial": 4,
-  "status": "nova",
-  "coletadoEm": "2026-11-30T19:58:08-03:00",
-  "url": "https://agenciadcnews.com.br/publicacao/s/faturamento-do-e-commerce-cresce-4-4-na-black-friday-2026-black-week-e-11-11-ganham-tracao",
-  "publicadoEm": "2026-11-30T18:54:00-03:00",
-  "data": "2026-11-30",
-  "id": "2026-11-30-vpr-03"
- },
- {
-  "segmento": "vpr",
-  "titulo": "Descontos na renegociação de dívidas de energia",
-  "resumo": "Distribuidoras de energia oferecem condições especiais para clientes regularizarem débitos com descontos e parcelamentos acessíveis. O décimo terceiro salário pode ser uma oportunidade para quitar mais rápido.",
-  "fatos": [
-   "Mais de 40 distribuidoras de energia estão oferecendo campanhas de renegociação de dívidas.",
-   "As campanhas variam conforme a localidade e o perfil do consumidor.",
-   "A Enel Brasil oferece parcelamento em até 12 vezes com entrada de 30%.",
-   "A Neoenergia oferece descontos de até 100% nos encargos para dívidas com mais de um ano.",
-   "O Grupo Energisa oferece descontos de até 98% com parcelamento em até 36 vezes sem juros.",
-   "O Grupo EDP oferece condições de isenção de juros e parcelamento sem entrada em até 21 vezes.",
-   "As campanhas estão disponíveis até 31 de dezembro e podem ser acessadas pelos sites e aplicativos das distribuidoras."
-  ],
-  "explicacao": [
-   "As campanhas de renegociação surgem em resposta à necessidade de muitos consumidores de regularizar suas contas de energia, especialmente com a chegada do décimo terceiro salário.",
-   "Os consumidores podem evitar a negativação e o corte de energia ao aproveitar as condições especiais de parcelamento e descontos.",
-   "Com diferentes opções dependendo da distribuidora, as pessoas devem verificar rapidamente as melhores oportunidades para evitar mais débitos."
-  ],
-  "materia": "As distribuidoras de energia elétrica iniciaram campanhas de renegociação de dívidas, com condições especiais para consumidores que buscam regularizar débitos usando os recursos do décimo terceiro salário. A primeira parcela do benefício deve ser paga até esta segunda-feira, 30. As campanhas oferecem condições de parcelamento e descontos, que variam conforme a empresa, e podem ajudar consumidores a evitar a negativação e até o corte de energia. O País tem mais de 40 distribuidoras, e as condições variam de acordo com a localidade, as características da dívida e o perfil do consumidor. A Enel Brasil iniciou a campanha nessa quinta-feira, 26, com duração até 31 de dezembro, para clientes de São Paulo, Rio de Janeiro e Ceará com contas de energia vencidas há mais de 60 dias. A empresa oferece parcelamento em até 12 vezes, com entrada de 30% do valor devido. A condição está disponível nas lojas de atendimento da Enel e por meio de contatos realizados por empresas de cobrança parceiras das distribuidoras. Outra opção é o parcelamento em até sete vezes, com entrada de apenas 10%. Nesse caso, a negociação pode ser feita pelo site da Enel, pelos aplicativos das distribuidoras, nas lojas de atendimento e pela plataforma Serasa Limpa Nome. As distribuidoras da Neoenergia, presentes no interior de São Paulo e nos estados de Mato Grosso do Sul, Distrito Federal, Bahia, Pernambuco e Rio Grande do Norte, oferecem descontos de até 100% nos encargos para dívidas com mais de um ano, além de condições especiais para redução do valor principal, mediante negociação. Os clientes também podem optar por quitar a dívida à vista ou parcelá-la em até 24 vezes. As condições da campanha estão disponíveis exclusivamente no Portal de Negociação de cada distribuidora. O Grupo Energisa manterá a campanha até 31 de dezembro. Batizada de “Negocia Energisa”, a iniciativa oferece acordos com descontos de até 98% e parcelamento em até 36 vezes sem juros, conforme o perfil da dívida e os critérios da campanha. As condições são destinadas a clientes com pelo menos uma fatura vencida das distribuidoras do grupo nos Estados do Acre, Mato Grosso, Mato Grosso do Sul, Minas Gerais, Paraíba, Paraná, Rio de Janeiro, Rondônia, São Paulo, Sergipe e Tocantins. A negociação pode ser feita pelo site da Agência Virtual do grupo ou pelo aplicativo Energisa On. O Grupo Equatorial também oferece campanhas de renegociação. A empresa atua nos Estados de Alagoas, Amapá, Goiás, Maranhão, Pará, Piauí e Rio Grande do Sul. As opções incluem parcelamento em até 24 vezes no cartão de crédito, com isenção de 100% dos encargos, ou em até 36 vezes, com desconto de 30% nos encargos, para dívidas com mais de um ano. A negociação pode ser feita pelo site do grupo, com a assistente virtual Clara ou nas lojas de atendimento presencial. Para participar, é necessário ter pelo menos uma fatura vencida há mais de 180 dias, prazo que cai para 90 dias para clientes cadastrados na Tarifa Social. Sem campanha específica para este mês, o grupo CPFL, que atua com quatro distribuidoras, tem uma iniciativa mais abrangente, chamada “CPFL Vale Bônus”, que premia a renegociação de dívidas. Os acordos podem ser feitos pelo site do grupo ou nas lojas de atendimento. Participam as distribuidoras CPFL Paulista, CPFL Piratininga, CPFL Santa Cruz e CPFL RGE. O Grupo EDP, que atua no Espírito Santo e em São Paulo, iniciou, em 3 de novembro, o “Feirão de Negociação: Se Livra nos 30”. Os clientes podem recorrer aos canais virtuais do grupo ou às lojas de atendimento até 30 de dezembro. Entre as condições oferecidas estão a isenção de juros e correções, além da possibilidade de parcelamento sem entrada, em até 21 vezes no cartão de crédito. Para famílias beneficiárias da Tarifa Social de Energia Elétrica, do governo federal, há ainda a possibilidade de parcelamento em até 60 vezes, conforme as condições da negociação. Os débitos podem ser negociados pelos diferentes canais de atendimento da EDP, como EDP Online, agências ",
-  "numeros": [
-   {
-    "valor": "100%",
-    "rotulo": "desconto máximo de encargos"
-   },
-   {
-    "valor": "36 vezes",
-    "rotulo": "parcelamento máximo sem juros"
-   },
-   {
-    "valor": "31 de dezembro",
-    "rotulo": "prazo para renegociação"
-   }
-  ],
-  "fonte": "Mercado & Consumo",
-  "categoria": "Consumo",
-  "publico": [
-   "Empresários",
-   "Comércio local",
-   "Prestadores de serviço",
-   "Profissionais liberais"
-  ],
-  "dor": "aumento de dívidas e cortes de energia",
-  "angulo": "Com a renegociação de dívidas, empresários podem entender a importância de se manterem à frente nas contas e na gestão financeira, evitando surpresas desagradáveis.",
-  "gancho": "Aproveite os *descontos de renegociação*!",
-  "ideias": [
-   "Como evitar a negativação de dívidas",
-   "Parcelamento de energia: suas opções",
-   "Descontos especiais para consumidores de energia"
-  ],
-  "formatos": [
-   "Carrossel",
-   "Reels"
-  ],
-  "cena": "funil",
-  "potencial": 4,
-  "status": "nova",
-  "coletadoEm": "2026-11-30T19:58:08-03:00",
-  "url": "https://mercadoeconsumo.com.br/30/11/2026/economia/distribuidoras-de-energia-oferecem-descontos-para-renegociar-dividas/",
-  "publicadoEm": "2026-11-30T14:57:25-03:00",
-  "data": "2026-11-30",
-  "id": "2026-11-30-vpr-02"
- },
- {
-  "segmento": "vpr",
-  "titulo": "TikTok supera Google em compras online entre jovens",
-  "resumo": "Pesquisa revela que 22,6% dos brasileiros entre 16 e 24 anos iniciam compras no TikTok, superando os 13% que começam no Google.",
-  "fatos": [
-   "22,6% dos jovens de 16 a 24 anos começam compras no TikTok.",
-   "Apenas 13% dos jovens nessa faixa etária iniciam compras pelo Google.",
-   "Os dados são da pesquisa State of the Search Brasil 7.",
-   "Entre 30 e 45 anos, 5,5% usam TikTok, enquanto 25,8% usam Google.",
-   "Entre 50 anos ou mais, apenas 1,4% iniciam compras no TikTok.",
-   "49,5% dos jovens usam TikTok para pesquisas de compras.",
-   "A pesquisa incluiu 4.327 entrevistas entre 10 de julho e 13 de agosto de 2026."
-  ],
-  "explicacao": [
-   "A pesquisa indica uma mudança significativa no comportamento de compra dos jovens brasileiros, que estão migrando para plataformas como o TikTok.",
-   "Essa tendência ressalta a importância das redes sociais como canais de venda, especialmente entre as gerações mais novas.",
-   "Empresas podem perder vendas significativas se não adaptarem suas estratégias de marketing digital para incluir essas novas plataformas."
-  ],
-  "materia": "Cerca de um em cada cinco brasileiros de 16 a 24 anos, ou 22,6%, começou suas últimas compras no celular pesquisando pelo TikTok. A rede social da Bytedance supera o Google , apontado como porta de entrada para compras por 13% dos jovens nessa idade. Os dados fazem parte da pesquisa State of the Search Brasil 7 , realizada pela agência de SEO especializada em GEO Hedgehog Digital, em parceria com a Opinion Box. No grupo de 30 a 45 anos, apenas 5,5% declaram ter iniciado uma compra no smartphone a partir de busca no TikTok. Nessa faixa etária, o Google lidera com folga, apontado por 25,8%. Entre os brasileiros com 50 anos ou mais, somente 1,4% tem o costume de iniciar suas compras pelo TikTok, enquanto 27,2% o fazem pelo Google e 23,6%, pelos marketplaces nacionais. A pesquisa informa ainda que quase a metade dos jovens de 16 a 24 anos (49,5%) usam o TikTok para pesquisar no smartphone, enquanto apenas 12,2% dos brasileiros com 50 anos ou mais têm esse hábito. Há também uma diferença na análise por gênero: 37,9% das mulheres buscam no TikTok, contra 21,6% dos homens. A pesquisa realizou 4.327 entrevistas online entre 10 de julho e 13 de agosto de 2026, com brasileiros com 16 anos ou mais. A margem de erro é de 1,4 ponto percentual. Receba gratuitamente a newsletter do Mobile Time e fique bem informado sobre tecnologia móvel e negócios. Cadastre-se aqui! As ilustrações das matérias são produzidas por Mobile Time com IA As principais notícias da indústria móvel, de segunda a sexta, no seu email. Para mais informações sobre a coleta e uso dos dados no Mobile Time, consulte nossa Política de Privacidade",
-  "numeros": [
-   {
-    "valor": "22,6%",
-    "rotulo": "compras iniciadas no TikTok por jovens"
-   },
-   {
-    "valor": "13%",
-    "rotulo": "compras iniciadas no Google por jovens"
-   },
-   {
-    "valor": "5,5%",
-    "rotulo": "uso do TikTok por faixas etárias de 30 a 45 anos"
-   },
-   {
-    "valor": "1,4%",
-    "rotulo": "uso do TikTok por faixas etárias de 50 anos ou mais"
-   },
-   {
-    "valor": "49,5%",
-    "rotulo": "jovens que usam TikTok para pesquisas"
-   },
-   {
-    "valor": "4.327",
-    "rotulo": "entrevistas realizadas na pesquisa"
-   }
-  ],
-  "fonte": "Mobile Time",
-  "categoria": "Consumo",
-  "publico": [
-   "Empresários",
-   "Comércio local",
-   "Prestadores de serviço"
-  ],
-  "dor": "perder vendas para concorrentes mais atualizados",
-  "angulo": "A mudança no comportamento de compra exige que os empresários repensem suas estratégias digitais e explorem as redes sociais como canais de vendas.",
-  "gancho": "TikTok: *a nova vitrine digital*",
-  "ideias": [
-   "Como o TikTok impacta vendas?",
-   "Aposte no TikTok para o seu negócio!",
-   "Jovens no TikTok: a nova realidade de compras"
-  ],
-  "formatos": [
-   "Carrossel",
-   "Reels"
-  ],
-  "cena": "celular",
-  "potencial": 5,
-  "status": "nova",
-  "coletadoEm": "2026-11-30T19:58:08-03:00",
-  "url": "https://www.mobiletime.com.br/noticias/30/11/2026/tiktok-supera-google/",
-  "publicadoEm": "2026-11-30T16:30:49-03:00",
-  "data": "2026-11-30",
-  "id": "2026-11-30-vpr-01"
- },
- {
-  "segmento": "trader",
-  "titulo": "Fim da escala 6x1 pode mudar sua rotina",
-  "resumo": "O Ministério do Trabalho está prestes a publicar portarias relacionadas ao término da escala 6x1, impactando a rotina de muitos trabalhadores. Isso pode trazer novas oportunidades e desafios no emprego.",
-  "fatos": [
-   "O Ministério do Trabalho anunciou a publicação de novas portarias sobre a escala 6x1.",
-   "As mudanças estão previstas para serem divulgadas até quarta-feira.",
-   "Essa alteração pode afetar diretamente muitos trabalhadores que vivem sob esse regime."
-  ],
-  "explicacao": [
-   "A escala 6x1 é uma configuração de trabalho comum em diversos setores.",
-   "O fim deste regime pode abrir espaço para modelos mais flexíveis e adaptados às necessidades do mercado.",
-   "Trabalhadores devem estar preparados para novas realidades e oportunidades no ambiente de trabalho."
-  ],
-  "materia": "",
-  "numeros": [],
-  "fonte": "Portal VV8",
-  "categoria": "Emprego e renda",
-  "publico": [
-   "CLT",
-   "Autônomos",
-   "Jovens"
-  ],
-  "dor": "temor de perder a segurança financeira com novas mudanças",
-  "angulo": "Aprender sobre o mercado financeiro pode proporcionar alternativas ao emprego tradicional, trazendo mais liberdade e potencial de ganhos.",
-  "gancho": "Novo regime de trabalho: *o que muda para você?*",
-  "ideias": [
-   "Fim da escala 6x1: o que esperar?",
-   "Mudanças na agenda de trabalho: prepare-se!",
-   "Como a nova portaria pode impactar sua renda?"
-  ],
-  "formatos": [
-   "Carrossel",
-   "Reels",
-   "Stories"
-  ],
-  "cena": "calendario",
-  "potencial": 4,
-  "status": "nova",
-  "coletadoEm": "2026-11-30T19:58:08-03:00",
-  "url": "https://portalvv8.com.br/noticia/88398/ministerio-do-trabalho-preve-publicacao-de-portarias-sobre-fim-da-escala-6x1-ate-quarta-feira",
-  "publicadoEm": "2026-11-30T16:57:15-03:00",
-  "data": "2026-11-30",
-  "id": "2026-11-30-trader-05"
- },
- {
-  "segmento": "trader",
-  "titulo": "Novas regras de jornada podem impactar seu trabalho",
-  "resumo": "O governo estabeleceu prazos e novas regras para a jornada de trabalho, que promete afetar empresas e funcionários. É hora de se adaptar e pensar em novas fontes de renda.",
-  "fatos": [
-   "As empresas têm até 15 de janeiro de 2027 para atualizar jornadas no eSocial.",
-   "As novas regras começam a valer em 16 de dezembro deste ano.",
-   "O limite da jornada semanal cai de 44 para 42 horas na primeira etapa.",
-   "Os trabalhadores terão direito a dois dias de descanso remunerado por semana.",
-   "Em 16 de dezembro de 2027, a jornada será reduzida para 40 horas semanais."
-  ],
-  "explicacao": [
-   "Essas mudanças visam aumentar a qualidade de vida dos trabalhadores, reduzindo a carga horária e garantindo mais dias de descanso.",
-   "Para os empresários, é essencial adequar-se às novas regras no prazo estabelecido, evitando multas e complicações legais.",
-   "Decisões como essa afetam diretamente o cotidiano laboral, criando oportunidades para quem busca alternativas de renda no mercado financeiro."
-  ],
-  "materia": "Governo estabelece prazo para empresas atualizarem jornadas após fim da escala 6x1 Por: Metro1 no dia 30 de novembro de 2026 às 17:17 Atualizado: no dia 30 de novembro de 2026 às 17:56 As empresas terão até 15 de janeiro de 2027 para atualizar no eSocial as informações sobre a jornada de trabalho dos funcionários. Os novos códigos para registrar as escalas estarão disponíveis a partir desta terça-feira (1º). As mudanças começam a valer em 16 de dezembro deste ano. Na primeira etapa, o limite da jornada semanal cai de 44 para 42 horas, e os trabalhadores passam a ter direito a dois dias de descanso remunerado por semana. A previsão é que a carga horária seja reduzida novamente em 16 de dezembro de 2027, quando passará a ser de 40 horas semanais. A mudança não poderá resultar em redução salarial. A nova regra também permite que acordos e convenções coletivas estabeleçam uma distribuição diferente dos dias de folga ao longo do mês. Nesse caso, deverá ser mantida a média de dois dias de descanso por semana, além de pelo menos uma folga a cada seis dias trabalhados consecutivamente. Para quem trabalha em turnos ininterruptos de revezamento, a jornada será de seis horas por dia, salvo quando houver negociação coletiva para estabelecer outro horário. Já na escala 12x36, a compensação ou o pagamento de horas extras será necessário quando a média mensal de trabalho ultrapassar o limite semanal previsto na Constituição. As mudanças também valem para quem já trabalha até 40 horas por semana. Esses funcionários passam a ter direito aos dois dias de descanso remunerado, e as empresas deverão atualizar os dados dos contratos no eSocial. Nos primeiros 90 dias de cada etapa, a fiscalização do trabalho seguirá o modelo de dupla visita. Nesse período, os auditores deverão orientar as empresas antes de aplicar penalidades, nos casos em que esse procedimento se aplica. O prazo será contado separadamente: a partir de 16 de dezembro de 2026, na primeira etapa, e de 16 de dezembro de 2027, quando a jornada máxima semanal será reduzida de 42 para 40 horas. 📲 Clique aqui para fazer parte do novo canal da Metropole no WhatsApp.",
-  "numeros": [
-   {
-    "valor": "44 para 42 horas",
-    "rotulo": "redução da carga horária semanal"
-   },
-   {
-    "valor": "2",
-    "rotulo": "dias de descanso por semana"
-   }
-  ],
-  "fonte": "Rádio Metrópole",
-  "categoria": "Trabalho",
-  "publico": [
-   "CLT",
-   "Autônomos",
-   "Profissionais liberais"
-  ],
-  "dor": "receio de adaptação às novas regras e impacto no salário",
-  "angulo": "Conhecer o mercado financeiro pode ser uma alternativa viável e lucrativa para se adaptar a mudanças trabalhistas e garantir renda sem amarras.",
-  "gancho": "Mudanças na jornada de trabalho *afetam seu orçamento*!",
-  "ideias": [
-   "Como as novas regras trabalham a seu favor?",
-   "Prepare-se para a nova jornada de trabalho!",
-   "O impacto das mudanças trabalhistas na sua renda"
-  ],
-  "formatos": [
-   "Carrossel",
-   "Reels",
-   "Stories"
-  ],
-  "cena": "calendario",
-  "potencial": 4,
-  "status": "nova",
-  "coletadoEm": "2026-11-30T19:58:08-03:00",
-  "url": "https://www.metro1.com.br/noticias/brasil/192196,governo-vai-monitorar-adaptacao-de-empresas-as-novas-regras-do-fim-da-escala-6x1",
-  "publicadoEm": "2026-11-30T17:17:00-03:00",
-  "data": "2026-11-30",
-  "id": "2026-11-30-trader-04"
- },
- {
-  "segmento": "trader",
-  "titulo": "Aumentar preços é a saída para 87% dos restaurantes",
-  "resumo": "Devido ao fim da escala 6x1, a maioria dos bares e restaurantes enfrentará um aumento nos custos e poderá repassar isso aos clientes. A adaptação à nova regra é urgente.",
-  "fatos": [
-   "87% dos bares e restaurantes precisam aumentar os preços por causa do fim da escala 6x1.",
-   "A nova jornada máxima de trabalho de 42 horas começa em 16 de dezembro.",
-   "Os empreendedores estão enfrentando um aumento de 20% no custo da folha de salários.",
-   "66% dos empreendedores planejam reorganizar a equipe para equilibrar as contas.",
-   "49% dos estabelecimentos pretendem reajustar os preços imediatamente, com aumentos potenciais entre 5% e 20%."
-  ],
-  "explicacao": [
-   "A alteração na escala trabalhista impacta diretamente nos custos operacionais, forçando os empreendedores a considerarem aumentar os preços.",
-   "O contexto econômico já é complicado, com muitos estabelecimentos sem reajuste de preços nos últimos 12 meses.",
-   "Os donos de restaurantes estão preocupados em não perder clientes, tendo que encontrar um equilíbrio entre cobertura de custos e manutenção da demanda."
-  ],
-  "materia": "Empreendedores veem reajuste de preços como necessidade, mas têm dificuldade pelo receio de penalizar a demanda Quem gosta de almoçar e jantar fora de casa ou ir a um bar no fim de semana com os amigos pode preparar o bolso. Esse tipo de programa pode ficar mais caro nos próximos meses. Isso porque, segundo a Associação Brasileira de Bares e Restaurantes (Abrasel) , 87% dos estabelecimentos consideram necessário aumentar os preços dos produtos por um motivo: o fim da escala 6x1 . Empreendedores de todo o país têm pouco mais de duas semanas para ajustar a operação às novas regras trabalhistas. A partir de 16 de dezembro, a jornada semanal máxima permitida passa a ser de 42 horas, e empresários do setor têm avaliado alternativas para remanejar o quadro de funcionários e equilibrar as contas. “O setor vai enfrentar um aumento de 20% no custo da folha de salários, além dos reajustes que os fornecedores já estão fazendo. O empresário não tem mais como apertar a margem, e boa parte desse custo vai para o preço do prato”, afirma Paulo Solmucci, presidente da Abrasel. Apesar de a maioria dos empreendedores considerar o aumento de preços necessário , essa não é a única medida apontada para se adaptar às mudanças. Para 66% dos empreendedores, a solução será a reorganização da equipe com o quadro de funcionários que já têm. Ele estragava os próprios tênis ao lavá-los e criou uma franquia de lavanderia de calçados que deve faturar R$ 38 milhões Empresas têm até esta segunda para pagar 1ª parcela do décimo terceiro Neste caso, diferentes escalas de trabalho podem ser adotadas, inclusive combinando alternativas, segundo a Abrasel: 5x2 (com duas folgas semanais), 4x3 (com três folgas semanais e carga horária diária maior) e 12x36 (trabalho dia sim, dia não). Na reorganização da equipe, a associação também recomenda contratar freelancers em períodos de pico e o treinamento de funcionários para desempenhar mais de uma função. Além disso, cerca de 33% dos estabelecimentos vão diminuir os dias ou horários de funcionamento. Por exemplo, bares e restaurantes que abrem de segunda-feira podem optar por fechar nesse dia. Ou, então, se funcionam até a madrugada, tendem a encerrar um pouco mais cedo. Já o reajuste de preços está nos planos imediatos de 49%, e 30% vão investir em tecnologia e automação. Embora o aumento dos preços pareça como uma das principais saídas para compensar os custos da nova jornada, essa não deve ser uma decisão tão simples. Mesmo sem o fim da escala 6x1, uma parte considerável dos bares e restaurantes sequer reajustou os preços dos cardápios nos últimos 12 meses de acordo com a inflação. O levantamento da Abrasel mostra que 39% dos estabelecimentos não reajustaram os preços dos cardápios no último ano. Já 24% chegaram a aumentar os valores repassados aos clientes, mais abaixo do IPCA — principal índice de inflação. Um dos motivos para essa falta de reajuste nos últimos meses é o receio de canibalizar a demanda. “Do outro lado do balcão está um consumidor endividado, muitas vezes com o nome negativado. Ele tem pouco espaço no orçamento para absorver preços mais altos. A renda disponível das famílias para o consumo é a menor dos últimos anos”, diz Solmucci. Entre os empresários que pretendem elevar os preços por causa da nova escala, cerca de 68% projeta aumentos entre 5% e 15%. Já 11% estimam um reajuste entre 15% e 20%. O problema, segundo a Abrasel, é que essa mudança ocorre em um momento já difícil para o setor. Em outubro, somente 40% das empresas operaram com lucro. Outras 38% registraram equilíbrio financeiro e 22% fecharam o mês no prejuízo. Além disso, 38% dos estabelecimentos afirmam possuir algum tipo de pagamento em atraso, principalmente impostos federais e estaduais. Parte também relata débitos bancários e encargos trabalhistas. Com todos os desafios econômicos somados às adaptações do fim da 6x1, empreendedores do setor se mostram desanimados, mostra o levantamento. Metade dos empresários tem dúvidas sobre o futu",
-  "numeros": [
-   {
-    "valor": "20%",
-    "rotulo": "aumento no custo da folha de salários"
-   },
-   {
-    "valor": "68%",
-    "rotulo": "empresários que projetam aumentos de preços de 5% a 15%"
-   },
-   {
-    "valor": "11%",
-    "rotulo": "empresários que estimam aumento entre 15% e 20%"
-   }
-  ],
-  "fonte": "Seu Dinheiro",
-  "categoria": "Negócios",
-  "publico": [
-   "Empresários",
-   "CLT",
-   "Autônomos"
-  ],
-  "dor": "Aumento de custos e perda de clientes.",
-  "angulo": "Entender o mercado financeiro e suas dinâmicas pode ser a chave para empresários evitarem prejuízos e ampliarem suas rendas sem depender apenas de aumentos de preços.",
-  "gancho": "Prepare-se: *aumentos de preços vêm aí!*",
-  "ideias": [
-   "O impacto do fim da escala 6x1 nos negócios",
-   "Como adaptar seu negócio à nova realidade trabalhista",
-   "Estratégias para manter a receita sem canibalizar a demanda"
-  ],
-  "formatos": [
-   "Carrossel",
-   "Reels",
-   "Stories"
-  ],
-  "cena": "loja",
-  "potencial": 4,
-  "status": "nova",
-  "coletadoEm": "2026-11-30T19:58:08-03:00",
-  "url": "https://www.seudinheiro.com/2026/seu-negocio/conta-nao-fecha-87-dos-bares-e-restaurantes-podem-aumentar-precos-com-o-fim-da-6x1-como-negocios-estao-se-adaptando-giov/",
-  "publicadoEm": "2026-11-30T16:42:00-03:00",
-  "data": "2026-11-30",
-  "id": "2026-11-30-trader-03"
- },
- {
-  "segmento": "trader",
-  "titulo": "Fim da escala 6x1: novas regras em breve",
-  "resumo": "Novas regras sobre o fim da escala 6x1 devem ser divulgadas esta semana. Isso pode impactar a forma de trabalho de muitos profissionais.",
-  "fatos": [
-   "O Ministro do Trabalho e Emprego, Luiz Marinho, anunciou novas portarias de regulamentação.",
-   "As portarias deverão complementar as normas atuais sobre a jornada de trabalho.",
-   "A expectativa é que as regulamentações sejam publicadas ainda esta semana."
-  ],
-  "explicacao": [
-   "O fim da escala 6x1 visa oferecer mais flexibilidade aos trabalhadores, permitindo jornadas mais adequadas às necessidades do setor.",
-   "Essas mudanças poderão afetar diretamente a rotina e o salário de quem trabalha em escalas, aumentando as possibilidades de trabalho.",
-   "À medida que o mercado se adapta, aprender sobre o mercado financeiro se torna essencial para aqueles que buscam mais controle sobre sua renda."
-  ],
-  "materia": "",
-  "numeros": [],
-  "fonte": "Instagram",
-  "categoria": "Emprego e renda",
-  "publico": [
-   "CLT",
-   "Autônomos",
-   "Profissionais liberais",
-   "Jovens"
-  ],
-  "dor": "perda de estabilidade e controle sobre a jornada de trabalho",
-  "angulo": "Com as mudanças no trabalho, é vital desenvolver habilidades que garantam uma renda sem depender da jornada tradicional.",
-  "gancho": "Nova regra pode mudar sua *jornada de trabalho*!",
-  "ideias": [
-   "Prepare-se para a nova jornada de trabalho",
-   "O que muda com o fim da escala 6x1?",
-   "Como lidar com as novas regras de trabalho?"
-  ],
-  "formatos": [
-   "Carrossel",
-   "Reels"
-  ],
-  "cena": "calendario",
-  "potencial": 5,
-  "status": "nova",
-  "coletadoEm": "2026-11-30T19:58:08-03:00",
-  "url": "https://www.instagram.com/p/DgYJGQgvimY/",
-  "publicadoEm": "2026-11-30T16:20:42-03:00",
-  "data": "2026-11-30",
-  "id": "2026-11-30-trader-02"
- },
- {
-  "segmento": "trader",
-  "titulo": "Fim da escala 6x1 pode impactar sua renda",
-  "resumo": "O governo publicará novas portarias para definir as regras do fim da escala 6x1, garantindo dois dias de descanso aos trabalhadores. Medidas específicas também para o setor de telemarketing estão a caminho.",
-  "fatos": [
-   "O ministro do Trabalho, Luiz Marinho, anunciou novas portarias para o fim da escala 6x1.",
-   "As regras devem assegurar dois dias de descanso para todos os funcionários trabalharem ao longo da semana.",
-   "O setor de telemarketing receberá orientações específicas sobre as novas jornadas de trabalho.",
-   "A expectativa é que duas ou três portarias sejam publicadas até 2 de dezembro.",
-   "Trabalhadores com jornadas de 44 horas semanais passarão para 42 horas na primeira etapa, podendo trabalhar mais horas por dia."
-  ],
-  "explicacao": [
-   "A mudança da escala 6x1 visa melhorar a qualidade de vida dos trabalhadores, proporcionando mais tempo livre.",
-   "No telemarketing, as empresas poderão negociar a distribuição das 36 horas semanais em cinco dias, em vez de seis.",
-   "Com a adaptação, trabalhadores com carga semanal de 44 horas podem ter um aumento no tempo diário, mas também assegurar folgas.",
-   "Essas diretrizes objetivam flexibilizar a jornada, mantendo a operacionalidade das atividades."
-  ],
-  "materia": "A declaração foi dada nesta segunda-feira, 30, pelo ministro do Trabalho e Emprego, Luiz Marinho (Valter Campanato/Agência Brasil) Publicado em 30 de novembro de 2026 às 19h05 . O governo publicará novas portarias para orientar a transição do fim da escala 6x1 no Brasil. As regras vão detalhar como empresas devem organizar jornadas de trabalho para garantir dois dias de descanso semanais aos funcionários. O setor de telemarketing será um dos primeiros a receber orientações específicas. O governo deve publicar ainda nesta semana novas portarias para orientar empresas e trabalhadores sobre a implementação do fim da escala 6x1. Uma das medidas, prevista para sair até quarta-feira, 2 de dezembro, será voltada ao setor de telemarketing . A declaração foi dada nesta segunda-feira, 30, pelo ministro do Trabalho e Emprego, Luiz Marinho. Segundo o ministro, a expectativa é que sejam publicadas \"duas ou três\" portarias, embora a quantidade ainda não esteja definida. As regras devem esclarecer como as empresas poderão organizar as jornadas ao longo da semana para assegurar dois dias de descanso aos funcionários. Marinho explicou que categorias que já trabalham menos de 40 horas semanais, como jornalistas e operadores de telemarketing, não terão redução obrigatória da carga horária. No entanto, quem ainda trabalha seis dias por semana precisará adaptar a escala para garantir a segunda folga. \"Jornada de trabalho, quem trabalha menos de 40 horas não tem nada a adequar. Mas, se você trabalha seis dias por semana, tem, sim, que adequar a escala de jornada para conceder a segunda folga\", disse. No telemarketing , setor cuja jornada semanal é de 36 horas, as empresas poderão negociar, por meio de acordos coletivos, a distribuição das horas de trabalho em cinco dias, em vez de seis. Para isso, será possível ampliar a jornada diária. Marinho destacou que a atividade exige atenção específica por envolver serviços que precisam funcionar também aos fins de semana e feriados. O ministro citou ainda a possibilidade de uma futura redução da jornada semanal da categoria para 30 horas, com seis horas diárias distribuídas em cinco dias. A mudança, porém, não foi anunciada oficialmente. A compensação de horas também poderá ser adotada por trabalhadores cuja jornada semanal passará de 44 para 42 horas nesta primeira etapa. Com acordo coletivo, eles poderão cumprir oito horas e 24 minutos por dia para assegurar os dois dias de descanso na semana. Além das portarias, o governo começará a atualizar o eSocial nesta terça-feira, 1º de dezembro. O sistema utilizado pelas empresas para enviar informações trabalhistas passará a exigir o registro da carga horária semanal dos funcionários e da quantidade de dias de descanso concedidos. O preenchimento dos dados será obrigatório. Veja as vacinas para idosos recomendadas depois dos 50, quais estão no SUS, quem toma a vacina da pneumonia de graça e quanto custam as outras Investigação aponta o dono do extinto Banco Master como líder da estrutura criminosa, que teria atuado entre agosto de 2021 e maior de 2026; cinco policiais federais estão entre os indiciados Início de dezembro será marcado por instabilidade em boa parte do país Governador de São Paulo defendeu padrões sanitários do agro brasileiro e pediu remoção de barreiras ao acordo Mercosul-UE; embaixador citou \"equidade\" em normas europeias",
-  "numeros": [
-   {
-    "valor": "36",
-    "rotulo": "horas semanais do telemarketing"
-   },
-   {
-    "valor": "44 para 42",
-    "rotulo": "redução da carga horária semanal"
-   }
-  ],
-  "fonte": "Exame",
-  "categoria": "Emprego e renda",
-  "publico": [
-   "CLT",
-   "Profissionais liberais",
-   "Autônomos",
-   "Jovens"
-  ],
-  "dor": "perda de renda ou condições de trabalho adequadas",
-  "angulo": "Entender como as novas regras podem afetar sua rotina de trabalho é crucial. Aprender a investir pode garantir alternativas financeiras sem depender exclusivamente do salário.",
-  "gancho": "Vem aí o *fim da escala 6x1*!",
-  "ideias": [
-   "Como o fim da 6x1 pode mudar seu trabalho?",
-   "Novas regras vão impactar suas folgas.",
-   "Prepare-se: mudanças nas jornadas de trabalho!"
-  ],
-  "formatos": [
-   "Carrossel",
-   "Reels",
-   "Stories"
-  ],
-  "cena": "calendario",
-  "potencial": 5,
-  "status": "nova",
-  "coletadoEm": "2026-11-30T19:58:08-03:00",
-  "url": "https://exame.com/brasil/fim-da-6x1-governo-vai-publicar-novas-portarias-nesta-semana-que-incluem-regras-para-telemarketing/",
-  "publicadoEm": "2026-11-30T16:05:06-03:00",
-  "data": "2026-11-30",
-  "id": "2026-11-30-trader-01"
  }
 ]
