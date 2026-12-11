@@ -1,15 +1,14 @@
 {
  "trader": {
-  "ultimaColeta": "2026-12-10T07:02:26-03:00",
-  "novas": 4,
+  "ultimaColeta": "2026-12-10T23:56:28-03:00",
+  "novas": 6,
   "atualizadas": 0,
   "status": "ok",
-  "mensagem": "4 pauta(s) nova(s): Aumento de impostos pode agravar custo do financiamento imobiliário; Mudanças fiscais e seu impacto no bolso dos brasileiros; Fim da escala 6x1: mudanças impactam trabalhadores.",
-  "falhas": [
-   "Google Notícias 'desemprego IBGE' (HTTPError)"
-  ],
+  "mensagem": "6 pauta(s) nova(s): Novo imposto pode impactar seu bolso diretamente; Nova taxação pode impactar seu bolso em 2027; Taxa para turistas no Rio: impacto no bolso.",
+  "falhas": [],
   "manual": false,
   "historico": [
+   "2026-12-10T23:56:28-03:00",
    "2026-12-10T07:02:26-03:00",
    "2026-12-10T03:02:20-03:00",
    "2026-12-09T21:24:30-03:00",
@@ -20,22 +19,19 @@
    "2026-12-08T01:45:19-03:00",
    "2026-12-07T20:25:20-03:00",
    "2026-12-06T23:55:53-03:00",
-   "2026-12-06T19:33:58-03:00",
-   "2026-12-06T15:20:25-03:00"
+   "2026-12-06T19:33:58-03:00"
   ]
  },
  "vpr": {
-  "ultimaColeta": "2026-12-10T07:02:26-03:00",
-  "novas": 4,
+  "ultimaColeta": "2026-12-10T23:56:28-03:00",
+  "novas": 9,
   "atualizadas": 0,
   "status": "ok",
-  "mensagem": "4 pauta(s) nova(s): Novo imposto digital pode afetar negócios locais; Taxação de streamings: impacto nos negócios digitais; Mudanças fiscais exigem preparação imediata das empresas.",
-  "falhas": [
-   "Google Notícias 'TikTok Shop' (HTTPError)",
-   "Google Notícias 'varejo vendas pesquisa' (HTTPError)"
-  ],
+  "mensagem": "9 pauta(s) nova(s): Imposto sobre Big Techs pode impactar seus negócios; Senado muda regras de taxação e empresas precisam se adaptar; A nova IA que transforma estratégias de marketing para empresários.",
+  "falhas": [],
   "manual": false,
   "historico": [
+   "2026-12-10T23:56:28-03:00",
    "2026-12-10T07:02:26-03:00",
    "2026-12-10T03:02:20-03:00",
    "2026-12-09T21:24:30-03:00",
@@ -46,8 +42,7 @@
    "2026-12-08T01:45:19-03:00",
    "2026-12-07T20:25:20-03:00",
    "2026-12-06T23:55:53-03:00",
-   "2026-12-06T19:33:58-03:00",
-   "2026-12-06T15:20:25-03:00"
+   "2026-12-06T19:33:58-03:00"
   ]
  }
 }
