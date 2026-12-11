@@ -1,13 +1,14 @@
 {
  "trader": {
-  "ultimaColeta": "2026-12-11T04:53:33-03:00",
+  "ultimaColeta": "2026-12-11T08:13:29-03:00",
   "novas": 6,
   "atualizadas": 0,
   "status": "ok",
-  "mensagem": "6 pauta(s) nova(s): Fim da isenção de IR para títulos começa em 2027; Cobranças na Amazônia impactam transporte e negócios locais; Aumento de tributos impacta o mercado financeiro.",
+  "mensagem": "6 pauta(s) nova(s): Novas regras da nota fiscal impactam serviços tributários; Fundos imobiliários enfrentam nova taxação de 5%; Taxação impacta bolso de autônomos e empresários.",
   "falhas": [],
   "manual": false,
   "historico": [
+   "2026-12-11T08:13:29-03:00",
    "2026-12-11T04:53:33-03:00",
    "2026-12-10T23:56:28-03:00",
    "2026-12-10T07:02:26-03:00",
@@ -18,19 +19,19 @@
    "2026-12-08T18:37:04-03:00",
    "2026-12-08T04:19:49-03:00",
    "2026-12-08T01:45:19-03:00",
-   "2026-12-07T20:25:20-03:00",
-   "2026-12-06T23:55:53-03:00"
+   "2026-12-07T20:25:20-03:00"
   ]
  },
  "vpr": {
-  "ultimaColeta": "2026-12-11T04:53:33-03:00",
-  "novas": 4,
+  "ultimaColeta": "2026-12-11T08:13:29-03:00",
+  "novas": 6,
   "atualizadas": 0,
   "status": "ok",
-  "mensagem": "4 pauta(s) nova(s): Big techs agora enfrentam nova taxa que pode impactar seu negócio; Sua empresa precisa de IA para não ficar para trás; Varejo enfrenta pior novembro desde a pandemia.",
+  "mensagem": "6 pauta(s) nova(s): Nova taxação digital: impacto nas empresas e preços; TikTok precisa mudar classificação etária; entenda o impacto; Entenda como jovens moldam algoritmos de redes sociais.",
   "falhas": [],
   "manual": false,
   "historico": [
+   "2026-12-11T08:13:29-03:00",
    "2026-12-11T04:53:33-03:00",
    "2026-12-10T23:56:28-03:00",
    "2026-12-10T07:02:26-03:00",
@@ -41,8 +42,7 @@
    "2026-12-08T18:37:04-03:00",
    "2026-12-08T04:19:49-03:00",
    "2026-12-08T01:45:19-03:00",
-   "2026-12-07T20:25:20-03:00",
-   "2026-12-06T23:55:53-03:00"
+   "2026-12-07T20:25:20-03:00"
   ]
  }
 }
