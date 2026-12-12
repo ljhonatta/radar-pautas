@@ -1,13 +1,14 @@
 {
  "trader": {
-  "ultimaColeta": "2026-12-12T04:58:14-03:00",
-  "novas": 9,
+  "ultimaColeta": "2026-12-12T08:34:09-03:00",
+  "novas": 4,
   "atualizadas": 0,
   "status": "ok",
-  "mensagem": "9 pauta(s) nova(s): Sobretaxa de 25% pode apertar indústria automotiva; Indústrias temem novos impostos e pedem adiamento; Adiado início da redução da jornada de trabalho.",
+  "mensagem": "4 pauta(s) nova(s): Adiar fim da escala 6x1 pode impactar seu bolso; Fim da escala 6x1 pode ser adiado; Nova tarifa de energia elétrica pode impactar seu bolso.",
   "falhas": [],
   "manual": false,
   "historico": [
+   "2026-12-12T08:34:09-03:00",
    "2026-12-12T04:58:14-03:00",
    "2026-12-11T23:56:37-03:00",
    "2026-12-11T08:13:29-03:00",
@@ -18,19 +19,19 @@
    "2026-12-09T21:24:30-03:00",
    "2026-12-09T03:15:00-03:00",
    "2026-12-08T22:35:23-03:00",
-   "2026-12-08T18:37:04-03:00",
-   "2026-12-08T04:19:49-03:00"
+   "2026-12-08T18:37:04-03:00"
   ]
  },
  "vpr": {
-  "ultimaColeta": "2026-12-12T04:58:14-03:00",
-  "novas": 7,
+  "ultimaColeta": "2026-12-12T08:34:09-03:00",
+  "novas": 3,
   "atualizadas": 0,
   "status": "ok",
-  "mensagem": "7 pauta(s) nova(s): Como a nova tarifa de energia pode afetar seu negócio; Impacto da perda de clientes da TIM no mercado; Como o download de vídeos do X pode impactar seu negócio.",
+  "mensagem": "3 pauta(s) nova(s): Como uma jovem de 18 anos faturou R$ 40 mil por mês; Natal 2026: otimismo e mudanças no consumo demandam estratégia; Prazo do Simples Nacional prorrogado: você está preparado?.",
   "falhas": [],
   "manual": false,
   "historico": [
+   "2026-12-12T08:34:09-03:00",
    "2026-12-12T04:58:14-03:00",
    "2026-12-11T23:56:37-03:00",
    "2026-12-11T08:13:29-03:00",
@@ -41,8 +42,7 @@
    "2026-12-09T21:24:30-03:00",
    "2026-12-09T03:15:00-03:00",
    "2026-12-08T22:35:23-03:00",
-   "2026-12-08T18:37:04-03:00",
-   "2026-12-08T04:19:49-03:00"
+   "2026-12-08T18:37:04-03:00"
   ]
  }
 }
