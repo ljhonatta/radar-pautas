@@ -1,6 +1,362 @@
 [
  {
   "segmento": "vpr",
+  "titulo": "Itaú investe em IA para renegociar dívidas e auxiliar clientes",
+  "resumo": "A nova ferramenta do Itaú facilita renegociações de dívidas, ajudando clientes a entender e reorganizar suas finanças em um cenário de juros altos. A IA é a chave para essa transformação.",
+  "fatos": [
+   "O Itaú Unibanco lançou funcionalidades de IA para renegociar dívidas.",
+   "A ferramenta é integrada ao aplicativo do banco, chamada ia.i.",
+   "Clientes com dívidas de 15 dias ou mais de atraso podem usar a solução.",
+   "A funcionalidade permite consulta a informações sobre juros, contratos e tempo de atraso.",
+   "O serviço é disponibilizado gradualmente para usuários do ia.i."
+  ],
+  "explicacao": [
+   "Com a alta dos juros, muitas famílias enfrentam dificuldades financeiras.",
+   "A IA ajuda a simplificar a renegociação de dívidas, tornando o processo mais acessível.",
+   "Os clientes podem interagir na plataforma e resolver suas pendências sem complicações.",
+   "O banco busca entender a situação de cada cliente, oferecendo soluções personalizadas.",
+   "Essa iniciativa é um reflexo de como a tecnologia pode melhorar o atendimento ao consumidor."
+  ],
+  "materia": "O Itaú Unibanco vai usar Inteligência Artificial para ajudar os clientes no processo de renegociações de dívidas, em um cenário em que juros restritivos apertam as finanças das famílias no Brasil. O banco l ançou novas funcionalidades de recuperação de crédito na ia.i, o copiloto de IA generativa integrado ao aplicativo da instituição financeira. Com a ferramenta, clientes que tenham dívidas com 15 dias ou mais de atraso podem consultar informações sobre a composição do passivo, juros, contratos e período em atraso. Em uma experiência conversacional, a funcionalidade permite entender o perfil dos compromissos, comparar alternativas elegíveis e concluir a repactuação na mesma jornada. A solução está sendo disponibilizada para usuários com acesso à ia.i e será expandida de maneira gradual. “Na conversa com a ia.i, o cliente explica sua situação com as próprias palavras, tira dúvidas no seu ritmo, e tornamos simples algo que poderia parecer complexo”, afirma o diretor de Estratégia, Ciclo de Vida do Cliente e IA do Itaú, João Araújo. “Com esse contexto, buscamos a melhor solução e a construímos junto com o cliente, validando a cada passo o que de fato faz sentido e cabe na vida do cliente”, acrescenta. O banco também mantém uma ferramenta que promete ajudar o cliente a avançar na recomposição gradual de seu limite. Cada parcela paga em dia pode liberar parte do limite e o progresso é acompanhado pelo aplicativo. Com informações de Estadão Conteúdo (André Marinho) Imagem: Envato Leia diariamente as notícias mais impactantes sobre varejo, consumo, franquias, shopping center e foodservice, entre outros temas, no Brasil e no mundo.",
+  "numeros": [
+   {
+    "valor": "15",
+    "rotulo": "dias de atraso para uso da ferramenta"
+   }
+  ],
+  "fonte": "Mercado & Consumo",
+  "categoria": "Inteligência artificial",
+  "publico": [
+   "Empresários",
+   "Comércio local",
+   "Prestadores de serviço",
+   "Profissionais liberais",
+   "Indústria",
+   "Restaurantes"
+  ],
+  "dor": "perda de clientes por falta de suporte financeiro",
+  "angulo": "Conhecer soluções que já usam IA pode inspirar empresários a adotarem tecnologias essenciais e se manterem competitivos, garantindo melhor atendimento às necessidades dos consumidores.",
+  "gancho": "Como a *IA reorganiza dívidas* de pessoas?",
+  "ideias": [
+   "Itaú transforma renegociação com IA",
+   "Como a IA pode salvar seu negócio?",
+   "O futuro do atendimento financeiro é digital"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "calendario",
+  "potencial": 3,
+  "status": "nova",
+  "coletadoEm": "2026-12-11T23:56:37-03:00",
+  "url": "https://mercadoeconsumo.com.br/11/12/2026/tecnologia/itau-usa-ia-para-renegociar-dividas-e-ampliar-recuperacao-de-credito/",
+  "publicadoEm": "2026-12-11T18:19:19-03:00",
+  "data": "2026-12-11",
+  "id": "2026-12-11-vpr-16"
+ },
+ {
+  "segmento": "vpr",
+  "titulo": "CIDE-Digital pode afetar negócios locais e vendas online",
+  "resumo": "A nova alíquota de 5% sobre serviços digitais pode elevar custos para empresas. Especialistas alertam que isso inibe inovação e afeta principalmente pequenos negócios.",
+  "fatos": [
+   "A Câmara dos Deputados aprovou o projeto de lei 6155/2026, que institui a CIDE-Digital.",
+   "A alíquota fixa de 5% incidirá sobre a receita bruta mensal das grandes plataformas digitais no Brasil.",
+   "Empresas com receita bruta global acima de €750 milhões e faturamento de R$100 milhões no Brasil serão afetadas.",
+   "Google e IAB Brasil criticaram o projeto, apontando que elevará custos e inibirá inovação.",
+   "A proposta foi aprovada sem debate técnico adequado e retorna para sanção presidencial.",
+   "Para o IAB, o impacto na publicidade digital será imediato, afetando pequenas e médias empresas.",
+   "A Abrasel destacou que o novo tributo agrava os custos para bares e restaurantes.",
+   "Especialistas veem esse movimento como parte de uma ofensiva regulatória sobre plataformas digitais."
+  ],
+  "explicacao": [
+   "A criação da CIDE-Digital surge como uma medida de ajuste fiscal voltada para grandes plataformas digitais.",
+   "Com a alíquota elevada, serviços digitais precisam repassar esses custos, afetando os preços para consumidores e empresas.",
+   "Essa mudança ocorre em um contexto de regulação crescente sobre a atividade das big techs no Brasil.",
+   "As pequenas empresas que dependem de serviços digitais já enfrentam desafios de custos, tornando-se mais vulneráveis.",
+   "Os empresários devem se preparar para um mercado onde esses custos serão refletidos nos preços finais."
+  ],
+  "materia": "A Câmara dos Deputados encerrou a votação na noite e madrugada de quinta-feira, 10, para sexta, 11, do projeto de lei 6155/2026 , que trata do ajuste fiscal e da CIDE-Digital (Contribuição de Intervenção no Domínio Econômico sobre Serviços Digitais), tributação voltada às big techs. Não houve alteração da Contribuição e o texto foi enviado à sanção presidencial. Como o Senado fez algumas mudanças – ao todo nove, sendo quatro delas apenas de redação –, o texto voltou à Câmara para ser avaliado pelo relator, o deputado Claudio Cajado (PP-BA). Em sua análise, Cajado defendeu que a Casa votasse pelo PL aprovado na própria Câmara, dois dias antes, sem as alterações do Senado. Os deputados acataram a essencialidade da CIDE-Digital, sem alterações de redução da alíquota. A proposta institui a CIDE-Digital, com alíquota de 5% sobre a receita bruta mensal obtida pelas grandes plataformas com atividades no Brasil. A cobrança será direcionada a empresas que, no ano-calendário anterior, tenham registrado receita bruta global de pelo menos 750 milhões de euros (aproximadamente R$ 4,5 bilhões) e faturamento mínimo de R$ 100 milhões no Brasil com a oferta de serviços digitais sujeitos à contribuição ou com a exploração de dados de pessoas físicas e jurídicas localizadas no território nacional. O projeto enquadra três modalidades de atividade na tributação. A primeira é a exploração da atenção digital, que abrange a veiculação de publicidade ou conteúdo patrocinado e impulsionado em dispositivos de usuários no Brasil. A segunda compreende a intermediação digital de bens, serviços e conteúdos, desde que pelo menos uma das partes envolvidas esteja no país. A terceira é a exploração econômica de dados de titulares brasileiros, independentemente de o contratante do serviço estar no exterior ou de a atividade beneficiar diretamente usuários localizados no Brasil. Para o Google, o PL do ajuste fiscal votado às pressas, sem debate técnico, contraria a Reforma Tributária “e prejudica todo o ecossistema digital do Brasil”, disse a big tech em comunicado enviado a Mobile Time. “Sem esse diálogo, o novo imposto vai encarecer serviços digitais e inibir a inovação no país, afetando empresas de todos os tamanhos, criadores, desenvolvedores e milhões de brasileiros”, prevê. E prossegue: “A proposta também ignora nossos investimentos contínuos na proteção e privacidade dos usuários e no apoio ao jornalismo. Uma medida como essa exige uma discussão transparente e aprofundada no Congresso Nacional.” Para o IAB Brasil (Interactive Advertising Bureau Brasil) os deputados não debateram a matéria e, portanto, a proposta não está madura. “Para o ecossistema de publicidade digital, o impacto é imediato: o custo entra na compra de mídia, percorre a cadeia e chega ao anunciante, sobretudo às pequenas e médias empresas que dependem do digital para vender, e, por fim, ao consumidor”, disse. A instituição defendeu três mudanças na proposta: – redução da alíquota de 5% para 2%. Em lugar nenhum do mundo existe uma tarifa tão alta. A IAB lembra que o Reino Unido cobra 2%, França, Espanha e Itália, 3%. E, neste caso, defende também que eventual aumento da alíquota dependa de avaliação prévia de impacto econômico e respeite a anterioridade anual. – adoção da receita líquida como base de cálculo. A entidade propõe descontar da base os tributos incidentes sobre a operação e os valores repassados a terceiros, como veículos digitais, criadores de conteúdo e empresas de tecnologia. – garantia de transparência sobre a cobrança e a destinação dos recursos. O IAB Brasil defende que o valor da CIDE-Digital seja discriminado nas notas fiscais e nas faturas de mídia, permitindo que anunciantes e consumidores identifiquem o tributo embutido nos preços. A Abrasel também repudiou a nova alíquota de 5% sobre a receita das grandes plataformas digitais. “No delivery de comida, a cobrança incide sobre a comissão que os aplicativos recebem dos restaurantes”, explicou. Para a associação, a “medi",
+  "numeros": [
+   {
+    "valor": "5%",
+    "rotulo": "alíquota da CIDE-Digital"
+   },
+   {
+    "valor": "€750 milhões",
+    "rotulo": "receita bruta global mínima para incidência do imposto"
+   },
+   {
+    "valor": "R$100 milhões",
+    "rotulo": "faturamento mínimo no Brasil"
+   },
+   {
+    "valor": "50%",
+    "rotulo": "peso real do tributo para plataformas de entrega como iFood"
+   }
+  ],
+  "fonte": "Mobile Time",
+  "categoria": "Leis e economia",
+  "publico": [
+   "Empresários",
+   "Comércio local",
+   "Prestadores de serviço"
+  ],
+  "dor": "aumento de custos pode reduzir vendas e lucros",
+  "angulo": "Com a alta de impostos, empresários precisam de estratégias de marketing digital para manter a competitividade e evitar perdas.",
+  "gancho": "CIDE-Digital vai *encarecer serviços digitais*",
+  "ideias": [
+   "Como a CIDE-Digital afeta seu negócio?",
+   "5 dicas para se adaptar à nova realidade tributária",
+   "A importância de investir em marketing digital agora"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "imposto",
+  "potencial": 3,
+  "status": "nova",
+  "coletadoEm": "2026-12-11T23:56:37-03:00",
+  "url": "https://www.mobiletime.com.br/noticias/11/12/2026/cide-digital-aprovada-2/",
+  "publicadoEm": "2026-12-11T17:28:41-03:00",
+  "data": "2026-12-11",
+  "id": "2026-12-11-vpr-15"
+ },
+ {
+  "segmento": "vpr",
+  "titulo": "INPC sob pressão: o impacto no seu negócio",
+  "resumo": "O INPC acumulou 4,89% em 12 meses, refletindo aumento de preços, especialmente de alimentos. Essa inflação influencia diretamente o poder de compra e decisões de consumo.",
+  "fatos": [
+   "O INPC fechou novembro em 0,41%, acumulando 4,89% em 12 meses, subindo de 4,49% em outubro.",
+   "Os produtos alimentícios aumentaram 1,73%, enquanto os não alimentícios caíram 0,02%.",
+   "O INPC é utilizado para reajustar o salário mínimo e benefícios como seguro-desemprego e INSS.",
+   "O salário mínimo atual é de R$ 1.621.",
+   "O INPC reflete o consumo de famílias que ganham até 5 salários mínimos."
+  ],
+  "explicacao": [
+   "A alta no INPC tem relação direta com o aumento dos preços dos alimentos, impactando o poder de compra da população.",
+   "Esse índice é crucial para reajustes salariais, o que significa que empresas precisam estar atentas a essas mudanças.",
+   "A inflação elevada pode diminuir o consumo, afetando as vendas no varejo e pressionando a necessidade de estratégias de marketing."
+  ],
+  "materia": "Pressionado pelo preço dos alimentos, o Índice Nacional de Preços ao Consumidor (INPC) fechou o mês de novembro em 0,41%. Com isso, o acumulado de 12 meses ficou em 4,89%. Em outubro, a inflação de um ano estava em 4,49%. Os dados foram divulgados nesta sexta-feira, 11, pelo Instituto Brasileiro de Geografia e Estatística (IBGE). No mês passado, o grupo dos produtos alimentícios subiu 1,73%, enquanto o dos não alimentícios recuou 0,02%. Reajuste de salários O INPC influencia diretamente a vida de muitos brasileiros, pois o acumulado móvel de 12 meses é utilizado como parâmetro para o reajuste do salário mínimo e em negociações salariais de diversas categorias profissionais ao longo do ano. O salário mínimo, por exemplo, leva o dado de novembro em seu cálculo. O seguro-desemprego, o teto do INSS e o benefício de quem recebe acima do salário mínimo são reajustados com base no resultado do INPC acumulado até dezembro. INPC x IPCA O IBGE também divulgou nesta sexta-feira o Índice Nacional de Preços ao Consumidor Amplo (IPCA), conhecido como inflação oficial, que fechou o mês passado em 0,36% e marca 4,82% em 12 meses. A principal diferença entre os dois índices é que o INPC apura a inflação para as famílias com renda de um a cinco salários mínimos. Já o IPCA leva em conta lares com renda de um a 40 salários mínimos. Atualmente, o mínimo é de R$ 1.621. No INPC são pesquisados preços de 367 produtos e serviços (os chamados subitens), dez a menos que no IPCA. Alimentos com mais representatividade O IBGE confere pesos diferentes aos grupos de preços pesquisados. No INPC, por exemplo, os alimentos representam cerca de 25% do índice, mais que no IPCA (aproximadamente 21%), pois as famílias de menor renda gastam proporcionalmente mais com comida. Na ótica inversa, o preço de passagem de avião pesa menos no INPC do que no IPCA. De acordo com o IBGE, a apuração do INPC “tem por objetivo a correção do poder de compra dos salários, através da mensuração das variações de preços da cesta de consumo da população assalariada com mais baixo rendimento”. A coleta de preços é feita em dez regiões metropolitanas: Belém, Fortaleza, Recife, Salvador, Belo Horizonte, Vitória, Rio de Janeiro, São Paulo, Curitiba e Porto Alegre. A coleta também é feita em Brasília, Goiânia, Campo Grande, Rio Branco, São Luís e Aracaju. Com informações de Agência Brasil Imagem: Envato O post Índice que corrige salários, INPC acumula 4,89% em 12 meses apareceu primeiro em Mercado&Consumo .",
+  "numeros": [
+   {
+    "valor": "4,89%",
+    "rotulo": "acúmulo do INPC em 12 meses"
+   },
+   {
+    "valor": "1,73%",
+    "rotulo": "alta nos produtos alimentícios"
+   },
+   {
+    "valor": "R$ 1.621",
+    "rotulo": "salário mínimo atual"
+   }
+  ],
+  "fonte": "Mercado & Consumo",
+  "categoria": "Leis e economia",
+  "publico": [
+   "Empresários",
+   "Comércio local",
+   "Prestadores de serviço",
+   "Profissionais liberais"
+  ],
+  "dor": "vendas em queda e clientes com menos poder de compra",
+  "angulo": "Compreender o impacto da inflação e o INPC é essencial para planejar marketing e ajustar suas estratégias de vendas de forma inteligente.",
+  "gancho": "Impactos do *INPC* no seu negócio",
+  "ideias": [
+   "Como a inflação afeta seus lucros?",
+   "O que o INPC diz sobre o poder de compra?",
+   "Estratégias de vendas em tempos de alta inflação"
+  ],
+  "formatos": [
+   "Reels",
+   "Carrossel",
+   "Stories"
+  ],
+  "cena": "calendario",
+  "potencial": 4,
+  "status": "nova",
+  "coletadoEm": "2026-12-11T23:56:37-03:00",
+  "url": "https://mercadoeconsumo.com.br/11/12/2026/economia/indice-que-corrige-salarios-inpc-acumula-489-em-12-meses/",
+  "publicadoEm": "2026-12-11T14:12:32-03:00",
+  "data": "2026-12-11",
+  "id": "2026-12-11-vpr-14"
+ },
+ {
+  "segmento": "vpr",
+  "titulo": "Cide-digital pode afetar seu negócio e seus lucros",
+  "resumo": "A nova taxação nas big techs pode encarecer serviços e publicidade, impactando negócios locais. Prepare-se para as mudanças no mercado digital.",
+  "fatos": [
+   "A proposta de taxação está aguardando sanção presidencial.",
+   "Empresas como Mercado Livre e Google alertaram sobre os possíveis impactos financeiros.",
+   "Os custos adicionais podem ser repassados a consumidores e comerciantes.",
+   "Impactos esperados incluem aumento nos preços e redução de promoções e cupons.",
+   "Estudos internacionais mostram que o repasse de tributos pode ser de até 100%."
+  ],
+  "explicacao": [
+   "A nova tributação busca taxar serviços de grandes plataformas digitais como Netflix e Uber, que já operam com margens reduzidas.",
+   "Empresas precisariam equilibrar o repasse de custos e a capacidade dos consumidores de absorver os aumentos.",
+   "Isso pode levar a menos ofertas e promoções, afetando diretamente a atratividade do serviço e as vendas.",
+   "A falta de transparência na cobrança pode dificultar a identificação do real motivo do aumento nos preços."
+  ],
+  "materia": "11/12/2026 17h38 • Atualizado 4 horas atrás A proposta de taxação das big techs ainda gera dúvidas sobre o tamanho do impacto para os consumidores, mas economistas ouvidos pelo InfoMoney avaliam que parte da nova cobrança tende a ser repassada ao mercado. O efeito estimado não deve se resumir em reajustes de preços, como aumentos nos valores de publicidade digital e em assinaturas de plataformas online, mas também um número menor de promoções em marketplaces e redução de cupons em aplicativos de entrega. A preocupação ganhou força após a reação das empresas potencialmente atingidas pela medida , que aguarda sanção presidencial. O Mercado Livre afirmou que poderá rever investimentos e contratações caso a proposta seja implementada sem mudanças, além de alertar para possíveis impactos sobre vendedores que utilizam a plataforma. Já o Google criticou a iniciativa, argumentando que a cobrança pode aumentar custos para empresas que dependem de publicidade digital. Entidades do setor também sustentam que parte da tributação tende a ser repassada ao longo da cadeia econômica, alcançando anunciantes, comerciantes e consumidores. Embora o tamanho desse impacto seja motivo de debate, especialistas afirmam que a experiência internacional e a teoria econômica apontam para algum nível de transferência do custo . Inscreva-se gratuitamente e receba em primeira mão a manchete de amanhã do InfoMoney Embora as empresas do setor afirmem que a nova tributação tende a encarecer serviços digitais, economistas avaliam que o efeito sobre os preços não é automático nem uniforme. Para a economista Juliana Inhasz, coordenadora do curso de graduação do Insper, a questão central é que empresas precisam equilibrar o desejo de repassar custos com a capacidade dos consumidores de absorver esses aumentos, para que a demanda pelo produto ou serviço não seja impactada. “Se essa taxação começa a elevar muito o custo de uma assinatura, por exemplo, isso pode levar a cancelamentos, ou seja, a empresa continuará com seus custos, mas passará a ter menos assinantes. Em determinado momento, pode deixar de fazer sentido repassar esse aumento”, afirma. Essa equação vale especialmente para serviços de assinatura, como plataformas de streaming, que já convivem com um mercado cada vez mais competitivo e consumidores mais atentos aos gastos recorrentes. Em vez de simplesmente elevar mensalidades, empresas podem optar por absorver parte dos custos para evitar perda de usuários. Um dos efeitos mais prováveis da tributação pode ocorrer longe das etiquetas e dos reajustes anunciados pelas empresas, na visão de Inhasz. A economista explica que as plataformas digitais, como o Mercado Livre e apps de delivery, construíram parte de seu crescimento apoiadas em cupons, descontos, cashback e subsídios ao frete, e um aumento de custos poderia justamente reduzir o espaço para esse tipo de incentivo. “Quando falamos de plataformas de delivery de comida, por exemplo, estamos falando de agentes internos que já trabalham muito próximos do seu limite de preço, para ganhar volume de vendas. Com uma taxação adicional, essas empresas perdem parte da possibilidade de operar com descontos e subsídios. Talvez o efeito não venha como um aumento de preço direto, mas como uma redução de promoções, cupons e benefícios oferecidos ao consumidor”, afirma. Para João Ricardo Costa Filho, líder do núcleo de economia aplicada do Reglab, plataformas de transporte, delivery e hospedagem – como Uber, iFood, Airbnb e Booking – têm maior capacidade de repassar custos aos consumidores devido ao chamado efeito de rede. Esse fenômeno ocorre quando um serviço se torna mais atrativo à medida que aumenta o número de usuários. Em aplicativos de transporte, por exemplo, mais motoristas significam menor tempo de espera, enquanto mais passageiros atraem novos motoristas. Essa dinâmica pode dificultar a migração para concorrentes e reduzir a sensibilidade dos consumidores aos reajustes. Segundo Costa Filho, estudos internaci",
+  "numeros": [
+   {
+    "valor": "100",
+    "rotulo": "percentual de repasse possível"
+   },
+   {
+    "valor": "2 a 3",
+    "rotulo": "serviços de streaming que o consumidor pode cancelar"
+   }
+  ],
+  "fonte": "InfoMoney",
+  "categoria": "Leis e economia",
+  "publico": [
+   "Empresários",
+   "Comércio local",
+   "Prestadores de serviço",
+   "Profissionais liberais"
+  ],
+  "dor": "Aumento de custos que podem reduzir lucros e ventas.",
+  "angulo": "Entender como a nova taxação pode impactar o custo de seus serviços é essencial. Conheça como melhorar sua presença online e estratégias de marketing mesmo em tempos de mudança.",
+  "gancho": "Descubra como *a nova taxação pode impactar seu negócio*",
+  "ideias": [
+   "Cide-digital: O que muda para seu negócio?",
+   "Preparado para o aumento dos custos?",
+   "Taxação das big techs: impacto no seu comércio?"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "calendario",
+  "potencial": 4,
+  "status": "nova",
+  "coletadoEm": "2026-12-11T23:56:37-03:00",
+  "url": "https://www.infomoney.com.br/minhas-financas/cide-digital-vai-deixar-delivery-netflix-uber-e-outros-servicos-mais-caros-entenda/",
+  "publicadoEm": "2026-12-11T17:38:43-03:00",
+  "data": "2026-12-11",
+  "id": "2026-12-11-vpr-13"
+ },
+ {
+  "segmento": "vpr",
+  "titulo": "O Natal e a necessidade de marketing estratégico para o varejo",
+  "resumo": "O Natal de 2026 promete movimentar R$ 82,9 bilhões, mas a cautela do consumidor exige atenção redobrada do varejo. Entenda como isso impacta suas vendas.",
+  "fatos": [
+   "O Natal de 2026 movimentará cerca de R$ 82,9 bilhões, segundo pesquisa da CNDL e SPC Brasil.",
+   "Esse valor representa uma queda de R$ 2 bilhões em relação à projeção de 2025.",
+   "Cerca de 76% dos consumidores pretendem comprar presentes, totalizando aproximadamente 124,2 milhões de pessoas.",
+   "O gasto médio esperado é de R$ 172 por presente, com os consumidores comprando cerca de quatro itens.",
+   "79% dos consumidores vão comparar preços antes da compra e 57% iniciam a pesquisa com pelo menos 30 dias de antecedência."
+  ],
+  "explicacao": [
+   "A redução na projeção de vendas reflete o aumento da cautela entre os consumidores, que estão cada vez mais atentos aos preços.",
+   "A integração entre estratégias de comunicação digital e ações no ponto de venda é essencial para atender às expectativas dos consumidores.",
+   "Com 66% dos compradores planejando ir às lojas físicas e 50% utilizando o e-commerce, as marcas precisam otimizar sua presença em ambos os canais."
+  ],
+  "materia": "Consumidores mais atentos aos preços e presentes em diferentes canais de compra ampliam a importância do trade marketing e da logística promocional O Natal de 2026 deve movimentar aproximadamente R$ 82,9 bilhões na economia brasileira, segundo levantamento da Confederação Nacional de Dirigentes Lojistas (CNDL) e do Serviço de Proteção ao Crédito (SPC Brasil). O valor representa uma redução de R$ 2 bilhões em relação à projeção de 2025. Apesar do recuo, 76% dos consumidores pretendem comprar presentes, o equivalente a aproximadamente 124,2 milhões de pessoas. O gasto médio previsto é de R$ 172 por presente, com a expectativa de aquisição de quatro itens por consumidor. O comportamento de compra exige atenção das marcas e dos varejistas. A pesquisa aponta que 79% dos consumidores pretendem comparar preços antes de adquirir os presentes, enquanto 57% começam a pesquisar com pelo menos 30 dias de antecedência. As lojas físicas continuam relevantes nesse processo. Segundo o levantamento, 66% dos consumidores pretendem comprar presentes em estabelecimentos físicos, enquanto 50% também planejam realizar compras pela internet. A presença dos dois canais nas intenções de compra amplia a necessidade de integração entre as estratégias de comunicação digital e as ações realizadas nos pontos de venda (PDVs). Com consumidores mais atentos aos preços e às ofertas, materiais de comunicação, displays, ambientações e ativações ganham importância na estratégia comercial das marcas. A execução dessas iniciativas envolve etapas que antecedem o contato com o consumidor, como produção de materiais, armazenagem, montagem de kits, distribuição e acompanhamento das ações em campo. Na avaliação da Mundial Logistics, especializada em logística promocional, a integração dessas atividades com o trade marketing torna-se especialmente relevante em períodos de grande movimentação do varejo, quando diferentes marcas disputam espaço e atenção dos consumidores. A M’One, unidade da Mundial dedicada à atuação no ponto de venda, desenvolve projetos que incluem preparação e distribuição de materiais promocionais, instalação de peças de comunicação, ambientação, auditoria e acompanhamento das campanhas. Em ações de abrangência nacional, realizadas simultaneamente em diferentes estabelecimentos, o uso de tecnologia e dados também permite monitorar a execução, identificar falhas e realizar ajustes durante o período de veiculação. Outro levantamento, realizado pela Confederação Nacional do Comércio de Bens, Serviços e Turismo (CNC), estima que as vendas natalinas alcancem R$ 103,7 bilhões em 2026, com crescimento real de 0,4% em relação ao ano anterior. As projeções da CNC e da CNDL consideram recortes distintos. Enquanto a primeira estima as vendas do varejo no período natalino, a segunda analisa as intenções de compra de presentes dos consumidores. O crescimento moderado projetado pela CNC ocorre em um contexto de juros elevados, endividamento das famílias e maior cautela nas decisões de consumo. Para anunciantes e varejistas, esse cenário amplia a importância da disponibilidade de produtos, da visibilidade das ofertas e da consistência entre a comunicação digital e a experiência nas lojas físicas. A integração entre planejamento de campanha, distribuição de materiais e execução no ponto de venda passa a ser, portanto, um fator relevante na disputa pelas vendas de fim de ano. Aprenda algo novo todos os dias. Assine gratuitamente as newsletters da Adnews.",
+  "numeros": [
+   {
+    "valor": "82,9 bilhões",
+    "rotulo": "movimentação prevista do varejo no Natal"
+   },
+   {
+    "valor": "76%",
+    "rotulo": "percentual de consumidores que planejam comprar presentes"
+   }
+  ],
+  "fonte": "Adnews",
+  "categoria": "Varejo",
+  "publico": [
+   "Empresários",
+   "Comércio local",
+   "Indústria"
+  ],
+  "dor": "perda de vendas por falta de estratégia de marketing",
+  "angulo": "Com consumidores mais cautelosos e comparadores de preços, é fundamental para sua empresa ter um planejamento estratégico que integre online e offline.",
+  "gancho": "O impacto do *Natal na economia*",
+  "ideias": [
+   "Prepare sua marca para o Natal!",
+   "Como o consumidor está mudando suas compras",
+   "Estratégias eficazes para o varejo neste fim de ano"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "loja",
+  "potencial": 4,
+  "status": "nova",
+  "coletadoEm": "2026-12-11T23:56:37-03:00",
+  "url": "https://adnews.com.br/post/natal-deve-movimentar-r-82-9-bilhoes-e-desafia-o-varejo",
+  "publicadoEm": "2026-12-11T14:20:24-03:00",
+  "data": "2026-12-11",
+  "id": "2026-12-11-vpr-12"
+ },
+ {
+  "segmento": "vpr",
+  "titulo": "Como a inflação do INPC impacta seu negócio?",
+  "resumo": "O INPC acumula 4,89% em 12 meses, influenciando salários e poder de compra. Empresários precisam se atentar a esses índices para ajustar suas estratégias de vendas.",
+  "fatos": [
+   "O INPC fechou novembro em 0,41%, acumulando 4,89% em 12 meses.",
+   "Em outubro, a inflação anual estava em 4,49%.",
+   "Produtos alimentícios tiveram alta de 1,73% no INPC.",
+   "O índice é usado para reajuste de salário mínimo e negociações salariais.",
+   "Atualmente, o salário mínimo é de R$ 1.621."
+  ],
+  "explicacao": [
+   "O aumento do INPC reflete o impacto do preço dos alimentos sobre a economia.",
+   "Esse índice é fundamental para o ajuste salarial e reflete diretamente o poder de compra dos consumidores.",
+   "Para empresas, isso significa que podem precisar rever preços e estratégias de marketing para se manter competitivas."
+  ],
+  "materia": "Pressionado pelo preço dos alimentos, o Índice Nacional de Preços ao Consumidor (INPC) fechou o mês de novembro em 0,41%. Com isso, o acumulado de 12 meses ficou em 4,89%. Em outubro, a inflação de um ano estava em 4,49%. Os dados foram divulgados nesta sexta-feira, 11, pelo Instituto Brasileiro de Geografia e Estatística (IBGE). No mês passado, o grupo dos produtos alimentícios subiu 1,73%, enquanto o dos não alimentícios recuou 0,02%. Reajuste de salários O INPC influencia diretamente a vida de muitos brasileiros, pois o acumulado móvel de 12 meses é utilizado como parâmetro para o reajuste do salário mínimo e em negociações salariais de diversas categorias profissionais ao longo do ano. O salário mínimo, por exemplo, leva o dado de novembro em seu cálculo. O seguro-desemprego, o teto do INSS e o benefício de quem recebe acima do salário mínimo são reajustados com base no resultado do INPC acumulado até dezembro. INPC x IPCA O IBGE também divulgou nesta sexta-feira o Índice Nacional de Preços ao Consumidor Amplo (IPCA), conhecido como inflação oficial, que fechou o mês passado em 0,36% e marca 4,82% em 12 meses. A principal diferença entre os dois índices é que o INPC apura a inflação para as famílias com renda de um a cinco salários mínimos. Já o IPCA leva em conta lares com renda de um a 40 salários mínimos. Atualmente, o mínimo é de R$ 1.621. No INPC são pesquisados preços de 367 produtos e serviços (os chamados subitens), dez a menos que no IPCA. Alimentos com mais representatividade O IBGE confere pesos diferentes aos grupos de preços pesquisados. No INPC, por exemplo, os alimentos representam cerca de 25% do índice, mais que no IPCA (aproximadamente 21%), pois as famílias de menor renda gastam proporcionalmente mais com comida. Na ótica inversa, o preço de passagem de avião pesa menos no INPC do que no IPCA. De acordo com o IBGE, a apuração do INPC “tem por objetivo a correção do poder de compra dos salários, através da mensuração das variações de preços da cesta de consumo da população assalariada com mais baixo rendimento”. A coleta de preços é feita em dez regiões metropolitanas: Belém, Fortaleza, Recife, Salvador, Belo Horizonte, Vitória, Rio de Janeiro, São Paulo, Curitiba e Porto Alegre. A coleta também é feita em Brasília, Goiânia, Campo Grande, Rio Branco, São Luís e Aracaju. Com informações de Agência Brasil Imagem: Envato O post Índice que corrige salários, INPC acumula 4,89% em 12 meses apareceu primeiro em Mercado&Consumo .",
+  "numeros": [
+   {
+    "valor": "4,89%",
+    "rotulo": "acumulação de INPC em 12 meses"
+   },
+   {
+    "valor": "1,621",
+    "rotulo": "salário mínimo em R$"
+   }
+  ],
+  "fonte": "Mercado & Consumo",
+  "categoria": "Consumo",
+  "publico": [
+   "Empresários",
+   "Comércio local",
+   "Prestadores de serviço"
+  ],
+  "dor": "Perda de vendas e poder de compra diante da inflação",
+  "angulo": "Entender a influência da inflação permite ajustes estratégicos em produtos e serviços, levando empresários a buscar assessoria em marketing.",
+  "gancho": "O *INPC e seu impacto nos negócios*",
+  "ideias": [
+   "INPC e ajustes de preço: o que saber?",
+   "Como a inflação afeta seu lucro?",
+   "Estratégias de vendas em tempos de inflação"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels"
+  ],
+  "cena": "calendario",
+  "potencial": 5,
+  "status": "nova",
+  "coletadoEm": "2026-12-11T23:56:37-03:00",
+  "url": "https://mercadoeconsumo.com.br/11/12/2026/economia/indice-que-corrige-salarios-inpc-acumula-489-em-12-meses/",
+  "publicadoEm": "2026-12-11T14:12:32-03:00",
+  "data": "2026-12-11",
+  "id": "2026-12-11-vpr-11"
+ },
+ {
+  "segmento": "vpr",
   "titulo": "Axia Energia e os impactos nas vendas e investimentos",
   "resumo": "Operação da Axia Energia pode provocar mudanças significativas no mercado. Entenda como isso afeta empresários e investidores e a importância de acompanhar essas movimentações.",
   "fatos": [
@@ -577,6 +933,289 @@
   "publicadoEm": "2026-12-11T00:42:53-03:00",
   "data": "2026-12-11",
   "id": "2026-12-11-vpr-01"
+ },
+ {
+  "segmento": "trader",
+  "titulo": "Adaptação às novas regras de jornada de trabalho",
+  "resumo": "PGR pede prorrogação do prazo de adaptação à jornada de 42 horas. STF pode decidir sobre o tema em breve, impactando muitos trabalhadores e empresas.",
+  "fatos": [
+   "A PGR solicitou ao STF a prorrogação do prazo para adaptação à jornada de trabalho de 44 para 42 horas semanais, prevista para 16 de dezembro.",
+   "O prazo de dois meses é considerado insuficiente para a reestruturação das escalas de trabalho.",
+   "O julgamento das ações será retomado na próxima segunda-feira, 14.",
+   "Até o momento, o placar está em 4 a 0 a favor da decisão de transição.",
+   "A PGR defende a extensão do prazo para garantir a segurança jurídica e o respeito à autonomia coletiva.",
+   "A nova jornada de 40 horas por semana precisa ser implementada até 16 de dezembro de 2027."
+  ],
+  "explicacao": [
+   "A solicitação da PGR surge pela necessidade das empresas em se adaptarem às novas normas trabalhistas, que exigem reestruturações nas escalas e organização do descanso.",
+   "A questão central é que muitos setores podem enfrentar dificuldades para adequar as operações e garantir os direitos dos trabalhadores dentro do prazo estabelecido.",
+   "Essa situação pode impactar a forma como os trabalhadores se organizam e como os empresários gerenciam suas equipes.",
+   "Uma adaptação eficaz é crucial para evitar conflitos trabalhistas e garantir a continuidade das operações."
+  ],
+  "materia": "Procurador-Geral da República, Paulo Gonet (Antonio Augusto/STF) Publicado em 11 de dezembro de 2026 às 20h08 . A PGR pediu ao STF para prorrogar o prazo de adaptação das empresas à redução da jornada semanal de 44 para 42 horas, atualmente marcada para dezembro. A procuradoria argumenta que o intervalo de dois meses é insuficiente para a reorganização das escalas de trabalho e garantias de descanso. O julgamento das ações sobre o tema será retomado pelo STF na próxima semana. A PGR (Procuradoria-Geral da República) pediu ao STF (Supremo Tribunal Federal) a prorrogação do prazo para que as empresas se adaptem à primeira fase da redução da jornada de trabalho, de 44 para 42 horas semanais, marcada para 16 de dezembro. Em manifestação assinada pelo procurador-geral da República, Paulo Gonet, nesta sexta-feira, 11, a PGR argumentou que o intervalo de dois meses estabelecido pelo Congresso Nacional é insuficiente para a adaptação às novas regras. O STF retoma na próxima segunda-feira, 14, o julgamento das ações que questionam o período de transição. O relator dos dois processos é o ministro Flávio Dino. Antes da interrupção do julgamento, Alexandre de Moraes, Gilmar Mendes e Cármen Lúcia acompanharam Dino na decisão individual que estabeleceu regras para a transição da escala 6x1 para a 5x2. Até o momento, o placar está em 4 a 0. O ministro Luiz Fux chegou a pedir que o caso fosse levado ao plenário, mas desistiu. Na manifestação, a PGR pede que o STF reconheça a “insuficiência do prazo” de dois meses e estabeleça uma nova data comum para três medidas: a exigência do limite de 42 horas semanais, a garantia do segundo repouso semanal remunerado e o fim da validade de cláusulas coletivas incompatíveis com os limites da primeira etapa da reforma. A procuradoria, porém, defende a manutenção de dois pontos da proposta: a possibilidade de antecipar a redução da jornada por meio de negociação coletiva e o prazo final para implementar a jornada de 40 horas semanais, previsto para 16 de dezembro de 2027. Segundo o órgão, a dificuldade de adaptação das empresas é “concreta”. A primeira etapa exige que empregadores de diferentes setores econômicos reorganizem as escalas de trabalho, garantam o segundo dia de descanso semanal e, quando necessário, negociem a distribuição das 42 horas de trabalho ao longo de cinco dias. “A insuficiência do prazo concentra-se na primeira etapa, quando as empresas integrantes de diferentes setores econômicos terão de assegurar o segundo repouso semanal, substituir as escalas incompatíveis e, conforme o caso, negociar a distribuição das quarenta e duas horas de trabalho em cinco dias”, diz um trecho. Para a PGR, o prazo reduzido compromete tanto a implementação das novas regras quanto a realização de negociações coletivas. “A extensão do prazo, nessa perspectiva, não se destina a preservar o regime anterior, mas a assegurar condições para a efetivação da reforma constitucional, com observância da segurança jurídica e respeito à autonomia coletiva”. A PGR argumentou que o intervalo de dois meses estabelecido pelo Congresso Nacional é insuficiente para a adaptação às novas regras, pedindo ao STF que reconheça a insuficiência do prazo. A primeira etapa exige o limite de 42 horas semanais, com a necessidade de garantir o segundo dia de descanso semanal e reorganizar as escalas de trabalho. Antes da interrupção do julgamento, Alexandre de Moraes, Gilmar Mendes e Cármen Lúcia acompanharam o ministro Flávio Dino na decisão individual que estabeleceu regras para a transição. A PGR defende a manutenção do prazo final para implementar a jornada de 40 horas semanais, previsto para 16 de dezembro de 2027. A procuradoria defende a possibilidade de antecipar a redução da jornada por meio de negociação coletiva, mas pede a prorrogação do prazo para a adaptação à primeira fase. Ex-prefeito de São Paulo já comandou a pasta durante o sgundo mandato de Dilma Rousseff Petista vai anunciar uma leva de ministros antes de embarcar para",
+  "numeros": [
+   {
+    "valor": "42",
+    "rotulo": "horas semanais na nova jornada"
+   },
+   {
+    "valor": "16 de dezembro de 2027",
+    "rotulo": "data final para jornada de 40 horas"
+   }
+  ],
+  "fonte": "Exame",
+  "categoria": "Trabalho",
+  "publico": [
+   "CLT",
+   "Autônomos",
+   "Profissionais liberais"
+  ],
+  "dor": "perda de emprego ou aumento de custos operacionais",
+  "angulo": "Aprender sobre o mercado financeiro pode ser a chave para garantir uma renda estável, reduzindo a dependência de regulamentações como essa.",
+  "gancho": "Nova *jornada de trabalho* pode impactar seu bolso",
+  "ideias": [
+   "Impactos da nova jornada de trabalho na sua renda",
+   "Por que a adaptação às novas regras é importante?",
+   "Estratégias para aumentar sua renda na incerteza atual"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "calendario",
+  "potencial": 4,
+  "status": "nova",
+  "coletadoEm": "2026-12-11T23:56:37-03:00",
+  "url": "https://exame.com/brasil/fim-da-escala-6x1-pgr-questiona-prazo-para-reducao-da-jornada-e-pede-adiamento-de-nova-regra/",
+  "publicadoEm": "2026-12-11T17:08:40-03:00",
+  "data": "2026-12-11",
+  "id": "2026-12-11-trader-17"
+ },
+ {
+  "segmento": "trader",
+  "titulo": "Impostos da Uber podem aumentar 95% e afetar motoristas",
+  "resumo": "A combinação da Cide Digital e reforma tributária pode elevar em 95% a carga tributária da Uber, impactando os preços das viagens e a renda dos motoristas.",
+  "fatos": [
+   "A Uber afirma que a nova Cide aprovada vai aumentar a alíquota efetiva em 95%.",
+   "A contribuição, aprovada pelo Congresso, representa um aumento de 45% só nesta nova taxa.",
+   "Desde janeiro de 2023, a Uber já pagou mais de R$ 7 bilhões em tributos no Brasil.",
+   "O aumento de custos se refletirá nos preços das viagens, reduzindo a demanda.",
+   "Mais de 2 milhões de famílias dependem da renda gerada por motoristas que utilizam a plataforma."
+  ],
+  "explicacao": [
+   "A nova Cide Digital foi aprovada dentro de um pacote de ajuste fiscal pelo Congresso.",
+   "Essa alteração aumentará significativamente os impostos que a Uber precisa pagar.",
+   "A consequência será um repasse desses custos para os passageiros, o que pode desestimular a utilização do serviço."
+  ],
+  "materia": "Gostaria de receber as principais notÃ­cias do Brasil e do mundo? Gostaria de receber as principais notÃ­cias do Brasil e do mundo? Acesse seus artigos salvos em Minha Folha , sua Ã¡rea personalizada Acesse os artigos do assunto seguido na Minha Folha , sua Ã¡rea personalizada Gostaria de receber as principais notÃ­cias do Brasil e do mundo? Editado por StÃ©fanie Rigamonti, espaÃ§o cobre os bastidores da economia e de negÃ³cios. Com Luana FranzÃ£o. VocÃª tem 7 acessos por dia para dar de presente. Qualquer pessoa que nÃ£o Ã© assinante poderÃ¡ ler. Assinantes podem liberar 7 acessos por dia para conteÃºdos da Folha. Receba no seu email as informaÃ§Ãµes exclusivas da coluna Painel S.A. A Uber no Brasil diz que a combinaÃ§Ã£o da Cide (ContribuiÃ§Ã£o de IntervenÃ§Ã£o no DomÃ­nio EconÃ´mico) Digital ânova contribuiÃ§Ã£o das big techs aprovada pelo Congresso dentro do pacote de ajuste fiscal â, com a reforma tributÃ¡ria pode aumentar em 95% a alÃ­quota efetiva da empresa, em comparaÃ§Ã£o com as regras atuais. SÃ³ a contribuiÃ§Ã£o aprovada nesta sexta (11) pelo Congresso representaria um aumento de 45%, segundo a Uber. A empresa diz que, desde janeiro de 2023, recolheu mais de R$ 7 bilhÃµes em tributos no Brasil, incluindo IRPJ, CSLL, PIS, Cofins, ISS e outros impostos. A companhia afirma que o aumento de custos com a taxaÃ§Ã£o extra serÃ¡ repassado ao preÃ§o das viagens e resultarÃ¡ em retorno menor aos motoristas. \"O custo adicional da Cide impactarÃ¡ o preÃ§o das viagens, reduzindo a demanda e diminuindo as oportunidades de ganho dos motoristas parceiros. O impacto alcanÃ§a o orÃ§amento dos passageiros e ameaÃ§a a renda de trabalhadores que tÃªm na plataforma uma fonte de receita âuma rede que gera sustento para mais de 2 milhÃµes de famÃ­lias no paÃ­s\", diz a empresa. A Uber diz que a inclusÃ£o da mobilidade em uma contribuiÃ§Ã£o que, a seu ver, Ã© justificada principalmente pelos efeitos das redes sociais desconsidera as caracterÃ­sticas do transporte por aplicativo e suas consequÃªncias para passageiros e motoristas. \"AlÃ©m disso, ao nÃ£o prever qualquer destinaÃ§Ã£o dos recursos captados para o setor, a medida tambÃ©m dificulta os esforÃ§os de construÃ§Ã£o de uma regulamentaÃ§Ã£o que assegure remuneraÃ§Ã£o mÃ­nima e inclusÃ£o previdenciÃ¡ria aos trabalhadores\", completa. A regulaÃ§Ã£o da profissÃ£o dos trabalhadores por aplicativo, que foi uma bandeira do MinistÃ©rio do Trabalho e Emprego do governo Lula, estÃ¡ parada desde o ano passado. LINK PRESENTE: Gostou deste texto? Assinante pode liberar sete acessos gratuitos de qualquer link por dia. Basta clicar no F azul abaixo. VocÃª tem 7 acessos por dia para dar de presente. Qualquer pessoa que nÃ£o Ã© assinante poderÃ¡ ler. Assinantes podem liberar 7 acessos por dia para conteÃºdos da Folha. VocÃª jÃ¡ conhece as vantagens de ser assinante da Folha? AlÃ©m de ter acesso a reportagens e colunas, vocÃª conta com newsletters exclusivas ( conheÃ§a aqui ). TambÃ©m pode baixar nosso aplicativo gratuito na Apple Store ou na Google Play para receber alertas das principais notÃ­cias do dia. A sua assinatura nos ajuda a fazer um jornalismo independente e de qualidade. Obrigado! Mais de 180 reportagens e anÃ¡lises publicadas a cada dia. Um time com mais de 200 colunistas e blogueiros. Um jornalismo profissional que fiscaliza o poder pÃºblico, veicula notÃ­cias proveitosas e inspiradoras, faz contraponto Ã intolerÃ¢ncia das redes sociais e traÃ§a uma linha clara entre verdade e mentira. Quanto custa ajudar a produzir esse conteÃºdo? Petistas eram contra entregar chefia das RelaÃ§Ãµes Institucionais a deputado da outra sigla Senador do PL negociou a medida que destina a totalidade da economia de despesas para a melhoria do resultado das contas pÃºblicas Gonet acolhe parte dos pedidos de entidades do comÃ©rcio e da indÃºstria e diz ao Supremo que perÃ­odo Ã© insuficiente Copyright Folha de S.Paulo. Todos os direitos reservados. Ã proibida a reproduÃ§Ã£o do conteÃºdo desta pÃ¡gina em qua",
+  "numeros": [
+   {
+    "valor": "2 milhões",
+    "rotulo": "famílias impactadas"
+   },
+   {
+    "valor": "R$ 7 bilhões",
+    "rotulo": "impostos pagos pela Uber"
+   }
+  ],
+  "fonte": "Folha Mercado",
+  "categoria": "Impostos",
+  "publico": [
+   "Autônomos",
+   "Profissionais liberais",
+   "CLT"
+  ],
+  "dor": "aumento de impostos reduzindo renda e oportunidades",
+  "angulo": "Aprender sobre o mercado financeiro pode ajudar a lidar com aumentos de custo, garantindo mais liberdade e segurança financeira em tempos de incerteza.",
+  "gancho": "Uber enfrenta *grande aumento de impostos*",
+  "ideias": [
+   "Como a carga tributária afeta sua renda?",
+   "Impacto da nova Cide no transporte por aplicativo",
+   "A importância de diversificar a renda em tempos difíceis"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels"
+  ],
+  "cena": "imposto",
+  "potencial": 4,
+  "status": "nova",
+  "coletadoEm": "2026-12-11T23:56:37-03:00",
+  "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/colunas/painelsa/2026/12/uber-diz-que-cide-e-reforma-vao-elevar-em-95-a-carga-de-impostos-da-empresa.shtml",
+  "publicadoEm": "2026-12-11T17:17:00-03:00",
+  "data": "2026-12-11",
+  "id": "2026-12-11-trader-16"
+ },
+ {
+  "segmento": "trader",
+  "titulo": "Nova portaria altera escala de trabalho e compromete renda",
+  "resumo": "A nova portaria pode impactar diretamente a renda de milhões de trabalhadores, pois muda as regras de compensação de folgas e estabelece novos acordos coletivos.",
+  "fatos": [
+   "A Portaria 2.184/2026 foi publicada pelo Ministério do Trabalho e Emprego (MTE) em 11 de outubro de 2026.",
+   "Ela substitui gradualmente a escala 6x1 pela 5x2, prevendo dois dias de descanso por semana.",
+   "Cerca de 14,8 milhões de trabalhadores na escala 6x1 serão afetados pelas mudanças.",
+   "A norma possibilita negociação de acordos coletivos para compensação de folgas.",
+   "O prazo para implementação e negociação das novas condições é de 180 dias após a emenda constitucional.",
+   "As novas regras também serão analisadas pelo Supremo Tribunal Federal (STF) em 14 e 15 de outubro de 2026."
+  ],
+  "explicacao": [
+   "A portaria busca flexibilizar a jornada de trabalho e garantir a remuneração, mas pode dificultar o planejamento financeiro de quem depende do salário fixo.",
+   "A mudança para a escala 5x2 pode gerar incertezas, já que depender de acordos coletivos pode ser arriscado para muitos trabalhadores.",
+   "Os impactos financeiros podem variar dependendo da capacidade de negociação de cada categoria profissional.",
+   "A regra prioriza a adaptação às condições de trabalho de diferentes setores, mas o processo de transição não é automático."
+  ],
+  "materia": "A cinco dias do fim da escala 6x1, o Ministério do Trabalho e Emprego (MTE) publicou nesta sexta-feira (11) a Portaria 2.184/2026 , que altera as regras de implementação da escala 5 por 2, prevista para substituir gradualmente o modelo 6 por 1. A norma estabelece garantias para trabalhadores remunerados por hora, dia, tarefa ou peça e amplia as possibilidades de compensação dos dias de descanso por meio de acordos coletivos. Assinada pelo ministro Luiz Marinho em edição extraordinária do Diário Oficial da União, a medida modifica duas portarias anteriores e complementa a regulamentação da Emenda Constitucional 141/2026, que prevê dois dias de descanso remunerado por semana e a redução gradual da jornada máxima de trabalho, sem diminuição salarial. Uma das principais mudanças determina que empregados remunerados por hora, dia, tarefa ou peça não tenham redução na remuneração mensal em razão da diminuição da jornada de trabalho. Para garantir esse direito, o valor pago por unidade de trabalho deverá ser ajustado de forma a preservar o rendimento mensal anteriormente recebido. A regra alcança profissionais de diferentes setores, como: Para os trabalhadores avulsos, a portaria também estabelece novos percentuais de cálculo do repouso semanal remunerado: A portaria amplia as possibilidades de compensação de horários e descansos para categorias cujas atividades apresentam condições técnicas ou operacionais específicas. Empresas e sindicatos poderão negociar, por convenção ou acordo coletivo, regimes especiais quando não for possível conceder temporariamente dois dias de descanso na mesma semana. A possibilidade também contempla trabalhadores alojados que precisam permanecer continuamente fora de casa ou de sua base contratual. Nesses casos, a compensação poderá envolver apenas um dos repousos semanais. A regulamentação anterior já previa condições especiais para categorias como motoristas de viagens longas, petroleiros, aquaviários, trabalhadores da mineração em locais remotos e profissionais da aviação. A nova norma estabelece um período de 180 dias, contado a partir da entrada em vigor da emenda constitucional, para que outras categorias negociem regimes de compensação por meio de acordos ou convenções coletivas. A flexibilização, porém, não é automática: depende de negociação entre trabalhadores e empregadores e do cumprimento das condições previstas na regulamentação. A transição para o novo modelo prevê a redução gradual do limite máximo de horas trabalhadas por semana: O modelo 5x2 prevê cinco dias de trabalho e dois de descanso remunerado por semana. Segundo o governo, aproximadamente 14,8 milhões de trabalhadores que atualmente cumprem a escala 6x1 serão diretamente afetados pelas mudanças. A regulamentação busca adaptar a transição às particularidades de diferentes profissões, preservando a remuneração e estabelecendo regras para atividades que exigem regimes especiais de trabalho. As regras de implementação também serão analisadas pelo Supremo Tribunal Federal (STF). O julgamento de quatro ações sobre a transição para o novo regime está previsto para começar na segunda-feira (14), no plenário virtual, sob relatoria do ministro Flávio Dino. A análise deve terminar na terça-feira (15), véspera da entrada em vigor da primeira etapa da redução da jornada.",
+  "numeros": [
+   {
+    "valor": "14,8 milhões",
+    "rotulo": "trabalhadores afetados"
+   },
+   {
+    "valor": "180 dias",
+    "rotulo": "prazo para negociação"
+   }
+  ],
+  "fonte": "Agência Brasil Economia",
+  "categoria": "Trabalho",
+  "publico": [
+   "CLT",
+   "Profissionais liberais",
+   "Autônomos"
+  ],
+  "dor": "a perda de estabilidade financeira diante das mudanças",
+  "angulo": "Com a nova portaria, muitos trabalhadores podem perceber que depender apenas do salário tradicional é arriscado e que aprender sobre o mercado financeiro pode trazer alternativas de renda.",
+  "gancho": "A *nova portaria* pode afetar seu ganho!",
+  "ideias": [
+   "Mudanças na escala de trabalho: o que esperar?",
+   "A nova portaria e seus impacto na renda",
+   "Dependendo só do salário? Veja alternativas!"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "calendario",
+  "potencial": 5,
+  "status": "nova",
+  "coletadoEm": "2026-12-11T23:56:37-03:00",
+  "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/escala-5x2-portaria-estende-compensacao-de-folgas-mais-categorias",
+  "publicadoEm": "2026-12-11T19:30:00-03:00",
+  "data": "2026-12-11",
+  "id": "2026-12-11-trader-15"
+ },
+ {
+  "segmento": "trader",
+  "titulo": "Adiantamento da transição para escala 5x2 em risco",
+  "resumo": "O PGR Paulo Gonet pediu adiamento da transição para o fim da escala 6x1, prevista para 16 de dezembro. A mudança pode impactar empresas e trabalhadores em toda a B3.",
+  "fatos": [
+   "O PGR Paulo Gonet pediu o adiamento da transição para a escala 5x2.",
+   "A mudança estava marcada para começar em 16 de dezembro.",
+   "Gonet concorda parcial com as reclamações de CNC e CNI sobre prazos inadequados.",
+   "A redução da carga horária é de 44 para 42 horas semanais nesse período.",
+   "As confederações argumentam que a implementação coincide com feriados importantes."
+  ],
+  "explicacao": [
+   "A solicitação de adiamento surge em resposta às dificuldades apontadas por entidades de classe.",
+   "A transição para a nova escala demanda negociação sindical e ajustes operacionais.",
+   "A data prevista coincide com o fim do ano, quando as escalas de trabalho já estão definidas."
+  ],
+  "materia": "Gostaria de receber as principais notÃ­cias do Brasil e do mundo? Gostaria de receber as principais notÃ­cias do Brasil e do mundo? Acesse seus artigos salvos em Minha Folha , sua Ã¡rea personalizada Acesse os artigos do assunto seguido na Minha Folha , sua Ã¡rea personalizada Gostaria de receber as principais notÃ­cias do Brasil e do mundo? VocÃª tem 7 acessos por dia para dar de presente. Qualquer pessoa que nÃ£o Ã© assinante poderÃ¡ ler. Assinantes podem liberar 7 acessos por dia para conteÃºdos da Folha. O procurador-geral da RepÃºblica, Paulo Gonet , defendeu nesta sexta-feira (11) o adiamento do inÃ­cio da transiÃ§Ã£o para o fim da escala 6x1 , marcado para a prÃ³xima quarta-feira (16). Em parecer enviado ao STF (Supremo Tribunal Federal), Gonet concorda parcialmente com as aÃ§Ãµes apresentadas pela CNC (ConfederaÃ§Ã£o Nacional do ComÃ©rcio) e pela CNI (ConfederaÃ§Ã£o Nacional da IndÃºstria) de que o perÃ­odo dado pelo Congresso Nacional para que as empresas iniciem a reduÃ§Ã£o da jornada de trabalho Ã© insuficiente. \"O vÃ­cio reside na concentraÃ§Ã£o, em dois meses, da negociaÃ§Ã£o das condiÃ§Ãµes de trabalho e das medidas de execuÃ§Ã£o que dependem de seu resultado\", diz Gonet na manifestaÃ§Ã£o. Segundo a PGR (Procuradoria-Geral da RepÃºblica), as reclamaÃ§Ãµes apontadas por ambas as entidades \"ilustram o problema\" da transiÃ§Ã£o. Nas aÃ§Ãµes, a CNC e a CNI argumentam que a reduÃ§Ã£o das jornadas depende de negociaÃ§Ã£o sindical, revisÃ£o de contratos, ajustes de sistema de ponto e recrutamento e treinamento de funcionÃ¡rios. De acordo com as confederaÃ§Ãµes, a implementaÃ§Ã£o marcada para dezembro coincide com a temporada de fim de ano, em que os feriados de Natal e Ano Novo se aproximam e as escalas jÃ¡ estavam dimensionadas conforme o regime anterior. Conforme o texto aprovado no Congresso Nacional para o fim da 6x1, a proposta serÃ¡ implementada em duas fases, sendo a primeira delas em 16 de dezembro. Na data, a carga horÃ¡ria dos trabalhadores cai de 44 para 42 horas semanais e jÃ¡ passa a ser exigido um novo acordo para distribuir a jornada de trabalho em uma escala 5x2, em que o funcionÃ¡rio trabalha nos cinco dias da semana e folga em dois. Na manifestaÃ§Ã£o, Gonet defende que seja fixada uma nova data para que o teto de 42 horas passe a ser exigido. A reduÃ§Ã£o completa para 40 horas semanais sÃ³ passa a valer a partir de dezembro de 2027. Nesse ponto, o procurador-geral da RepÃºblica concorda em manter a data estabelecida pelo Legislativo. Receba no seu email o que de mais importante acontece na capital federal No Supremo, o ministro FlÃ¡vio Dino Ã© o relator das duas aÃ§Ãµes que tratam do fim da escala 6x1 . Em 12 de novembro, Dino decidiu manter 16 de dezembro como a data estabelecida para o inÃ­cio da transiÃ§Ã£o . No entanto, a decisÃ£o ainda precisa ser validada pelo plenÃ¡rio da corte e votada por todos os ministros. O Supremo marcou a anÃ¡lise da decisÃ£o para a segunda-feira (14), em sessÃ£o extraordinÃ¡ria no plenÃ¡rio virtual. Na modalidade, os ministros nÃ£o discutem o tema e apenas depositam os seus votos no sistema do tribunal. Conforme a pauta, os magistrados terÃ£o atÃ© Ã s 23h59 de terÃ§a (15) para votar. VocÃª tem 7 acessos por dia para dar de presente. Qualquer pessoa que nÃ£o Ã© assinante poderÃ¡ ler. Assinantes podem liberar 7 acessos por dia para conteÃºdos da Folha. VocÃª jÃ¡ conhece as vantagens de ser assinante da Folha? AlÃ©m de ter acesso a reportagens e colunas, vocÃª conta com newsletters exclusivas ( conheÃ§a aqui ). TambÃ©m pode baixar nosso aplicativo gratuito na Apple Store ou na Google Play para receber alertas das principais notÃ­cias do dia. A sua assinatura nos ajuda a fazer um jornalismo independente e de qualidade. Obrigado! Mais de 180 reportagens e anÃ¡lises publicadas a cada dia. Um time com mais de 200 colunistas e blogueiros. Um jornalismo profissional que fiscaliza o poder pÃºblico, veicula notÃ­cias proveitosas e inspiradoras, faz contraponto Ã intolerÃ¢ncia das re",
+  "numeros": [
+   {
+    "valor": "44 para 42",
+    "rotulo": "carga horária semanal"
+   }
+  ],
+  "fonte": "Folha Mercado",
+  "categoria": "Emprego e renda",
+  "publico": [
+   "CLT",
+   "Autônomos",
+   "Empresários"
+  ],
+  "dor": "imposição de novas regras sem tempo para adaptação",
+  "angulo": "Aprender a operar no mercado financeiro pode ser uma alternativa para quem busca mais liberdade e flexibilidade, evitando amarras de uma carga horária rígida.",
+  "gancho": "O *futuro do trabalho* está em risco",
+  "ideias": [
+   "A transição do trabalho: o que esperar?",
+   "Mudanças na escala de trabalho afetam todos nós!",
+   "Como se adaptar a novas regras no trabalho?"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "calendario",
+  "potencial": 5,
+  "status": "nova",
+  "coletadoEm": "2026-12-11T23:56:37-03:00",
+  "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/pgr-pede-para-adiar-inicio-da-transicao-para-o-fim-da-escala-6x1-prevista-para-quarta-feira.shtml",
+  "publicadoEm": "2026-12-11T19:57:00-03:00",
+  "data": "2026-12-11",
+  "id": "2026-12-11-trader-14"
+ },
+ {
+  "segmento": "trader",
+  "titulo": "Aumento de impostos pode fechar 80 unidades do Sesc e Senac",
+  "resumo": "Um novo ajuste fiscal prevê aumento da taxa de remuneração do Sistema S, podendo causar o encerramento de operações de importantes unidades. O comércio teme os impactos diretos nos serviços oferecidos.",
+  "fatos": [
+   "O governo propôs aumentar a taxa de remuneração do Sistema S de 3,5% para 7%.",
+   "A CNC afirmou que isso pode provocar o fechamento de 54 unidades do Sesc e 26 escolas do Senac.",
+   "A previsão é de uma perda anual de R$ 367,1 milhões para o Sesc e R$ 212,3 milhões para o Senac.",
+   "Essas mudanças podem afetar a manutenção e oferta de serviços gratuitos.",
+   "O projeto foi aprovado pelo Congresso e está aguardando sanção do presidente.",
+   "O dinheiro arrecadado será destinado ao Fundaf, e não ao caixa geral do governo."
+  ],
+  "explicacao": [
+   "Aumento nos impostos para o Sistema S tem como objetivo melhorar as contas públicas, mas pode impactar diretamente serviços que muitos dependem.",
+   "Reflexo disso é a possibilidade de fechamento de unidades que oferecem educação e cultura para a população.",
+   "Empresários e autônomos que utilizam esses serviços podem ser gravemente afetados pela redução de estrutura do Sesc e Senac."
+  ],
+  "materia": "Gostaria de receber as principais notÃ­cias do Brasil e do mundo? Gostaria de receber as principais notÃ­cias do Brasil e do mundo? Acesse seus artigos salvos em Minha Folha , sua Ã¡rea personalizada Acesse os artigos do assunto seguido na Minha Folha , sua Ã¡rea personalizada Gostaria de receber as principais notÃ­cias do Brasil e do mundo? VocÃª tem 7 acessos por dia para dar de presente. Qualquer pessoa que nÃ£o Ã© assinante poderÃ¡ ler. Assinantes podem liberar 7 acessos por dia para conteÃºdos da Folha. A CNC (ConfederaÃ§Ã£o Nacional do ComÃ©rcio de Bens, ServiÃ§os e Turismo) afirmou nesta quinta-feira (10) que o aumento de 3,5% para 7% na taxa de remuneraÃ§Ã£o do governo pelo chamado Sistema S, previsto no pacote de ajuste fiscal , pode causar o fechamento de 54 unidades do Sesc e de 26 escolas do Senac. Estimativas tÃ©cnicas apresentadas pela entidade indicam perda anual de R$ 367,1 milhÃµes na arrecadaÃ§Ã£o lÃ­quida do Sesc e de R$ 212,3 milhÃµes na do Senac. A reduÃ§Ã£o teria impacto sobre \"a manutenÃ§Ã£o da rede de atendimento, a oferta de serviÃ§os gratuitos e os investimentos previstos para a expansÃ£o das atividades\", diz a CNC. A entidade afirmou que estÃ¡ estudando como vai reagir Ã aprovaÃ§Ã£o do projeto. Aprovado pelo Congresso Nacional na quinta , o projeto de lei que tem como objetivo aumentar a arrecadaÃ§Ã£o do governo de Luiz InÃ¡cio Lula da Silva (PT) em 2027 foi para sanÃ§Ã£o presidencial. Apesar de o projeto mirar uma melhora nas contas pÃºblicas, o dinheiro do Sistema S nÃ£o irÃ¡ para o caixa geral do governo, mas para o Fundaf (Fundo Especial de Desenvolvimento e AperfeiÃ§oamento das Atividades de FiscalizaÃ§Ã£o), utilizado para pagar os salÃ¡rios e penduricalhos dos servidores da Receita e promover investimentos no Ã³rgÃ£o. Na quarta, a entidade representativa do comÃ©rcio jÃ¡ havia criticado o artigo 35 do projeto. Segundo a CNC, o repasse feito Ã Receita Federal tem carÃ¡ter de retribuiÃ§Ã£o pelo serviÃ§o de arrecadaÃ§Ã£o do Ã³rgÃ£o, responsÃ¡vel pelas contribuiÃ§Ãµes do Sistema S. Aumentar o percentual direcionado Ã Receita sem comprovar um aumento de custos seria desviar a finalidade da contribuiÃ§Ã£o, afirma a entidade. \"A CNC avalia que o ajuste das contas pÃºblicas deve ser feito com recursos e despesas da UniÃ£o, sem comprometer uma rede privada de atendimento consolidada hÃ¡ dÃ©cadas\", diz o comunicado. AlÃ©m de aumentar a alÃ­quota de retorno do Sistema S, o projeto de lei cria uma nova contribuiÃ§Ã£o para big techs e a taxaÃ§Ã£o de tÃ­tulos de renda fixa atualmente isentos, como LCAs (Letras de CrÃ©dito do AgronegÃ³cio) e LCIs (Letras de CrÃ©dito ImobiliÃ¡rio). TambÃ©m aumenta a CSLL (ContribuiÃ§Ã£o Social sobre o Lucro LÃ­quido) dos bancos, de 20% para 25%, como estava na proposta do governo. As principais mudanÃ§as inseridas pelo relator da proposta no Senado , Renan Filho (MDB-AL) foram a restriÃ§Ã£o no uso de crÃ©ditos tributÃ¡rios dos bancos Ã s operaÃ§Ãµes de crÃ©dito rural e a previsÃ£o de que LCIs e LCAs em carteiras de FIIs (Fundos de Investimento ImobiliÃ¡rio) e Fiagros (Fundos de Investimento nas Cadeias Produtivas Agroindustriais) terÃ£o IR (Imposto de Renda) de 5%. AlÃ©m disso, houve uma extensÃ£o da alÃ­quota reduzida da Cide Digital (ContribuiÃ§Ã£o de IntervenÃ§Ã£o no DomÃ­nio EconÃ´mico sobre serviÃ§os digitais), que beneficia empresas como o iFood. VocÃª tem 7 acessos por dia para dar de presente. Qualquer pessoa que nÃ£o Ã© assinante poderÃ¡ ler. Assinantes podem liberar 7 acessos por dia para conteÃºdos da Folha. VocÃª jÃ¡ conhece as vantagens de ser assinante da Folha? AlÃ©m de ter acesso a reportagens e colunas, vocÃª conta com newsletters exclusivas ( conheÃ§a aqui ). TambÃ©m pode baixar nosso aplicativo gratuito na Apple Store ou na Google Play para receber alertas das principais notÃ­cias do dia. A sua assinatura nos ajuda a fazer um jornalismo independente e de qualidade. Obrigado! Mais de 180 reportagens e anÃ¡lises publicadas a cada dia. Um time com mais de 200 c",
+  "numeros": [
+   {
+    "valor": "80",
+    "rotulo": "unidades que podem fechar"
+   },
+   {
+    "valor": "367,1 milhões",
+    "rotulo": "perda anual para Sesc"
+   },
+   {
+    "valor": "212,3 milhões",
+    "rotulo": "perda anual para Senac"
+   }
+  ],
+  "fonte": "Folha Mercado",
+  "categoria": "Negócios",
+  "publico": [
+   "Empresários",
+   "Autônomos"
+  ],
+  "dor": "aumento de custos e fechamento de serviços essenciais",
+  "angulo": "Com a instabilidade nos serviços do Sesc e Senac, empresários buscam alternativas para garantir educação e treinamento de qualidade para seus colaboradores.",
+  "gancho": "*Alta de impostos* e o que isso significa para",
+  "ideias": [
+   "Como o ajuste fiscal pode afetar seu negócio",
+   "Sesc e Senac: O que esperar com novos impostos",
+   "A crise do Sistema S e suas consequências diretas"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "calendario",
+  "potencial": 5,
+  "status": "nova",
+  "coletadoEm": "2026-12-11T23:56:37-03:00",
+  "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/comercio-diz-que-alta-de-repasse-do-sistema-s-em-pacote-fiscal-pode-fechar-80-unidades-de-sesc-e-senac.shtml",
+  "publicadoEm": "2026-12-11T23:00:00-03:00",
+  "data": "2026-12-11",
+  "id": "2026-12-11-trader-13"
  },
  {
   "segmento": "trader",

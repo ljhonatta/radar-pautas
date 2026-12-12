@@ -1,13 +1,14 @@
 {
  "trader": {
-  "ultimaColeta": "2026-12-11T08:13:29-03:00",
-  "novas": 6,
+  "ultimaColeta": "2026-12-11T23:56:37-03:00",
+  "novas": 5,
   "atualizadas": 0,
   "status": "ok",
-  "mensagem": "6 pauta(s) nova(s): Novas regras da nota fiscal impactam serviços tributários; Fundos imobiliários enfrentam nova taxação de 5%; Taxação impacta bolso de autônomos e empresários.",
+  "mensagem": "5 pauta(s) nova(s): Aumento de impostos pode fechar 80 unidades do Sesc e Senac; Adiantamento da transição para escala 5x2 em risco; Nova portaria altera escala de trabalho e compromete renda.",
   "falhas": [],
   "manual": false,
   "historico": [
+   "2026-12-11T23:56:37-03:00",
    "2026-12-11T08:13:29-03:00",
    "2026-12-11T04:53:33-03:00",
    "2026-12-10T23:56:28-03:00",
@@ -18,19 +19,19 @@
    "2026-12-08T22:35:23-03:00",
    "2026-12-08T18:37:04-03:00",
    "2026-12-08T04:19:49-03:00",
-   "2026-12-08T01:45:19-03:00",
-   "2026-12-07T20:25:20-03:00"
+   "2026-12-08T01:45:19-03:00"
   ]
  },
  "vpr": {
-  "ultimaColeta": "2026-12-11T08:13:29-03:00",
+  "ultimaColeta": "2026-12-11T23:56:37-03:00",
   "novas": 6,
   "atualizadas": 0,
   "status": "ok",
-  "mensagem": "6 pauta(s) nova(s): Nova taxação digital: impacto nas empresas e preços; TikTok precisa mudar classificação etária; entenda o impacto; Entenda como jovens moldam algoritmos de redes sociais.",
+  "mensagem": "6 pauta(s) nova(s): Como a inflação do INPC impacta seu negócio?; O Natal e a necessidade de marketing estratégico para o varejo; Cide-digital pode afetar seu negócio e seus lucros.",
   "falhas": [],
   "manual": false,
   "historico": [
+   "2026-12-11T23:56:37-03:00",
    "2026-12-11T08:13:29-03:00",
    "2026-12-11T04:53:33-03:00",
    "2026-12-10T23:56:28-03:00",
@@ -41,8 +42,7 @@
    "2026-12-08T22:35:23-03:00",
    "2026-12-08T18:37:04-03:00",
    "2026-12-08T04:19:49-03:00",
-   "2026-12-08T01:45:19-03:00",
-   "2026-12-07T20:25:20-03:00"
+   "2026-12-08T01:45:19-03:00"
   ]
  }
 }
