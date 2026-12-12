@@ -1,6 +1,961 @@
 [
  {
   "segmento": "vpr",
+  "titulo": "O impacto da Cide-Digital em suas vendas online",
+  "resumo": "A nova regulamentação pode alterar as práticas de vendas em marketplaces e delivery. Empresários precisam se atentar às mudanças para não perder oportunidades.",
+  "fatos": [
+   "A Cide-Digital poderá afetar diretamente quem vende em marketplaces e serviços de delivery.",
+   "Estão previstas mudanças nas obrigações fiscais para os vendedores online.",
+   "É essencial que os empresários conheçam as novas regras para ajustar suas estratégias."
+  ],
+  "explicacao": [
+   "As modificações na legislação visam assegurar um maior controle sobre as operações digitais.",
+   "Com isso, as empresas precisarão adaptar seus processos de vendas e faturamento.",
+   "Empresários que não se atualizarem correm o risco de enfrentar complicações legais e financeiras."
+  ],
+  "materia": "",
+  "numeros": [],
+  "fonte": "E-Commerce Brasil",
+  "categoria": "Varejo",
+  "publico": [
+   "Empresários",
+   "Comércio local",
+   "Prestadores de serviço"
+  ],
+  "dor": "Temor de complicações legais e perda de vendas",
+  "angulo": "Entender as novas regras é crucial para ajustar estratégias de marketing e vendas, promovendo a necessidade de uma gestão eficaz.",
+  "gancho": "Novas regras *podem mudar seu negócio online*",
+  "ideias": [
+   "Prepare-se para as mudanças em marketplaces",
+   "Cide-Digital: O que esperar para suas vendas?",
+   "Como a nova lei impacta o comércio digital?"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "loja",
+  "potencial": 4,
+  "status": "nova",
+  "coletadoEm": "2026-12-12T04:58:14-03:00",
+  "url": "https://www.ecommercebrasil.com.br/noticias/cide-digital-o-que-pode-mudar-para-quem-vende-em-marketplace-e-no-delivery",
+  "publicadoEm": "2026-12-11T18:37:39-03:00",
+  "data": "2026-12-11",
+  "id": "2026-12-12-vpr-07"
+ },
+ {
+  "segmento": "vpr",
+  "titulo": "Sua loja precisa estar preparada para a IA!",
+  "resumo": "Integrar dados é vital para o sucesso da IA no varejo. Sem um sistema organizado, a inteligência artificial não entrega resultados precisos.",
+  "fatos": [
+   "A TikTok Shop deve movimentar R$ 39 bilhões no Brasil até 2028.",
+   "52% dos donos de pequenos negócios brasileiros usaram IA recentemente, contra 21% nos EUA.",
+   "46% dos negócios que usam IA precisaram adaptar seus fluxos de trabalho.",
+   "90% dos consumidores brasileiros esperam atendimento integrado em todos os canais.",
+   "Dados não organizados levam a resultados errados e decisões ruins."
+  ],
+  "explicacao": [
+   "O crescimento da IA no varejo exige que os dados sejam bem organizados para gerar insights precisos.",
+   "A integração entre diversos canais de venda é crucial para que a IA funcione de maneira eficaz.",
+   "Os pequenos empreendedores que não registram todas as vendas correm o risco de ter informações erradas."
+  ],
+  "materia": "TikTok Shop: plataforma deve movimentar R$ 39 bilhões no Brasil até 2028 (Imagem gerada por IA/EXAME) Publicado em 11 de dezembro de 2026 às 19h31 . Por Stéfano Willig ( @stefano.willig ), CEO da AWISE Segunda-feira, oito e meia da manhã. Antes de abrir a loja de calçados, a dona pega o celular e digita no ChatGPT: “Quanto a loja vendeu na semana passada? Qual modelo saiu mais?” (a cena é um exemplo, mas qualquer lojista vai se reconhecer nela). A resposta chega em segundos. Organizada, com o total da semana e o tênis campeão. As vendas do balcão estão ali. Os pedidos fechados pelo WhatsApp, que a vendedora anotou no caderno para lançar depois, não. As vendas do site ficaram na plataforma da loja virtual, sem passar pelo sistema da loja. E o par que saiu pelo marketplace no domingo baixou só no estoque de lá. A IA não errou. Respondeu com o que tinha. É isso que pouca gente percebeu sobre a inteligência artificial no varejo: ela não enxerga a loja. Enxerga os dados da loja. E só os que estão conectados. O pequeno empreendedor brasileiro não está esperando a IA ficar pronta. Segundo a pesquisa Transformação Digital nos Pequenos Negócios 2026, do Sebrae , 52% dos donos de pequenos negócios usaram inteligência artificial nas duas semanas anteriores à entrevista, contra 21% registrados numa pesquisa equivalente nos Estados Unidos. Na maioria das lojas, o uso começa pelo que entrega resultado sem pedir nada em troca: a legenda do post, o texto da promoção, a foto do produto. É um bom começo. Mas a pergunta muda de natureza quando sai de “escreve uma legenda” para “quem são minhas melhores clientes?”. Na primeira, a IA usa o que sabe do mundo. Na segunda, precisa saber da sua loja. A mesma pesquisa do Sebrae traz um dado que ajuda a entender o que vem depois: 46% dos negócios que usam IA precisaram adaptar seus fluxos de trabalho . Ou seja, o ganho não vem de instalar uma ferramenta. Vem de organizar a rotina para que ela tenha o que ler. A ferramenta é nova. A lição é antiga: sem dado organizado, não existe inteligência que resolva. Cada pergunta que o lojista faz à IA depende de uma informação que alguém, em algum momento, lançou no sistema. Vale olhar as perguntas mais comuns por esse ângulo. “Quanto a loja lucrou esse mês?” Só sai certo se o custo de cada produto estiver no cadastro. Sem custo, a IA entrega faturamento com cara de lucro. “Quanto cada vendedora vendeu?” Só funciona se toda venda tiver a vendedora marcada. Venda sem dono vira média, e média não ajuda a montar escala nem a conversar com a equipe. “Quem são minhas melhores clientes?” Depende de a cliente ser identificada no caixa, com autorização. Venda registrada como “consumidor final” não tem rosto, não tem histórico e não volta para a lista de ninguém. “Que dia e que horário a loja vende menos?” Só faz sentido se a venda entra no sistema na hora em que acontece. A loja de cosméticos que lança tudo no fim do expediente vai descobrir, pela IA, que só vende às seis da tarde. Em todos esses casos, a tecnologia está pronta. O que falta é o registro. Há outro motivo para olhar com cuidado para onde a informação da loja está guardada: o comportamento do cliente. Segundo a pesquisa Fiserv Insights 2026 , feita com a Opinion Box, 30% dos consumidores brasileiros combinam loja física e e-commerce na mesma compra, e 90% esperam que as empresas tenham um atendimento integrado em todos os canais. Para a cliente, é uma loja só. Ela viu a peça no Instagram, perguntou o tamanho no WhatsApp, provou na loja e, dias depois, comprou pelo site. Se cada pedaço dessa história fica guardado num lugar diferente, a loja enxerga quatro clientes desconhecidas. E a IA também. Uma perfumaria pode ter uma cliente que compra todo mês pelo marketplace e, quando entra na loja física, é tratada como alguém que nunca comprou ali. Uma loja de materiais de construção pode fechar um orçamento grande pelo WhatsApp e não saber, na semana seguinte, quem foi o cliente nem o que ele levou. Nenhuma pergunt",
+  "numeros": [
+   {
+    "valor": "90",
+    "rotulo": "percentual de consumidores que esperam atendimento integrado"
+   },
+   {
+    "valor": "52",
+    "rotulo": "percentual de negócios que usaram IA recentemente"
+   },
+   {
+    "valor": "46",
+    "rotulo": "percentual que adaptaram fluxos de trabalho"
+   }
+  ],
+  "fonte": "Exame",
+  "categoria": "Inteligência artificial",
+  "publico": [
+   "Comércio local",
+   "Prestadores de serviço",
+   "Profissionais liberais"
+  ],
+  "dor": "Perda de vendas e informações importantes.",
+  "angulo": "A falta de organização dos dados limita o uso da IA e pode prejudicar o negócio. Conheça soluções que integrem seus canais!",
+  "gancho": "Descubra *como integrar sua loja para a IA*",
+  "ideias": [
+   "Sua loja está pronta para a IA?",
+   "Como a integração pode alavancar suas vendas?",
+   "O que acontece com dados desorganizados?"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "funil",
+  "potencial": 4,
+  "status": "nova",
+  "coletadoEm": "2026-12-12T04:58:14-03:00",
+  "url": "https://exame.com/colunistas/bora-varejo/sua-loja-esta-pronta-para-a-ia-antes-ela-precisa-estar-integrada/",
+  "publicadoEm": "2026-12-11T19:32:44-03:00",
+  "data": "2026-12-11",
+  "id": "2026-12-12-vpr-06"
+ },
+ {
+  "segmento": "vpr",
+  "titulo": "Comércio precisa adaptar-se ao e-commerce neste Natal",
+  "resumo": "As lojas físicas enfrentam crescente concorrência do e-commerce. Uma pesquisa indica que 81,6 milhões de brasileiros devem comprar presentes online, impactando diretamente os negócios locais.",
+  "fatos": [
+   "81,6 milhões de brasileiros devem comprar presentes pela internet neste Natal.",
+   "50% dos consumidores pretendem optar pelo e-commerce.",
+   "32% dos consumidores comprarão todos os presentes online.",
+   "71% dos consumidores preferem plataformas internacionais.",
+   "66% ainda planejam compras em lojas físicas."
+  ],
+  "explicacao": [
+   "A pesquisa da CNDL revela uma mudança significativa no comportamento do consumidor, que cada vez mais opta pela conveniência do e-commerce.",
+   "A concorrência agora se estende não apenas aos estabelecimentos locais, mas também às grandes plataformas digitais internacionais.",
+   "As lojas físicas precisam valorizar sua proposta, como atendimento próximo e a possibilidade de experimentar produtos.",
+   "Estar presente no ambiente digital é crucial para a sobrevivência e competitividade."
+  ],
+  "materia": "Pesquisa da CNDL aponta que 81,6 milhões de brasileiros devem comprar presentes pela internet O comércio brasileiro enfrenta uma concorrência cada vez mais ampla nas compras de Natal. Além de disputar a preferência do consumidor com estabelecimentos da própria cidade e de outras regiões, as lojas físicas precisam lidar com a presença crescente de grandes plataformas digitais, inclusive internacionais. Pesquisa da Confederação Nacional de Dirigentes Lojistas (CNDL) e do Serviço de Proteção ao Crédito (SPC Brasil) mostra que 50% dos consumidores pretendem comprar presentes pela internet neste Natal. O levantamento estima que 81,6 milhões de brasileiros utilizarão esse canal. Entre os consumidores que pretendem comprar on-line, 32% afirmam que irão adquirir todos os presentes pela internet, enquanto 38% planejam fazer quase todas as compras nesse ambiente. Em média, 74% dos presentes desse grupo deverão ser adquiridos digitalmente, evidenciando a importância que o comércio eletrônico assumiu na jornada de consumo. Outro dado que chama a atenção é a preferência por plataformas internacionais. Segundo a pesquisa, 71% dos consumidores que pretendem comprar pela internet devem recorrer a sites ou aplicativos de varejistas estrangeiros, enquanto 45% mencionam empresas nacionais. Entre as plataformas internacionais, a Shopee lidera as intenções de compra, seguida pela Amazon e pela Shein. Para o presidente da Câmara de Dirigentes Lojistas de Petrópolis (CDL), Cláudio Mohammad, os números mostram que o comércio físico precisa acompanhar as mudanças no comportamento do consumidor e investir em diferenciais que valorizem a experiência de compra. “A concorrência hoje não está restrita às lojas que ficam próximas umas das outras. O consumidor tem acesso a milhares de produtos e ofertas pela internet, inclusive de empresas de outros países. Por isso, o comércio físico precisa valorizar aquilo que pode oferecer de diferente: atendimento próximo, confiança, possibilidade de ver e experimentar o produto e a facilidade de levar a compra na hora. A presença digital também se tornou fundamental para que o lojista seja encontrado e mantenha um relacionamento com seus clientes”, avalia. Apesar do avanço das compras on-line, as lojas físicas continuam tendo participação expressiva no Natal. A pesquisa aponta que 66% dos consumidores pretendem comprar presentes em estabelecimentos presenciais. Entre os locais mais procurados estão lojas de departamento, shopping centers e shoppings populares. Para o presidente da CDL Petrópolis, os dados reforçam que os canais físicos e digitais não precisam ser vistos como concorrentes dentro do próprio negócio. A combinação entre uma loja bem estruturada, atendimento de qualidade e presença nas plataformas digitais pode ampliar as oportunidades de venda e fortalecer o relacionamento com o consumidor. “Hoje, o consumidor transita entre os canais de venda. Ele pesquisa pela internet, compara preços, consulta as redes sociais e também procura a loja física para conhecer o produto, experimentar e receber atendimento. O desafio do comércio é estar preparado para essa jornada, oferecendo uma experiência integrada e aproveitando as oportunidades tanto no ambiente digital quanto no presencial”, avalia Cláudio Mohammad.",
+  "numeros": [
+   {
+    "valor": "81,6 milhões",
+    "rotulo": "compradores online"
+   },
+   {
+    "valor": "50%",
+    "rotulo": "consumidores que vão comprar online"
+   },
+   {
+    "valor": "32%",
+    "rotulo": "compras totalmente online"
+   },
+   {
+    "valor": "71%",
+    "rotulo": "preferência por plataformas internacionais"
+   },
+   {
+    "valor": "66%",
+    "rotulo": "compras em lojas físicas"
+   }
+  ],
+  "fonte": "Diário de Petrópolis",
+  "categoria": "Varejo",
+  "publico": [
+   "Empresários",
+   "Comércio local",
+   "Prestadores de serviço"
+  ],
+  "dor": "Temor de perder vendas para plataformas digitais",
+  "angulo": "Com a mudança no comportamento do consumidor, é essencial que o empresário conheça estratégias de marketing digital para se destacar.",
+  "gancho": "*Não perca vendas no Natal!*",
+  "ideias": [
+   "Adapte-se ao e-commerce ou fique para trás",
+   "A importância da presença digital no varejo",
+   "Preparando sua loja para o consumidor digital"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "loja",
+  "potencial": 4,
+  "status": "nova",
+  "coletadoEm": "2026-12-12T04:58:14-03:00",
+  "url": "https://diariodepetropolis.com.br/integra/comercio-eletronico-amplia-disputa-pelo-consumidor-e-desafia-varejo-fisico-no-natal-52975",
+  "publicadoEm": "2026-12-12T00:03:43-03:00",
+  "data": "2026-12-12",
+  "id": "2026-12-12-vpr-05"
+ },
+ {
+  "segmento": "vpr",
+  "titulo": "Transforme sua ideia em lucro: a história de Letícia",
+  "resumo": "Letícia Moretti, aos 18 anos, começou seu negócio com R$ 500 e hoje fatura R$ 40 mil mensais. A história dela ilustra a importância de entender o mercado e inovar para prosperar.",
+  "fatos": [
+   "Letícia Moretti começou seu negócio com R$ 500 economizados de presentes.",
+   "Hoje, a marca de jeans fatura R$ 40 mil por mês.",
+   "Ela vendeu mais de mil calças em menos de um ano.",
+   "Letícia enfrentou problemas com fornecedores antes de decidir fabricar suas próprias peças.",
+   "O negócio começou a crescer após a publicação de um vídeo nas redes sociais."
+  ],
+  "explicacao": [
+   "A jovem identificou a dificuldade de encontrar calças de cintura baixa entre suas amigas, criando uma oportunidade de negócio.",
+   "Com o aumento da demanda, a necessidade de um planejamento estratégico e de uma operação mais robusta ficou evidente.",
+   "A história de Letícia destaca como um entendimento do consumidor e inovação podem impulsionar um empreendimento."
+  ],
+  "materia": "Aos 18 anos, Letícia Moretti, de Araçatuba (SP), transformou R$ 500 economizados de presentes em uma marca de jeans que hoje fatura R$ 40 mil por mês. A jovem começou revendendo roupas para amigas, mas encontrou uma oportunidade de negócio ao perceber a dificuldade de encontrar calças de cintura baixa. Um vídeo nas redes sociais impulsionou as vendas. Com o aumento da procura e problemas com fornecedores, Letícia decidiu fabricar as próprias peças. Em menos de um ano, a marca vendeu mais de mil calças e passou a atender clientes de todo o Brasil. Mesmo com o crescimento da empresa, a empreendedora mantém os estudos e divide a rotina entre a escola, a preparação de encomendas e o atendimento aos clientes, com apoio da família. Jovem aposta na volta da cintura baixa e cria negócio que fatura R$ 40 mil por mês Adicione o g1 como Fonte Preferida no Google Aos 18 anos, Letícia Moretti divide a rotina entre os estudos e a administração do próprio negócio. Moradora de Araçatuba , no interior de São Paulo, ela começou a empreender com apenas R$ 500, economizados de presentes de Natal e aniversário. 🗒️ Tem alguma sugestão de reportagem? Mande para o g1 Hoje, é dona de uma marca de jeans que fatura R$ 40 mil por mês . A jovem encontrou uma oportunidade de negócio ao perceber que ela e as amigas tinham dificuldade para encontrar calças de cintura baixa. Após publicar um vídeo nas redes sociais mostrando o modelo, viu todas as peças disponíveis serem vendidas em poucas horas. O sucesso levou Letícia a deixar de apenas revender roupas para criar a própria marca. Em menos de um ano de fabricação própria, a empresa já comercializou mais de mil calças e passou a receber encomendas de diferentes regiões do país. Apesar do crescimento, a empreendedora mantém a rotina escolar. Quando chega em casa, troca o uniforme pelos compromissos da empresa, que incluem organizar o estoque, atender clientes e preparar encomendas. \"Chegou da escola, já virou outra pessoa. O foco é outro\", conta. A vontade de ganhar o próprio dinheiro surgiu ainda na infância. Antes de investir no mercado de moda, Letícia chegou a vender slime, uma massa de modelar caseira que fazia sucesso entre os colegas da escola. Segundo a mãe, Solange Moretti, a filha sempre demonstrou interesse em encontrar maneiras de ganhar dinheiro. \"Ela chegou: 'Mãe, eu quero fazer slime para vender'\", relembra Solange. Mais tarde, Letícia decidiu usar R$ 500 que havia guardado de presentes de Natal e aniversário para começar a revender roupas . Os primeiros produtos foram bodies e conjuntos vendidos para amigas. A ideia era conquistar independência financeira e deixar de depender tanto dos pais para comprar o que queria. \"Eu sempre tive vontade de ter o meu dinheiro, de conseguir comprar as minhas coisas, parar de depender tanto dos meus pais\", afirma. O negócio começou a mudar quando Letícia percebeu uma demanda entre as adolescentes por calças jeans de cintura baixa , modelo que voltava a ganhar espaço na moda, mas era difícil de encontrar. \"Mãe, se eu trouxer calças de cintura baixa, tenho certeza que vai dar certo. Porque eu procurava, minhas amigas procuravam e ninguém encontrava\", conta. O diferencial do modelo está no cós mais baixo e na região do zíper, conhecida na confecção como \"cavalo\", que é mais curta para evitar excesso de tecido. Após encontrar um fornecedor, a jovem gravou um vídeo mostrando as características da peça e publicou nas redes sociais. O resultado surpreendeu. \"No outro dia, quando acordei, todas as calças já tinham sido vendidas. Aí eu vi que eu ia ter que comprar muita calça para o resto da vida\", relembra. A publicação ajudou a impulsionar as vendas e mostrou que havia um público interessado naquele tipo de produto. Jovem começa negócio com R$ 500 e hoje fatura R$ 40 mil por mês com calças de cintura baixa — Foto: Reprodução/PEGN Problemas com fornecedores levaram à fabricação própria Com o aumento da procura, Letícia enfrentou um dos primeiros desafios do empreended",
+  "numeros": [
+   {
+    "valor": "R$ 40 mil",
+    "rotulo": "faturamento mensal"
+   },
+   {
+    "valor": "mais de 1.000",
+    "rotulo": "calças vendidas"
+   }
+  ],
+  "fonte": "G1",
+  "categoria": "Varejo",
+  "publico": [
+   "Empresários",
+   "Comércio local",
+   "Prestadores de serviço"
+  ],
+  "dor": "não entender como usar redes sociais para vendas",
+  "angulo": "A história de Letícia mostra que entender seu público e investir em marketing digital é essencial para o sucesso de qualquer negócio.",
+  "gancho": "*Inspire-se com a trajetória de Letícia!*",
+  "ideias": [
+   "O sucesso jovem das calças de cintura baixa",
+   "Como Letícia transformou R$ 500 em R$ 40 mil mensais",
+   "Entenda o que o consumidor busca no varejo"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels"
+  ],
+  "cena": "loja",
+  "potencial": 4,
+  "status": "nova",
+  "coletadoEm": "2026-12-12T04:58:14-03:00",
+  "url": "https://g1.globo.com/empreendedorismo/pegn/noticia/2026/12/12/jovem-comeca-negocio-com-r-500-e-hoje-fatura-r-40-mil-por-mes-com-calcas-de-cintura-baixa.ghtml",
+  "publicadoEm": "2026-12-12T02:00:00-03:00",
+  "data": "2026-12-12",
+  "id": "2026-12-12-vpr-04"
+ },
+ {
+  "segmento": "vpr",
+  "titulo": "Como o download de vídeos do X pode impactar seu negócio",
+  "resumo": "A possibilidade de baixar vídeos do X (Twitter) é uma ferramenta útil para empresas que precisam de conteúdo para suas redes sociais. Conheça as vantagens de usar esse recurso.",
+  "fatos": [
+   "O X oferece uma função nativa de download para assinantes do X Premium.",
+   "Empresas podem usar plataformas online, como SSS Twitter e SnapTwitter, para baixar vídeos gratuitamente.",
+   "Para baixar, basta copiar o link do vídeo e colá-lo em sites especializados.",
+   "O download é possível apenas para perfis públicos ou em mensagens diretas, desde que o remetente permita.",
+   "Oferecer vídeos de qualidade é essencial para manter o engajamento nas redes sociais."
+  ],
+  "explicacao": [
+   "O download de vídeos é uma ferramenta valiosa para empresas que buscam aumentar suas postagens nas redes sociais.",
+   "Com a popularização de plataformas como o X, a capacidade de capturar e reutilizar conteúdo é crucial para a estratégia de marketing.",
+   "Esse recurso permite que negócios ampliem seu alcance e mantenham a relevância digital."
+  ],
+  "materia": "Você pode baixar vídeos do X via serviços online ou a ferramenta nativa para assinantes do X Premium (Imagem: Lupa Charleaux/Tecnoblog) Você pode baixar um vídeo do X (antigo Twitter) diretamente no celular usando plataformas online para o download de mídia. Basta copiar o link da publicação desejada e colar nos sites especializados para salvar o arquivo na galeria do iPhone ou celular Android e assistir offline. Já quem assina o X Premium conta com um recurso nativo para fazer download de vídeos do Twitter sem depender de páginas externas. A pessoa só tem que tocar no botão de três pontos e selecionar a opção “Baixar vídeo” para conseguir o arquivo. A seguir, o Tecnoblog te mostra os diferentes modos de baixar vídeos do Twitter. Índice Método 1 para baixar um vídeo do Twitter pelo link 1. Copie o link do vídeo no Twitter 2. Acesse o SSS Twitter 3. Cole o link do vídeo 4. Toque em “baixar” vídeo do Twitter 5. Escolha a resolução e salve o arquivo Método 2 para download de vídeo do Twitter (se o primeiro não funcionar) 1. Escolha o vídeo no X que será baixado 2. Visite o SnapTwitter 3. Cole o link do vídeo do X no SnapTwitter 4. Toque em “baixar” vídeo do X 5. Faça o download do vídeo do X Baixando vídeos diretamente pelo X Dá para baixar um vídeo de um perfil privado do Twitter? Tem como baixar vídeos da DM do X? Qual qualidade é melhor para fazer o download do vídeo no Twitter? Dá para baixar um GIF do X? Método 1 para baixar um vídeo do Twitter pelo link O SSS Twitter é uma das ferramentas gratuitas para baixar vídeo do Twitter pelo link. Ele funciona diretamente pelo navegador do iPhone ou Android sem precisar instalar aplicativos extras. 1. Copie o link do vídeo no Twitter Abra o aplicativo ou o site do Twitter no celular e vá até o vídeo desejado. Em seguida, toque no ícone de compartilhamento (botão com seta para cima) e selecione a opção “Copiar Link” para guardar a URL na área de transferência. Copiando o link do Twitter (imagem: Lupa Charleaux/Tecnoblog) 2. Acesse o SSS Twitter Agora abra o navegador do seu smartphone e entre no site ssstwiter.com . O serviço online gratuito que processa e libera o arquivo original para salvar vídeo do Twitter na sua galeria. Acessando o site SSS Twitter (imagem: Lupa Charleaux/Tecnoblog) 3. Cole o link do vídeo Na página inicial, toque no botão “Colar” ou pressione o campo “Cole o link” até surgir a opção do sistema para inserir a URL copiada do Twitter. Colando o link do vídeo do Twitter (imagem: Lupa Charleaux/Tecnoblog) 4. Toque em “baixar” vídeo do Twitter Toque no botão verde “Baixar” para a plataforma converter a mídia do Twitter e exibir as opções de resoluções disponíveis. Solicitando o download do vídeo (imagem: Lupa Charleaux/Tecnoblog) 5. Escolha a resolução e salve o arquivo Selecione a qualidade desejada, feche eventuais anúncios na tela e, na janela pop-up, toque em “Baixar” para concluir o download do vídeo do Twitter. Escolhendo a qualidade do vídeo e realizando o download (imagem: Lupa Charleaux/Tecnoblog) Método 2 para download de vídeo do Twitter (se o primeiro não funcionar) Outra opção para baixar vídeo do X diretamente pelo celular é o SnapTwitter. Essa ferramenta também realiza o download diretamente pelo navegador do Android e iPhone sem precisar de apps extras. 1. Escolha o vídeo no X que será baixado Acesse o X pelo navegador ou pelo app para smartphone e abra o tweet com o vídeo desejado. Então, toque na opção de compartilhamento (ícone de seta para cima) e escolha “Copiar Link” para salvar a URL na área de transferência do celular. Copiando o link do Twitter (imagem: Lupa Charleaux/Tecnoblog) 2. Visite o SnapTwitter Entre no site snaptwitter.com pelo navegador do seu smartphone para acessar o serviço online gratuito que extrai o arquivo original do X. Acessando o site SnapTwitter (imagem: Lupa Charleaux/Tecnoblog) 3. Cole o link do vídeo do X no SnapTwitter Mantenha o dedo pressionado sobre o campo “Paste video URL” e selecione a opção do sistema para cola",
+  "numeros": [
+   {
+    "valor": "100%",
+    "rotulo": "visualizações aumentadas com conteúdo em vídeo"
+   }
+  ],
+  "fonte": "Tecnoblog",
+  "categoria": "Redes sociais",
+  "publico": [
+   "Empresários",
+   "Comércio local",
+   "Prestadores de serviço",
+   "Profissionais liberais"
+  ],
+  "dor": "Perda de engajamento e alcance nas redes sociais",
+  "angulo": "O uso de vídeos do X pode ser um diferencial competitivo, levando empresários a buscar serviços especializados em gestão de conteúdo.",
+  "gancho": "*Aumente suas visualizações* com vídeos do X!",
+  "ideias": [
+   "Baixar vídeos do X: boost para seu marketing!",
+   "Explore o potencial dos vídeos do Twitter!",
+   "Como o X pode alavancar seu engajamento?"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "celular",
+  "potencial": 4,
+  "status": "nova",
+  "coletadoEm": "2026-12-12T04:58:14-03:00",
+  "url": "https://tecnoblog.net/responde/como-baixar-videos-do-x-twitter-pelo-celular-ou-pc/",
+  "publicadoEm": "2026-12-11T16:50:22-03:00",
+  "data": "2026-12-11",
+  "id": "2026-12-12-vpr-03"
+ },
+ {
+  "segmento": "vpr",
+  "titulo": "Impacto da perda de clientes da TIM no mercado",
+  "resumo": "A TIM perdeu 1,7 milhão de clientes, enquanto Claro e Vivo cresceram. Entenda como essa mudança afeta o setor e a necessidade de estratégia de marketing.",
+  "fatos": [
+   "A TIM perdeu 1,7 milhão de acessos nos últimos 12 meses.",
+   "Claro ganhou 3,1 milhões de acessos e Vivo 1,8 milhão no mesmo período.",
+   "A base móvel fechou outubro em 221 milhões de acessos.",
+   "O pós-pago ganhou 782 mil linhas, representando quase 59% do total.",
+   "Foi registrada uma perda líquida de 132 mil acessos em outubro."
+  ],
+  "explicacao": [
+   "A competitividade entre as operadoras acirrou, com Claro e Vivo oferecendo melhores planos e serviços.",
+   "A perda da TIM no pré-pago foi significativa, indicando a mudança no comportamento do consumidor.",
+   "O crescimento do pós-pago reflete uma tendência de consumidores em busca de serviços mais completos."
+  ],
+  "materia": "A TIM foi a operadora com pior desempenho na telefonia móvel nos últimos 12 meses, enquanto Claro e Vivo ampliaram suas bases. Segundo dados divulgados pela Anatel e compilados pelo braço de análises da XP, a TIM perdeu 1,7 milhão de acessos no período. A Claro teve o melhor resultado entre as grandes, com 3,1 milhões de acessos a mais, e a Vivo somou 1,8 milhão. Em outubro, a base móvel (sem M2M, as conexões entre máquinas) fechou em 221 milhões de acessos. Houve perda líquida de 132 mil no mês. O pós-pago ganhou 782 mil linhas e já representa cerca de 59% do total, enquanto o pré-pago perdeu 914 mil. A Vivo teve saldo positivo de 10 mil acessos: +141 mil no pós-pago e −131 mil no pré-pago. A Claro perdeu 50 mil (+456 mil no pós e −506 mil no pré). Mais impactada, a TIM perdeu 157 mil (+125 mil no pós e −282 mil no pré). Segundo os analistas Bernardo Guttmann e Luís Chagas, da XP, “as perdas no pré-pago aceleraram em outubro, principalmente na Claro, mais do que compensando as adições no pós-pago”. O serviço de telefonia do Nubank teve, segundo a XP, “uma aceleração em relação aos meses anteriores”: cresceu 162 mil acessos em outubro e chegou perto de 1,46 milhão de linhas, todas pós-pagas. O NuCel é uma MVNO, sigla em inglês para operadora móvel virtual : ela vende planos com marca própria, mas não tem rede e usa a infraestrutura de uma operadora tradicional. Na banda larga fixa, a Claro liderou as adições de outubro, mas o número reflete a incorporação da Desktop . Sem esse efeito, a alta orgânica foi estimada em 31 mil acessos. A Vivo somou 68 mil acessos de banda larga no mês. Entre os provedores regionais, a Alares cresceu com a aquisição da Oquei, enquanto a Alloha, que segue perdendo clientes de fibra, “continua sob pressão”, segundo a XP. O crescimento está na fibra (FTTH) . A Claro adicionou 1,3 milhão de acessos no mês, cerca de 128 mil deles orgânicos, e a Vivo subiu 72 mil, volume maior que o de sua banda larga total, o que indica migração de outras tecnologias para a fibra. As compras da Desktop pela Claro e da Oquei pela Alares mostram a consolidação do setor. O jornalista Thássius Veloso é uma voz proeminente na cobertura de tecnologia no Brasil, com atuação em feiras de eletrônicos, TI e inovação desde 2008. Como editor no Tecnoblog e comentarista na rádio CBN, traduz o complexo universo digital ao grande público. Sua experiência inclui os principais eventos internacionais (CES, IFA e MWC) e conferências de gigantes como Apple, Meta, Microsoft, Samsung e Google. Reconhecido por sua capacidade de provocar reflexões sobre o futuro, Thássius atua como palestrante e apresentador em grandes eventos, como Web Summit, Rio Innovation Week e Futurecom, e também como professor de media training, com linguagem jovem e despojada. Suas análises e reportagens já foram destaque no Jornal Nacional e GloboNews. Venceu quatro vezes o Prêmio Especialistas e foi indicado quatro vezes ao Comunique-se. Ativo nas redes sociais (@thassius) e no site thassius.com, é um dos principais influenciadores de tecnologia do país.",
+  "numeros": [
+   {
+    "valor": "1,7 milhão",
+    "rotulo": "clientes perdidos pela TIM"
+   },
+   {
+    "valor": "3,1 milhões",
+    "rotulo": "clientes ganhos pela Claro"
+   },
+   {
+    "valor": "1,8 milhão",
+    "rotulo": "clientes ganhos pela Vivo"
+   },
+   {
+    "valor": "221 milhões",
+    "rotulo": "acessos móveis totais"
+   },
+   {
+    "valor": "132 mil",
+    "rotulo": "perda líquida em outubro"
+   }
+  ],
+  "fonte": "Tecnoblog",
+  "categoria": "Concorrência",
+  "publico": [
+   "Empresários",
+   "Prestadores de serviço",
+   "Indústria"
+  ],
+  "dor": "perda de clientes e receita com concorrência crescente",
+  "angulo": "Essa mudança no mercado mostra a importância de uma boa estratégia de marketing digital para competir de maneira eficaz.",
+  "gancho": "O que *a perda da TIM* ensina sobre marketing!",
+  "ideias": [
+   "O que a TIM perdeu pode custar caro a você",
+   "Como crescer no mercado com estratégias digitais",
+   "Entenda a importância do marketing em tempos de concorrência"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels"
+  ],
+  "cena": "funil",
+  "potencial": 5,
+  "status": "nova",
+  "coletadoEm": "2026-12-12T04:58:14-03:00",
+  "url": "https://tecnoblog.net/noticias/tim-perde-17-milhao-de-clientes-em-12-meses-claro-e-vivo-crescem/",
+  "publicadoEm": "2026-12-11T16:50:21-03:00",
+  "data": "2026-12-11",
+  "id": "2026-12-12-vpr-02"
+ },
+ {
+  "segmento": "vpr",
+  "titulo": "Como a nova tarifa de energia pode afetar seu negócio",
+  "resumo": "A Aneel criou a tarifa hora certa, impactando unidades que consomem mais de 500 kWh/mês. Isso pode aumentar custos para muitos empresários.",
+  "fatos": [
+   "A Aneel aprovou a tarifa hora certa, com preços diferentes por horário de consumo.",
+   "Gradualmente será aplicada a unidades consumidoras de baixa tensão usando mais de 500 kWh/mês.",
+   "Cerca de 5,7 milhões de unidades consumidoras são afetadas, principalmente pequenos comércios e indústrias.",
+   "A transição começa em abril de 2028 e termina em 2033.",
+   "Os consumidores podem optar pela tarifa plana temporária, que será 3% a 5% mais cara."
+  ],
+  "explicacao": [
+   "A nova tarifa visa estimular o consumo de energia em horários de menor demanda.",
+   "Os estabelecimentos que mudarem suas atividades para horários fora do pico poderão economizar na conta de luz.",
+   "Essa alteração pode aumentar a pressão financeira sobre empresas que não se adaptarem às novas faixas tarifárias."
+  ],
+  "materia": "A Agência Nacional de Energia Elétrica ( Aneel ) aprovou, nesta sexta-feira (11), a criação da chamada tarifa hora certa, modalidade que estabelece preços diferentes para a eletricidade conforme o horário de consumo. A mudança será aplicada gradualmente a unidades consumidoras de baixa tensão que utilizam mais de 500 quilowatts-hora (kWh) por mês. O objetivo é estimular o uso de energia fora dos períodos de maior demanda, quando a eletricidade costuma ser mais cara. Segundo estimativas da agência, cerca de 5,7 milhões de unidades consumidoras se enquadram nos critérios da nova modalidade. O público atingido será formado principalmente por pequenos comércios e indústrias de menor porte. Para efeito de comparação, o consumo médio das residências brasileiras é de aproximadamente 160 kWh mensais, segundo técnicos da Aneel. Como funciona a tarifa hora certa? A nova modalidade reformula a chamada tarifa branca, criada em 2018 para cobrar valores diferentes pela energia conforme o horário e o dia da semana. Até agora, a adesão à tarifa branca era voluntária. Após oito anos de funcionamento, ela reunia cerca de 69 mil unidades consumidoras. A principal mudança é que a migração para a tarifa hora certa será automática para os consumidores que se enquadrarem nos critérios da Aneel, seguindo um cronograma de implementação. O modelo prevê três faixas de cobrança: Pico: período de maior demanda, com tarifa mais alta; Intermediário: normalmente corresponde a uma hora antes e uma hora depois do horário de pico; Fora de pico: inclui a madrugada, os fins de semana e os feriados. Dessa forma, estabelecimentos que conseguirem transferir parte de suas atividades para horários de menor demanda poderão reduzir os gastos com eletricidade. Quando a mudança começa? A implementação será gradual e começará pelos consumidores com maior volume de consumo. Antes de cada etapa, as distribuidoras deverão enviar aos clientes uma simulação de quanto pagariam caso já estivessem na tarifa hora certa. O cronograma aprovado prevê três fases: Abril de 2028: consumidores com consumo igual ou superior a 1.800 kWh por mês; Abril de 2029: consumidores com consumo igual ou superior a 1.000 kWh por mês; Abril de 2031: consumidores com consumo igual ou superior a 500 kWh por mês. Os clientes receberão a simulação com pelo menos três meses de antecedência e poderão solicitar a saída da modalidade antes de a mudança entrar em vigor. Durante o período de transição, quem não quiser aderir à tarifa hora certa poderá optar pela chamada tarifa plana temporária. Nesse modelo, o preço da energia será calculado com base nos custos dos horários de ponta, quando a eletricidade é mais cara. Segundo estimativas da Aneel, a conta nessa modalidade poderá ficar entre 3% e 5% mais alta do que na tarifa hora certa. O período de adaptação termina em 2033, quando a tarifa plana temporária deixará de existir. A partir daí, todos os consumidores que utilizam mais de 500 kWh por mês serão incluídos no modelo de cobrança por horário. Implementação será gradual e começará pelos consumidores com maior volume de consumo – Imagem: Andrzej Rostek/iStock Leia mais: Conta de luz terá bandeira verde em dezembro; veja o que muda Brasil tem 535 data centers em operação, aponta estudo inédito Uma pergunta ao ChatGPT gasta quanta água e eletricidade? OpenAI responde Quem fica de fora da nova tarifa? Alguns grupos não serão incluídos na mudança. É o caso de: Beneficiários da Tarifa Social de Energia Elétrica; Unidades de iluminação pública; Consumidores com sistemas de energia pré-pagos. Quem consome menos de 500 kWh por mês continuará na tarifa convencional, mas poderá aderir voluntariamente à tarifa hora certa, desde que tenha um medidor compatível. Unidades que possuem painéis solares também seguirão as regras gerais e poderão solicitar a saída da modalidade durante o período de transição. Novas instalações terão regras específicas A resolução também estabelece condições para novos projetos de geração próp",
+  "numeros": [
+   {
+    "valor": "5,7 milhões",
+    "rotulo": "unidades consumidoras afetadas"
+   },
+   {
+    "valor": "3% a 5%",
+    "rotulo": "aumento esperado na tarifa plana temporária"
+   }
+  ],
+  "fonte": "Olhar Digital",
+  "categoria": "Varejo",
+  "publico": [
+   "Comércio local",
+   "Indústria",
+   "Prestadores de serviço"
+  ],
+  "dor": "Aumento na conta de energia pode afetar o lucro",
+  "angulo": "É essencial ter uma gestão de tarifas de energia e estratégias para reduzir custos, como a criação de um site ou presença em redes sociais.",
+  "gancho": "*Entenda a nova tarifa de energia* e como isso",
+  "ideias": [
+   "A nova tarifa de energia e seu impacto no comércio",
+   "Como adaptar seu negócio à nova tarifa de energia",
+   "Dicas para economizar energia em horários de pico"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "imposto",
+  "potencial": 5,
+  "status": "nova",
+  "coletadoEm": "2026-12-12T04:58:14-03:00",
+  "url": "https://olhardigital.com.br/2026/12/11/pro/aneel-cria-tarifa-de-energia-por-horario-veja-quem-sera-afetado/",
+  "publicadoEm": "2026-12-11T21:42:42-03:00",
+  "data": "2026-12-11",
+  "id": "2026-12-12-vpr-01"
+ },
+ {
+  "segmento": "trader",
+  "titulo": "Reforma tributária: incertezas e impactos no bolso",
+  "resumo": "A reforma tributária enfrenta disputas entre governo e setor privado, gerando incertezas sobre implementação e prazos. Mudanças podem afetar diretamente custos e operações das empresas.",
+  "fatos": [
+   "O governo e o setor privado disputam o calendário da reforma tributária.",
+   "Em 2027, uma nova cobrança do IVA e do Imposto Seletivo começaria efetivamente em janeiro.",
+   "PIS, Cofins e IPI teriam alíquotas zeradas, mas o IPI permaneceria apenas para produtos da Zona Franca de Manaus.",
+   "74 entidades do setor produtivo pediram a prorrogação do período de testes da reforma até o final de 2027.",
+   "O TCU propôs uma alíquota de 11,3% para a CBS em 2027, gerando revolta no setor privado.",
+   "O Senado terá até 15 de dezembro para definir a alíquota do novo imposto.",
+   "O secretário da Receita Federal defendeu a implementação imediata da reforma tributária."
+  ],
+  "explicacao": [
+   "A disputa pelo calendário da reforma surge devido a incertezas sobre a capacidade de adaptação das empresas às novas regras.",
+   "Os empresários reclamam de instabilidades nos sistemas e mudanças constantes, que dificultam o planejamento.",
+   "A proposta de cobrança do novo imposto visa assegurar que a carga tributária não aumente, mas as alíquotas ainda geram apreensão entre os setores afetados.",
+   "O adiamento pode significar um prolongamento dos problemas atuais, segundo o governo.",
+   "Em 2027, as novas alíquotas deverão ser implementadas, o que pode impactar as operações de empresas já sobrecarregadas."
+  ],
+  "materia": "A incerteza em torno da reforma tributária continua. O governo disputa com o setor privado o calendário de implementação das mudanças. A transição dos sistemas prevê uma nova - e grande - etapa em 2027: a cobrança do IVA (Imposto sobre Valor Agregado) dual e do Imposto Seletivo (popularmente conhecido como Imposto do Pecado) começaria, efetivamente, em janeiro. CBS e IBS teriam alíquota reduzida, mas o que está previsto é o início de fato do período de transição, após um ano teste da reforma em 2026. De cara, PIS, Cofins e IPI seriam zerados. O último seria mantido apenas para produtos industrializados na Zona Franca de Manaus. A pressão do empresariado não é de agora: as queixas apontam entraves indicando que os testes realizados até o momento foram insuficientes para garantir uma transição segura. E a pressão ganhou novo capítulo na quarta-feira (11). 74 entidades do setor produtivo brasileiro assinaram uma carta aberta ao Executivo e Legislativo defendendo a prorrogação do período de testes da reforma tributária até o final de 2027. Entre os principais problemas relatados constam: Instabilidades dos sistemas; Mudanças constantes nas regras; Indefinições operacionais; Dificuldades para a adaptação das empresas. A CNN Brasil apurou que uma ala do governo chegou a considerar o adiamento da implementação da reforma. Porém, em público, o secretário da Receita Federal, Robinson Barreirinhas, defendeu a implementação imediata do novo sistema. \"É um avanço tão grande que não podemos perder um dia que seja. Por isso, repito, a nossa posição é de implementação imediata. O Brasil não pode esperar mais. O Brasil não pode conviver mais com um sistema atrasado\", disse Barreirinhas. \"Pode ter ruído na transição? Pode ter gente com dificuldade? Pode ter. Mas vale a pena nós avançarmos na reforma tributária. Não podemos ter medo de terminar essa obra. Adiar não é solução de nada. Ao adiar, adia-se também os problemas. Precisamos ter a coragem de fazer esse avanço.\" Em paralelo, o secretário sinalizou que o governo federal vai enviar um projeto de lei complementar ao Congresso Nacional para permitir ao contribuinte adiar o recolhimento definitivo da Contribuição sobre Bens e Serviços em um mês, fazendo a adesão opcional no período. https://www.youtube.com/watch?v=XHmjadWUZVc Tensão em torno de alíquota No final de outubro, o TCU (Tribunal de Contas da União) propôs uma alíquota de referência de 11,3% para CBS em 2027. A proposta foi enviada ao Senado Federal, que tem até o dia 15 de dezembro para cravar a alíquota do novo imposto. A reforma prevê que a carga tributária do país não aumente, de modo que a equipe econômica do governo projetava a CBS em 9,21%. A proposta acima das expectativas gerou revolta no setor privado. Ainda assim, o TCU afirma ter considerado o que o governo arrecada atualmente com os tributos que serão substituídos para definir a alíquota de referência do novo imposto. O tribunal ressalta que a alíquota de referência da CBS é neutra, isto é, não aumenta nem reduz as receitas obtidas por meio de Pis/Cofins. \"Não se buscou a maior arrecadação possível nem a menor alíquota imaginável, mas o percentual que assegura a equivalência exigida pela Constituição. Esse compromisso traduz a diretriz do cidadão como foco do nosso plano de gestão, pois é o cidadão que suporta a tributação\", disse o ministro Vital do Rêgo na ocasião da aprovação da alíquota da CBS. Na próxima terça-feira (17), a Comissão de Assuntos Econômicos do Senado deve receber o ministro da Fazenda, Dario Durigan, para discutir a alíquota de referência da Contribuição sobre Bens e Serviços. Com informações de Pedro Zanatta, Tainá Falcão e Vitória Queiroz, da CNN Brasil https://stories.cnnbrasil.com.br/economia/reforma-tributaria-cria-nanoempreendedor-entenda-nova-categoria/",
+  "numeros": [
+   {
+    "valor": "11,3",
+    "rotulo": "alíquota proposta de referência da CBS"
+   },
+   {
+    "valor": "15 de dezembro",
+    "rotulo": "prazo para definição da alíquota no Senado"
+   },
+   {
+    "valor": "74",
+    "rotulo": "entidades signatárias da carta ao governo"
+   }
+  ],
+  "fonte": "CNN Brasil",
+  "categoria": "Impostos",
+  "publico": [
+   "Empresários",
+   "CLT",
+   "Profissionais liberais",
+   "Autônomos",
+   "Aposentados"
+  ],
+  "dor": "Dificuldades financeiras com novas alíquotas e burocracia.",
+  "angulo": "Conhecer o mercado financeiro pode ser uma maneira de se proteger das incertezas tributárias e aumentar sua renda sem depender do salário fixo.",
+  "gancho": "*Reforma tributária* e suas incertezas",
+  "ideias": [
+   "Como a reforma tributária pode afetar seu negócio?",
+   "Entenda as mudanças fiscais e prepare-se!",
+   "O que a nova alíquota significa para você?"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "imposto",
+  "potencial": 3,
+  "status": "nova",
+  "coletadoEm": "2026-12-12T04:58:14-03:00",
+  "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/reforma-tributaria-governo-e-setor-privado-disputam-calendario-entenda/",
+  "publicadoEm": "2026-12-11T22:25:04-03:00",
+  "data": "2026-12-11",
+  "id": "2026-12-12-trader-09"
+ },
+ {
+  "segmento": "trader",
+  "titulo": "Indústrias pedem adiamento do novo imposto da reforma tributária",
+  "resumo": "77% das indústrias querem mais tempo para se adaptar à nova Contribuição sobre Bens e Serviços. A falta de preparação dos fornecedores e clientes é a principal preocupação.",
+  "fatos": [
+   "77% dos empresários industriais desejam adiar a Contribuição sobre Bens e Serviços (CBS) que começa em janeiro de 2027.",
+   "Nove em cada dez empresários apoiam pelo menos mais seis meses de prorrogação.",
+   "45% dos entrevistados acreditam que fornecedores não estão prontos para o novo tributo.",
+   "52% têm a mesma opinião sobre os clientes.",
+   "71% dos empresários veem risco para produção e vendas em 2027.",
+   "A pesquisa foi realizada com 203 indústrias de várias regiões entre 7 e 9 de dezembro.",
+   "Ricardo Alban, presidente da CNI, enviou carta pedindo a ampliação do período de testes da CBS."
+  ],
+  "explicacao": [
+   "A pesquisa da CNI revela uma preocupação significativa entre as indústrias quanto à implementação do novo imposto, indicando que a transição não será fácil.",
+   "Os empresários temem que as novas regras impactem negativamente suas operações e vendas, com muitos achando que não terão tempo suficiente para se ajustar.",
+   "Se não houver um adiamento, podem ocorrer prejuízos financeiros, colocando em risco a estabilidade do setor produtivo.",
+   "A ampliação do período de testes proposto visa garantir que a adaptação ocorra de forma mais suave e segura.",
+   "Isso mostra a necessidade urgente de um ambiente regulatório mais favorável para empresários e a importância do tempo na adaptação às novas normas fiscais."
+  ],
+  "materia": "Veja nossas notícias com mais destaque nas suas buscas. Veja nossas notícias com mais destaque nas suas buscas. Uma pesquisa da Confederação Nacional da Indústria (CNI) divulgada nesta sexta-feira (11) mostra que 77% dos empresários industriais são favoráveis ao adiamento da Contribuição sobre Bens e Serviços (CBS), o tributo federal criado pela reforma tributária que deve entrar em vigor em janeiro de 2027. Desse grupo, nove em cada dez defendem pelo menos seis meses a mais de prazo. A CBS vai substituir o PIS e a Cofins. Segundo o levantamento, 45% dos empresários acreditam que os fornecedores não estão prontos para emitir notas, apurar e recolher o novo tributo a partir de 2027, e 52% dizem o mesmo sobre os clientes. Para 71%, as novas regras trazem risco à manutenção da produção e das vendas no próximo ano. A entidade argumenta que a regulamentação saiu tarde e que a cadeia produtiva não teve tempo de se preparar. Em carta enviada no início de novembro aos ministros da Fazenda, Dario Durigan, e do Desenvolvimento, Indústria, Comércio e Serviços, Márcio Elias, o presidente da CNI, Ricardo Alban, pediu a ampliação do período de testes da CBS. No começo de dezembro, Alban repetiu o pedido em apelo público ao presidente Luiz Inácio Lula da Silva (PT) e a Durigan, para que a implementação fique para junho de 2027. A proposta da indústria prevê ainda seis meses de fiscalização apenas orientativa, sem punição às empresas. A indústria apoia e é favorável à reforma tributária. Esperamos por mais de 30 anos para que ela acontecesse, é uma medida essencial para o país. No entanto, a transição entre o atual e o novo sistema precisa ser segura. A pesquisa foi feita pela Nexus entre 7 e 9 de dezembro, com executivos de 203 indústrias de todas as regiões do país: 143 de pequeno porte e 60 de médio e grande portes. O pedido da indústria chega dois dias depois de o Senado aprovar a alíquota de referência de 10,5% para a CBS em 2027 . Em manifestação ao Supremo Tribunal Federal, a Receita Federal calculou perda de R$ 65,5 bilhões na arrecadação se a reforma fosse adiada por um ano. Veja também simulações de quanto comércio, serviços e produtores de MS devem pagar com a CBS . Confiança da indústria sobe em dezembro, mas setor completa dois anos de pessimismo Indicador da CNI encerra 2026 em 42,2 pontos; juros elevados, custos de produção e incertezas econômicas comprometem as expectativas dos empresários para 2027 CBS de 10,5%: simulações mostram quanto loja, serviço e produtor vão pagar em 2027 Empresa de serviços pode ver a cobrança federal mais que dobrar; produtor rural que fatura menos de R$ 3,6 milhões fica de fora Novo imposto sobre carros vai à sanção; picape paga, e caminhão de carga fica de fora Imposto Seletivo começa em 2 de fevereiro de 2027 e pesa mais sobre modelos potentes, a gasolina ou a diesel Esteticistas e massoterapeutas vão ao STF por imposto 60% menor na reforma tributária Ação diz que a lei deu o desconto a serviços de saúde e deixou de fora acupunturistas, podólogos e quiropraxistas Trabuco confirma permanência dos chefes da Receita Federal e da Fazenda Nacional Tereza Cristina negocia, e PEC mantém uso de créditos de PIS e Cofins para pagar a CBS MS adapta Constituição à reforma tributária e define repasse do novo imposto às cidades Trabalho temporário não cancela automaticamente o Bolsa Família, esclarece ministro Trabalho temporário não provoca perda automática do Bolsa Família, afirma ministro Durigan se reúne com Fachin na véspera de o STF julgar súmula contra pautas-bomba Empresários e sindicatos criticam manutenção da Selic em 13,75% ao ano Receita diz ao STF que adiar a reforma tributária por um ano tiraria R$ 65,5 bilhões da arrecadação Emprego na indústria cai 0,5% e atinge menor nível em mais de dois anos Senado aprova imposto de 10,5% para 2027; entenda o que muda nos preços FCDL vê 'tempestade de custos' sobre o comércio de MS, mas ICMS de 19% só chega ao preço em março Relator fecha acordo com a Fazend",
+  "numeros": [
+   {
+    "valor": "203",
+    "rotulo": "indústrias participantes da pesquisa"
+   },
+   {
+    "valor": "71%",
+    "rotulo": "indústrias que veem riscos na produção e vendas"
+   },
+   {
+    "valor": "10,5%",
+    "rotulo": "alíquota da CBS em 2027"
+   },
+   {
+    "valor": "R$ 65,5 bilhões",
+    "rotulo": "perda na arrecadação se a reforma for adiada por um ano"
+   }
+  ],
+  "fonte": "A Crítica de Campo Grande",
+  "categoria": "Impostos",
+  "publico": [
+   "Empresários",
+   "CLT",
+   "Profissionais liberais",
+   "Autônomos"
+  ],
+  "dor": "perda de receita e aumento de custos operacionais",
+  "angulo": "A urgência em adaptar-se ao novo imposto pode ser uma oportunidade para aprender sobre investimentos, aumentando a autonomia financeira.",
+  "gancho": "Indústrias em alerta: *novo imposto* à vista!",
+  "ideias": [
+   "Indústria pede adiamento do novo imposto",
+   "Como a nova CBS pode impactar seu negócio",
+   "Adapte-se ao novo tributário e proteja seu lucro"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "imposto",
+  "potencial": 3,
+  "status": "nova",
+  "coletadoEm": "2026-12-12T04:58:14-03:00",
+  "url": "https://acritica.net/economia/cni-pesquisa-industria-adiamento-cbs-reforma-tributaria/",
+  "publicadoEm": "2026-12-11T23:24:00-03:00",
+  "data": "2026-12-11",
+  "id": "2026-12-12-trader-08"
+ },
+ {
+  "segmento": "trader",
+  "titulo": "Fim da escala 6x1 pode ser adiado",
+  "resumo": "A Procuradoria-Geral da República pediu adiamento da primeira fase do fim da escala 6x1, que afetaria trabalhadores e empresas. Mudanças na jornada de trabalho se fazem necessárias, mas requerem tempo para ajustes.",
+  "fatos": [
+   "A PGR solicitou ao STF o adiamento do fim da escala 6x1, prevista para 16 de dezembro.",
+   "A mudança inicial inclui a redução da jornada de 44 para 42 horas semanais, com dois dias de descanso.",
+   "Gonet argumenta que dois meses é tempo insuficiente para os ajustes necessários nas empresas.",
+   "A redução total para 40 horas semanais está agendada para dezembro de 2027.",
+   "Gonet afirmou que problemas na reorganização atingem diversos setores, não apenas o comércio.",
+   "Ele defende que as novas regras se apliquem também a contratos temporários e determinados.",
+   "As empresas poderão implementar mudanças antes, se acordarem com os sindicatos.",
+   "A medida de compensação de dias de descanso deve ser condicionada a acordo coletivo."
+  ],
+  "explicacao": [
+   "A proposta de adiamento busca dar mais tempo às empresas para se adaptarem às mudanças nas escalas de trabalho.",
+   "A necessidade de reorganização surge da implementação de novas jornadas que alteram a dinâmica de descanso dos funcionários.",
+   "As dificuldades enfrentadas por setores que funcionam diariamente tornam a transição ainda mais complexa.",
+   "Embora o adiamento afete o início da reforma, ele também oferece espaço para negociações que podem ser vantajosas no curto prazo.",
+   "Os trabalhadores ainda terão a opção de negociar laços mais flexíveis para que suas jornadas sejam adequadas ao novo cenário."
+  ],
+  "materia": "A Procuradoria-Geral da República (PGR) defendeu que o Supremo Tribunal Federal (STF) adie a primeira etapa de implementação do fim da escala de trabalho 6×1, previsto para a próxima quarta-feira (16/12). Para a PGR, a redução definitiva da jornada de trabalho para 40 horas semanais deve ocorrer em dezembro de 2027.O parecer foi encaminhado pelo procurador-geral da República, Paulo Gonet, ao ministro Flávio Dino, relator das ações no Supremo, na noite desta sexta-feira (11/12).Gonet afirmou que o prazo de dois meses estabelecido pelo Congresso Nacional é insuficiente para que as empresas reorganizem as escalas de trabalho e renegociem os acordos coletivos.Pelo calendário aprovado pelo Congresso, o fim da escala 6×1 será implementado em duas etapas. A partir da próxima quarta-feira, a jornada máxima de trabalho cairá de 44 para 42 horas semanais, e os trabalhadores passarão a ter direito a dois dias de descanso remunerado por semana.Em 16 de dezembro de 2027, a jornada máxima será reduzida para 40 horas semanais, mantidos os dois dias de descanso.Gonet defendeu o adiamento apenas da primeira etapa, sem sugerir uma nova data para o fim da escala 6×1. O procurador-geral quer que o prazo para a redução definitiva da jornada para 40 horas semanais seja mantido.Na avaliação da PGR, as principais mudanças promovidas pela emenda constitucional estão concentradas na primeira etapa da reforma, quando as empresas terão de reorganizar as escalas de trabalho, garantir o segundo dia de descanso semanal e, conforme o caso, negociar com os sindicatos a distribuição da jornada de 42 horas em cinco dias.“A dificuldade é concreta. Um estabelecimento que funciona todos os dias e organiza suas equipes em escala de seis dias de trabalho por um de descanso precisa cobrir os turnos correspondentes ao novo dia de folga de cada empregado. Para saber quantos trabalhadores deverá remanejar ou contratar, precisa definir a escala que poderá adotar”, escreveu Gonet.O procurador-geral prosseguiu: “Se a distribuição das quarenta e duas horas exigir jornadas superiores a oito horas, essa definição depende de autorização coletiva. Na falta de cláusula anterior suficiente, é preciso reservar tempo para a deliberação das categorias e, uma vez conhecido o resultado da negociação, pôr a escala em funcionamento”.Gonet também destacou que as dificuldades enfrentadas pelo comércio no período de maior movimento do ano não se restringem ao setor e atingem outras atividades econômicas que funcionam de forma contínua.Embora defenda o adiamento da primeira etapa da reforma, Gonet ressaltou que as empresas poderão implementar antecipadamente a redução da jornada de trabalho e os dois dias de descanso semanal mediante negociação coletiva.O parecer foi enviado após o presidente do STF, ministro Edson Fachin, marcar para segunda-feira (14/12) o início do julgamento sobre as regras de transição para a escala 5×2. Relator do caso, Dino ainda não se pronunciou sobre o pedido da PGR. Leia também Brasil5×2: governo publica novas regras para pagamento por dia, hora ou tarefa BrasilSTF: Fachin marca para segunda-feira (14/12) julgamento sobre a escala 5×2 BrasilPlanalto não teria orientado Camilo a retirar regra da 5×2 de PEC fiscal Minas GeraisEscala 5×2: Ana Elisa isenta Lula de polêmica, mas PT vira alvo de críticas Pequenas empresas e contratos de trabalhoGonet também se posicionou contra a concessão de um prazo adicional exclusivo para micro e pequenas empresas. Na avaliação do chefe do Ministério Público, os pequenos negócios devem seguir o mesmo calendário estabelecido para os demais empregadores.O PGR defendeu ainda que as novas regras sejam aplicadas aos contratos de trabalho já vigentes, inclusive aos temporários e aos de prazo determinado, sem redução dos salários dos trabalhadores.“Os novos limites de jornada e repouso incidem, a partir dos respectivos marcos temporais, sobre o trabalho a ser prestado nos contratos em curso, inclusive nos temporários e nos de prazo determ",
+  "numeros": [
+   {
+    "valor": "40",
+    "rotulo": "horas semanais na jornada final"
+   },
+   {
+    "valor": "42",
+    "rotulo": "horas semanais na nova jornada proposta"
+   },
+   {
+    "valor": "2",
+    "rotulo": "dias de descanso por semana"
+   }
+  ],
+  "fonte": "Metrópoles",
+  "categoria": "Emprego e renda",
+  "publico": [
+   "CLT",
+   "Empresários",
+   "Autônomos",
+   "Profissionais liberais"
+  ],
+  "dor": "receio de perda de renda e estabilidade no trabalho",
+  "angulo": "A instabilidade no trabalho tradicional leva muitos a buscarem renda em outras fontes, como o mercado financeiro.",
+  "gancho": "*Mudanças nas escalas de trabalho* afetam sua renda?",
+  "ideias": [
+   "Por que aprender sobre investimentos é essencial?",
+   "Escalas de trabalho: o que isso significa para você?",
+   "Adapte-se ao trabalho do futuro com novas habilidades."
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels"
+  ],
+  "cena": "calendario",
+  "potencial": 3,
+  "status": "nova",
+  "coletadoEm": "2026-12-12T04:58:14-03:00",
+  "url": "https://www.metropoles.com/colunas/manoela-alcantara/gonet-pede-ao-stf-adiamento-do-fim-da-escala-6x1-previsto-para-dezembro",
+  "publicadoEm": "2026-12-11T18:55:00-03:00",
+  "data": "2026-12-11",
+  "id": "2026-12-12-trader-07"
+ },
+ {
+  "segmento": "trader",
+  "titulo": "Adaptação à jornada 5x2: impactos no mercado de trabalho",
+  "resumo": "O procurador-geral pede mais tempo para empresas se adaptarem à nova jornada de trabalho. A mudança pode resultar em 130 mil vagas perdidas no comércio e alterações nos acordos coletivos.",
+  "fatos": [
+   "O procurador-geral Paulo Gonet solicitou ao STF que adie a transição da escala 6x1 para 5x2.",
+   "O prazo de 2 meses dado pelo Congresso é considerado insuficiente para as empresas se adaptarem.",
+   "Se aceito, o STF deixará de valer a nova jornada de 42 horas a partir de 16 de dezembro.",
+   "A Abrasce estima que o fim da escala 6x1 pode custar 130 mil vagas no comércio.",
+   "As categorias que já firmaram acordos coletivos podem aplicar as novas regras imediatamente."
+  ],
+  "explicacao": [
+   "A mudança na jornada de trabalho visa uma melhora nas condições laborais, mas apresenta desafios para as empresas.",
+   "O adiamento pode dar mais tempo para que as empresas se ajustem financeiramente às novas exigências.",
+   "A necessidade de recontratação para cobrir novas folgas gera uma pressão significativa sobre os negócios."
+  ],
+  "materia": "Procurador-geral Paulo Gonet diz que o prazo de 2 meses dado pelo Congresso é insuficiente para as empresas se adaptarem. O procurador-geral da República, Paulo Gonet, defendeu, na sexta-feira (11 de dezembro), o adiamento da transição da escala 6x1 para a 5x2, prevista para a quarta-feira (16 de dezembro). Em parecer ao STF , diz que o prazo de dois meses é insuficiente. O parecer foi apresentado nas ações diretas de inconstitucionalidade movidas pela Confederação Nacional do Comércio (CNC) e pela Confederação Nacional da Indústria (CNI), relatadas pelo ministro Flávio Dino , do Supremo Tribunal Federal (STF). Gonet não propõe uma nova data. Pede que o STF fixe um prazo comum para os efeitos que venceriam juntos em 16 de dezembro. Pela emenda aprovada pelo Congresso, a jornada semanal cai de 44 para 42 horas já na quarta-feira (16 de dezembro), com exigência de acordo coletivo para a escala 5x2 (cinco dias de trabalho, dois de folga). Se o STF aceitar o pedido da PGR, a data de 16 de dezembro deixa de valer para o teto de 42 horas e para o segundo dia de folga semanal remunerado. O prazo final para a jornada de 40 horas semanais , em dezembro de 2027, fica mantido. Categorias que já fecharam acordo coletivo podem aplicar as novas condições desde já, independentemente da data que o STF fixar para as demais. O impasse entre a lei aprovada e o calendário de implementação já trava o STF há quase um mês, desde que a CNC e a CNI entraram com as ações. O setor empresarial alega perdas concretas, não apenas dificuldade de adaptação. A Abrasce, associação de shoppings, estima que o fim da escala 6x1 pode custar 130 mil vagas no comércio, pelo custo de recontratar para cobrir as novas folgas. O STF retoma o julgamento no plenário virtual na segunda-feira (14 de dezembro), com votação até terça-feira (15 de dezembro). Antes da interrupção por destaque do ministro Luiz Fux, o placar estava em 4 votos a 0 a favor da posição de Dino. O ministro pediu a inclusão do caso na pauta a Edson Fachin , presidente do STF, assim que Fux retirou o destaque que travava a votação. Que seja fixado um novo prazo comum para o teto de 42 horas semanais, o segundo dia de folga remunerado e a perda de eficácia de cláusulas coletivas incompatíveis, hoje previstos para 16 de dezembro. Não. A PGR defende manter dezembro de 2027 como prazo final para o teto de 40 horas semanais. O plenário virtual retoma o julgamento na segunda-feira (14 de dezembro), com votação até terça-feira (15 de dezembro) às 23h55. A Abrasce, associação de shoppings, estima que a mudança pode custar 130 mil vagas no comércio pelo custo de recontratar para cobrir as novas folgas. Encontrou um erro nesta matéria? Avise a redação . Se você selecionar o trecho errado antes de clicar, ele vai junto. Mande sua pergunta sobre esta matéria. Nossa redação responde e você recebe um e-mail quando a resposta for publicada aqui. Ative o sininho no nosso perfil e receba as notícias de Minas e do Brasil direto no seu Google Discover. Acesse sua conta TV Sim e participe da conversa Com informações de Folha de S.Paulo e InfoMoney . A partir de quarta-feira (16 de dezembro), a jornada máxima cai para 42 horas semanais, com dois dias de descanso remunerado No mesmo fim de semana, Pabllo leva o Club Vittar à Arena Conic, em Brasília, para encerrar a temporada de 2026 SUS libera remédio para maiores de 65 anos e imunocomprometidos em até 5 dias de sintomas, em meio a nova alta de casos graves Pedro Daniel diz que o clube não está em dia com o sistema que ele mesmo ajudou a escrever, após perder o patrocinador master Mattias Grafstrom descarta alerta nos estádios e diz que negociação sobre o Maracanã avança bem, após o sorteio dos grupos Prisão do cacique Tsererê e invasão à sede da PF em 2022 abriram caminho para o atentado a bomba e para o 8 de janeiro A sonda IMAP mapeou a heliosfera com até 100 vezes mais sensibilidade que a missão anterior e achou um filamento inédito. Moradora de Araçatuba, ela criou a p",
+  "numeros": [
+   {
+    "valor": "130000",
+    "rotulo": "vagas perdidas no comércio"
+   },
+   {
+    "valor": "42",
+    "rotulo": "horas semanais após mudança"
+   },
+   {
+    "valor": "2",
+    "rotulo": "meses de prazo para adaptação"
+   }
+  ],
+  "fonte": "TV Sim Brasil",
+  "categoria": "Emprego e renda",
+  "publico": [
+   "Empresários",
+   "CLT",
+   "Profissionais liberais",
+   "Autônomos"
+  ],
+  "dor": "aumentos de custos e insegurança no emprego",
+  "angulo": "Entender as novas leis sobre jornada de trabalho pode ajudar a lidar com a adaptação necessária e a buscar alternativas na geração de renda.",
+  "gancho": "*Novo prazo* para jornada altera o mercado de trabalho",
+  "ideias": [
+   "Como a nova jornada impacta seu negócio?",
+   "O que muda com o fim da escala 6x1?",
+   "Adapte-se: novas regras do trabalho à vista!"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "calendario",
+  "potencial": 3,
+  "status": "nova",
+  "coletadoEm": "2026-12-12T04:58:14-03:00",
+  "url": "https://tvsimbrasil.com.br/brasil/politica/noticia/2026/12/11/pgr-pede-stf-prazo-fim-escala-6x1",
+  "publicadoEm": "2026-12-11T21:03:00-03:00",
+  "data": "2026-12-11",
+  "id": "2026-12-12-trader-06"
+ },
+ {
+  "segmento": "trader",
+  "titulo": "Fim da escala 6x1 gera incertezas para empresas",
+  "resumo": "A PGR propõe adiar a implementação da nova jornada de trabalho, preocupando empresários com os efeitos no mercado. O STF julgará a questão na próxima semana.",
+  "fatos": [
+   "A PGR, através de Paulo Gonet, argumenta que dois meses é um prazo insuficiente para adaptações das empresas.",
+   "O STF julga quatro ações sobre as novas regras de jornada na próxima segunda-feira, 14, até terça-feira, 15.",
+   "A Emenda Constitucional 141/2026 estipula a redução da jornada de 44 para 40 horas semanais, com dois dias de descanso.",
+   "A primeira etapa da redução de jornada está prevista para ser aplicada a partir de 16 de dezembro de 2023.",
+   "Gonet defende a postergação da implementação inicial da jornada e um novo dia de descanso.",
+   "A CNC e a CNI questionaram as regras de transição da emenda no STF em novembro.",
+   "Em 12 de novembro, o prazo para acordos coletivos foi estabelecido até 15 de dezembro."
+  ],
+  "explicacao": [
+   "O adiamento da implementação das novas regras de trabalho pode afetar a estrutura de trabalho das empresas.",
+   "Isso significa que empresários precisarão se adaptar rapidamente ou ficar em desacordo com as novas exigências.",
+   "As mudanças na jornada de trabalho visam melhorar as condições laborais, mas geram incertezas sobre custos e organização.",
+   "Empresários e trabalhadores devem estar atentos às decisões do STF, que impactarão diretamente suas rotinas e acordos.",
+   "A discussão também reflete a tensão entre necessidades empresariais e direitos trabalhistas."
+  ],
+  "materia": "Paulo Gonet considera insuficiente o prazo para adaptação das empresas Paulo Gonet considera insuficiente o prazo para adaptação das empresas Em parecer encaminhado ao Supremo Tribunal Federal, Gonet argumentou que o prazo de dois meses estabelecido pelo Congresso é insuficiente para que as empresas reorganizem as escalas de trabalho e concluam as negociações coletivas necessárias à adoção das novas regras. A manifestação ocorre em meio à convocação de uma sessão extraordinária do plenário virtual do STF para julgar quatro ações que questionam as regras de implementação da nova jornada de trabalho. O presidente da Corte, Edson Fachin , acolheu um pedido do relator das ações, o ministro Flávio Dino , e determinou que o julgamento tenha início às 9h da próxima segunda-feira 14, com encerramento previsto para as 23h59 de terça-feira 15. Promulgada em outubro, a Emenda Constitucional 141/2026 estabeleceu a redução gradual da jornada de trabalho de 44 para 40 horas semanais, com a garantia de dois dias de descanso remunerado e sem redução salarial. Pelo cronograma aprovado pelo Legislativo, a jornada máxima passaria a ser de 42 horas semanais a partir de 16 de dezembro deste ano , com uma nova redução, para 40 horas, prevista para dezembro de 2027. Gonet defendeu a postergação tanto da redução inicial da jornada quanto da obrigatoriedade da concessão do segundo dia de descanso semanal remunerado. O procurador-geral, porém, não sugeriu uma nova data para a implementação da primeira etapa. O chefe da PGR defendeu, contudo, a manutenção do prazo de 16 de dezembro de 2027 para a adoção definitiva da jornada de 40 horas semanais. Gonet também se manifestou contra a possibilidade de os empregadores ampliarem a jornada diária de trabalho para oito horas e 24 minutos, sem o pagamento de horas extras e sem autorização por meio de negociação coletiva. A Confederação Nacional do Comércio de Bens, Serviços e Turismo (CNC) e a Confederação Nacional da Indústria (CNI) acionaram o Supremo em novembro para questionar as regras de transição estabelecidas pela emenda constitucional. Em 12 de novembro, Dino manteve os prazos aprovados pelo Congresso, mas flexibilizou aspectos da implementação da nova jornada, liberando a possibilidade de distribuição das 42 horas semanais em cinco jornadas diárias de oito horas e 24 minutos, sem o pagamento de horas extras, caso não seja firmado um acordo coletivo até 15 de dezembro. A decisão foi contestada pela Câmara dos Deputados e pelo Senado Federal. O julgamento da liminar chegou a ser iniciado no plenário virtual, mas foi interrompido por um pedido de destaque do ministro Luiz Fux . Na próxima semana, os ministros analisarão conjuntamente o mérito das quatro ações, que abrangem tanto dispositivos da emenda constitucional quanto normas editadas pelo governo Lula (PT) para regulamentar a nova jornada de trabalho. Helena Prestes Redatora de CartaCapital em Brasília, com atuação na cobertura dos Três Poderes. Trabalhou na editoria de Política da 'CNN Brasil'. Às vésperas das eleições de 2026 , o País volta a encarar um ponto de inflexão: o futuro democrático está novamente em jogo . A ameaça bolsonarista não foi derrotada, apenas recuou . No Congresso, forças conservadoras seguem ditando o ritmo . Lá fora, o avanço da extrema-direita e os conflitos em Gaza, no Irã e na Ucrânia agravam a instabilidade global. Se você valoriza o jornalismo crítico, independente e comprometido com a democracia, este é o momento de agir .",
+  "numeros": [
+   {
+    "valor": "44 para 40",
+    "rotulo": "horas semanais na nova jornada"
+   },
+   {
+    "valor": "16 de dezembro de 2023",
+    "rotulo": "data de implementação da primeira etapa"
+   },
+   {
+    "valor": "16 de dezembro de 2027",
+    "rotulo": "data da nova jornada de 40 horas"
+   }
+  ],
+  "fonte": "CartaCapital",
+  "categoria": "Emprego e renda",
+  "publico": [
+   "Empresários",
+   "CLT"
+  ],
+  "dor": "Receio de custos elevados e adaptação forçada.",
+  "angulo": "Entender o mercado financeiro pode ser a chave para gerar renda sem depender das mudanças impostas no trabalho.",
+  "gancho": "O que fazer com *mudanças no trabalho*?",
+  "ideias": [
+   "Como as mudanças nas leis de trabalho impactam seu negócio?",
+   "E se você pudesse ter mais controle financeiro?",
+   "Adapte-se ao novo mercado: por onde começar?"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "calendario",
+  "potencial": 4,
+  "status": "nova",
+  "coletadoEm": "2026-12-12T04:58:14-03:00",
+  "url": "https://www.cartacapital.com.br/justica/pgr-defende-adiar-fim-da-escala-6x1-stf-marca-julgamento-para-proxima-semana/",
+  "publicadoEm": "2026-12-11T19:12:00-03:00",
+  "data": "2026-12-11",
+  "id": "2026-12-12-trader-05"
+ },
+ {
+  "segmento": "trader",
+  "titulo": "Novas regras do trabalho afetam folgas e salários",
+  "resumo": "Com a implementação do fim da escala 6x1, trabalhadores longe de casa podem agora negociar folgas de forma diferente. Isso poderá impactar salários e horas trabalhadas.",
+  "fatos": [
+   "A nova regra do Ministério do Trabalho entra em vigor em 16 de dezembro de 2026.",
+   "Profissionais em alojamentos poderão acumular folgas para quando voltarem para casa.",
+   "Essa flexibilização se aplica a mais categorias, como trabalhadores rurais e de construção civil.",
+   "A redução da jornada de 44h para 42h semanais começará com a nova norma.",
+   "Empresas não podem diminuir salários pela redução de horas; precisam ajustar o valor hora."
+  ],
+  "explicacao": [
+   "As mudanças foram implementadas para oferecer mais flexibilidade a trabalhadores fora de casa.",
+   "Agora, acordos coletivos poderão adiar parte das folgas respeitando as condições operacionais.",
+   "Profissionais podem negociar a distribuição de dias de descanso com a empresa, sem perda salarial."
+  ],
+  "materia": "Ministério do Trabalho explica que profissionais que trabalham em alojamentos longe de casa não precisam folgar duas vezes na semana. Veja esta e outras regras Com cinco dias restantes para o começo da primeira fase de novas regras da jornada de trabalho , algumas profissões ainda seguem em processo de adaptação. O fim da escala 6x1 terá início na próxima quarta-feira (16) e, de forma geral, estabelece que os profissionais tenham duas folgas semanais. No entanto, o governo estabeleceu algumas exceções. Nesta sexta-feira (11), o Ministério do Trabalho (MTE) anunciou que qualquer profissional que trabalha em locais que demandam alojamento pode acumular uma das duas folgas na semana para quando voltar para casa. Ou seja, embora a regra geral da nova escala de trabalho seja de duas folgas semanais — ou o equivalente a isso dentro de um mesmo mês —, em alguns casos será possível folgar uma vez na semana e guardar o segundo dia de descanso para tirar ao voltar para casa, mesmo que ultrapasse o mês. Essa exceção já havia sido publicada na última semana especificamente para: Para esses trabalhadores, será permitida a criação de acordos coletivos que adiem parte dos descansos semanais. O que muda agora é que a mesma regra vale para qualquer outro profissional que também precisa passar períodos fora de casa e que não foi contemplado pela norma anterior. Esse é o caso, por exemplo, de trabalhadores rurais, de construções ou qualquer outro que tenha que dormir fora por longos períodos. Quase 20 milhões de trabalhadores podem ser substituídos pela IA, diz estudo. Quais empregos se safam? ‘Não existe carreira e empresa bem-sucedida sem sonho’, afirma André Esteves em discurso para formandos Com essa norma, os profissionais não têm que usufruir as duas folgas semanais no local de trabalho. Porém, é preciso que haja acordo coletivo. A nova portaria também abre exceção para profissionais que não precisam necessariamente trabalhar longe de casa, mas que exercem atividades que podem inviabilizar dois dias de descanso na semana. Nesses casos, empresas e sindicatos podem negociar regimes de compensação de horários e folgas durante os primeiros 180 dias após a entrada em vigor da lei. Mas isso não significa que qualquer empresa se encaixa nessa flexibilização. É preciso que haja uma demonstração de que existem condições técnicas ou operacionais que impedem, temporariamente, a concessão dos dois dias de descanso na mesma semana. Na prática, a medida abre espaço para que atividades com dificuldades de reorganização das escalas negociem uma distribuição diferente dos períodos de trabalho e descanso durante os primeiros seis meses da lei. Outra exigência do fim da 6x1 é que não pode haver redução de salário dos profissionais por terem um dia a mais de descanso na semana. Para regulamentar isso, o MTE também estabelece regras para trabalhadores que recebem por hora, dia, tarefa ou peça reduzida. Esses profissionais não poderão ter a o salário mensal reduzido devido à diminuição da carga de trabalho. Para isso, as empresas serão obrigadas a ajustar o valor pago por unidade de trabalho, para que o funcionário continue recebendo o mesmo salário mensal de antes da mudança. Um trabalhador que recebe R$ 50 por hora, por exemplo, teria uma diminuição da remuneração no final do mês por conta da redução da jornada de 44 para 42 horas semanais nessa primeira fase de mudanças. Para evitar essa perda, a empresa tem que aumentar proporcionalmente o valor da hora trabalhada. Neste exemplo, o empregador teria que elevar o salário para cerca de R$ 52,38. O governo federal tem publicado uma série de portarias específicas para as categorias especiais de trabalho. Nas últimas semanas, o MTE publicou como vão funcionar as regras de folgas na jornada 5x2 e quais serão as normas para profissões que seguem regimes diferenciados. Veja mais detalhes nas matérias abaixo: A norma geral do fim da 6x1 assegura dois dias de repouso semanal a todos os empregados, cada um com 24 horas",
+  "numeros": [
+   {
+    "valor": "44 para 42",
+    "rotulo": "carga horária semanal reduzida"
+   }
+  ],
+  "fonte": "Seu Dinheiro",
+  "categoria": "Emprego e renda",
+  "publico": [
+   "CLT",
+   "Profissionais liberais",
+   "Autônomos"
+  ],
+  "dor": "perda de direitos e redução de salário",
+  "angulo": "O novo cenário de trabalho destaca a importância de diversificação de renda, mostrando como o mercado financeiro pode ser uma alternativa viável e sem as amarras tradicionais.",
+  "gancho": "Descubra como *as novas regras impactam seu bolso*",
+  "ideias": [
+   "Impacto das novas folgas em seu bolso",
+   "Flexibilidade no trabalho: o que muda?",
+   "Entenda as regras do fim da escala 6x1"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "funil",
+  "potencial": 4,
+  "status": "nova",
+  "coletadoEm": "2026-12-12T04:58:14-03:00",
+  "url": "https://www.seudinheiro.com/2026/carreiras/novas-regras-do-fim-da-escala-6x1-liberam-a-negociacao-de-folgas-para-mais-categorias-de-trabalho-entenda-giov/",
+  "publicadoEm": "2026-12-11T18:04:00-03:00",
+  "data": "2026-12-11",
+  "id": "2026-12-12-trader-04"
+ },
+ {
+  "segmento": "trader",
+  "titulo": "Adiado início da redução da jornada de trabalho",
+  "resumo": "A PGR pede adiamento da primeira fase da redução da jornada de trabalho, prevista para 16 de dezembro. Empresas temem dificuldades para adaptar suas escalas.",
+  "fatos": [
+   "A PGR solicitou adiamento da redução da jornada, marcada para 16 de dezembro.",
+   "O prazo de dois meses para adaptação é considerado insuficiente pelas empresas.",
+   "As ações diretas de inconstitucionalidade foram movidas pela CNC e CNI.",
+   "A PGR defende que a implementação dos novos limites deve ocorrer em prazos comuns.",
+   "A data final para o teto de 40 horas semanais permanece 16 de dezembro de 2027.",
+   "O parecer rejeita extensão do prazo para microempresas e outras categorias."
+  ],
+  "explicacao": [
+   "A decisão sobre o adiamento visa permitir que as empresas reorganizem suas escalas de trabalho de maneira adequada.",
+   "As novas regras significam que trabalhadores poderão ter um melhor equilíbrio entre vida pessoal e profissional.",
+   "Esse movimento pode gerar preocupações sobre a forma como as empresas se organizarão ao longo dessa transição."
+  ],
+  "materia": "A Procuradoria-Geral da República (PGR) defendeu que o Supremo Tribunal Federal (STF) adie a primeira etapa da redução da jornada de trabalho, marcada para 16 de dezembro. Em parecer assinado nesta sexta-feira pelo procurador-geral Paulo Gonet Branco, a PGR afirma que o prazo de dois meses fixado pela emenda constitucional é insuficiente para que as empresas reorganizem escalas, contratem pessoal e negociem com os sindicatos. A manifestação foi apresentada nas ações diretas de inconstitucionalidade 8.041 e 8.042, movidas pela Confederação Nacional do Comércio de Bens, Serviços e Turismo (CNC) e pela Confederação Nacional da Indústria (CNI), relatadas pelo ministro Flávio Dino. A PGR não propõe uma data nova. Pede que o Supremo fixe um prazo comum para os três efeitos que, pela emenda, passariam a valer juntos em 16 de dezembro: o teto de 42 horas semanais, a exigibilidade do segundo dia de repouso semanal remunerado e a perda de eficácia das cláusulas de acordos e convenções coletivas incompatíveis com esses limites. Antecipar qualquer um deles, argumenta Gonet, manteria a exigência de refazer as escalas antes do fim do prazo concedido para isso. Ao mesmo tempo, a PGR quer preservar 16 de dezembro de 2027 como data do teto final de 40 horas semanais — ou seja, o adiamento da primeira etapa não empurraria a segunda, como ocorreria pela regra original da emenda, que conta um ano a partir do fim dos dois meses iniciais. O parecer também sustenta que as categorias que já fecharam acordo podem aplicar as novas condições desde logo. Leia também Fim da escala 6×1: Fachin marca para segunda-feira julgamento de regras de transição O tema será tratado em plenário virtual após recuo do ministro Luiz Fux, que havia solicitado destaque para levar o assunto ao plenário físico Gonet rejeita outros pedidos das confederações: prazo adicional para microempresas e empresas de pequeno porte, extensão a todos os empregadores do prazo de um ano previsto para contratos administrativos e dispensa do controle de jornada para empregados de estatais que atuam em concorrência. O parecer defende ainda que a distribuição das 42 horas em cinco jornadas de 8h24 depende de autorização em acordo ou convenção coletiva, admitida a cláusula anterior à emenda que já preveja essa escala, e pede que o STF derrube o ponto da liminar de Dino que autorizava portaria ministerial a disciplinar a compensação das folgas se a negociação fracassasse. O julgamento do mérito está no Plenário; o referendo da liminar concedida em 12 de novembro foi interrompido por destaque do ministro Luiz Fux. The post Escala 5×2: PGR pede que STF adie primeira etapa da redução da jornada appeared first on InfoMoney .",
+  "numeros": [
+   {
+    "valor": "42",
+    "rotulo": "máxima de horas semanais"
+   },
+   {
+    "valor": "40",
+    "rotulo": "teto final de horas em 2027"
+   }
+  ],
+  "fonte": "InfoMoney",
+  "categoria": "Emprego e renda",
+  "publico": [
+   "CLT",
+   "Empresários",
+   "Autônomos"
+  ],
+  "dor": "receio de mudanças e ajustes inesperados na jornada laboral",
+  "angulo": "Entender o mercado financeiro pode ajudar a criar novas fontes de renda diante da incerteza nas regras trabalhistas.",
+  "gancho": "Ajustes inesperados em *sua jornada* de trabalho",
+  "ideias": [
+   "Como a redução da jornada impacta seu salário?",
+   "O que você precisa saber sobre as novas regras trabalhistas?",
+   "Preparação para a mudança: como se adaptar?"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "calendario",
+  "potencial": 4,
+  "status": "nova",
+  "coletadoEm": "2026-12-12T04:58:14-03:00",
+  "url": "https://www.infomoney.com.br/politica/escala-5x2-pgr-pede-que-stf-adie-primeira-etapa-da-reducao-da-jornada/",
+  "publicadoEm": "2026-12-11T20:11:58-03:00",
+  "data": "2026-12-11",
+  "id": "2026-12-12-trader-03"
+ },
+ {
+  "segmento": "trader",
+  "titulo": "Indústrias temem novos impostos e pedem adiamento",
+  "resumo": "A CNI revela que 77% das indústrias querem adiar a reforma tributária, e 71% temem danos na produção e vendas. A CBS está prevista para substituir PIS e Cofins em 2027.",
+  "fatos": [
+   "77% dos empresários industriais defendem o adiamento da CBS para junho de 2027.",
+   "71% temem que novas regras prejudiquem operações de produção e vendas.",
+   "O Senado aprovou uma alíquota de referência de 10,5% para a CBS em 2027.",
+   "A regulamentação tardia prejudica a adaptação das empresas ao novo sistema.",
+   "A CNI destaca que a transição precisa ser segura para não afetar a competitividade."
+  ],
+  "explicacao": [
+   "As indústrias estão preocupadas com a implementação da nova Contribuição sobre Bens e Serviços (CBS) e suas implicações para os negócios.",
+   "A pressão para adaptar sistemas fiscais é alta, especialmente com o curto prazo até a entrada em vigor.",
+   "Sem tempo adequado de transição, muitas empresas podem enfrentar dificuldades que impactarão na produção e na venda de produtos."
+  ],
+  "materia": "Pesquisa mostra que 71% dos empresários temem impactos na produção e nas vendas com as novas regras; na 4ª feira (9.dez), o Senado aprovou uma alíquota de referência de 10,5% para a CBS em 2027 Uma pesquisa da CNI (Confederação Nacional da Indústria) mostra que 77% dos empresários industriais defendem o adiamento da implementação da CBS (Contribuição sobre Bens e Serviços), prevista para janeiro de 2027. Entre os favoráveis à mudança no calendário, 9 em cada 10 querem uma prorrogação de pelo menos 6 meses. A CBS vai substituir o PIS e a Cofins. O levantamento, divulgado nesta 6ª feira (11.dez.2026), indica preocupação com a capacidade de adaptação das empresas e de seus parceiros comerciais às novas exigências fiscais. Para 71% dos entrevistados, há risco de comprometimento das operações de produção e vendas a partir de 2027. A pesquisa também identificou dificuldades de preparação da cadeia produtiva. Segundo os empresários: A CNI argumenta que a regulamentação tardia da reforma tributária reduziu o tempo disponível para a adaptação dos sistemas fiscais e operacionais das empresas. Em 3 de dezembro, o presidente da entidade, Ricardo Alban, pediu ao presidente Luiz Inácio Lula da Silva (PT) e ao ministro da Fazenda, Dario Durigan, o adiamento da implementação para junho de 2027. A proposta inclui um período posterior de 6 meses de fiscalização exclusivamente orientativa, sem aplicação de multas. Em reunião com o secretário da Receita Federal, Robinson Barreirinhas, na 2ª feira (7.dez), Alban reiterou o pedido. Até a 3ª feira (8.dez), segundo a CNI, o governo ainda não havia apresentado uma resposta. “A indústria apoia e é favorável à reforma tributária. Esperamos por mais de 30 anos para que ela acontecesse, é uma medida essencial para o país. No entanto, a transição entre o atual e o novo sistema precisa ser segura” , afirmou Alban. O dirigente declarou que a falta de tempo para adaptação pode aumentar a insegurança das empresas e prejudicar a competitividade da indústria. Pelo calendário atual, a CBS começará a substituir o PIS e a Cofins em janeiro de 2027. Na 4ª feira (9.dez), o Senado aprovou uma alíquota de referência de 10,5% para a taxa em 2027, inferior aos 11,3% calculados pelo TCU (Tribunal de Contas da União). A alíquota efetiva padrão da CBS será de 10,4%, depois da redução de 0,1 ponto percentual prevista para o período de transição. Já o IBS (Imposto sobre Bens e Serviços), que substituirá gradualmente o ICMS e o ISS, terá alíquota de 0,1% em 2027 e 2028. A transição completa está programada para terminar em 2033. O levantamento foi realizado pela Nexus – Pesquisa e Inteligência de Dados, de 7 a 9 de dezembro de 2026, com executivos de 203 empresas industriais de todas as regiões do país. Da amostra, 143 empresas são de pequeno porte e 60 são de médio e grande portes. A pesquisa retrata a avaliação dos empresários entrevistados sobre a implementação da reforma tributária, sem constituir uma medição direta do grau de preparação das empresas, fornecedores e clientes. a) Para receber as informações solicitadas, você nos autoriza a usar o seu nome, endereço de e-mail e/ou telefone e assuntos de interesse (a depender da opção assinalada e do interesse indicado). Independentemente da sua escolha, note que o Poder360 poderá lhe contatar para assuntos regulares. b) Caso não deseje oferecer o seu consentimento para as divulgações do Poder360, é possível seguir sem receber as informações assinaladas acima. Você poderá, a qualquer momento, se descadastrar de nossos contatos ou revogar o consentimento dado abaixo pelos nossos canais de atendimento. c) O Poder360 garantirá o exercício de quaisquer direitos e prerrogativas de proteção de dados pessoais em conformidade com a Lei 13.709/2018. Mais informações, leia nossa Política de Privacidade . O Poder360 enviou um e-mail para você confirmar a inscrição. Clique no link enviado para o seu e-mail para concluir o cadastro. Não chegou ainda? Dê uma olhada na caixa de spam se a me",
+  "numeros": [
+   {
+    "valor": "71%",
+    "rotulo": "empresários preocupados com a produção"
+   },
+   {
+    "valor": "77%",
+    "rotulo": "indústrias que pedem adiamento"
+   }
+  ],
+  "fonte": "Poder360",
+  "categoria": "Impostos",
+  "publico": [
+   "Empresários",
+   "CLT",
+   "Profissionais liberais",
+   "Autônomos"
+  ],
+  "dor": "Temor de perdas financeiras e dificuldade em adaptação",
+  "angulo": "O desejo de independência financeira impulsiona a busca por novas habilidades, como o mercado financeiro, que não dependem de estruturas rígidas.",
+  "gancho": "*Indústrias temem novos impostos*! O que você pode fazer?",
+  "ideias": [
+   "Reforma tributária e seus impactos",
+   "Como lidar com novas exigências fiscais?",
+   "O que a CBS significa para o seu negócio?"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "calendario",
+  "potencial": 5,
+  "status": "nova",
+  "coletadoEm": "2026-12-12T04:58:14-03:00",
+  "url": "https://www.poder360.com.br/reforma-tributaria-2027/77-das-industrias-querem-adiar-reforma-tributaria-diz-cni/",
+  "publicadoEm": "2026-12-11T21:26:37-03:00",
+  "data": "2026-12-11",
+  "id": "2026-12-12-trader-02"
+ },
+ {
+  "segmento": "trader",
+  "titulo": "Sobretaxa de 25% pode apertar indústria automotiva",
+  "resumo": "O governo planeja implementar uma sobretaxa de 25% sobre importadores de veículos que não investirem na produção nacional. A medida pode elevar os preços e afetar o mercado de carros de luxo.",
+  "fatos": [
+   "O MDIC deve publicar um decreto sobre a sobretaxa na próxima semana.",
+   "A taxa será de 25% sobre a receita das empresas que não investirem em produção nacional e P&D.",
+   "Se os investimentos forem feitos, a cobrança será estornada por meio de crédito tributário.",
+   "A implementação pode ocorrer até o fim do primeiro semestre de 2027.",
+   "A Abeifa estima que os preços dos automóveis premium podem subir até 45% devido à sobretaxa.",
+   "A medida preocupa montadoras e pode levar à saída de marcas do país.",
+   "Importadores de marcas como Volvo e Porsche enfrentam maiores riscos com a nova taxa."
+  ],
+  "explicacao": [
+   "A proposta visa estimular a indústria nacional ao penalizar empresas que não contribuem para o desenvolvimento local.",
+   "As montadoras, já com margens apertadas, podem repassar o custo adicional aos consumidores, impactando diretamente o preço final dos veículos.",
+   "Essa situação pode inviabilizar a operação dos importadores de marcas premium que dependem de produtos importados."
+  ],
+  "materia": "SÃ£o Paulo Passados 15 anos da sobretaxa que travou a vinda de carros chineses e sul-coreanos ao Brasil , os importadores de veÃ­culos enfrentam problema semelhante. Na prÃ³xima semana, o MDIC (MinistÃ©rio do Desenvolvimento, IndÃºstria, ComÃ©rcio e ServiÃ§os) deve publicar o decreto que define como serÃ£o os prÃ³ximos passos do programa Mover (Mobilidade Verde e Sustentabilidade). Em um dos parÃ¡grafos da minuta do documento, estÃ¡ prevista a cobranÃ§a de 25% sobre a receita das empresas que nÃ£o investirem em produÃ§Ã£o nacional e em P&D (pesquisa e desenvolvimento). Caso a fabricante consiga atingir o investimento exigido, a cobranÃ§a serÃ¡ estornada por meio de crÃ©dito tributÃ¡rio. Ã o que o ministÃ©rio define como malus (a tributaÃ§Ã£o) e bÃ´nus (o estorno). O objetivo do governo Ã© estimular o adensamento da indÃºstria nacional, mas hÃ¡ uma questÃ£o relacionada aos prazos. Segundo empresas afetadas, a cobranÃ§a teria inÃ­cio atÃ© o fim do primeiro semestre de 2027, apÃ³s uma etapa relÃ¢mpago de escalonamento. Procurado sobre o tema, o MDIC (MinistÃ©rio do Desenvolvimento, IndÃºstria, ComÃ©rcio e ServiÃ§os) nÃ£o retornou o contato atÃ© a publicaÃ§Ã£o desta reportagem. A medida atende a pleitos de montadoras associadas Ã Anfavea (AssociaÃ§Ã£o Nacional dos Fabricantes de VeÃ­culos Automotores), que veem com preocupaÃ§Ã£o o crescimento acelerado de marcas chinesas no paÃ­s . Entretanto, a implementaÃ§Ã£o da regra pode inviabilizar os negÃ³cios de importadores de carros de luxo, como a Volvo, a Porsche e a Mercedes-Benz. A Abeifa (associaÃ§Ã£o dos importadores) calcula que os preÃ§os dos automÃ³veis premium podem subir atÃ© 45%, o que poderia impossibilitar as importaÃ§Ãµes. \"Pode ocorrer uma saÃ­da generalizada de marcas do paÃ­s, um grande prejuÃ­zo para os concessionÃ¡rios\", diz Marcelo Godoy, presidente da entidade. O executivo estima que as associadas da Abeifa gerem 90 mil empregos diretos e indiretos e paguem R$ 10 bilhÃµes em impostos anualmente. Esses argumentos foram levados nesta quinta (10) a MÃ¡rcio Elias Rosa, sucessor do vice-presidente Geraldo Alckmin na chefia do MDIC. Entre as marcas chinesas, as principais afetadas caso a sobretaxa seja implementada sÃ£o as de grande volume que ainda nÃ£o iniciaram a montagem local de seus veÃ­culos, como Baic, Jetour e Omoda Jaecoo. O representante de uma dessas empresas calculou que um SUV vendido hoje a R$ 150 mil irÃ¡ custar entre R$ 180 mil e R$ 200 mil caso haja a tributaÃ§Ã£o extra de 25% sobre a receita. O executivo disse ainda que as montadoras nÃ£o conseguiriam absorver o imposto, jÃ¡ que operam com margens apertadas em meio aos planos de expansÃ£o. Empresas que jÃ¡ iniciaram as operaÃ§Ãµes fabris no Brasil âmesmo que em regimes CKD e SKD, em que os modelos sÃ£o importados da China desmontados ou parcialmente montadosâ estÃ£o menos sujeitas Ã sobretaxa. BYD, GWM, MG e GAC fazem parte dessa lista. No caso das marcas premium europeias, hÃ¡ casos em que a produÃ§Ã£o local foi encerrada devido ao baixo volume, nÃ£o havendo justificativa para uma retomada fabril. Ã o caso da Jaguar Land Rover, que, em julho, interrompeu a montagem em Itatiaia (RJ), e da Mercedes-Benz, cuja antiga linha de montagem de IracemÃ¡polis (interior de SÃ£o Paulo) foi repassada Ã chinesa GWM. Caso haja a implementaÃ§Ã£o do tributo sobre a receita, os importadores reviverÃ£o algo semelhante ao que ocorreu em 2011, durante o governo de Dilma Rousseff (PT). No fim daquele ano, foi criada a sobretaxa de 30 pontos percentuais sobre o Imposto de ImportaÃ§Ã£o e, na sequÃªncia, um sistema de cotas. Na Ã©poca, carros vindos da China e da Coreia do Sul jÃ¡ competiam em preÃ§o diretamente com modelos produzidos no Brasil. Hoje, a presenÃ§a de empresas chinesas influencia vendas e produÃ§Ã£o . A montagem de veÃ­culos leves e pesados cresceu 7,7% entre janeiro e novembro, mas, pelo cÃ¡lculo da Anfavea, a alta real Ã© de 0,8%. Essa conta inclui apenas os modelos em que todas as principais etapas de pr",
+  "numeros": [
+   {
+    "valor": "25",
+    "rotulo": "percentual da sobretaxa"
+   },
+   {
+    "valor": "45",
+    "rotulo": "percentual de alta nos preços dos veículos premium"
+   }
+  ],
+  "fonte": "Folha Mercado",
+  "categoria": "Negócios",
+  "publico": [
+   "Empresários",
+   "CLT",
+   "Profissionais liberais",
+   "Autônomos",
+   "Aposentados"
+  ],
+  "dor": "Aumento nos custos e riscos para importadores e consumidores.",
+  "angulo": "Com o governo promovendo novas taxas, é crucial entender como a autonomia financeira no mercado financeiro pode ser um caminho viável para enfrentar crises e aumentos de impostos.",
+  "gancho": "*Aperto no bolso* com sobretaxa de 25%",
+  "ideias": [
+   "Sobretaxa: impacto na sua compra de carro",
+   "Carros importados: o que esperar com a nova taxa?",
+   "Como a sobretaxa pode mudar o mercado automotivo?"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "imposto",
+  "potencial": 5,
+  "status": "nova",
+  "coletadoEm": "2026-12-12T04:58:14-03:00",
+  "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/governo-planeja-sobretaxa-de-25-a-importadores-de-veiculos-e-preocupa-montadoras.shtml",
+  "publicadoEm": "2026-12-12T04:00:00-03:00",
+  "data": "2026-12-12",
+  "id": "2026-12-12-trader-01"
+ },
+ {
+  "segmento": "vpr",
   "titulo": "Itaú investe em IA para renegociar dívidas e auxiliar clientes",
   "resumo": "A nova ferramenta do Itaú facilita renegociações de dívidas, ajudando clientes a entender e reorganizar suas finanças em um cenário de juros altos. A IA é a chave para essa transformação.",
   "fatos": [
@@ -17960,61 +18915,6 @@
  },
  {
   "segmento": "vpr",
-  "titulo": "Inteligência Artificial: A Nova Necessidade do Mercado",
-  "resumo": "Uma pesquisa recente revela que 53% dos brasileiros usam IA, com 72% iniciando o uso há menos de um ano. Isso mostra o crescente impacto da tecnologia nos negócios.",
-  "fatos": [
-   "53% dos brasileiros utilizam inteligência artificial, segundo pesquisa IA na Vida Real.",
-   "72% começaram a usar a ferramenta há um ano ou menos.",
-   "4 em cada 10 usuários avaliam seu domínio da IA como avançado.",
-   "84% dos entrevistados já usaram IA para pesquisar produtos.",
-   "56% dos usuários empregam a IA para tarefas profissionais."
-  ],
-  "explicacao": [
-   "O aumento do uso da IA entre os brasileiros reflete a transformação digital em curso. Muitos usuários a utilizam para funções rotineiras, como pesquisa e aprendizado. Para empresas, a adoção dessa tecnologia pode ser crucial para manter a competitividade e atender as novas demandas do consumidor."
-  ],
-  "materia": "Mais da metade (53%) dos brasileiros usa inteligência artificial, segundo a pesquisa IA na Vida Real , realizada pela Talk com apoio do inovabra , o braço de inovação do Bradesco. Entre os usuários, um em cada três recorre a ela diversas vezes ao dia e 72% começaram a utilizar a ferramenta há um ano ou menos. O estudo ouviu 2,4 mil pessoas em parceria com a Brazil Panels e complementado com uma etapa qualitativa com 40 participantes de perfis pessoa física e pessoa jurídica entre agosto e outubro de 2026. Quatro em cada dez brasileiros usuários avaliam seu domínio da IA como avançado, atribuindo notas de oito a dez em uma escala de um a dez. E 19% dos respondentes que usam a tecnologia escolheram a nota máxima. Apesar da percepção de familiaridade, esses usuários concentram boa parte do uso em atividades mais corriqueiras, como busca de informações, aprendizado, produção de textos e tarefas profissionais. Entre esses usuários, 73% deles recorrem semanalmente à IA para buscar informações e esclarecer dúvidas; 59% para estudar e aprender; e 51% para realizar tarefas de trabalho. Já entre as aplicações que envolvem interações mais pessoais, 29% do que consideram domínio avançado usam a ferramenta toda semana para desabafar e aprender, enquanto 28% conversam com a IA por companhia, sem um objetivo específico. O estudo também aponta que 84% dos entrevistados já usaram soluções de IA generativa para pesquisar produtos que desejavam comprar, e 46% fazem esse tipo de consulta pelo menos uma vez por semana. Recorrer à IA em busca de conselhos sobre a própria vida já faz parte da rotina de muitos usuários de inteligência artificial. Embora apenas 2%a 4% afirmem que deixariam a tecnologia tomar decisões e agir por eles, 34% já utilizaram a ferramenta como amiga ou conselheira. Além disso, 54% pediram à IA orientações sobre decisões pessoais, envolvendo temas como finanças, carreira e relacionamentos ao menos uma vez por mês. O uso profissional da inteligência artificial também cresceu: passou de 43% dos usuários em 2024 para 56% em 2026. Entre os que utilizam a tecnologia no trabalho, 48% recorrem a ela semanalmente. A adoção é maior entre funcionários públicos (61%), seguida por trabalhadores CLT, autônomos, MEIs, profissionais liberais e empresários (49%). Entre empregados sem carteira assinada, o índice é de 37%. A pesquisa também identificou a prática de Shadow AI, ou seja, o uso de ferramentas de inteligência artificial sem fornecimento ou supervisão formal da empresa. Entre os empregados que utilizam IA no trabalho, 86% recorrem a contas e ferramentas próprias, como ChatGPT e Gemini. Em 47% dos casos, a chefia desconhece ou tem conhecimento apenas parcial desse uso. Entre os motivos para utilizar soluções particulares estão o hábito (52%), a rapidez em comparação com os processos de autorização (28%) e a ausência de ferramentas oferecidas pela empresa (25%). Receba gratuitamente a newsletter do Mobile Time e fique bem informado sobre tecnologia móvel e negócios. Cadastre-se aqui! As ilustrações das matérias são produzidas por Mobile Time com IA Isabel Butcher é editora assistente do Mobile Time As principais notícias da indústria móvel, de segunda a sexta, no seu email. Para mais informações sobre a coleta e uso dos dados no Mobile Time, consulte nossa Política de Privacidade",
-  "numeros": [
-   {
-    "valor": "72%",
-    "rotulo": "usuários iniciaram o uso da IA há um ano"
-   },
-   {
-    "valor": "56%",
-    "rotulo": "uso profissional da IA em 2026"
-   }
-  ],
-  "fonte": "Mobile Time",
-  "categoria": "Inteligência artificial",
-  "publico": [
-   "Empresários",
-   "Comércio local",
-   "Prestadores de serviço",
-   "Profissionais liberais"
-  ],
-  "dor": "perder oportunidades ao não utilizar tecnologia moderna",
-  "angulo": "Com a crescente adoção da IA, é essencial que os empresários se adaptem. Conheça nossos serviços para otimizar seu negócio com essa nova tecnologia.",
-  "gancho": "*IA é a chave* para o sucesso",
-  "ideias": [
-   "Como a IA pode revolucionar seu negócio",
-   "A importância da IA no dia a dia",
-   "Empresas que usam IA e seus resultados"
-  ],
-  "formatos": [
-   "Carrossel",
-   "Reels",
-   "Stories"
-  ],
-  "cena": "calendario",
-  "potencial": 3,
-  "status": "nova",
-  "coletadoEm": "2026-12-02T10:27:18-03:00",
-  "url": "https://www.mobiletime.com.br/noticias/01/12/2026/brasileiros-usa-ia-gen/",
-  "publicadoEm": "2026-12-01T21:50:25-03:00",
-  "data": "2026-12-01",
-  "id": "2026-12-02-vpr-11"
- },
- {
-  "segmento": "vpr",
   "titulo": "Novos notebooks HP: IA e autonomia de até 33 horas",
   "resumo": "A HP lançou no Brasil notebooks com chips Snapdragon que oferecem longo tempo de bateria e recursos de IA, focados no uso corporativo.",
   "fatos": [
@@ -18181,412 +19081,6 @@
   "publicadoEm": "2026-12-02T03:02:01-03:00",
   "data": "2026-12-02",
   "id": "2026-12-02-vpr-08"
- },
- {
-  "segmento": "vpr",
-  "titulo": "Mudanças no SAC e atendimento: é hora de se adaptar?",
-  "resumo": "As alterações no Decreto do SAC e o fim da escala 6x1 colocam empresas diante do desafio de aprimorar o atendimento com jornadas menores, pressionando custos e a experiência do consumidor.",
-  "fatos": [
-   "O novo Decreto do SAC aumenta o tempo obrigatório de atendimento humano.",
-   "O fim da escala 6x1 reduz as jornadas de trabalho dos agentes.",
-   "Executivos debateram os desafios no CM Insights sobre essas mudanças.",
-   "Custos operacionais e dimensionamento de equipes são preocupações centrais.",
-   "A Inteligência Artificial é vista como uma ferramenta estratégica para otimizar atendimento."
-  ],
-  "explicacao": [
-   "As recentes mudanças nas regras de atendimento afetam diretamente a capacidade das empresas de oferecer um suporte eficaz ao consumidor.",
-   "Com profissionais trabalhando menos, é preciso repensar a gestão de equipes e aumentar a eficiência com tecnologia, como IA.",
-   "Os empresários devem se adaptar para não perder competitividade e melhorar a experiência do cliente, que tende a esperar cada vez mais agilidade e qualidade no atendimento."
-  ],
-  "materia": "O novo Decreto do SAC e o fim da escala 6x1 colocam as empresas diante de uma complexa equação: ampliar a capacidade de atendimento com jornadas de trabalho menores, sem comprometer a experiência do consumidor. Durante o CM Insights, executivos de diferentes setores discutiram caminhos para conciliar eficiência operacional, controle de custos e qualidade do atendimento. Entre as prioridades estão o uso estratégico da Inteligência Artificial, a revisão de processos, a valorização dos profissionais e a preparação das operações para situações críticas. Como garantir que o consumidor consiga falar com um atendente quando precisa, mesmo com jornadas de trabalho menores? A pergunta orientou o CM Insights , evento idealizado pela Consumidor Moderno e pelo Grupo Padrão, que reuniu executivos de empresas de diferentes setores para debater os desafios do novo decreto do Serviço de Atendimento ao Consumidor (SAC) e do fim da escala 6×1. Enquanto o primeiro aumenta o tempo obrigatório de atendimento humano, exigindo mais pessoas nas operações, a mudança da jornada reduz o tempo de trabalho dos agentes. E fechar essa conta é uma tarefa complexa. “Além da Reforma Tributária, quem atua na área de atendimento, relacionamento, experiência do cliente tem agora um outro evento do apocalipse, com a escala 5×1 e o novo SAC. É a tempestade perfeita para quem trabalha com orçamentos cada vez mais restritivos. E a nossa missão é trazer o que há de melhor para debater e achar soluções que representam um resultado melhor para todo mundo”, disse Roberto Meir, CEO do Grupo Padrão , durante a abertura do evento. Entre as preocupações da empresas diante desse cenário, estão a capacidade de resposta em situações críticas, o dimensionamento das equipes, os custos operacionais e a disponibilidade de profissionais qualificados. As provocações de Jacques Meir, diretor-executivo de Conhecimento do Grupo Padrão , conduziram a discussão para quatro frentes: tecnologia, processos, scripts e pessoas. A questão central ultrapassa a adequação regulatória. Afinal, como ampliar a capacidade de atendimento sem comprometer a qualidade da experiência do consumidor? Roberto Meir destacou a importância de incluir as áreas de relacionamento nas decisões estratégicas das empresas. Segundo ele, os profissionais que conhecem as dificuldades dos consumidores precisam ter espaço para questionar iniciativas que possam comprometer a experiência do cliente. “É olhar do ponto de vista do cliente, e dizer ‘isso aqui está errado’, ‘isso aqui não vai funcionar'”, exemplificou, ao defender uma atuação mais participativa dos gestores de relacionamento. Roberto também chamou a atenção para os custos associados à digitalização do atendimento. Entre as preocupações estão a cobrança por serviços de comunicação digital e a dependência crescente de aplicativos. A concentração do suporte nesses canais pode dificultar o acesso de consumidores com conexão limitada à internet. Para Jacques Meir, a combinação das mudanças regulatórias pressiona os custos e exige uma revisão do planejamento das empresas. “De um lado, a redução da jornada diminui as horas disponíveis por trabalhador. De outro, as novas exigências de atendimento demandam maior capacidade operacional”, disse ele. Entretanto, os desafios variam conforme o setor. Nos bancos, por exemplo, uma das preocupações envolve suspeitas de fraude e pedidos de bloqueio de cartões durante a madrugada. No setor elétrico, o desafio é reforçar as equipes quando eventos climáticos interrompem o fornecimento de energia. Já na aviação, atrasos e cancelamentos podem concentrar pedidos de ajuda em poucas horas. Além disso, os participantes discutiram a necessidade de analisar os volumes de atendimento com maior precisão. As médias por hora, por exemplo, podem esconder picos relevantes de demanda. Nesse contexto, dimensionar equipes exige conhecer não apenas o volume de contatos, mas também a complexidade e a urgência das solicitações. Jacques Meir também quest",
-  "numeros": [
-   {
-    "valor": "32%",
-    "rotulo": "dos acionamentos evitáveis por falhas internas"
-   }
-  ],
-  "fonte": "Consumidor Moderno",
-  "categoria": "Atendimento",
-  "publico": [
-   "Empresários",
-   "Comércio local",
-   "Prestadores de serviço",
-   "Profissionais liberais",
-   "Indústria"
-  ],
-  "dor": "dificuldades em atender bem com menos pessoas",
-  "angulo": "A adaptação às novas regras é essencial para garantir a satisfação do consumidor e evitar custos elevados com reativações e contratações. Investir em estratégias de gestão e automação pode ser o caminho.",
-  "gancho": "desafios do novo SAC: *atenda mais com menos*!",
-  "ideias": [
-   "Como atender melhor com menos?",
-   "O impacto do novo SAC no seu negócio",
-   "Inteligência Artificial: a chave para um SAC eficiente"
-  ],
-  "formatos": [
-   "Carrossel",
-   "Reels",
-   "Stories"
-  ],
-  "cena": "funil",
-  "potencial": 4,
-  "status": "nova",
-  "coletadoEm": "2026-12-02T10:27:18-03:00",
-  "url": "https://consumidormoderno.com.br/novo-sac-fim-escala-6x1-desafios/",
-  "publicadoEm": "2026-12-01T18:28:27-03:00",
-  "data": "2026-12-01",
-  "id": "2026-12-02-vpr-07"
- },
- {
-  "segmento": "vpr",
-  "titulo": "A Geração Z muda o jogo das compras",
-  "resumo": "Um novo relatório revela que a relação com esportes influencia diretamente as decisões de compra da Geração Z, impactando estratégias de marketing das marcas.",
-  "fatos": [
-   "O relatório Year in Sport for Brands, do Strava, analisa mudanças no comportamento de consumo dos jovens.",
-   "70% dos novos usuários da plataforma Strava têm menos de 30 anos.",
-   "44% dos jovens brasileiros experimentaram um esporte diferente.",
-   "75% acreditam que a consistência nos exercícios é mais importante do que recordes pessoais.",
-   "Metade dos entrevistados relata que conteúdos do Strava inspiram a compra de equipamentos esportivos."
-  ],
-  "explicacao": [
-   "O estudo destaca como a Geração Z está moldando hábitos de consumo relacionados ao esporte.",
-   "A busca por qualidade e durabilidade nos produtos é crescente entre os jovens.",
-   "As marcas devem adaptar suas estratégias de marketing para se conectar com esse público."
-  ],
-  "materia": "Início ▸ Marketing ▸ Relação com esporte pesa nas decisões de compra da Geração Z Relatório Year in Sport for Brands do Strava aponta mudanças na relação dos jovens com a atividade física Meio & Mensagem i 1 de dezembro de 2026 - 17h59 Levantamento do Strava identifica mudanças na relação dos jovens com o esporte e como hábitos influenciam decisões de compra e estratégias de marketing (Créditos: Nomad_Soul – Adobestock.com) A relação com a atividade física vai além da prática esportiva e começa a influenciar hábitos de consumo, escolhas de estilo de vida e formas de interação com as marcas, é o que aponta o primeiro relatório Year in Sport for Brands, do Strava. O estudo reúne dados de sua comunidade global, formada por 250 milhões de pessoas, para analisar as transformações na cultura esportiva e o comportamento dos consumidores no próximo ano. A geração Z aparece como protagonista desse movimento. Segundo o levantamento, 70% dos novos usuários da plataforma têm menos de 30 anos. Esse público também demonstra interesse por mais de uma modalidade: em 2026, 61% dos usuários registraram duas ou mais categorias de atividades, enquanto 23% praticaram cinco ou mais. No Brasil, 44% experimentaram um esporte ou exercício diferente. Geração Z tem alto nível de envolvimento com a Copa Além disso, a genZ também demonstra preocupação com a saúde a longo prazo. Para 75% dos entrevistados, a consistência nos exercícios é mais importante para envelhecer bem do que alcançar recordes pessoais ou aumentar a carga de treino. A musculação está entre as atividades mais praticadas, ocupando o terceiro lugar no ranking global e o segundo no Brasil. As caminhadas, por sua vez, cresceram 42%. Essa relação com o esporte ultrapassa a rotina de exercícios e chega às decisões de compra. Metade dos entrevistados afirma que conteúdos vistos no Strava inspiram a aquisição de equipamentos esportivos. Entre os jovens, a influência dos amigos ganha relevância: ver um produto no perfil ou em uma atividade de alguém próximo é um dos principais estímulos para a compra. A preferência por qualidade também aparece nos resultados: 74% afirmam que preferem economizar para adquirir um produto original a comprar uma réplica, enquanto 88% priorizam durabilidade e qualidade. O comportamento nas plataformas digitais acompanha essa busca por identificação e proximidade. Para a genZ, o Strava aparece como um espaço de compartilhamento de experiências esportivas mais autênticas em comparação às redes sociais tradicionais. As atividades acompanhadas de fotos recebem, em média, 3,5 vezes mais curtidas globalmente, índice que chega a 5,5 vezes no Brasil. A criação de novos clubes também avançou, com crescimento de 50% no mundo e 52% no país. Para as marcas, esse cenário abre espaço para estratégias que vão além da publicidade tradicional e buscam participação nas comunidades. Os desafios patrocinados na plataforma geraram, aumento de 8,5 pontos em média no reconhecimento de marca e de 5,4 pontos na intenção de compra. Ao longo do ano, essas ativações somaram 1 bilhão de horas em movimento registradas. O interesse também chega a empresas de outros setores. O número de parceiros que não atuam diretamente nos mercados de esporte e fitness cresceu 49% em relação ao ano anterior. Já os clubes de marca tiveram crescimento 12 vezes maior quando associados a desafios, enquanto a participação em segmentos patrocinados avançou 37%. Marca investe em lançamentos, ativações presenciais e ferramentas digitais para impulsionar as vendas Companhia associa tonalidade azul-esverdeada às mudanças no comportamento e às demandas do mundo atual Conglomerado de luxo quer reforçar identidade de cada uma das marcas do portfólio, composto por Versace, Prada, Miu Mil e outras Por meio de edital, plataforma de eventos selecionará até 10 blocos de rua em 5 praças brasileiras para 2027 Camisa de cada jogador do Atlético-MG relacionado para a partida contra o Vasco exibiu uma obra literária Com jogos em oito ",
-  "numeros": [
-   {
-    "valor": "61%",
-    "rotulo": "usuários praticam mais de uma atividade"
-   },
-   {
-    "valor": "88%",
-    "rotulo": "priorizam qualidade e durabilidade"
-   }
-  ],
-  "fonte": "Meio & Mensagem",
-  "categoria": "Consumo",
-  "publico": [
-   "Empresários",
-   "Comércio local",
-   "Prestadores de serviço"
-  ],
-  "dor": "perda de conexão com os novos hábitos de consumo",
-  "angulo": "Essa nova forma de consumo exige que as empresas repensem suas estratégias de marketing nas redes sociais e além.",
-  "gancho": "Como a *Geração Z* influencia suas vendas?",
-  "ideias": [
-   "O impacto da Geração Z nas vendas",
-   "Marketing esportivo: o que você precisa saber",
-   "Conectando com a Geração Z: estratégias eficazes"
-  ],
-  "formatos": [
-   "Carrossel",
-   "Reels",
-   "Stories"
-  ],
-  "cena": "loja",
-  "potencial": 3,
-  "status": "nova",
-  "coletadoEm": "2026-12-02T04:20:31-03:00",
-  "url": "https://www.meioemensagem.com.br/marketing/geracao-z-amplia-relacao-com-o-esporte",
-  "publicadoEm": "2026-12-01T17:59:06-03:00",
-  "data": "2026-12-01",
-  "id": "2026-12-02-vpr-06"
- },
- {
-  "segmento": "vpr",
-  "titulo": "Cibersegurança em alta: saiba como se proteger",
-  "resumo": "Os líderes do Itaú e Banco Central veem riscos crescentes na cibersegurança devido à IA. Investir em proteção cibernética se torna essencial para negócios.",
-  "fatos": [
-   "O setor financeiro investe R$ 50 bilhões em tecnologia anualmente.",
-   "Desses, 10% são destinados à cibersegurança, mas esse valor deve aumentar.",
-   "A velocidade do desenvolvimento da IA beneficia os atacantes mais do que os defensores.",
-   "O presidente do BC destacou mudanças na capacidade de identificar vulnerabilidades nos últimos 90 dias.",
-   "A segurança cibernética deve ser prioridade de Estado e envolver sociedade e tecnologia."
-  ],
-  "explicacao": [
-   "O avanço da IA traz novos desafios à cibersegurança, exigindo que setores como o financeiro adotem medidas mais rigorosas.",
-   "O Itaú destaca que ataques cibernéticos são uma questão de 'quando', não 'se', o que indica um cenário de urgência.",
-   "Medidas de proteção podem causar instabilidades temporárias, confundindo usuários, mas são necessárias para corrigir vulnerabilidades rapidamente."
-  ],
-  "materia": "O presidente do Banco Central , Gabriel Galípolo, e o CEO do Itaú , Milton Maluhy Filho, alertaram para os riscos à cibersegurança decorrentes do avanço de modelos de inteligência artificial capazes de explorar vulnerabilidades no sistema financeiro nacional. Durante o almoço da Febraban , nesta terça-feira, 1, Maluhy Filho afirmou que a velocidade de desenvolvimento da IA tem beneficiado muito mais os atacantes do que os defensores e que esse é um risco global. Disse ainda que, embora o Brasil tenha criado uma “espinha dorsal dos pagamentos” com o Pix, a expansão desse arranjo ampliou a superfície de exposição a ataques, que não estão limitados por fronteiras geográficas. Por sua vez, Galípolo afirmou que, apesar da resiliência do sistema financeiro nacional, a realidade mudou nos últimos 90 dias. Segundo ele, há uma percepção de que a capacidade de identificar e corrigir vulnerabilidades está em desvantagem desproporcional diante dos recursos disponíveis aos ciberatacantes para explorá-las. Gabriel Galípolo, presidente do BC, e a segurança surge como tônica de seu mandato (reprodução: Febraban/YouTube) O CEO do Itaú reforçou que a cibersegurança é um risco global e deve ser prioridade para os bancos, uma vez que a questão deixou de ser “se” um ataque ocorrerá e passou a ser “quando”. Na avaliação do executivo, a agenda de cibersegurança deve ser uma prioridade de Estado, envolvendo a sociedade, o governo e os setores produtivos diretamente ligados à tecnologia, como operadoras e big techs. O objetivo seria elaborar um plano conjunto de defesa. Maluhy Filho lembrou que o setor financeiro investe anualmente R$ 50 bilhões em tecnologia, dos quais 10% são destinados à cibersegurança. O executivo avalia que esse orçamento deverá aumentar e afirmou que, dentro do Itaú, a proteção cibernética é hoje a única área cujo orçamento não sofre cortes. “Vamos lidar com um fenômeno ao identificar uma fragilidade rodando um modelo de IA. Muitas vezes não são dez vulnerabilidades, são centenas de vulnerabilidades. Algumas podem ser exploradas mais facilmente, outras são brechas conceituais no código de desenvolvimento, o que significa dizer que o nosso tempo de resposta a isso tem que ser muito rápido”, disse o CEO do Itaú. O executivo ponderou, porém, que as medidas de proteção podem provocar instabilidades e falhas de comunicação que não devem ser confundidas com ataques cibernéticos. “Quando você corrige muito rápido, muitas vezes você gera um evento de indisponibilidade do teu sistema. Portanto, nós teremos casos de indisponibilidade no mundo inteiro que as pessoas vão associar a eventos e ataques cibernéticos. Mas isso são correções que foram feitas rapidamente para tirar a vulnerabilidade do sistema, mas que não tiveram tempo de teste, de levar para produção para calcular o devido impacto”, completou. Para Galípolo, que considera a segurança uma das prioridades da atuação do BC nos últimos anos, o sistema financeiro vive um “momento de fechar a casinha” em termos de cibersegurança. A expressão indica a adoção de medidas de defesa mais rigorosas, que podem gerar algum desconforto para os usuários. “Mas antes de tudo vem a segurança, o que implica em revisitar medidas que talvez em um período anterior não se viam como necessárias e que agora podem ser importantes para esse período”, complementou o presidente do BC. Imagem principal, da esq. para dir.: Milton Maluhy Filho, Itaú; Gabriel Galípolo, Banco Central; João Borges, Febraban (reprodução: Febraban/YouTube). Receba gratuitamente a newsletter do Mobile Time e fique bem informado sobre tecnologia móvel e negócios. Cadastre-se aqui! As ilustrações das matérias são produzidas por Mobile Time com IA Henrique Medeiros é editor assistente do Mobile Time. As principais notícias da indústria móvel, de segunda a sexta, no seu email. Para mais informações sobre a coleta e uso dos dados no Mobile Time, consulte nossa Política de Privacidade",
-  "numeros": [
-   {
-    "valor": "50 bilhões",
-    "rotulo": "investimento anual em tecnologia"
-   },
-   {
-    "valor": "10%",
-    "rotulo": "percentual destinado à cibersegurança"
-   }
-  ],
-  "fonte": "Mobile Time",
-  "categoria": "Inteligência artificial",
-  "publico": [
-   "Empresários",
-   "Comércio local",
-   "Prestadores de serviço"
-  ],
-  "dor": "perder oportunidades de negócios e enfrentar ataques mais frequentes",
-  "angulo": "Com o aumento dos riscos em cibersegurança, empresários precisam se adaptar e investir em tecnologia e proteção. Isso torna a gestão de redes e a automação essenciais.",
-  "gancho": "Como *proteger seu negócio* da cibersegurança?",
-  "ideias": [
-   "A importância da cibersegurança para sua empresa",
-   "Investir em TI: o que é prioridade?",
-   "IA e cibersegurança: um jogo perigoso"
-  ],
-  "formatos": [
-   "Carrossel",
-   "Reels",
-   "Stories"
-  ],
-  "cena": "funil",
-  "potencial": 3,
-  "status": "nova",
-  "coletadoEm": "2026-12-02T04:20:31-03:00",
-  "url": "https://www.mobiletime.com.br/noticias/01/12/2026/itau-bc-ciberseguranca/",
-  "publicadoEm": "2026-12-01T16:28:03-03:00",
-  "data": "2026-12-01",
-  "id": "2026-12-02-vpr-05"
- },
- {
-  "segmento": "vpr",
-  "titulo": "Novas regras para big techs podem impactar seu negócio",
-  "resumo": "Um Projeto de Lei em votação pode ampliar o poder do Cade para fiscalizar práticas das grandes empresas de tecnologia. Isso pode afetar diretamente os pequenos empresários.",
-  "fatos": [
-   "O PL será votado na Câmara dos Deputados no dia 2 de outubro.",
-   "Se aprovado, permitirá ao Cade investigar abusos de grandes techs.",
-   "A nova divisão do Cade focará em empresas com receita acima de R$ 5 bilhões no Brasil.",
-   "Multas e mudanças obrigatórias poderão ser aplicadas a quem descumprir regras.",
-   "Estimativas indicam uma economia anual de até R$ 50,6 bilhões para consumidores.",
-   "Empresas afetadas incluem Google, Amazon, Meta e TikTok."
-  ],
-  "explicacao": [
-   "O projeto visa aumentar a concorrência no mercado digital, retirando o poder excessivo das grandes empresas de tecnologia.",
-   "Com regras mais rígidas, empresas menores poderão competir em condições mais justas, beneficiando o consumidor.",
-   "A fiscalização pelo Cade aumentará a transparência e pode reduzir preços, impactando a forma como negócios menores atuam."
-  ],
-  "materia": "Um Projeto de Lei (PL) que deve ser votado na Câmara dos Deputados nesta quarta-feira (2) pode ampliar os poderes do Conselho Administrativo de Defesa Econômico (Cade), se aprovado, com o objetivo de aprimorar a fiscalização sobre as grandes empresas de tecnologia . O texto prevê a criação de uma nova divisão dentro do órgão , como reportou a Reuters . Essa unidade específica para a fiscalização de plataformas digitais ficaria responsável por investigar e, se necessário, coibir eventuais práticas abusivas das big techs , aplicando punições a quem descumprir as regras. Multas e a obrigatoriedade de mudanças são algumas das possíveis sanções. Quais empresas serão afetadas? A nova divisão do Cade focada nos mercados digitais deverá fiscalizar as empresas de tecnologia com receita bruta anual acima de R$ 5 bilhões no Brasil ou superior a R$ 50 bilhões em escala global , conforme o PL. No entanto, nem todas as companhias que ultrapassarem esses valores serão enquadradas automaticamente na fiscalização. Há outros critérios a considerar para determinar se uma organização será monitorada ou não pelo órgão; Na prática, é possível que a proposta impacte gigantes como Google, Amazon, Meta, TikTok e OpenAI, entre outras ; O projeto propõe a criação de um ambiente mais competitivo , evitando a concentração de poder nas mãos de poucos , segundo o deputado federal Aliel Machado (PV-PR), um dos autores; Com uma legislação mais rigorosa, empresas brasileiras de menor porte poderão disputar espaço em condições mais equilibradas , ampliando as opções para os consumidores. “Sabemos que grande parte das grandes empresas de tecnologia não tem interesse em ver este projeto de lei avançar. Elas querem manter seu domínio de mercado ”, afirmou Machado, em entrevista à agência de notícias. De acordo com o governo, a lei trará benefícios ao facilitar a entrada de novos participantes. Estima-se que a regulação da concorrência reduziria os custos entre 10% e 33%, trazendo uma economia anual de R$ 15,3 bilhões a R$ 50,6 bilhões para os consumidores , conforme estudo do Ministério da Fazenda. Governo Trump acompanhará a votação Fontes ouvidas pela reportagem afirmaram que o governo dos Estados Unidos, aliado das big techs , está de olho no andamento do PL. Desde o ano passado, um membro da embaixada americana vem se reunindo com a equipe técnica que elaborou o texto, solicitando mais tempo para debater as propostas . Já o Conselho Digital, que representa Google, Meta e outras gigantes do setor, elogiou mudanças no texto, embora afirme que a proposta ainda não garante uma internet livre . Segundo a entidade, é necessário especificar quais medidas o Cade pode impor e as circunstâncias. Parlamentares também se posicionaram contra o texto, afirmando que ele viola a liberdade de expressão e vai resultar em restrições de conteúdos, o que foi negado pelos autores . Após a reeleição, o presidente Lula falou novamente em regular as big techs. Confira, nesta matéria , os comentários feitos por ele. Com informações de Reuters .",
-  "numeros": [
-   {
-    "valor": "R$ 5 bilhões",
-    "rotulo": "receita mínima para fiscalizações do Cade"
-   },
-   {
-    "valor": "R$ 15,3 bilhões a R$ 50,6 bilhões",
-    "rotulo": "economia anual para consumidores com a nova regulação"
-   }
-  ],
-  "fonte": "TecMundo",
-  "categoria": "Concorrência",
-  "publico": [
-   "Empresários",
-   "Comércio local",
-   "Prestadores de serviço",
-   "Profissionais liberais"
-  ],
-  "dor": "perda de vendas e competitividade no mercado",
-  "angulo": "Entender como as novas regras podem equilibrar o mercado é fundamental. Isso pode fazer a diferença para seu negócio, despertando a necessidade de planejamento e assessoria estratégica.",
-  "gancho": "*Novas fiscalizações podem mudar* seu negócio",
-  "ideias": [
-   "Como o PL pode afetar seu comércio?",
-   "Big techs em cheque: e você?",
-   "Prepare-se para as mudanças no mercado digital."
-  ],
-  "formatos": [
-   "Carrossel",
-   "Reels",
-   "Stories"
-  ],
-  "cena": "calendario",
-  "potencial": 3,
-  "status": "nova",
-  "coletadoEm": "2026-12-02T04:20:31-03:00",
-  "url": "https://www.estadao.com.br/tecmundo/big-techs/cade-pode-ter-poderes-ampliados-para-fiscalizar-praticas-abusivas-de-big-techs/",
-  "publicadoEm": "2026-12-01T16:00:00-03:00",
-  "data": "2026-12-01",
-  "id": "2026-12-02-vpr-04"
- },
- {
-  "segmento": "vpr",
-  "titulo": "Desafios econômicos exigem ação imediata das empresas",
-  "resumo": "Itaú projeta um PIB de 0,5% e inflação de 6,1% para 2027. McKinsey aponta que a digitalização e a IA são essenciais para as PMEs prosperarem nesse cenário desafiador.",
-  "fatos": [
-   "O PIB está projetado para crescer apenas 0,5% em 2027.",
-   "A inflação deve alcançar 6,1%, acima da meta de 3%.",
-   "A Selic permanecerá em 13,75% durante todo o ano de 2027.",
-   "90% das pequenas e médias empresas não conseguem repassar custos aos clientes.",
-   "Apenas 33% das PMEs conseguiram aumentar o faturamento no último ano.",
-   "A taxa de desemprego deve subir lentamente para 6,5% até o final de 2027.",
-   "Mais da metade das empresas ainda não utiliza software para integrar dados e processos.",
-   "A digitalização e a IA são essenciais para abordar os novos desafios."
-  ],
-  "explicacao": [
-   "O cenário econômico projetado para 2027 é desafiador, com crescimento minimal e alta inflação.",
-   "As altas taxas de juros impactam negativamente o consumo a crédito e a capacidade das empresas de repassar custos.",
-   "A adoção de tecnologia, como IA, é fundamental para transformar processos e aumentar a eficiência.",
-   "As pequenas e médias empresas, responsável por 40% da economia, enfrentam grandes pressões e precisam agir rapidamente.",
-   "O suporte em digitalização e gestão se torna essencial para melhorar a competitividade e o faturamento."
-  ],
-  "materia": "Itaú projeta para 2027 PIB de 0,5%, inflação de 6,1% e Selic parada em 13,75% o ano todo. O juro alto por mais tempo freia o consumo a crédito, o desemprego sobe devagar até 6,5% e a dúvida fiscal mantém o dólar volátil, com projeção de R$ 5,60 no fim do ano. Segundo a McKinsey, 90% das pequenas e médias empresas não conseguem repassar custos aos clientes e só um terço cresceu o faturamento no último ano. Digitalização, gestão mais complexa, golpes e processos ainda manuais completam o quadro. McKinsey defende usar a IA para redesenhar processos inteiros, e não só como ferramenta individual. Também recomenda transformar o WhatsApp em canal de vendas, antecipar a reforma tributária, revisar margens produto a produto e aproveitar a principal vantagem das médias empresas, que é a velocidade. O Brasil deverá crescer apenas 0,5% em 2027, com inflação de 6,1% e a Selic estacionada em 13,75% durante todo o ano. As projeções do Itaú revelam um cenário que fica ainda mais duro para os negócios. Segundo pesquisas da McKinsey , nove em cada dez pequenas e médias empresas (PMEs) sentem a pressão dos custos e não conseguem repassá-los aos clientes. Só um terço delas viu o faturamento crescer no último ano. “2027 é um ano de cautela”, resume Pedro Renault, economista do Itaú , no Próximo, encontro do Itaú Empresas . Câmbio, gestão de caixa, reforma tributária, Inteligência Artificial e proteção patrimonial aparecem como as frentes que pedem decisões agora – e não no meio do ano que vem. Para explicar por que a economia perde fôlego, Renault recorre à imagem de um cabo de guerra. De um lado, os juros elevados tiram quase um ponto percentual do PIB. Do outro, o orçamento do governo e o crédito dos bancos públicos devolvem praticamente o mesmo. “O pé no freio está ganhando do pé no acelerador”, afirma. O Itaú estima que o PIB tenha crescido 1,6% em 2026 e projeta 0,5% para 2027, com risco de a economia ficar praticamente de lado. Os indicadores de atividade acompanhados pelo banco já mostram o efeito no consumo mais dependente de crédito , como veículos, material de construção e bens duráveis. São justamente as compras que o brasileiro costuma parcelar. Segundo o economista, o problema não é apenas o nível dos juros, mas o tempo que eles ficam altos. A Selic até recuou ao longo de 2026, mas permanece elevada por um período mais longo. “Equivale a ter que prender a respiração por mais tempo”, compara. A projeção do banco para a inflação de 2027 subiu de 4,6% para 6,1%, bem acima da meta de 3%. Renault aponta três fatores que mudaram a conta recentemente: Com esse quadro, o Itaú projeta a Selic estacionada em 13,75% ao longo de todo o ano. “Os 4,6% já eram um nível de inflação que exigiria cautela do Banco Central. Com 6,1%, mesmo com a economia desacelerando, a barra fica alta”, afirma Renault. A inflação alta impede cortes, e a economia esfriando reduz a disposição do Banco Central para novas altas. O que ainda segura a economia em terreno positivo é o mercado de trabalho. O desemprego está em 5,4%, abaixo do nível considerado de equilíbrio. A renda das famílias cresceu, embora boa parte tenha ido para o pagamento de dívidas. A projeção é que a taxa suba devagar, até 6,5% no fim de 2027, porque contratar no Brasil é caro e difícil. O risco, segundo Renault, é que a capacidade de famílias e empresas de conviver com juros altos por tanto tempo já está esticada. Nesse ambiente, a economia pode se fragilizar de forma menos previsível do que os modelos indicam. “No petróleo, eu tenho dúvida de quando ele cai e para quanto. Mas tenho uma convicção grande: o mundo tem inflação mais pressionada pela frente”, afirma o economista. Entram nessa conta a energia, os serviços em alta com mercados de trabalho aquecidos, os gargalos em cadeias como a de chips e os gastos militares. Há ainda a própria Inteligência Artificial . “A médio prazo, ela pode ser bastante desinflacionária, por gerar ganhos de produtividade. No curto prazo, gera inflação, porque result",
-  "numeros": [
-   {
-    "valor": "6,1%",
-    "rotulo": "inflação projetada para 2027"
-   },
-   {
-    "valor": "0,5%",
-    "rotulo": "crescimento do PIB previsto"
-   },
-   {
-    "valor": "13,75%",
-    "rotulo": "Taxa Selic em 2027"
-   },
-   {
-    "valor": "90%",
-    "rotulo": "PMEs que não conseguem repassar custos"
-   }
-  ],
-  "fonte": "Consumidor Moderno",
-  "categoria": "Leis e economia",
-  "publico": [
-   "Empresários",
-   "Comércio local",
-   "Prestadores de serviço",
-   "Indústria"
-  ],
-  "dor": "Ameaça de estagnação e aumento de custos",
-  "angulo": "Entender como a digitalização e a automação com IA podem ser a chave para a sobrevivência e competitividade no futuro é fundamental para empresários que buscam crescimento.",
-  "gancho": "*A economia está mudando* e você precisa se adaptar",
-  "ideias": [
-   "Como a IA pode transformar sua empresa?",
-   "Desafios de gestão em tempos de inflação alta",
-   "A digitalização é mais que uma tendência;"
-  ],
-  "formatos": [
-   "Carrossel",
-   "Reels",
-   "Stories"
-  ],
-  "cena": "funil",
-  "potencial": 4,
-  "status": "nova",
-  "coletadoEm": "2026-12-02T04:20:31-03:00",
-  "url": "https://consumidormoderno.com.br/perspectivas-2027-cautela-itau-projecao/",
-  "publicadoEm": "2026-12-01T14:53:36-03:00",
-  "data": "2026-12-01",
-  "id": "2026-12-02-vpr-03"
- },
- {
-  "segmento": "vpr",
-  "titulo": "Entenda as novas exigências do consumidor brasileiro",
-  "resumo": "Em um cenário econômico desafiador, o consumidor brasileiro se mostra otimista, porém crítico, exigindo segurança e valor nas compras. Isso afeta diretamente as vendas e estratégias de marketing das empresas.",
-  "fatos": [
-   "O consumidor brasileiro está mais otimista, mas enfrenta o custo de vida elevado.",
-   "A confiança do consumidor não garante aumento nas vendas, apenas representa uma oportunidade.",
-   "Questões sociais, como crime, corrupção e inflação, influenciam as decisões de compra.",
-   "Confiança e transparência são fundamentais nas relações comerciais.",
-   "As marcas precisam oferecer soluções relevantes e valor percebido, não apenas preços baixos."
-  ],
-  "explicacao": [
-   "As mudanças no comportamento do consumidor estão ligadas ao cenário econômico atual, onde ele se adapta às dificuldades.",
-   "As empresas devem entender as necessidades e prioridades do consumidor para transformar esse otimismo em oportunidades de negócio.",
-   "A confiança é vista como ativo estratégico, pois os consumidores valorizam marcas que demonstram segurança e transparência."
-  ],
-  "materia": "Mais otimista, mas criterioso na hora de gastar, o consumidor brasileiro chega a 2027 em busca de segurança, transparência e melhores relações de custo-benefício. Segundo Diego Pagura, CEO da Ipsos, compreender as principais preocupações da população será determinante para as empresas transformarem a confiança do consumidor em oportunidades de negócios. O consumidor brasileiro chega a 2027 diante de um paradoxo: está mais otimista, mas ainda enfrenta o peso do custo de vida, do endividamento e dos juros elevados . A maior disposição para experimentar produtos e serviços não se traduz, necessariamente, em maior poder de compra. Nesse cenário, conquistar espaço no orçamento das famílias exigirá das empresas mais do que preços competitivos: será preciso entregar valor, relevância e soluções alinhadas às prioridades do consumidor. A avaliação é de Diego Pagura, CEO da Ipsos , durante a apresentação da 13ª edição do Ipsos Flair, publicação que reúne análises sobre as transformações da sociedade e as tendências de comportamento do consumidor. Na visão do executivo, os brasileiros desenvolveram uma capacidade de adaptação às adversidades econômicas. A convivência prolongada com um cenário desafiador contribuiu para a formação de um consumidor mais atento às suas escolhas e à relação entre custo e benefício. “Precisamos não confundir um consumidor otimista com um consumidor rico” , afirma Pagura. Segundo ele, existe uma abertura para experimentar novas opções de consumo, mas acompanhada de uma avaliação criteriosa sobre o valor que cada aquisição pode proporcionar. Para as empresas, a melhora da confiança representa uma oportunidade de negócios, mas não uma garantia de crescimento das vendas. Apesar das restrições econômicas, a disposição do consumidor brasileiro para experimentar novos produtos e serviços representa uma oportunidade para as empresas. O desafio, segundo Pagura, está em compreender quais atributos são valorizados pela população no momento da compra . A confiança do consumidor, entretanto, não é determinada exclusivamente por indicadores econômicos. Questões sociais e acontecimentos que afetam a vida cotidiana também interferem na maneira como as pessoas percebem o presente e projetam o futuro. Para as marcas, portanto, acompanhar apenas os indicadores de renda, inflação e emprego pode ser insuficiente para compreender as decisões de compra. Entender as necessidades, as preocupações e as expectativas dos consumidores será fundamental para transformar o otimismo em oportunidades de negócio. Se, por um lado, o brasileiro demonstra maior otimismo, por outro, suas preocupações estão mudando. Crime e violência lideram o ranking de inquietações da população, sendo também a preocupação que mais avançou nos últimos quatro anos. A corrupção aparece na segunda posição, seguida pela pobreza e pela desigualdade social. Inflação e impostos completam as cinco principais preocupações, de acordo com os dados apresentados pela Ipsos. Embora parte dessas questões esteja associada ao debate público, seus efeitos ultrapassam a esfera política e chegam às relações de consumo. A preocupação com a segurança, por exemplo, pode influenciar desde a escolha de um meio de transporte até a realização de uma transação financeira ou de uma compra pela internet. Já a inquietação com a corrupção amplia a importância da transparência nas relações comerciais, na contratação de serviços e na comunicação das empresas. “Hoje as pessoas confiam mais em outras pessoas do que em instituições”, diz Pagura. Esse cenário coloca a confiança como um ativo estratégico para os negócios . Mais do que construir uma imagem positiva, as empresas terão de demonstrar, na prática, que são capazes de proteger seus clientes, cumprir suas promessas e estabelecer relações transparentes. Na direção contrária, a preocupação com o desemprego recuou 14 pontos, registrando a maior queda entre as preocupações destacadas pelo executivo. O movimento revela como mudanças nas condições e",
-  "numeros": [
-   {
-    "valor": "68%",
-    "rotulo": "consumidores que veem impacto positivo da saúde no mundo"
-   }
-  ],
-  "fonte": "Consumidor Moderno",
-  "categoria": "Consumo",
-  "publico": [
-   "Empresários",
-   "Comércio local",
-   "Prestadores de serviço",
-   "Profissionais liberais"
-  ],
-  "dor": "as vendas podem cair se o consumidor não confiar na marca",
-  "angulo": "A necessidade de entender o novo perfil do consumidor para direcionar as estratégias de marketing surge como essencial para manter a competitividade no mercado.",
-  "gancho": "*Segurança e transparência* são fundamentais para o consumidor",
-  "ideias": [
-   "Como conquistar a confiança do consumidor?",
-   "O valor agora é prioridade nas compras",
-   "Entenda o novo comportamento do consumidor em 2027"
-  ],
-  "formatos": [
-   "Carrossel",
-   "Reels",
-   "Stories"
-  ],
-  "cena": "funil",
-  "potencial": 4,
-  "status": "nova",
-  "coletadoEm": "2026-12-02T04:20:31-03:00",
-  "url": "https://consumidormoderno.com.br/consumidor-brasileiro-2027-tendencias-consumo-ipsos/",
-  "publicadoEm": "2026-12-01T17:37:18-03:00",
-  "data": "2026-12-01",
-  "id": "2026-12-02-vpr-02"
- },
- {
-  "segmento": "vpr",
-  "titulo": "Crescimento de 59% em transações de e-commerce até 2031",
-  "resumo": "O e-commerce global terá 581 bilhões de transações até 2031, impulsionado por compras menores e inclusão digital, mas comerciantes precisarão se adaptar às novas demandas do mercado.",
-  "fatos": [
-   "O número de transações no e-commerce crescerá 59% até 2031.",
-   "Em 2026, haverá 365 bilhões de transações registradas no comércio eletrônico global.",
-   "O valor movimentado crescerá 54%, alcançando US$ 13,6 trilhões em 2031.",
-   "A América Latina terá um aumento de 185% nas transações de e-commerce entre 2026 e 2031.",
-   "O Brasil se beneficia do Pix, ampliando acesso ao e-commerce para consumidores não bancarizados."
-  ],
-  "explicacao": [
-   "As compras menores e frequentes são impulsionadas pela maior inclusão digital e pelo acesso a smartphones.",
-   "Os comerciantes precisarão adaptar suas estratégias para focar na frequência de compras e otimização de microtransações.",
-   "A pressão do custo de vida faz com que o valor gasto por compra seja cada vez menor, impactando os negócios."
-  ],
-  "materia": "O número de transações no e-commerce crescerá 59% até 2031, somando 581 bilhões de operações, segundo a Juniper Research . Em 2026, o comércio eletrônico global registrará 365 bilhões de transações. Em termos de valor, o crescimento será ligeiramente menor: 54%, alcançando US$ 13,6 trilhões, ante US$ 8,9 trilhões neste ano. A consultoria acredita que a recorrência de compras menores e a maior inclusão digital, com a popularização do acesso a smartphones e à internet em países emergentes, deverão impulsionar o setor. O crescimento também será favorecido pela expansão das carteiras digitais e dos pagamentos instantâneos, que aceleram os processos de checkout. Embora o cenário pareça promissor, a Juniper ressalva que o crescimento exigirá adaptações dos comerciantes, com estratégias direcionadas à frequência de compras e à otimização dos processamentos de microtransações. Além disso, o menor valor gasto por compra revela a pressão do custo de vida sobre as famílias. A América Latina será uma das regiões de crescimento mais acelerado no período. Segundo a Juniper, o volume de transações de e-commerce latino aumentará 185% entre 2026 e 2031. A expansão é associada à disseminação de plataformas de pagamento em tempo real. No caso do Brasil, o Pix é apontado como um dos mecanismos que ampliam o acesso ao comércio eletrônico para consumidores que não utilizam cartões. O subcontinente indiano aparece na sequência, com crescimento projetado de 136%. Por lá, a Índia apresenta fenômeno semelhante ao registrado no Brasil, com o UPI, seu sistema de pagamento instantâneo. Já em mercados mais maduros, os cenários são um pouco diferentes. Na Europa, a consultoria vê avanços nas regulações bancárias abertas (Open Banking) e nas transferências instantâneas. Nos EUA, por outro lado, avalia que a transição para pagamentos em tempo real, como o FedNow, é lenta. O fenômeno é atribuído especialmente aos sistemas fragmentados e à dependência de receitas de intercâmbio de cartões. No estudo, a Juniper também analisou os diferentes meios de pagamento no mundo. A consultoria afirma que os pagamentos conta a conta (A2A) e o uso de cartões de crédito e débito seguem em alta. Já as carteiras digitais vêm se consolidando, enquanto o buy now, pay later (BNPL) ganha popularidade entre a geração Z e os millennials. Receba gratuitamente a newsletter do Mobile Time e fique bem informado sobre tecnologia móvel e negócios. Cadastre-se aqui! As ilustrações das matérias são produzidas por Mobile Time com IA As principais notícias da indústria móvel, de segunda a sexta, no seu email. Para mais informações sobre a coleta e uso dos dados no Mobile Time, consulte nossa Política de Privacidade",
-  "numeros": [
-   {
-    "valor": "581 bilhões",
-    "rotulo": "transações no e-commerce até 2031"
-   },
-   {
-    "valor": "54%",
-    "rotulo": "crescimento no valor do e-commerce até 2031"
-   },
-   {
-    "valor": "185%",
-    "rotulo": "crescimento de transações na América Latina entre 2026 e 2031"
-   }
-  ],
-  "fonte": "Mobile Time",
-  "categoria": "Leis e economia",
-  "publico": [
-   "Comércio local",
-   "Prestadores de serviço",
-   "Restaurantes"
-  ],
-  "dor": "Perda de vendas e clientes sem estratégia digital eficaz",
-  "angulo": "A necessidade de gestão de e-commerce eficaz é evidente, levando os empresários a considerarem serviços como site, e marketing digital para não ficarem para trás.",
-  "gancho": "E-commerce: *59% de crescimento até 2031*!",
-  "ideias": [
-   "Prepare-se para o boom do e-commerce!",
-   "Como o Pix transforma o comércio eletrônico?",
-   "Adapte-se ou fique para trás: o futuro do e-commerce"
-  ],
-  "formatos": [
-   "Carrossel",
-   "Reels"
-  ],
-  "cena": "calendario",
-  "potencial": 5,
-  "status": "nova",
-  "coletadoEm": "2026-12-02T04:20:31-03:00",
-  "url": "https://www.mobiletime.com.br/noticias/01/12/2026/e-commerce-transacoes/",
-  "publicadoEm": "2026-12-01T19:48:13-03:00",
-  "data": "2026-12-01",
-  "id": "2026-12-02-vpr-01"
  },
  {
   "segmento": "trader",
@@ -19201,119 +19695,6 @@
  },
  {
   "segmento": "trader",
-  "titulo": "Fim da escala 6×1 desafia supermercados e empregados",
-  "resumo": "Com a mudança para a jornada 5×2, supermercados podem reduzir horário de funcionamento. Isso afeta diretamente a operação e os trabalhadores do setor.",
-  "fatos": [
-   "O setor supermercadista irá revisar horários em função do fim da escala 6×1.",
-   "A Associação Capixaba de Supermercados (Acaps) fará uma reunião para discutir isso na quinta-feira (03).",
-   "A implementação da escala 5×2 pode levar à redução do horário de funcionamento das lojas.",
-   "As mudanças também devem considerar a necessidade de ampliar o quadro de funcionários.",
-   "A nova jornada de trabalho estabelece 42 horas semanais a partir de 16 de dezembro.",
-   "Quem mantém jornadas de 44 horas terá que reorganizar horários ou pagar horas extras."
-  ],
-  "explicacao": [
-   "A mudança na escala de trabalho para 5×2 visa adequar a carga horária dos empregados e atender as novas legislações trabalhistas.",
-   "Supermercados estão adaptando suas operações a essa nova realidade, o que pode impactar o atendimento ao consumidor.",
-   "Com a redução do horário, os consumidores podem enfrentar dificuldades de acesso aos serviços, tornando-se um desafio para o setor."
-  ],
-  "materia": "Reunião da Acaps discute impacto da escala 5x2 para empregados e consumidores Com o fim da escala 6×1, o setor supermercadista se reunirá esta semana para avaliar uma proposta de redução do horário de funcionamento das lojas no ano que vem. O encontro acontece quinta-feira (03), e será realizado pela diretoria da Associação Capixaba de Supermercados (Acaps). A redução do horário de funcionamento dos supermercados é uma das iniciativas para a implementação da escala 5×2, segundo informou a Acaps. A definição levará em conta os possíveis impactos na mudança sobre empregados, empresas e consumidores, de acordo com a Acaps. A Associação não informou de quanto seria a redução no horário de funcionamento dos supermercados. O encontro desta semana também vai abordar a gestão do aumento dos custos operacionais decorrentes da nova jornada. Isso porque o setor também analisa a necessidade de ampliar o quadro de funcionários com o fim da escala 6×1. Conteúdo em Alta Shoppings da Grande Vitória terão horário especial no... Comércio e serviços impulsionam geração de empregos no... Supermercados do ES devem abrir aos domingos no... Acaps Trade Show terá aulas de gastronomia Lojas físicas concentram quase 90% das vendas no... Prejuízo dos Correios chega a R$ 8,5 bilhões Tecnologia reforça proteção às mulheres no ES Corredor de ônibus de R$ 65,7 milhões tem... Regra sobre trabalho em feriados é adiada por... Jornada 5×2: veja regras de salário, folgas e... A Emenda Constitucional nº 141 de outubro de 2026 estabelece a redução gradual da jornada de trabalho, sem diminuição salarial. A partir de 16 de dezembro, o trabalhador passa a ter dois dias de descanso remunerado por semana, de preferência com um deles no domingo, e jornada máxima de 42 horas semanais, sem redução de salário. Daqui a um ano, o limite cai para 40 horas. Quem mantém empregados em carga de 44 horas precisa reorganizar os horários. O que passar de 42 horas conta como hora extra, paga com adicional mínimo de 50%. Conteúdo em Alta El Niño deve deixar dezembro mais quente e... Gerentes: os equilibristas na gestão Regras do vale-alimentação e refeição mudam neste sábado... ES: Feira de negócios contará com soluções para... Ypê faz novo alerta sobre produtos contaminados; confira Nova linha de crédito para empresas aéreas Granizo e tempestades colocam 35 cidades do ES... Ambiente de negócios no Espírito Santo cresce 4,6%... Tragédia no Ninho do Urubu: ex-segurança do alojamento... Fim da escala 6×1: decreto muda cálculo da... Adicione nossa rádio na tela de início do seu aparelho para acessar em um toque! Para instalar o aplicativo no seu celular usando o Chrome, siga estes passos: Para instalar um app da Web no seu computador usando o Chrome, siga estes passos:",
-  "numeros": [
-   {
-    "valor": "2",
-    "rotulo": "dias de descanso na nova jornada"
-   },
-   {
-    "valor": "42",
-    "rotulo": "horas semanais máximas"
-   },
-   {
-    "valor": "44",
-    "rotulo": "horas atuais para reorganização"
-   }
-  ],
-  "fonte": "ES Brasil",
-  "categoria": "Trabalho",
-  "publico": [
-   "Empresários",
-   "CLT"
-  ],
-  "dor": "Incertezas sobre horários de trabalho e rendimento.",
-  "angulo": "A mudança no mercado de trabalho exige novos aprendizados, como o day trade, para garantir renda sem amarras.",
-  "gancho": "Supermercados mudam horários por *fim da escala 6×1*",
-  "ideias": [
-   "Mudanças na jornada, como isso afeta você?",
-   "Escala 5×2: O que podemos esperar?",
-   "Supermercados e a nova legislação trabalhista"
-  ],
-  "formatos": [
-   "Carrossel",
-   "Reels"
-  ],
-  "cena": "calendario",
-  "potencial": 4,
-  "status": "nova",
-  "coletadoEm": "2026-12-02T04:20:31-03:00",
-  "url": "https://esbrasil.com.br/funcionamento-escala-6x1-supermercadista-2027/",
-  "publicadoEm": "2026-12-01T19:40:50-03:00",
-  "data": "2026-12-01",
-  "id": "2026-12-02-trader-04"
- },
- {
-  "segmento": "trader",
-  "titulo": "O impacto do fim da escala 6x1 no mercado",
-  "resumo": "A derrubada da escala 6x1 pelo PT teve repercussões diretas na votação e na mobilização popular. Entenda o que isso significa para sua renda e seus negócios.",
-  "fatos": [
-   "O presidente do PL, Valdemar Costa Neto, comentou sobre a derrota de Flávio Bolsonaro por conta da mobilização do PT.",
-   "Ele citou a votação do fim da escala 6x1 como um dos fatores que favoreceu Lula nas eleições.",
-   "Segundo Valdemar, o apelo popular da medida foi decisivo e gerou reações fortes na campanha.",
-   "Os beneficiários do Bolsa Família também foram apontados como um público que favoreceu Lula.",
-   "Valdemar mencionou que a oposição subestimou a mobilização do PT nas cidades e entre os idosos."
-  ],
-  "explicacao": [
-   "O fim da escala 6x1 impactou a percepção popular, atraindo votos por melhorar as condições de trabalho e renda.",
-   "Essa mudança é vista como um apelo direto ao eleitor, especialmente em tempos de queda de empregos formais.",
-   "A medida pode influenciar a dinâmica do mercado de trabalho, abrindo caminhos para novas oportunidades de geração de renda."
-  ],
-  "materia": "Presidente do PL diz que oposição subestimou a mobilização petista e cita impacto da votação do fim da escala 6 X 1 O presidente do PL, Valdemar Costa Neto , atribuiu a derrota do senador Flávio Bolsonaro (PL-RJ) nas eleições presidenciais de 2026 à mobilização do PT no 2º turno. A declaração foi dada em entrevista ao Poder360 divulgada nesta 3ª feira (1º.dez.2026). Segundo Valdemar, a liderança no 1º turno levou aliados a diminuírem o ritmo da campanha. A expectativa era de que Flávio conquistasse 80% dos votos dos outros 3 candidatos eliminados da disputa. “ O trabalho que eles [PT] fizeram eu nunca vi nada igual na vida ”, disse. O dirigente citou a votação do fim da escala 6 X 1 , realizada entre os 2 turnos, como um dos fatores que favoreceram Lula. Segundo ele, o apelo popular da medida, apoiada pelo próprio PL, representou um “tiro de canhão” na campanha de Flávio. Outro fator foi o reajuste do Bolsa Família. Levantamento do Poder360 mostrou que Lula conquistou 2,1 milhões de votos a mais entre os 2 turnos nos municípios com mais beneficiários do programa do que empregos formais. Valdemar também destacou a mobilização petista nas cidades do interior e a busca por eleitores, sobretudo idosos, que não haviam comparecido às urnas no 1º turno. “ Eles trabalharam muito. Quando nós percebemos, já era tarde demais ”, declarou. Flávio Bolsonaro deixou o Brasil em 27 de outubro , 2 dias depois da derrota eleitoral, contrariando uma decisão do ministro Alexandre de Moraes, do Supremo Tribunal Federal, que o proibia de sair do país e determinava a entrega de seus passaportes. O senador desembarcou em Miami em 28 de outubro com a família. Flávio é alvo de investigações sobre suspeitas de lavagem de dinheiro e nega irregularidades. Valdemar afirmou que o senador deixou o país por receio de enfrentar problemas com a Justiça e que não foi consultado sobre a decisão. Questionado se a viagem havia sido um erro político, respondeu: “Pode não ter sido, mas ele fez 60 milhões de votos, não é?” O presidente do PL afirmou que, mesmo nos Estados Unidos, Flávio continua a liderar seu grupo político e mantém contato com aliados. a) Para receber as informações solicitadas, você nos autoriza a usar o seu nome, endereço de e-mail e/ou telefone e assuntos de interesse (a depender da opção assinalada e do interesse indicado). Independentemente da sua escolha, note que o Poder360 poderá lhe contatar para assuntos regulares. b) Caso não deseje oferecer o seu consentimento para as divulgações do Poder360, é possível seguir sem receber as informações assinaladas acima. Você poderá, a qualquer momento, se descadastrar de nossos contatos ou revogar o consentimento dado abaixo pelos nossos canais de atendimento. c) O Poder360 garantirá o exercício de quaisquer direitos e prerrogativas de proteção de dados pessoais em conformidade com a Lei 13.709/2018. Mais informações, leia nossa Política de Privacidade . O Poder360 enviou um e-mail para você confirmar a inscrição. Clique no link enviado para o seu e-mail para concluir o cadastro. Não chegou ainda? Dê uma olhada na caixa de spam se a mensagem não tiver aparecido em alguns minutos.",
-  "numeros": [
-   {
-    "valor": "2,1 milhões",
-    "rotulo": "votos a mais de Lula"
-   }
-  ],
-  "fonte": "Poder360",
-  "categoria": "Emprego e renda",
-  "publico": [
-   "Empresários",
-   "CLT",
-   "Profissionais liberais",
-   "Autônomos",
-   "Aposentados"
-  ],
-  "dor": "dependência de salário e amarras contratuais",
-  "angulo": "Com o mercado financeiro, é possível diversificar sua renda e se libertar dessas amarras que o salário impõe.",
-  "gancho": "Como *o fim da escala 6x1* pode impactar sua",
-  "ideias": [
-   "Explore novas fontes de renda além do salário",
-   "Oportunidade: Fim da escala 6x1 e seu impacto no emprego",
-   "E você, como se prepara para essas mudanças?"
-  ],
-  "formatos": [
-   "Carrossel",
-   "Reels",
-   "Stories"
-  ],
-  "cena": "calendario",
-  "potencial": 5,
-  "status": "nova",
-  "coletadoEm": "2026-12-02T04:20:31-03:00",
-  "url": "https://www.poder360.com.br/poder-eleicoes-2026/valdemar-diz-que-mobilizacao-do-pt-derrotou-flavio-nunca-vi-igual/",
-  "publicadoEm": "2026-12-01T22:53:21-03:00",
-  "data": "2026-12-01",
-  "id": "2026-12-02-trader-03"
- },
- {
-  "segmento": "trader",
   "titulo": "Mudanças na jornada de trabalho impactam empresas e trabalhadores",
   "resumo": "O fim da escala 6x1 gera incertezas entre trabalhadores e empresas do agronegócio. Setor busca alternativas, mas sem propostas em mesa de negociação até agora.",
   "fatos": [
@@ -19427,389 +19808,5 @@
   "publicadoEm": "2026-12-02T04:00:00-03:00",
   "data": "2026-12-02",
   "id": "2026-12-02-trader-01"
- },
- {
-  "segmento": "vpr",
-  "titulo": "A importância da IA no setor financeiro para negócios",
-  "resumo": "A adoção da inteligência artificial no setor financeiro vai além da experimentação, visando a eficiência operacional e resultados mensuráveis. Entender essa integração é crucial para a competitividade dos negócios.",
-  "fatos": [
-   "A evolução da IA no mercado financeiro transforma a experimentação em operação em escala.",
-   "Desafios como dados fragmentados e segurança cibernética são decisivos para essa integração.",
-   "Bancos precisam conectar IA a sistemas legados e dados proprietários para gerar eficiência.",
-   "A capacidade de integrar a IA aos processos define o sucesso do uso dessa tecnologia.",
-   "Mudanças na arquitetura de dados e uma abordagem colaborativa são essenciais para a modernização."
-  ],
-  "explicacao": [
-   "A integração da IA no setor financeiro demanda que instituições conectem suas operações a dados e processos existentes. Essa conexão garante que a tecnologia opere de maneira eficaz e segura.",
-   "A modernização não se limita a novas interfaces, mas implica a criação de um ambiente onde dados são organizados e acessíveis.",
-   "Com isso, a tecnologia pode não apenas responder a perguntas, mas também executar tarefas complexas, gerando valor real para os negócios."
-  ],
-  "materia": "A IA no setor financeiro entrou em uma nova fase. E, nos últimos meses, o mercado mostrou que a questão já não é apenas experimentar inteligência artificial, mas transformá-la em capacidade operacional com escala, segurança e retorno mensurável. Nesse sentido, é válido destacar que a evolução dos agentes transacionais, do Open Finance e do comércio agêntico amplia as possibilidades, mas também expõe desafios que vão muito além dos modelos de IA. Dados fragmentados, sistemas legados, governança, infraestrutura e segurança cibernética aparecem como pontos decisivos para essa transição. Ao mesmo tempo, a tecnologia impulsiona mudanças na estrutura organizacional, o que incentiva uma atuação mais integrada entre as áreas de negócio e produto. Nesse cenário, o verdadeiro diferencial está em criar as condições para que a IA generativa no setor financeiro opere com confiança, responsabilidade e impacto real no negócio. Para conhecer os insights do evento, leia até o final para preparar seu banco para o futuro. Bancos e instituições financeiras precisam conectar a tecnologia da inteligência artificial generativa a sistemas legados, dados proprietários, APIs e processos que envolvem risco, compliance e atendimento ao cliente. Sem essa integração completa, o protótipo pode até demonstrar potencial, mas não necessariamente gerar eficiência ou retorno financeiro. Dessa forma, um dos desafios é transformar os pilotos isolados em soluções integradas, com governança, segurança, capacidade transacional e impacto mensurável na operação. Afinal, testar um agente de IA em uma jornada controlada é muito diferente de colocá-lo para operar em escala. Outro desafio está na organização. Quando produto, negócio, tecnologia e risco trabalham de forma excessivamente sequencial, a inovação perde velocidade. Sem falar que a expansão também exige definir a identidade do agente, seus limites de atuação, regras de consentimento, registros de auditoria e responsáveis por eventuais erros. Ou seja, quanto maior a autonomia da IA no setor financeiro, maior a necessidade de supervisão proporcional ao risco . Por isso, a evolução dos agentes de IA em bancos depende menos de demonstrações isoladas e mais da capacidade de incorporá-los à operação e aos pagamentos. Isso porque o objetivo não é apenas responder a perguntas, mas executar tarefas, consultar informações confiáveis e, quando autorizado, realizar ações dentro de limites bem definidos. Para médias e grandes empresas, essa lógica é igualmente relevante. Uma infraestrutura financeira preparada para integrar dados, sistemas, meios de pagamento e agentes permite que a inteligência artificial deixe de ser apenas uma camada experimental e passe a apoiar processos críticos com mais eficiência, controle e escala. De toda forma, é indispensável saber como mensurar o sucesso de um projeto antes mesmo de colocá-lo em operação. Para avaliar, mensure o impacto dos agentes nos resultados do negócio, e não apenas o volume de interações ou o consumo de tokens. Indicadores como redução de tarefas manuais, tempo de resolução, produtividade, retenção e satisfação do cliente ajudam a identificar se a tecnologia produz valor real para a operação . Essa avaliação deve começar antes da implementação dos agentes de IA no setor financeiro. E os motivos são expressivos, como estabelecer uma linha de base para comparar o desempenho anterior com os resultados obtidos após a adoção da solução. Também é importante identificar quais foram as jornadas impactadas e separar o efeito do agente de outros fatores que influenciam o resultado, como: – mudanças nos processos; – sazonalidade da demanda; – campanhas comerciais; – alterações no perfil dos clientes. Dessa forma, a instituição consegue avaliar com mais precisão o que realmente melhorou, o valor gerado e se é possível ampliar o investimento em IA no setor financeiro com segurança. Essa experiência reforça um ponto essencial: expandir a IA em bancos exige acompanhar não apenas as funçõe",
-  "numeros": [
-   {
-    "valor": "segurança 100%",
-    "rotulo": "Necessidade de supervisão proporcional ao risco"
-   }
-  ],
-  "fonte": "E-Commerce Brasil",
-  "categoria": "Inteligência artificial",
-  "publico": [
-   "Empresários",
-   "Comércio local",
-   "Prestadores de serviço",
-   "Profissionais liberais",
-   "Indústria"
-  ],
-  "dor": "Temor de não otimizar investimentos em tecnologia",
-  "angulo": "A complexidade da integração da IA em finanças ressalta a importância de uma gestão estratégica eficiente. Conheça nossos serviços de automação e apoio técnico.",
-  "gancho": "Como *integrar IA* à sua operação financeira?",
-  "ideias": [
-   "Transforme sua operação com IA hoje",
-   "IA: O futuro das finanças está aqui",
-   "Desafios da IA em finanças para sua empresa"
-  ],
-  "formatos": [
-   "Carrossel",
-   "Reels"
-  ],
-  "cena": "calendario",
-  "potencial": 3,
-  "status": "nova",
-  "coletadoEm": "2026-12-01T07:16:13-03:00",
-  "url": "https://www.ecommercebrasil.com.br/artigos/ia-no-setor-financeiro-da-experimentacao-a-escala",
-  "publicadoEm": "2026-12-01T06:00:00-03:00",
-  "data": "2026-12-01",
-  "id": "2026-12-01-vpr-10"
- },
- {
-  "segmento": "vpr",
-  "titulo": "TikTok dobra sua participação como canal de compras no Brasil",
-  "resumo": "O TikTok alcançou 30% como canal de compras, dobrando sua participação em quatro anos. Isso destaca a importância do marketing digital para atender ao novo comportamento do consumidor.",
-  "fatos": [
-   "A participação do TikTok como canal de compras passou de 15% para 30% entre 2022 e 2026.",
-   "As redes sociais em geral aumentaram de 49% para 54% na participação de compras.",
-   "Os sites e aplicativos de lojas são utilizados por 96% dos consumidores.",
-   "O WhatsApp possui 32% de participação como canal de compra.",
-   "Compras realizadas através de redes sociais podem crescer até 20% em 2023."
-  ],
-  "explicacao": [
-   "O TikTok evoluiu de um aplicativo de entretenimento para um canal significativo de compras.",
-   "Essa mudança permite que os consumidores descubram produtos de maneira mais interativa, através de vídeos.",
-   "Para os varejistas, isso representa uma oportunidade de aumentar os pontos de contato com os clientes.",
-   "Entender o comportamento do consumidor é fundamental para ter sucesso nessa nova dinâmica de vendas.",
-   "A presença em redes sociais deve ser planejada, visando um conteúdo relevante e interativo."
-  ],
-  "materia": "Plataforma registra maior avanço entre os canais avaliados pela pesquisa CNDL/SPC Brasil, enquanto as redes sociais ampliam presença na jornada de compra dos consumidores De aplicativo de entretenimento a canal de compras cada vez mais presente na rotina dos brasileiros. O TikTok está ganhando espaço na jornada do consumidor e registrou o maior crescimento entre os canais de compra analisados pela pesquisa Multicanal e IA: a nova jornada do consumidor digital, realizada pela Confederação Nacional de Dirigentes Lojistas ( CNDL ) e pelo Serviço de Proteção ao Crédito (SPC Brasil), em parceria com a Offerwise Pesquisas. O levantamento mostra que a participação do TikTok como canal de compra passou de 15% para 30% em 2026, um avanço de 15 pontos percentuais em relação ao levantamento anterior. Na prática, o percentual dobrou, destacando a plataforma em um cenário no qual os consumidores utilizam diferentes ambientes para descobrir e adquirir produtos. O movimento acompanha a expansão das redes sociais como canais comerciais. Consideradas em conjunto, elas passaram de 49% para 54% de participação nas compras, um crescimento de cinco pontos percentuais. O entretenimento ganha espaço nas decisões de compra O avanço do TikTok reforça a importância dos conteúdos digitais na aproximação entre marcas e consumidores. Em plataformas nas quais os vídeos ocupam um espaço central, produtos podem ser apresentados em demonstrações, recomendações, avaliações e situações do cotidiano. Essa dinâmica permite que o contato com uma marca aconteça mesmo quando o consumidor não iniciou a navegação com o objetivo de comprar. Para o varejo, a mudança representa uma oportunidade de ampliar os pontos de contato com o público. A presença em redes sociais pode complementar vitrines físicas, lojas virtuais e aplicativos, especialmente quando os conteúdos ajudam a apresentar produtos de maneira prática e relevante. O desafio, porém, vai além de simplesmente publicar vídeos. É necessário compreender o comportamento da audiência, escolher formatos adequados e oferecer caminhos claros para que o consumidor encontre informações sobre os produtos e as condições de compra. Outro ponto importante é distinguir alcance de resultado comercial. A pesquisa mede a utilização do TikTok como canal de compra, mas não informa o volume de vendas ou o faturamento movimentado pela plataforma. Portanto, o crescimento da participação não significa, necessariamente, aumento equivalente na receita dos lojistas. Redes sociais ampliam as possibilidades do comércio Apesar do destaque do TikTok, a pesquisa mostra que o ecossistema comercial segue diversificado. Os sites e aplicativos de lojas são utilizados por 96% dos consumidores, enquanto os estabelecimentos físicos aparecem com 81%. Entre as redes sociais, o WhatsApp registra participação de 32% como canal de compra, e o TikTok alcança 30%. Os dados indicam que diferentes plataformas coexistem na jornada de consumo. A expansão de um canal não significa, necessariamente, o abandono dos demais, já que uma mesma pessoa pode utilizar vários ambientes para realizar suas compras. Para pequenos e médios negócios, esse cenário reforça a importância de avaliar onde seus clientes estão presentes e como preferem se relacionar com as marcas. Uma estratégia digital eficiente não depende de estar em todas as plataformas, mas de construir uma presença coerente com o público e com a capacidade de atendimento da empresa. O crescimento do TikTok mostra que o comércio está encontrando novos espaços dentro da rotina digital. Para o varejo, a oportunidade está em compreender esses ambientes e transformar conteúdo relevante em novas possibilidades de relacionamento e vendas. O que antes era apenas entretenimento hoje também funciona como descoberta de produtos Compras realizadas diretamente através de redes sociais podem ter um crescimento de até 20% neste ano de A chegada do TikTok Shop ao Brasil marca uma nova era no varejo digital",
-  "numeros": [
-   {
-    "valor": "30%",
-    "rotulo": "participação do TikTok como canal de compras"
-   },
-   {
-    "valor": "20%",
-    "rotulo": "crescimento esperado de compras via redes sociais em 2023"
-   }
-  ],
-  "fonte": "Confederação Nacional de Dirigentes Lojistas",
-  "categoria": "Varejo",
-  "publico": [
-   "Empresários",
-   "Comércio local",
-   "Prestadores de serviço"
-  ],
-  "dor": "perder vendas em um mercado cada vez mais digital",
-  "angulo": "O crescimento do TikTok como canal de compras destaca a necessidade de uma estratégia digital eficiente para alcançar consumidores nos novos ambientes digitais.",
-  "gancho": "por que o *TikTok é essencial* para suas vendas?",
-  "ideias": [
-   "O impacto do TikTok no seu negócio",
-   "Estratégias para maximizar vendas nas redes sociais",
-   "Como adaptar sua loja ao novo consumidor digital"
-  ],
-  "formatos": [
-   "Carrossel",
-   "Reels",
-   "Stories"
-  ],
-  "cena": "celular",
-  "potencial": 5,
-  "status": "nova",
-  "coletadoEm": "2026-12-01T07:16:13-03:00",
-  "url": "https://cndl.org.br/varejosa/tiktok-dobra-participacao-e-chega-a-30-como-canal-de-compras-no-brasil/",
-  "publicadoEm": "2026-12-01T06:43:19-03:00",
-  "data": "2026-12-01",
-  "id": "2026-12-01-vpr-07"
- },
- {
-  "segmento": "trader",
-  "titulo": "Mudanças no trabalho geram impacto no bolso do consumidor",
-  "resumo": "A nova legislação que acaba com a escala 6x1 traz mudanças nos horários de funcionamento dos supermercados. Isso pode afetar o custo de vida e as oportunidades de renda dos trabalhadores.",
-  "fatos": [
-   "A nova escala entra em vigor em 16 de dezembro.",
-   "Supermercados de Fortaleza já estão reduzindo o horário de funcionamento.",
-   "Cometa agora funciona das 7h às 22h, antes abria às 6h.",
-   "20,55% dos trabalhadores no Ceará ainda estão na escala 6x1.",
-   "Em dois meses, a carga horária máxima cairá para 42 horas semanais.",
-   "Após 14 meses, o novo limite será de 40 horas.",
-   "Serão necessárias novas contratações para adaptação, especialmente em empresas menores."
-  ],
-  "explicacao": [
-   "As mudanças na legislação trabalhista visam adaptar os horários e a carga de trabalho para beneficiar os trabalhadores. Com a adaptação, muitos supermercados terão que ajustar seus horários de funcionamento, o que impacta diretamente no acesso ao consumo.",
-   "A proposta é que os trabalhadores tenham mais folgas, saindo da jornada 6x1 para 5x2 ou 12x36, podendo até melhorar a qualidade de vida.",
-   "No entanto, a adequação dos horários pode causar um impacto imediato nos serviços prestados, trazendo desafios para pequenos empresários ajustarem suas operações.",
-   "A redução da jornada pode significar um aumento na necessidade de rendimentos adicionais para muitos trabalhadores, uma vez que a alteração pode afetar a estabilidade da renda com o custo de vida."
-  ],
-  "materia": "A nova escala entra em vigor no próximo dia 16 de dezembro. Os supermercados de Fortaleza começaram a colocar em prática mudanças necessárias para o fim da escala 6x1, que entra em vigor no próximo dia 16 . A rede cearense Cometa optou por reduzir o horário de funcionamento a partir desta terça-feira (1º). As lojas passam a funcionar das 7h às 22h. Antes, a maioria das lojas da rede abria às 6h, mas algumas funcionavam até meia-noite , diariamente ou de segunda a sábado. Segundo a Associação Cearense de Supermercados (Acesu), contudo, a mudança de horário no serviço não deverá ser adotada pela maioria das empresas, embora possam \" ocorrer ajustes em horários de unidades a depender da região, bairro, porte da loja e hábitos dos consumidores por região\". Conforme a entidade, há supermercados associados que já adotaram a escala 5x2 , enquanto outros podem implementar a escala 12x36, regime de trabalho em que o empregado cumpre 12 horas consecutivas de atividade seguidas por 36 horas ininterruptas de descanso. \"O importante é que qualquer alteração pontual de horário será comunicada antecipadamente para o consumidor individualmente por unidade que ocorrer a alteração\", observa o secretário executivo da Acesu, Antonio Sales. A emenda à Constituição que põe fim à escala 6x1 foi aprovada no Senado Federal em 16 de outubro e teve decreto assinado pelo presidente Luiz Inácio Lula da Silva (PT) em 19 de novembro. Setor de bares e restaurantes quer mudanças na legislação após o fim da escala 6x1; veja propostas Grande rede de farmácias já adota escala 5x2 no Ceará; setor avalia horas extras e contratações O Diário do Nordeste procurou outros supermercados para questionar quais adaptações serão adotadas para a nova jornada de trabalho. O Grupo Pão de Açúcar (GPA) orientou que a reportagem buscasse a Associação Brasileira de Supermercados (Abras), e esta, por sua vez, solicitou que a Acesu fosse procurada para informações regionais. O Assaí Atacadista, por sua vez, disse que não conseguiria participar da matéria. O Supermercado Pinheiro e o Centerbox informaram que ainda estão alinhando alguns pontos sobre a adaptação. Já o São Luiz não respondeu às perguntas enviadas até a publicação desta matéria. O Cometa informou que, além da redução de horário, fará mutirões de vagas para novas contratações . Não deverá ser o único. Sales afirma que, dependendo do porte do supermercado, pode haver necessidade de novas contratações para manter os mesmos serviços ao consumidor. Ele destaca que as empresas menores terão mais desafios nesse processo. \"É importante destacar que, para o consumidor, a mudança na escala não será percebida, pois as empresas farão adaptações buscando manter os mesmos serviços aos clientes\", ressalta. O Ceará é o segundo estado do Brasil com a menor proporção de trabalhadores na escala 6x1, com 20,55% da força de trabalho nesse regime, atrás apenas do Piauí (19,75%), conforme dados do Ministério do Trabalho e Emprego (MTE). Pesquisa mostra que 65% no Nordeste ainda acham que o homem deve ser o provedor da casa Caso de criador que perdeu 23 galinhas no calor acende alerta para produção de leite e ovos no Ceará Ao todo, são 254,7 mil cearenses que trabalham seis dias por semana , com apenas um dia de folga, por 44 horas semanais. Já 984,6 mil empregados, ou seja, 79,45% da força de trabalho, atuam na escala 5x2, com duas folgas. Ambos os modelos poderão ter a carga horária reduzida. Dois meses após a publicação da medida, o limite de jornada cairá para 42 horas semanais . Em 14 meses, deve chegar ao teto de 40 horas.",
-  "numeros": [
-   {
-    "valor": "254,7 mil",
-    "rotulo": "trabalhadores na escala 6x1 no Ceará"
-   },
-   {
-    "valor": "984,6 mil",
-    "rotulo": "trabalhadores na escala 5x2 no Ceará"
-   }
-  ],
-  "fonte": "Diário do Nordeste",
-  "categoria": "Emprego e renda",
-  "publico": [
-   "Empresários",
-   "CLT",
-   "Autônomos"
-  ],
-  "dor": "incertezas sobre a renda e mudanças no custo de vida",
-  "angulo": "Aprender sobre o mercado financeiro pode ajudar você a gerar renda sem depender de horários fixos e contrato de trabalho, especialmente em tempos de mudanças.",
-  "gancho": "Impacto da *nova escala* no seu bolso",
-  "ideias": [
-   "A nova escala de trabalho e você",
-   "Como a mudança no horário afeta seu dia a dia?",
-   "Segredos para aumentar sua renda sem amarras"
-  ],
-  "formatos": [
-   "Carrossel",
-   "Reels"
-  ],
-  "cena": "calendario",
-  "potencial": 3,
-  "status": "nova",
-  "coletadoEm": "2026-12-01T07:16:13-03:00",
-  "url": "https://diariodonordeste.verdesmares.com.br/negocios/rede-de-supermercados-cearense-reduz-horario-de-funcionamento-com-fim-da-escala-6x1-1.3809091",
-  "publicadoEm": "2026-12-01T06:00:00-03:00",
-  "data": "2026-12-01",
-  "id": "2026-12-01-trader-07"
- },
- {
-  "segmento": "trader",
-  "titulo": "Fim da escala 6x1 e o impacto no descanso",
-  "resumo": "A mudança na escala de trabalho gera a necessidade de garantir descanso adequado. Essa transição afeta diretamente a produtividade e a qualidade de vida dos trabalhadores.",
-  "fatos": [
-   "A escala 6x1, que previa um dia de descanso após seis dias de trabalho, está em discussão.",
-   "A nova proposta visa melhorar a qualidade de vida e o descanso dos trabalhadores.",
-   "Especialistas alertam que a implementação deve ser feita com cuidado.",
-   "Mudanças na escala de trabalho têm impacto direto na saúde e produtividade.",
-   "Reuniões e debates sobre a nova proposta estão em andamento entre sindicatos e empresas."
-  ],
-  "explicacao": [
-   "A discussão sobre o fim da escala 6x1 surge da necessidade de melhores condições de trabalho.",
-   "Essa mudança promete proporcionar um descanso mais efetivo aos trabalhadores, impactando a saúde mental e física.",
-   "Empresários precisam estar atentos ao novo formato, pois isso pode afetar a gestão de recursos humanos."
-  ],
-  "materia": "As notícias que você não pode deixar de ler irão chegar cedinho no seu e-mail, para começar o dia bem informado! Prezado(a) assinante, ajude-nos a manter seus dados cadastrais atualizados. Leva poucos minutos. Se você encontrou algum erro nesta notícia, por favor preencha o formulário abaixo e clique em enviar. Este formulário destina-se somente à comunicação de erros. Ao utilizar nossos serviços, você aceita a política de monitoramento de cookies. Para mais informações, consulte nossa Política de privacidade. Publicada em 01 de Dezembro de 2026 às 00:25 Artigos de renomados juristas gaúchos e do Brasil",
-  "numeros": [],
-  "fonte": "Jornal do Comércio",
-  "categoria": "Trabalho",
-  "publico": [
-   "CLT",
-   "Profissionais liberais",
-   "Autônomos"
-  ],
-  "dor": "aumento da carga de trabalho sobre a saúde mental",
-  "angulo": "Com mudanças nas escalas de trabalho, aprender sobre o mercado financeiro pode oferecer novas opções de renda, reduzindo a dependência do emprego.",
-  "gancho": "A mudança no trabalho e *o descanso que você",
-  "ideias": [
-   "Descanso: uma nova oportunidade de renda?",
-   "Como a mudança na escala afeta seu bolso",
-   "Trabalho e descanso: equilibre sua vida"
-  ],
-  "formatos": [
-   "Carrossel",
-   "Reels"
-  ],
-  "cena": "calendario",
-  "potencial": 4,
-  "status": "nova",
-  "coletadoEm": "2026-12-01T07:16:13-03:00",
-  "url": "https://www.jornaldocomercio.com/cadernos/jornal-da-lei/2026/12/1269947-fim-da-escala-6x1-o-desafio-agora-e-garantir-descanso-de-verdade.html",
-  "publicadoEm": "2026-12-01T00:32:25-03:00",
-  "data": "2026-12-01",
-  "id": "2026-12-01-trader-06"
- },
- {
-  "segmento": "trader",
-  "titulo": "Fim da escala 6x1 e o impacto no bolso",
-  "resumo": "Mudanças na escala de trabalho estão afetando o mercado. É hora de repensar como gerar renda sem depender de salários fixos.",
-  "fatos": [
-   "O fim da escala 6x1 traz implicações diretas para o setor imobiliário.",
-   "Profissionais podem buscar alternativas para aumentar sua renda.",
-   "Essa mudança faz com que o aprendizado de mercado financeiro se torne crucial."
-  ],
-  "explicacao": [
-   "Com a alteração nas escalas de trabalho, muitos profissionais enfrentam incertezas financeiras.",
-   "O aumento da flexibilidade obriga os trabalhadores a buscarem formas de complementar sua renda.",
-   "Investir em conhecimentos de mercado financeiro se torna uma habilidade vital para garantir um ganho extra."
-  ],
-  "materia": "",
-  "numeros": [],
-  "fonte": "Imobi Report",
-  "categoria": "Trabalho",
-  "publico": [
-   "Profissionais liberais",
-   "Autônomos"
-  ],
-  "dor": "Dependência de salário fixo pode ser arriscada.",
-  "angulo": "Essa mudança pode encorajar a busca por independência financeira no mercado financeiro, uma habilidade importante.",
-  "gancho": "Descubra como o *mercado financeiro* pode ajudar",
-  "ideias": [
-   "Como se preparar para o fim da escala 6x1",
-   "Independência financeira além do salário fixo",
-   "Alternativas para aumentar sua renda"
-  ],
-  "formatos": [
-   "Carrossel",
-   "Reels"
-  ],
-  "cena": "calendario",
-  "potencial": 4,
-  "status": "nova",
-  "coletadoEm": "2026-12-01T07:16:13-03:00",
-  "url": "https://www.google.com/search?q=O+que+as+im+obili%C3%A1rias+n%C3%A3o+sabem+sobre+o+fim+da+escala+6x1+Imobi+Report",
-  "urlBusca": true,
-  "publicadoEm": "2026-12-01T07:00:00-03:00",
-  "data": "2026-12-01",
-  "id": "2026-12-01-trader-05"
- },
- {
-  "segmento": "trader",
-  "titulo": "Fim da escala 6x1: impacto no seu bolso",
-  "resumo": "A nova jornada 5x2, a partir de 16 de dezembro, aumenta o valor da hora extra para trabalhadores. Entenda como essa mudança impacta suas finanças e os custos para as empresas.",
-  "fatos": [
-   "A jornada de trabalho 5x2 entra em vigor em 16 de dezembro.",
-   "A portaria do MTE foi publicada na última segunda-feira (23).",
-   "O valor da hora extra aumentará por conta da nova jornada.",
-   "Quem ganha R$ 5.500 terá a hora normal avaliada em R$ 26,19 a partir de dezembro.",
-   "Em dezembro de 2027, o valor da hora chegará a R$ 27,50.",
-   "As empresas não podem exigir horas extras rotineiras além do limite diário de duas horas.",
-   "Os trabalhadores terão direito a dois dias de descanso consecutivos por semana.",
-   "Convenções coletivas com jornadas superiores ao novo teto perderão validade a partir do dia 16."
-  ],
-  "explicacao": [
-   "A mudança na jornada de trabalho foi definida pela PEC 221 e visa beneficiar os trabalhadores.",
-   "Com a redução da carga horária, o divisor utilizado para calcular a hora normal diminui, aumentando o valor das horas extras.",
-   "Essa alteração traz impacto direto para quem depende de trabalho extra para aumentar a renda.",
-   "As novas regras garantem dois dias de descanso, proporcionando melhor qualidade de vida, mas também implicam em custos mais altos para as empresas.",
-   "É importante que trabalhadores e empresários se atentem às novas normas para evitar conflitos e garantir seus direitos."
-  ],
-  "materia": "A transição para a jornada de trabalho 5x2, com cinco dias de serviço e dois de descanso, entra em vigor no próximo dia 16 de dezembro e traz impactos diretos Vagas são oferecidas no Posto de Atendimento ao Trabalhador (PAT) A transição para a jornada de trabalho 5x2 , com cinco dias de serviço e dois de descanso, entra em vigor no próximo dia 16 de dezembro e traz impactos diretos na remuneração dos trabalhadores brasileiros. As regras desta primeira etapa de implementação da nova jornada de trabalho foram detalhadas em uma portaria publicada pelo Ministério do Trabalho e Emprego (MTE) na última segunda-feira (23), após decreto assinado no dia 19 , e levantam uma dúvida central entre empregados e até algumas entre alguns empregadores: o valor da hora extra vai subir? A resposta é sim. Como o trabalhador continuará recebendo o mesmo salário mensal para cumprir uma carga horária menor, o valor de referência da sua hora de trabalho aumenta. Consequentemente, ficam mais caros os adicionais trabalhistas e as horas extras, que têm acréscimo mínimo de 50% sobre a hora normal. \"O valor das horas extras vai aumentar em razão da alteração do divisor. Os contratos que previam 44 horas tinham o divisor de 220. Para o cálculo da hora extra, a pessoa divide o salário por 220 para encontrar o valor da hora de trabalho e acrescenta o percentual mínimo de 50%\", explica o advogado trabalhista Ricardo Christophe da Rocha Freire, sócio do escritório Gasparini, Barbosa e Freire Advogados. A mudança no limite de horas semanais ocorrerá em duas etapas, sem redução salarial: Na prática, quem recebe um salário mensal de R$ 5.500, por exemplo, tem hoje a hora normal avaliada em R$ 25 (R$ 5.500 ÷ 220). Com a primeira etapa da transição em dezembro, esse valor sobe para R$ 26,19 (divisor 210) e chegará a R$ 27,50 em dezembro de 2027 (divisor 200). \"Com a PEC 221, a redução, no primeiro momento, para 42 horas semanais diminuiu o divisor de 220 para 210, aumentando o valor da hora de trabalho e, consequentemente, o valor da hora extra. No segundo momento, a jornada máxima de 40 horas representa um divisor de 200, elevando ainda mais o valor da hora\", detalha Freire. Para os trabalhadores horistas, a portaria estabelece que a remuneração dos dois dias de repouso poderá ser incorporada ao valor da hora efetivamente trabalhada, mediante um acréscimo de 16,667% sobre o salário-hora normal. Já para quem recebe por dia, tarefa, peça ou comissão, regras específicas asseguram a manutenção da remuneração mensal. Apesar da redução da carga semanal, as empresas não poderão exigir que o funcionário faça horas extras todos os dias para compensar o tempo reduzido na escala . Segundo a legislação trabalhista, o limite diário permanece restrito a, no máximo, duas horas extraordinárias. \"A princípio, não [é permitido fazer hora extra todos os dias], porque as horas extraordinárias têm uma natureza 'extraordinária', como o próprio nome propõe. Ou seja, ela não deveria ser rotineira ou habitual. A jurisprudência brasileira condena o que chamamos de horas extras 'pré-contratadas'\", alerta o advogado Ricardo Freire. Caso o empregador instrua o funcionário a trabalhar além do permitido, o profissional tem direito a receber por todo o período excedente. \"A PEC 221 não alterou os limites de duas horas extras por dia de trabalho, exceto nas hipóteses previstas no artigo 61 [da CLT, como necessidade imperiosa ou força maior]. Em caso de excesso de horas extras, o trabalhador deverá receber pela totalidade das horas trabalhadas\", reforça o especialista. Pela portaria do Ministério do Trabalho, todos os empregados passam a ter direito a dois dias de descanso por semana, cada um com 24 horas consecutivas, sem possibilidade de fracionamento em meios períodos. Um desses dias deve coincidir, preferencialmente, com o domingo, e ambos precisam ser concedidos dentro da mesma semana , respeitando o limite máximo de seis dias seguidos de trabalho. Convenções ou acordos coletivos podem defini",
-  "numeros": [
-   {
-    "valor": "5.500",
-    "rotulo": "salário mensal"
-   },
-   {
-    "valor": "220",
-    "rotulo": "divisor atual da carga horária"
-   },
-   {
-    "valor": "210",
-    "rotulo": "divisor após primeira etapa"
-   },
-   {
-    "valor": "200",
-    "rotulo": "divisor após segunda etapa em 2027"
-   }
-  ],
-  "fonte": "Band",
-  "categoria": "Emprego e renda",
-  "publico": [
-   "CLT",
-   "Autônomos",
-   "Profissionais liberais"
-  ],
-  "dor": "Aumentos inesperados nos custos de trabalho extra",
-  "angulo": "Entender as novas regras pode fazer a diferença nas suas finanças e na gestão de negócios, mostrando a importância de conhecer o mercado financeiro.",
-  "gancho": "*O que muda com o 5x2?* Descubra!",
-  "ideias": [
-   "Você está preparado para a nova jornada 5x2?",
-   "Como a jornada de trabalho impacta sua renda?",
-   "Hora extra: entenda seu novo valor a partir de dezembro"
-  ],
-  "formatos": [
-   "Carrossel",
-   "Reels",
-   "Stories"
-  ],
-  "cena": "calendario",
-  "potencial": 5,
-  "status": "nova",
-  "coletadoEm": "2026-12-01T07:16:13-03:00",
-  "url": "https://www.band.com.br/economia/hora-extra-fica-mais-cara-com-o-fim-da-escala-6x1-entenda",
-  "publicadoEm": "2026-12-01T07:00:00-03:00",
-  "data": "2026-12-01",
-  "id": "2026-12-01-trader-04"
- },
- {
-  "segmento": "trader",
-  "titulo": "Novo eSocial e Fim da Escala 6x1",
-  "resumo": "A partir de agora, o eSocial exigirá que as empresas informem a jornada semanal e os dias de folga dos funcionários, impactando diretamente na rotina de trabalho.",
-  "fatos": [
-   "Novos códigos de jornada do eSocial começam a valer hoje.",
-   "A jornada máxima passa de 44 para 42 horas semanais e, em um ano, para 40 horas.",
-   "Empregados terão direito a dois dias de folga por semana, um deles preferencialmente no domingo.",
-   "Empresas devem enviar as informações atualizadas até 15 de janeiro de 2027.",
-   "O governo publicará novas portarias para orientar as empresas sobre as mudanças."
-  ],
-  "explicacao": [
-   "As mudanças no eSocial são decorrentes da emenda constitucional que acaba com a escala de trabalho 6x1.",
-   "Isso significa que os funcionários terão mais folgas, o que pode levar a uma melhor qualidade de vida.",
-   "As novas regras de jornada devem ser seguidas por todos os empregadores, o que implica em readequações nos contratos de trabalho."
-  ],
-  "materia": "01/12/2026 00h00 Atualizado 01/12/2026 00h00 A partir desta terça-feira, o eSocial passa a ter novos códigos de jornada para que as empresas informem a carga horária semanal e os dias de descanso de seus empregados de acordo com as regras do fim da escala 6x1 . Fim da escala 6x1: governo vai publicar novas portarias nesta semana com regras para adequação de jornadas Fora da nova regra: quem ganha acima de R$ 21 mil não terá controle de jornada; veja o que diz PEC O eSocial é plataforma eletrônica do governo federal que unifica o envio de informações dos empregadores sobre seus trabalhadores, como admissões, demissões, salários, jornadas de trabalho, férias, afastamentos e contribuições previdenciárias. A partir deste 1º de janeiro, a plataforma do eSocial passa a ter novos códigos de jornada. A atualização é obrigatória para todos os contratos ativos, inclusive os de quem já cumpre os novos limites, e deve ser enviada até 15 de janeiro de 2027. As mudanças decorrem da emenda constitucional que entra em vigor em 16 de dezembro e acaba com a escala de seis dias de trabalho para um de descanso. A jornada máxima cai de 44 para 42 horas semanais e, um ano depois, para 40 horas. Todo empregado passa a ter direito a dois dias de repouso semanal remunerado, de preferência com um deles no domingo. A redução da jornada não autoriza corte de salário. O governo ressalta que o prazo de 15 de janeiro vale apenas para o envio das informações. As novas regras de jornada têm de ser cumpridas desde 16 de dezembro. Abaixo das expectativas: Brasil cria 3.271 vagas com carteira assinada em outubro, pior resultado para o mês desde 2020 Para registrar a mudança, as empresas devem revisar a jornada contratual de todos os empregados e enviar o evento de alteração de contrato de trabalho (S-2206) com a jornada atualizada, usando os novos códigos, e informar a carga horária semanal dentro do novo limite. Nas admissões feitas a partir de 16 de dezembro, os novos códigos já devem ser usados no cadastro do vínculo (evento S-2200). A maior parte dos códigos antigos deixará de ser aceita nessa data. Os detalhes técnicos estão na Nota Técnica S-1.3 nº 08/2026. Quem já folga dois dias e trabalha menos de 42 horas também precisa atualizar o contrato. O eSocial trata ainda de dois casos. Quem cumpre 44 horas de segunda a sexta, compensando o sábado, precisa informar a mudança de horário. Quem já trabalha 40 horas de segunda a sexta, sem alteração de horário nem de folgas, também terá de prestar informação ao sistema. Nova PEC de ajuste fiscal: proposta deve mirar emendas, gastos administrativos e precatórios, diz relator da Câmara Os empregadores domésticos têm o mesmo prazo, 15 de janeiro, para atualizar o contrato de todos os empregados cadastrados. No caso deles, o eSocial será atualizado em 16 de dezembro com os novos códigos. A alteração é feita no menu de gestão de empregados, em \"Dados Contratuais\": o empregador informa os dias de trabalho, os dois dias de folga e o horário de cada dia, e confere se o total semanal não passa de 42 horas. Se o empregado trabalhava 44 horas, a rotina terá de ser reorganizada para caber nas 42 horas, sem alteração do salário. As horas trabalhadas além do novo limite passam a ser extras e devem ser pagas com acréscimo mínimo de 50%. Elogio à escolha de Lula: Trabuco na Fazenda foi 'golpe de mestre', diz Campos Neto, ex-presidente do Banco Central O ministro do Trabalho e Emprego, Luiz Marinho, afirmou nesta segunda-feira que o governo publicará novas portarias nesta semana para orientar empresas e trabalhadores sobre a implementação do fim da escala 6x1. Uma delas, com previsão de publicação até quarta-feira, deverá contemplar o setor de telemarketing. Segundo o ministro, a expectativa é que sejam editadas \"duas ou três\" portarias nesta semana, mas o número ainda não está definido. As medidas buscam esclarecer como as empresas deverão distribuir a jornada de trabalho ao longo da semana e garantir o segundo dia de descanso aos",
-  "numeros": [
-   {
-    "valor": "3.271",
-    "rotulo": "novas vagas com carteira assinada criadas em outubro"
-   },
-   {
-    "valor": "44 para 42",
-    "rotulo": "horas semanais máximas permitidas"
-   }
-  ],
-  "fonte": "O GLOBO",
-  "categoria": "Emprego e renda",
-  "publico": [
-   "CLT",
-   "Autônomos",
-   "Profissionais liberais"
-  ],
-  "dor": "medo de perder dias de trabalho e estabilidade financeira",
-  "angulo": "Aprender sobre o mercado financeiro pode ser a solução para quem teme as novas regras de jornada, garantindo mais liberdade e renda.",
-  "gancho": "Seu *salário não é tudo*! Entenda as novas regras",
-  "ideias": [
-   "Você está preparado para as novas regras do eSocial?",
-   "Como o fim da escala 6x1 impacta sua carreira?",
-   "Aprenda a garantir sua renda com o mercado financeiro!"
-  ],
-  "formatos": [
-   "Carrossel",
-   "Reels",
-   "Stories"
-  ],
-  "cena": "calendario",
-  "potencial": 5,
-  "status": "nova",
-  "coletadoEm": "2026-12-01T03:22:05-03:00",
-  "url": "https://oglobo.globo.com/economia/noticia/2026/12/01/fim-da-escala-6x1-empresas-terao-de-informar-ao-esocial-jornada-semanal-e-folgas-dos-funcionarios-a-partir-de-hoje.ghtml",
-  "publicadoEm": "2026-12-01T00:00:00-03:00",
-  "data": "2026-12-01",
-  "id": "2026-12-01-trader-01"
  }
 ]
