@@ -1,38 +1,14 @@
 {
  "trader": {
-  "ultimaColeta": "2026-12-13T03:11:02-03:00",
-  "novas": 7,
+  "ultimaColeta": "2026-12-13T06:20:07-03:00",
+  "novas": 3,
   "atualizadas": 0,
   "status": "ok",
-  "mensagem": "7 pauta(s) nova(s): Governo revisa contratos de R$ 538 bi na reforma tributária; Natal Alvorada: Evento gratuito até janeiro; Fim da escala 6x1: uma nova realidade para trabalhadores.",
-  "falhas": [
-   "Google Notícias 'Receita Federal' (HTTPError)"
-  ],
-  "manual": false,
-  "historico": [
-   "2026-12-13T03:11:02-03:00",
-   "2026-12-12T22:38:14-03:00",
-   "2026-12-12T08:34:09-03:00",
-   "2026-12-12T04:58:14-03:00",
-   "2026-12-11T23:56:37-03:00",
-   "2026-12-11T08:13:29-03:00",
-   "2026-12-11T04:53:33-03:00",
-   "2026-12-10T23:56:28-03:00",
-   "2026-12-10T07:02:26-03:00",
-   "2026-12-10T03:02:20-03:00",
-   "2026-12-09T21:24:30-03:00",
-   "2026-12-09T03:15:00-03:00"
-  ]
- },
- "vpr": {
-  "ultimaColeta": "2026-12-13T03:11:02-03:00",
-  "novas": 6,
-  "atualizadas": 0,
-  "status": "ok",
-  "mensagem": "6 pauta(s) nova(s): Varejo e o Natal: desafios e oportunidades; Cuidado com a *queda nas vendas* no início do ano; Inteligência artificial muda o jogo das finanças globais.",
+  "mensagem": "3 pauta(s) nova(s): Salário mínimo pode chegar a R$ 1.741 em 2027; A dependência do salário está arriscada hoje; Ajuste fiscal pode impactar seu bolso.",
   "falhas": [],
   "manual": false,
   "historico": [
+   "2026-12-13T06:20:07-03:00",
    "2026-12-13T03:11:02-03:00",
    "2026-12-12T22:38:14-03:00",
    "2026-12-12T08:34:09-03:00",
@@ -43,8 +19,32 @@
    "2026-12-10T23:56:28-03:00",
    "2026-12-10T07:02:26-03:00",
    "2026-12-10T03:02:20-03:00",
-   "2026-12-09T21:24:30-03:00",
-   "2026-12-09T03:15:00-03:00"
+   "2026-12-09T21:24:30-03:00"
+  ]
+ },
+ "vpr": {
+  "ultimaColeta": "2026-12-13T06:20:07-03:00",
+  "novas": 3,
+  "atualizadas": 0,
+  "status": "ok",
+  "mensagem": "3 pauta(s) nova(s): Como o Natal impacta vendas e o comportamento de consumo; Avanço da maturidade digital em pequenos negócios brasileiros; Mudanças nas direções de grandes empresas impactam o mercado.",
+  "falhas": [
+   "Google Notícias 'Google anúncios pequenas empresas' (HTTPError)"
+  ],
+  "manual": false,
+  "historico": [
+   "2026-12-13T06:20:07-03:00",
+   "2026-12-13T03:11:02-03:00",
+   "2026-12-12T22:38:14-03:00",
+   "2026-12-12T08:34:09-03:00",
+   "2026-12-12T04:58:14-03:00",
+   "2026-12-11T23:56:37-03:00",
+   "2026-12-11T08:13:29-03:00",
+   "2026-12-11T04:53:33-03:00",
+   "2026-12-10T23:56:28-03:00",
+   "2026-12-10T07:02:26-03:00",
+   "2026-12-10T03:02:20-03:00",
+   "2026-12-09T21:24:30-03:00"
   ]
  }
 }
