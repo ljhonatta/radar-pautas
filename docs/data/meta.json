@@ -1,39 +1,14 @@
 {
  "trader": {
-  "ultimaColeta": "2026-12-14T02:59:50-03:00",
-  "novas": 5,
+  "ultimaColeta": "2026-12-14T06:44:21-03:00",
+  "novas": 4,
   "atualizadas": 0,
   "status": "ok",
-  "mensagem": "5 pauta(s) nova(s): Mudanças na jornada de trabalho e impactos financeiros; Fim da escala 6x1 afeta o bolso de muitos; Mudanças na jornada de trabalho impactam empresas e trabalhadores.",
-  "falhas": [
-   "Google Notícias 'imposto de renda' (HTTPError)",
-   "Google Notícias 'MEI Simples Nacional' (HTTPError)"
-  ],
-  "manual": false,
-  "historico": [
-   "2026-12-14T02:59:50-03:00",
-   "2026-12-13T22:25:22-03:00",
-   "2026-12-13T06:20:07-03:00",
-   "2026-12-13T03:11:02-03:00",
-   "2026-12-12T22:38:14-03:00",
-   "2026-12-12T08:34:09-03:00",
-   "2026-12-12T04:58:14-03:00",
-   "2026-12-11T23:56:37-03:00",
-   "2026-12-11T08:13:29-03:00",
-   "2026-12-11T04:53:33-03:00",
-   "2026-12-10T23:56:28-03:00",
-   "2026-12-10T07:02:26-03:00"
-  ]
- },
- "vpr": {
-  "ultimaColeta": "2026-12-14T02:59:50-03:00",
-  "novas": 5,
-  "atualizadas": 0,
-  "status": "ok",
-  "mensagem": "5 pauta(s) nova(s): TikTok Shop: Varejistas precisam se adaptar rapidamente; Mudanças no consumo: bem-estar em alta, indulgência em recuo; Reforma tributária pode encarecer contratos públicos.",
+  "mensagem": "4 pauta(s) nova(s): Fim da escala 6×1: uma nova fase no trabalho; Fim da escala 6x1 e a nova economia do trabalho; Fim da escala 6x1: O que muda para trabalhadores.",
   "falhas": [],
   "manual": false,
   "historico": [
+   "2026-12-14T06:44:21-03:00",
    "2026-12-14T02:59:50-03:00",
    "2026-12-13T22:25:22-03:00",
    "2026-12-13T06:20:07-03:00",
@@ -44,8 +19,30 @@
    "2026-12-11T23:56:37-03:00",
    "2026-12-11T08:13:29-03:00",
    "2026-12-11T04:53:33-03:00",
-   "2026-12-10T23:56:28-03:00",
-   "2026-12-10T07:02:26-03:00"
+   "2026-12-10T23:56:28-03:00"
+  ]
+ },
+ "vpr": {
+  "ultimaColeta": "2026-12-14T06:44:21-03:00",
+  "novas": 8,
+  "atualizadas": 0,
+  "status": "ok",
+  "mensagem": "8 pauta(s) nova(s): CBS altera estratégia do varejo: prepare-se agora!; A crise na mídia e suas consequências financeiras; As marcas mais amadas pelas gerações Z e Alpha.",
+  "falhas": [],
+  "manual": false,
+  "historico": [
+   "2026-12-14T06:44:21-03:00",
+   "2026-12-14T02:59:50-03:00",
+   "2026-12-13T22:25:22-03:00",
+   "2026-12-13T06:20:07-03:00",
+   "2026-12-13T03:11:02-03:00",
+   "2026-12-12T22:38:14-03:00",
+   "2026-12-12T08:34:09-03:00",
+   "2026-12-12T04:58:14-03:00",
+   "2026-12-11T23:56:37-03:00",
+   "2026-12-11T08:13:29-03:00",
+   "2026-12-11T04:53:33-03:00",
+   "2026-12-10T23:56:28-03:00"
   ]
  }
 }
