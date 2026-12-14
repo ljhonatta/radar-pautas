@@ -1,6 +1,216 @@
 [
  {
   "segmento": "vpr",
+  "titulo": "Processo do Cade pode impactar negócios no WhatsApp",
+  "resumo": "Cade investiga a Meta por limitações nas ofertas de IA no WhatsApp, afetando empresas de tecnologia. Meio de concorrência desigual e possíveis impactos nas vendas são destacados.",
+  "fatos": [
+   "O Cade instaurou um processo contra a Meta para investigar restrições de IA no WhatsApp.",
+   "A Meta tem 30 dias para apresentar sua defesa após a notificação em 11 de agosto de 2025.",
+   "A investigação começou após denúncias de startups que atuam pelo WhatsApp e Telegram.",
+   "As alterações de termos de uso da Meta prejudicam desenvolvedores independentes de IA generativa.",
+   "Há indícios de que a Meta limitou a concorrência ao restringir o acesso à sua plataforma."
+  ],
+  "explicacao": [
+   "A investigação do Cade foi impulsionada por denúncias de startups que afirmam estar sendo prejudicadas.",
+   "As mudanças nos termos de uso do WhatsApp dificultaram a atuação de empresas que desenvolvem IA.",
+   "Consequentemente, isso pode reduzir a inovação e a variedade de serviços disponíveis para consumidores e negócios."
+  ],
+  "materia": "A Superintendência-Geral do Conselho Administrativo de Defesa Econômica (Cade) instaurou processo administrativo contra a Meta no âmbito da investigação sobre o uso de chatbots de inteligência artificial (IA) no WhatsApp. A decisão foi publicada na sexta-feira, 11. A empresa terá 30 dias para apresentar defesa e indicar testemunhas. Na sequência, o caso será encaminhado ao tribunal do Cade, responsável pela decisão final. A superintendência também identificou que a política de acesso atingiu especificamente empresas cuja atividade principal é oferecer assistentes de IA, inclusive aquelas que já haviam desenvolvido integrações com o WhatsApp, investido na operação e conquistado bases relevantes de usuários por meio da plataforma. A investigação começou no fim de 2025, após denúncias das startups Zapia e Luzia, que operam principalmente pelo WhatsApp e Telegram. Elas alegam que os novos termos de uso do aplicativo proíbem desenvolvedores e provedores independentes de soluções de IA generativa de atuar na plataforma, garantindo um monopólio à Meta AI. A Meta argumenta que os chatbots sobrecarregam sistemas do WhatsApp que não foram projetados para suportar esse tipo de serviço. A empresa afirma ainda que as rotas de acesso ao mercado para companhias de IA são as lojas de aplicativos, seus próprios sites e parcerias com a indústria, e não a plataforma WhatsApp Business. Após reunir informações de provedores de IA, integradores, empresas usuárias da plataforma e da própria Meta, a Superintendência concluiu que há indícios de restrição à concorrência. Segundo nota técnica do órgão, as mudanças limitaram a capacidade de provedores independentes de competir no ecossistema do WhatsApp. A investigação também apontou que a Meta conhecia a atuação dessas empresas na plataforma e, em alguns casos, chegou a acompanhar e prestar suporte ao desenvolvimento de suas integrações. Ao mesmo tempo, a Meta AI continuou disponível no WhatsApp por meio de integração nativa, com condições de acesso e interação que não eram oferecidas aos concorrentes independentes.",
+  "numeros": [],
+  "fonte": "Correio do Povo",
+  "categoria": "Concorrência",
+  "publico": [
+   "Empresários"
+  ],
+  "dor": "Perda de oportunidades e competitividade no mercado",
+  "angulo": "Entender o que estas mudanças significam para sua empresa no WhatsApp é essencial, especialmente se você usa IA.",
+  "gancho": "*Condições de acesso injustas?* Entenda o que acontece no",
+  "ideias": [
+   "WhatsApp: O que as mudanças significam para o seu negócio?",
+   "Entenda como a limitação de IA afeta empresas no WhatsApp",
+   "Cade versus Meta: O que você precisa saber"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "calendario",
+  "potencial": 3,
+  "status": "nova",
+  "coletadoEm": "2026-12-13T22:25:22-03:00",
+  "url": "https://www.correiodopovo.com.br/jornal-com-tecnologia/cade-instaura-processo-contra-a-meta-por-limitacao-de-oferta-de-ia-no-whatsapp-1.1772777",
+  "publicadoEm": "2026-12-13T21:21:42-03:00",
+  "data": "2026-12-13",
+  "id": "2026-12-13-vpr-13"
+ },
+ {
+  "segmento": "vpr",
+  "titulo": "Meta pode enfrentar multa por práticas anticoncorrenciais",
+  "resumo": "Cade investiga a Meta por limitar assistentes concorrentes no WhatsApp. Restrição ameaça a concorrência e pode impactar os negócios de microempresas e autônomos.",
+  "fatos": [
+   "O Cade abriu um processo administrativo contra a Meta por práticas anticoncorrenciais no WhatsApp.",
+   "A Meta é suspeita de favorecer seu assistente Meta AI, restringindo serviços rivais como Luzia e Zapia.",
+   "A investigação começou após mudanças nos termos de uso do WhatsApp Business.",
+   "Caso a Meta seja condenada, poderá receber multas e outras medidas para garantir a concorrência.",
+   "As microempresas enfrentam dificuldades nesse cenário, aumentando a necessidade de marketing eficiente."
+  ],
+  "explicacao": [
+   "A investigação do Cade surge em um momento crítico de desaceleração econômica e elevada inadimplência.",
+   "As mudanças nos termos de uso do WhatsApp afetaram serviços que poderiam competir com a Meta AI.",
+   "Microempresas e autônomos, já vulneráveis, podem ver seus negócios impactados pela falta de concorrência.",
+   "A necessidade de estratégias de marketing diferenciadas se torna vital para sobreviver nessa economia desafiadora.",
+   "Os empresários devem se atentar à importância de ter um site e gestão de redes sociais eficaz."
+  ],
+  "materia": "O Conselho Administrativo de Defesa Econômica (Cade) abriu um processo administrativo contra a Meta para investigar possíveis práticas anticoncorrenciais no WhatsApp. A empresa é suspeita de favorecer seu assistente Meta AI ao restringir serviços rivais. A investigação começou após mudanças nos termos de uso do WhatsApp Business que impediram o funcionamento de assistentes como Luzia e Zapia. O Cade identificou indícios de abuso de posição dominante, enquanto a Meta nega irregularidades. O órgão determinou a suspensão preventiva das restrições e dará à empresa a oportunidade de apresentar sua defesa. Caso seja condenada, a Meta poderá receber multas e outras medidas para garantir a concorrência. Dados da CNN. O volume de crédito inadimplente no Brasil aumentou 20,4% entre janeiro e outubro de 2026, passando de R$ 329 bilhões para R$ 396,2 bilhões, segundo o Banco Central. Juros elevados e desaceleração econômica estão entre os principais fatores. As microempresas estão entre as mais afetadas, com a taxa de inadimplência subindo de 5,59% para 8,12%. O setor de alojamento e alimentação registra índices ainda maiores, enquanto autônomos e microempreendedores também enfrentam dificuldades. A indicação de Luiz Carlos Trabuco para o Ministério da Fazenda no quarto governo Lula reacende comparações com as gestões de Henrique Meirelles, em 2003, e Joaquim Levy, em 2015. Ambos assumiram funções econômicas em períodos de desconfiança do mercado. O cenário atual combina desaceleração econômica, juros elevados e aumento da dívida pública, que atingiu 83,7% do PIB em outubro. As projeções apontam crescimento de apenas 0,7% em 2027. O presidente do Federal Reserve de Minneapolis, Neel Kashkari, afirmou neste domingo (13) que não identifica sinais de uma bolha generalizada no setor de inteligência artificial (IA), apesar do crescimento acelerado dos investimentos. Segundo Kashkari, empresas já encontram aplicações práticas para a tecnologia e registram ganhos de produtividade, o que reforça sua confiança no potencial da IA para impulsionar a economia dos Estados Unidos no longo prazo. A Anthropic, desenvolvedora da inteligência artificial Claude, será incluída no índice Nasdaq 100 em 21 de dezembro. O indicador reúne 100 das maiores empresas listadas na bolsa americana, com forte presença do setor tecnológico. A entrada ocorre cerca de um mês após a abertura de capital da companhia, que movimentou US$ 81,3 bilhões e atribuiu à empresa um valor de mercado de US$ 1,5 trilhão. Empresas estão retomando investimentos em campanhas de fortalecimento de marca após anos de foco no marketing de performance, baseado em cliques e vendas imediatas. Estudos apontam que equilibrar as duas estratégias favorece resultados de longo prazo. O crescimento dos serviços de streaming e das redes sociais ampliou as oportunidades de publicidade. Segundo estimativas, os investimentos em criadores de conteúdo devem alcançar US$ 116 bilhões em 2026, alta de 15% em relação ao ano anterior.",
+  "numeros": [],
+  "fonte": "Vero Notícias",
+  "categoria": "Concorrência",
+  "publico": [
+   "Empresários"
+  ],
+  "dor": "Concorrência desleal pode prejudicar seus negócios.",
+  "angulo": "Entender a relevância de um marketing sólido e estratégias digitais é crucial em um cenário de concorrência acirrada.",
+  "gancho": "Meta enfrenta investigação: *impacto nas suas vendas*",
+  "ideias": [
+   "Qual o impacto da restrição da Meta nos seus negócios?",
+   "Como se preparar para a concorrência no WhatsApp?",
+   "A importância de um marketing forte em tempos de crise."
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "funil",
+  "potencial": 4,
+  "status": "nova",
+  "coletadoEm": "2026-12-13T22:25:22-03:00",
+  "url": "https://veronoticias.com/economia/cade-abre-processo-contra-meta-por-restringir-ias-concorrentes-no-whatsapp/",
+  "publicadoEm": "2026-12-13T14:30:00-03:00",
+  "data": "2026-12-13",
+  "id": "2026-12-13-vpr-12"
+ },
+ {
+  "segmento": "vpr",
+  "titulo": "Só 9,1% das interações digitais resultam em vendas",
+  "resumo": "Um novo estudo revela que apenas 9,1% dos contatos de compra nos canais digitais se tornam vendas efetivas. O WhatsApp lidera como canal principal de interação.",
+  "fatos": [
+   "O estudo da Cxpress analisou 878,5 mil tickets de 106 empresas entre janeiro e outubro.",
+   "Apenas 9,1% dos contatos classificados como compra resultaram em vendas.",
+   "WhatsApp foi o principal canal de atendimento, com 64,4% dos tickets.",
+   "Facebook e Instagram juntos concentram 81,5% das interações de vendas.",
+   "Os bots participaram de 80,9% dos atendimentos, com 38,5% totalmente solucionados por eles."
+  ],
+  "explicacao": [
+   "O baixo percentual de conversões demonstra a dificuldade das marcas em transformar interesse em vendas.",
+   "Os consumidores usam diversos canais, mas muitas interações são apenas dúvidas ou pedidos de informações.",
+   "A presença de automação pode acelerar o atendimento, mas carece de suporte humano em horários críticos."
+  ],
+  "materia": "O consumidor procura as marcas pelos canais digitais, mas a conversa nem sempre termina em venda. Segundo levantamento da Cxpress, apenas 9,1% dos contatos classificados como compra chegam à efetivação do negócio. O estudo analisou cerca de 878,5 mil tickets iniciados por clientes de 106 empresas entre janeiro e outubro. O WhatsApp é o principal canal de atendimento da amostra, com 64,4% dos tickets. Em segundo lugar vem a telefonia, em grande parte automatizada, com 18%. E-mail (7,7%) e Instagram (7,2%) aparecem em seguida, e Facebook (2,2%) e webchat (0,6%) completam a lista. WhatsApp, Instagram e Facebook concentram, juntos, 81,5% das interações relacionadas a vendas. A participação desses canais, porém, não significa que a maior parte das conversas resulte em uma transação. Entre os contatos de compra, 25% são pedidos de informações gerais, 45,5% tratam de disponibilidade e 20,4% são consultas sobre preços. Apenas a parcela restante, de 9,1%, chega à compra. O papel de cada canal A distribuição dos assuntos também varia conforme o canal. No WhatsApp, 51% dos contatos estão relacionados a vendas, enquanto 27% envolvem o Serviço de Atendimento ao Consumidor (SAC) e 23% são interações de engajamento. No Facebook, as conversas comerciais representam 54% do total. Já no Instagram, o relacionamento com a marca tem peso maior, respondendo por 58% dos contatos. Já pelo e-mail, cerca de 70% das interações são de engajamento, e ele ganha espaço em processos que exigem documentação e formalização. Assuntos como cadastro, pedidos, faturas, cobranças e acesso aparecem de 1,8 a 3,7 vezes mais no e-mail do que na distribuição geral dos demais temas. No atendimento ao consumidor, os agendamentos de visitas técnicas representam 36,4% das demandas de SAC. Dúvidas e reclamações sobre cobranças correspondem a 21,9%, enquanto questões relacionadas a pedidos e entregas somam 19,7%. Relatos de falhas representam 8,8% dos contatos, e solicitações de troca, 4,4%. A maior parte das conversas de compra gira em torno de informações. Segundo o estudo, 45,5% dos contatos tratam de disponibilidade, 25% de informações gerais e 20,4% de preço. Automação participa de 80,9% dos atendimentos O estudo também aponta que os bots participaram de 80,9% dos atendimentos. Entre esses contatos, 38,5% foram resolvidos inteiramente pelo bot. Outros 54,8% foram transferidos para atendentes humanos, muitas vezes por estratégia das próprias empresas, que usam a tecnologia apenas na triagem. Em 6,6% dos casos, o atendimento parou mesmo após a transferência. A cobertura humana segue concentrada no horário comercial, e noites e fins de semana têm pouco atendimento por pessoas. Nesses períodos, os bots funcionam como porta de entrada, recebendo e organizando as solicitações. Cancelamentos, reclamações e falhas operacionais continuam exigindo mais etapas de atendimento. O tipo de demanda define quantas interações são necessárias para concluir o atendimento. O cancelamento de compras lidera, com média de 14 interações por ticket, seguido por contratação (13) e resolução de problemas (11,6). Dúvidas e agendamentos ficam em 9,7 e 9. Os elogios são o caso mais simples, com três interações. No SAC, o principal motivo de contato é o agendamento de visita técnica (36,4%). Depois vêm dúvidas e reclamações sobre cobranças (21,9%), pedidos e entregas (19,7%), relatos de falhas (8,8%) e pedidos de troca (4,4%). Cada canal, um papel Os canais também se dividem por tipo de conversa. Instagram e e-mail concentram mais interações de engajamento, com apoio à marca, do que demandas de atendimento. Situações que exigem tratativas mais complexas vão para webchat, WhatsApp ou e-mail. O e-mail ganha destaque nos processos que exigem documentação. Cadastro, pedido, fatura, cobrança e acesso aparecem nele de 1,8 a 3,7 vezes mais do que na distribuição geral do canal. Imagem: Envato O post Do total de contatos de compra nos canais digitais, apenas 9,1% viram vendas apareceu primeiro em Mercado&Consu",
+  "numeros": [
+   {
+    "valor": "9,1%",
+    "rotulo": "contatos que viram vendas"
+   },
+   {
+    "valor": "64,4%",
+    "rotulo": "tickets no WhatsApp"
+   },
+   {
+    "valor": "80,9%",
+    "rotulo": "atendimentos com bots"
+   }
+  ],
+  "fonte": "Mercado & Consumo",
+  "categoria": "Consumo",
+  "publico": [
+   "Empresários",
+   "Comércio local",
+   "Prestadores de serviço"
+  ],
+  "dor": "vendas baixas em canais digitais",
+  "angulo": "Entender as interações digitais é crucial para melhorar as vendas. Um planejamento adequado pode transformar esse cenário desafiador.",
+  "gancho": "só *9,1% das conversas* se tornam vendas",
+  "ideias": [
+   "Como melhorar suas vendas digitais?",
+   "Conversas que não vendem: o que fazer?",
+   "A importância da automação no atendimento"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "loja",
+  "potencial": 4,
+  "status": "nova",
+  "coletadoEm": "2026-12-13T22:25:22-03:00",
+  "url": "https://mercadoeconsumo.com.br/13/12/2026/noticias-varejo/so-91-dos-contatos-de-compra-nos-canais-digitais-viram-vendas/",
+  "publicadoEm": "2026-12-13T15:00:28-03:00",
+  "data": "2026-12-13",
+  "id": "2026-12-13-vpr-11"
+ },
+ {
+  "segmento": "vpr",
+  "titulo": "Como o TikTok Shop impacta o varejo e suas vendas",
+  "resumo": "O TikTok Shop se destaca como uma nova plataforma de compras, especialmente entre a Geração Z, movimentando mais de US$ 1 bilhão. Grandes marcas e pequenas empresas estão se adaptando a essa nova tendência de",
+  "fatos": [
+   "O TikTok Shop registrou um crescimento de 255% nas vendas durante a Black Friday do ano passado.",
+   "10 milhões de americanos realizaram compras no TikTok Shop entre a Black Friday e a Cyber Monday.",
+   "Pequenas empresas dominam a plataforma, mas grandes marcas como Ulta Beauty e Sephora também estão investindo.",
+   "A taxa de vendas no TikTok Shop é de 6%, mais baixa que a da Amazon, que é de 15%.",
+   "Vendas por livestreams impulsionaram 94% da receita de revenda de luxo no TikTok Shop."
+  ],
+  "explicacao": [
+   "O TikTok Shop tem crescido rapidamente, oferecendo uma nova forma de compras ao unir entretenimento e vendas. As transmissões ao vivo se tornaram populares, permitindo interação em tempo real entre criadores e consumidores. Essa inovação tem atraído tanto grandes marcas quanto pequenas empresas para o marketplace."
+  ],
+  "materia": "Grandes marcas como Ulta Beauty, Sephora e Best Buy apostam em transmissões ao vivo no TikTok para atrair clientes. Plataforma de compras por live registrou crescimento de 255% nas últimas Black Fridays. Em uma tarde recente no TikTok Live , uma jovem de 23 anos chamada Pilar exibiu diferentes tipos de jeans para seu corpo de 1,67 m. Cerca de 80 usuários assistiram a Pilar apresentar o \"holiday haul\" da varejista teen Pacsun , enchendo os comentários com perguntas. Uma espectadora pediu jeans de cintura baixa que mostrasse sua calcinha fio-dental. Pilar recomendou, no melhor estilo anos 2000, um bootcut que parece \"se Paris Hilton e Avril Lavigne tivessem um filho e criassem um jeans\". Os compradores foram imediatamente direcionados da transmissão ao vivo para o TikTok Shop e para o par de calças exato. Milhões de americanos rolam seus feeds do TikTok todos os dias enquanto vídeos curtos apresentam produtos que vão de máscaras faciais a carne seca. Mas o TikTok Shop , um marketplace online de três anos incorporado ao aplicativo, facilita as compras por impulso. Os clientes em potencial nem precisam sair do app para comprar um produto que acabaram de descobrir. Pequenas empresas constituem a maior parte da plataforma. Mas nesta temporada de festas, grandes varejistas como Ulta Beauty, Sephora e Best Buy aderiram ao marketplace online e muitas, como a Pacsun, estão experimentando transmissões ao vivo para atrair mais clientes. As lives no TikTok Shop na última Black Friday registraram um crescimento de 255% em relação ao ano anterior, segundo o TikTok. \"É o QVC para a Geração Z\", disse Michael Pendergast, diretor-gerente do grupo de consumo e varejo da Alvarez & Marsal. Mas pessoas de todas as idades navegam pelas redes sociais. O TikTok afirmou que o volume de vendas de empresas americanas na plataforma cresceu 84% entre os dias 11 e 30 de novembro em comparação ao ano passado. Somente da Black Friday à Cyber Monday, 10 milhões de americanos fizeram compras no TikTok Shop e 2,5 milhões de criadores de conteúdo geraram mais de um bilhão de dólares em vendas. O TikTok, no entanto, tenta romper com a percepção de que vende apenas produtos de baixa qualidade enviados diretamente de fornecedores. A empresa quer se tornar um destino único e sofisticado, aventurando-se no mercado de diamantes avulsos e revenda de artigos de luxo. \"Vejo o TikTok Shop como algo único e diferente\", disse Patrick Nommensen, presidente de iniciativas estratégicas do TikTok Shop nas Américas. \"Ele oferece às marcas uma forma de se conectar com seu público em escala, de maneiras que não são necessariamente possíveis em outras plataformas.\" O TikTok na China, conhecido como Douyin, reconheceu cedo o potencial financeiro das transmissões ao vivo. As compras por livestream estão estabelecidas desde meados dos anos 2010 na China, mesclando entretenimento e compras. Enquanto marcas nos EUA experimentam as transmissões ao vivo, a maioria das vendas do TikTok Shop ainda acontece por meio da vitrine virtual ou de vídeos curtos, de acordo com analistas. No caso dos vídeos curtos, as empresas enviam amostras de produtos a criadores de conteúdo, que, por sua vez, são pagos para fazer um vídeo curto promovendo o item com um link ou código de afiliado para uso no TikTok Shop. Vender no TikTok é mais barato do que na maioria dos outros marketplaces online. Por exemplo, a taxa do TikTok para vender em sua plataforma é de 6%, menor do que os 15% cobrados pela Amazon . No entanto, ingressar no TikTok Shop ainda representa um investimento significativo para as empresas, que precisam encontrar criadores, enviar amostras, pagar taxas e, às vezes, cobrir os custos de envio. Para as empresas que optam por apostar em livestreams de horas de duração, há ainda mais envolvimento. O tempo por si só é o motivo pelo qual influenciadores do mainstream ainda não aderiram ao novo método de vendas: \"As livestreams exigem muita energia\", disse ao CNN a analista de varejo e e-commerce da eMar",
+  "numeros": [
+   {
+    "valor": "255%",
+    "rotulo": "crescimento nas vendas na Black Friday"
+   },
+   {
+    "valor": "10 milhões",
+    "rotulo": "compradores no TikTok Shop"
+   },
+   {
+    "valor": "6%",
+    "rotulo": "taxa de venda no TikTok Shop"
+   }
+  ],
+  "fonte": "bra1.com.br",
+  "categoria": "Varejo",
+  "publico": [
+   "Empresários",
+   "Comércio local",
+   "Prestadores de serviço"
+  ],
+  "dor": "perder vendas para a concorrência digitalizada",
+  "angulo": "Entender o potencial do TikTok Shop pode ajudar empresários a elaborar estratégias eficazes no e-commerce e nas redes sociais, ampliando o alcance e as vendas.",
+  "gancho": "A *nova era do varejo* já começou!",
+  "ideias": [
+   "TikTok Shop: a nova sensação de vendas",
+   "Como se destacar no TikTok Shop?",
+   "Transmissões ao vivo: o futuro do e-commerce"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "loja",
+  "potencial": 5,
+  "status": "nova",
+  "coletadoEm": "2026-12-13T22:25:22-03:00",
+  "url": "https://www.bra1.com.br/tecnologia/id-744925/tiktok_shop_virou_a_nova_loja_favorita_da_geracao_z_e_movimentou_mais_de_us__1_bilhao",
+  "publicadoEm": "2026-12-13T15:20:38-03:00",
+  "data": "2026-12-13",
+  "id": "2026-12-13-vpr-10"
+ },
+ {
+  "segmento": "vpr",
   "titulo": "Mudanças nas direções de grandes empresas impactam o mercado",
   "resumo": "Mudanças em CEOs e diretores em importantes empresas podem afetar a estratégia de marketing e vendas no varejo. Confira as principais alterações desta semana.",
   "fatos": [
@@ -513,6 +723,233 @@
   "publicadoEm": "2026-12-12T23:30:39-03:00",
   "data": "2026-12-12",
   "id": "2026-12-13-vpr-01"
+ },
+ {
+  "segmento": "trader",
+  "titulo": "Escala 6x1 pode ser substituída em breve",
+  "resumo": "O STF decidiu que a nova escala de trabalho 5x2 deve entrar em vigor, afetando a jornada de profissionais. Essa mudança pode impactar diretamente no custo de vida e na renda dos trabalhadores.",
+  "fatos": [
+   "Flávio Dino, do STF, votou contra o adiamento da nova jornada de trabalho.",
+   "A nova escala 5x2 deve começar em 16 de dezembro de 2026.",
+   "Trabalhadores poderão ter uma carga de até 42 horas semanais.",
+   "Acordos coletivos feitos antes de 15 de dezembro permanecem válidos.",
+   "A redução salarial não será admitida com a nova implementação.",
+   "Microempresas terão tratamento diferenciado, mas devem seguir a nova regra de descanso."
+  ],
+  "explicacao": [
+   "A mudança ocorre para modernizar a jornada de trabalho e dar maior flexibilidade às empresas.",
+   "Agora, é possível negociar a distribuição das horas de trabalho de forma não uniforme, podendo ultrapassar 8 horas em um dia.",
+   "Essa flexibilidade é uma alternativa para trabalhadores que buscam adicional de tempo livre e para empresas que desejam otimizar a produtividade.",
+   "No entanto, a mudança pode impactar o orçamento familiar, já que alguns profissionais precisarão se adequar à nova jornada, podendo ocorrer alterações nos acordos salariais."
+  ],
+  "materia": "13/12/2026 17h55 Atualizado 13/12/2026 17h58 O ministro Flávio Dino, do Supremo Tribunal Federal (STF) antecipou neste domingo (13) seu voto nas ações que questionam a implementação da escala 5x2 e se manifestou contra o adiamento da implementação do novo regime de trabalho, previsto para entrar em vigor na próxima quarta-feira (16). O ministro apresentou seu voto nas quatro ações movidas por entidades empresariais que questionam pontos da mudança de jornada e pedem o adiamento do início da implementação da escala 5x2. O STF marcou uma sessão extra nesta segunda-feira (14), no plenário virtual, para julgar conjuntamente as ações, na véspera da entrada em vigor prevista para a nova escala de trabalho. Desta forma, o voto de Dino será analisado por todos os ministros da corte que vão decidir se concordam ou não com os termos decididos pelo ministro. Em seu voto, Dino entendeu que o tribunal já deveria analisar o mérito dos quatro processos e entendeu que a distribuição das 42 horas semanais de trabalho pelos cinco dias da semana poderiam atender a alguns critérios, como por exemplo a distribuição das horas de maneira não-uniforme entre os dias da semana. Nesse sentido, o ministro apontou que seria possível um trabalhador atuar mais de oito horas por dia sem receber horas extras, desde que as horas sejam compensadas nos demais dias da semana. “Fica admitida, mediante negociação coletiva, a distribuição não Uniforme das 42 horas semanais entre os cinco dias de trabalho, observado o limite diário previsto no art. 59, § 2º, da CLT, sem incidência do adicional de horas extraordinárias sobre as horas excedentes a 8 horas diárias, desde que regularmente compensadas e respeitado o limite semanal”, assinalou o ministro. Dino também indicou que acordos e convenções coletivas pactuadas até o dia 15 de dezembro podem seguir em vigor, desde que respeitem os termos da Emenda Constitucional que considerou inconstitucional a escala 6x1. Ele ainda entendeu que os acordos que não respeitarem a nova emenda perdem a eficácia e que os sindicatos e empresas terão até 90 dias para encontrar uma solução negociada. Em outro ponto de seu voto, Dino deixa claro que não será admitida redução salarial em nenhuma hipótese. “Em nenhuma hipótese a redução da jornada de trabalho ou a ampliação do repouso semanal decorrentes da implementação da EC nº. 141/2026 poderão ensejar redução salarial, assegurada, inclusive, a manutenção dos pisos salariais vigentes.” No voto, o ministro ainda estabelece que o repouso semanal deve ser de dois dias de trabalho e que, para evitar o colapso de serviços essenciais, caso os trabalhadores e empresas não cheguem a um consenso em 90 dias, o governo deverá regulamentar a situação sobre a compensação pelas horas trabalhadas e a concessão das folgas. “Nos primeiros 90 (noventa) dias de aplicação da EC nº. 141/2026, nos casos de comprovada frustração da negociação coletiva, a fim de evitar colapso em serviços essenciais, admite-se a disciplina subsidiária dos regimes compensatórios mediante Portaria Conjunta dos Ministérios do Desenvolvimento, Indústria, Comércio e Serviços; do Empreendedorismo, da Microempresa e da Empresa de Pequeno Porte; e do Trabalho e Emprego, com vigência máxima de 90 (noventa) dias, contados de 16 de dezembro de 2026”, escrever o ministro em seu voto. Em relação às atividades sujeitas a regimes especiais de jornada, o ministro afirmou que caberá ao Congresso determinar quais atividades são essas, mas que elas não podem impedir o direito à ampliação do repouso remunerado de dois dias por semana. “A disciplina legislativa dos regimes diferenciados de trabalho não poderá afastar os direitos à redução da jornada semanal e à ampliação do repouso semanal remunerado, admitida a adequação da forma e do tempo de seu exercício às especificidades setoriais”, aponta Dino em seu voto. O ministro ainda reconheceu que as microempresas e empresas de pequeno porte merecem um tratamento diferenciado, mas não decidiu aplicar n",
+  "numeros": [
+   {
+    "valor": "42",
+    "rotulo": "horas semanais permitidas"
+   }
+  ],
+  "fonte": "Valor Econômico",
+  "categoria": "Emprego e renda",
+  "publico": [
+   "CLT",
+   "Autônomos",
+   "Profissionais liberais"
+  ],
+  "dor": "Medo de redução de salário ou aumento de jornadas.",
+  "angulo": "Aprender sobre o mercado financeiro pode ser a saída para diversificar a renda e enfrentar novas condições de trabalho, sem depender apenas do salário mensal.",
+  "gancho": "*Nova jornada de trabalho* sem perder salário?",
+  "ideias": [
+   "Mudanças na jornada: o que esperar?",
+   "Novo regime de trabalho: como se adaptar?",
+   "Aumento da flexibilidade: desafio ou oportunidade?"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "calendario",
+  "potencial": 4,
+  "status": "nova",
+  "coletadoEm": "2026-12-13T22:25:22-03:00",
+  "url": "https://valor.globo.com/brasil/noticia/2026/12/13/dino-se-antecipa-a-julgamento-no-stf-e-vota-para-nao-adiar-o-fim-da-escala-6x1.ghtml",
+  "publicadoEm": "2026-12-13T17:55:08-03:00",
+  "data": "2026-12-13",
+  "id": "2026-12-13-trader-14"
+ },
+ {
+  "segmento": "trader",
+  "titulo": "Fim da escala 6x1: Mudanças que afetam empresários",
+  "resumo": "Empresas devem atualizar jornadas no eSocial até 15 de janeiro de 2027, após a emenda que extingue a escala 6x1 e exige duas folgas semanais. Isso impacta na gestão de custos e escalas de trabalho.",
+  "fatos": [
+   "A Emenda Constitucional 141/2026 entra em vigor em 16 de dezembro de 2026.",
+   "A carga horária semanal máxima passará de 44 para 42 horas, sem redução salarial.",
+   "Empresas têm até 15 de janeiro de 2027 para atualizar as informações no eSocial.",
+   "Todos os empregados com vínculo ativo devem ter suas jornadas adequadas.",
+   "Os novos códigos de jornada estarão disponíveis no sistema a partir de 1º de dezembro de 2026."
+  ],
+  "explicacao": [
+   "A nova legislação exige que as empresas atualizem suas escalas de trabalho, oferecendo mais dias de descanso aos empregados.",
+   "Com a redução da carga horária, os empresários precisam se adaptar para manter a produtividade, o que pode gerar novos custos.",
+   "Essas mudanças refletem um mercado de trabalho em transformação, onde depender somente do salário pode ser arriscado."
+  ],
+  "materia": "Foto: Malvestida / Unsplash Empresas de todo o país terão até a próxima terça-feira (15) para atualizar no eSocial as informações contratuais de jornada dos empregados em razão do fim da escala 6x1. A mudança está prevista na Emenda Constitucional 141/2026 , que entra em vigor na próxima quarta-feira (16) e estabelece dois dias de repouso semanal remunerado, preferencialmente com um deles aos domingos, além da redução gradual do limite semanal de trabalho. Na primeira etapa, a carga horária máxima passará de 44 para 42 horas, sem redução salarial. A adequação deverá ser feita para todos os trabalhadores com vínculo ativo, inclusive aqueles que já cumprem jornadas inferiores ao novo limite e contam com dois dias de descanso por semana. Isso porque o sistema receberá novos códigos para identificar as modalidades de jornada, que deverão ser utilizados na atualização dos contratos. Segundo as orientações do eSocial, os novos códigos ficaram disponíveis no leiaute a partir de 1º de dezembro de 2026. O prazo de janeiro corresponde ao envio das informações ao sistema, mas não altera a data em que as novas condições de trabalho passam a valer: 16 de dezembro. O que muda na jornada de trabalho com o fim da escala 6x1 A Emenda Constitucional 141/2026 estabelece mudanças na duração do trabalho e no repouso semanal remunerado. A implementação ocorrerá de forma gradual, começando com a redução do limite máximo semanal para 42 horas. Entre as principais alterações estão: Dois dias de descanso semanal: os empregados passam a ter direito a dois dias de repouso remunerado por semana, preferencialmente com um deles aos domingos. Jornada máxima de 42 horas: a partir de 16 de dezembro de 2026, o limite semanal será reduzido de 44 para 42 horas. Nova redução em 2027: após um ano, em 16 de dezembro de 2027, o limite passará para 40 horas semanais. Manutenção dos salários: a redução da jornada não permite diminuir a remuneração dos trabalhadores. As empresas deverão reorganizar as escalas e os horários para cumprir as novas condições a partir da entrada em vigor da emenda. Como atualizar a jornada dos empregados no eSocial A adequação exige revisão dos contratos de trabalho e envio das informações por meio dos eventos específicos do eSocial. Os empregadores deverão observar as seguintes etapas: Revisar os contratos ativos: conferir a jornada contratual de todos os empregados com vínculo vigente. Enviar o evento S-2206: registrar a alteração contratual com os novos códigos de jornada no campo {tpJornada}. Atualizar a carga horária: informar a quantidade de horas semanais no campo {qtdHrsSem}, respeitando o novo limite. Adequar novas admissões: para contratações realizadas a partir de 16 de dezembro de 2026, utilizar os novos códigos já no evento S-2200. A atualização também será obrigatória para empregados que já trabalham menos de 42 horas semanais e possuem duas folgas. A exigência ocorre porque a maioria dos códigos antigos deixará de ser aceita para alterações contratuais e admissões realizadas a partir de 16 de dezembro. O que fazer se o sistema de folha não estiver atualizado Empresas cujos sistemas de folha ainda não estejam adaptados aos novos valores do campo {tpJornada} poderão utilizar duas alternativas para informar admissões realizadas a partir da vigência da emenda. A primeira é transmitir o evento S-2200 diretamente pelo módulo Web do eSocial. A segunda possibilidade é enviar o registro preliminar de admissão, por meio do evento S-2190, pelo sistema da própria empresa e posteriormente completar o registro com o S-2200. Nesse caso, o prazo para complementar as informações é até o dia 15 do mês seguinte à admissão. Contadores devem acompanhar adequações na folha de pagamento A mudança exige atenção dos departamentos pessoais e dos profissionais contábeis responsáveis pela administração da folha de pagamento e pelo cumprimento das obrigações trabalhistas das empresas. Além de revisar as jornadas e os contratos, os escritórios contábeis pr",
+  "numeros": [
+   {
+    "valor": "16 de dezembro de 2026",
+    "rotulo": "data de vigência das novas regras"
+   },
+   {
+    "valor": "15 de janeiro de 2027",
+    "rotulo": "prazo para atualização no eSocial"
+   }
+  ],
+  "fonte": "Contábeis",
+  "categoria": "Trabalho",
+  "publico": [
+   "Empresários",
+   "CLT",
+   "Autônomos"
+  ],
+  "dor": "o que fazer com a nova carga horária e custos?",
+  "angulo": "Com as mudanças nas escalas de trabalho, aprender a operar no mercado financeiro pode ser o caminho para gerar renda sem essas novas amarras.",
+  "gancho": "Você sabia que *depender apenas do salário* ficou mais",
+  "ideias": [
+   "Escala 6x1: O que muda?",
+   "Novas regras de trabalho e seus efeitos",
+   "Prepare-se: Mudanças na jornada de trabalho"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels"
+  ],
+  "cena": "calendario",
+  "potencial": 4,
+  "status": "nova",
+  "coletadoEm": "2026-12-13T22:25:22-03:00",
+  "url": "https://www.contabeis.com.br/noticias/81706/escala-6x1-acaba-empresas-tem-prazo-para-se-adequar/",
+  "publicadoEm": "2026-12-13T09:00:01-03:00",
+  "data": "2026-12-13",
+  "id": "2026-12-13-trader-13"
+ },
+ {
+  "segmento": "trader",
+  "titulo": "Novo modelo de jornada 5x2 e seus impactos",
+  "resumo": "O ministro Flávio Dino vota a favor da jornada de 42 horas semanais a partir de 16 de dezembro, afetando trabalhadores e empresários. Mudanças incluem jornada de 8h24min sem horas extras.",
+  "fatos": [
+   "A nova jornada de trabalho de 42 horas semanais começará em 16 de dezembro de 2026.",
+   "Na ausência de acordo coletivo, a jornada será de 8 horas e 24 minutos diárias.",
+   "O STF analisará o voto do relator entre 14 e 15 de dezembro de 2026.",
+   "A Emenda 141 prevê a redução gradual para 40 horas até dezembro de 2027.",
+   "As microempresas seguem regras gerais até nova legislação específica ser aprovada."
+  ],
+  "explicacao": [
+   "A proposta de jornada reduzida visa melhorar a qualidade de vida dos trabalhadores, aumentando o tempo de descanso e convivência.",
+   "Sem acordo coletivo, a nova jornada traz implicações financeiras, pois as empresas não pagarão horas extras pelos 24 minutos adicionais.",
+   "Isso pode impactar diretamente a renda dos trabalhadores, aumentando a carga horária sem remuneração adicional."
+  ],
+  "materia": "Ministro Flávio Dino, do Supremo Tribunal Federal (STF) (Gustavo Moreno/STF/Divulgação) Publicado em 13 de dezembro de 2026 às 17h51 . Última atualização em 13 de dezembro de 2026 às 17h52 . O ministro Flávio Dino, do Supremo Tribunal Federal (STF), antecipou neste domingo, 13, seu voto a favor da manutenção do início da transição para a jornada de trabalho de 42 horas semanais, com dois dias de descanso remunerado , prevista para quarta-feira, 16 de dezembro. Relator das ações que questionam as regras de implementação da escala 5x2 , Dino propôs que, na ausência de acordo ou convenção coletiva, a carga horária seja distribuída em cinco jornadas diárias de 8 horas e 24 minutos, sem que os 24 minutos adicionais sejam considerados horas extras. O julgamento será realizado no plenário virtual do STF entre segunda-feira, 14, e terça-feira, 15. O voto do relator ainda será analisado pelos demais ministros da Corte. A Emenda Constitucional nº 141 , promulgada em 16 de outubro de 2026, estabelece a redução gradual da jornada de trabalho de 44 para 40 horas semanais, além da ampliação do repouso semanal remunerado para dois dias, sem redução salarial. Pelo cronograma, o limite de 42 horas semanais entrará em vigor em 16 de dezembro de 2026. A redução para 40 horas está prevista para dezembro de 2027. As ações que questionam as regras da transição foram apresentadas pela Confederação Nacional do Comércio de Bens, Serviços e Turismo (CNC) , pela Confederação Nacional da Indústria (CNI) e pela Confederação das Associações Comerciais e Empresariais do Brasil (CACB). Em seu voto, Dino argumenta que a distribuição de 42 horas semanais em cinco dias de trabalho é incompatível com o limite de oito horas diárias, caso não haja uma regra específica para o período de transição. Por isso, o ministro propõe a adoção de jornadas de 8 horas e 24 minutos na ausência de negociação coletiva que estabeleça uma distribuição diferente da carga horária. Como regra geral, os dois dias de repouso remunerado deverão ser usufruídos na mesma semana, um deles preferencialmente aos domingos. Excepcionalmente, acordos e convenções coletivas poderão estabelecer regimes de compensação das folgas, desde que preservado o direito integral ao descanso. Para evitar interrupções em serviços essenciais, Dino também admite que, nos primeiros 90 dias de implementação das novas regras, o governo federal estabeleça normas temporárias de compensação dos repousos nos casos em que não houver êxito nas negociações coletivas. O ministro defende ainda a manutenção dos regimes especiais de trabalho previstos na legislação, desde que sejam compatíveis com a emenda constitucional. Dino defende que o Congresso Nacional estabeleça regras específicas para a implementação da reforma pelas microempresas e empresas de pequeno porte, consideradas suas particularidades econômicas e operacionais. Até que uma legislação específica seja aprovada, porém, essas empresas deverão seguir as regras gerais da emenda constitucional. Em relação aos contratos administrativos, o ministro mantém o prazo de 180 dias, estabelecido em decisão cautelar de novembro, para que o poder público analise e responda aos pedidos de recomposição do equilíbrio econômico-financeiro dos contratos afetados pela redução da jornada. Originalmente, a emenda constitucional estabelecia um prazo de até um ano. Segundo o voto, os custos adicionais comprovadamente suportados pelas empresas a partir de 16 de dezembro de 2026 deverão ser considerados na revisão dos contratos, observada a distribuição dos riscos estabelecida contratualmente. Dados do Ministério do Trabalho e Emprego (MTE) citados por Dino mostram que, entre 1º de novembro e 9 de dezembro de 2026, foram registrados 2.934 instrumentos coletivos de trabalho. Desse total, 722 tratam da implementação das novas regras constitucionais. Entre eles, 463 contemplam a adoção da escala 5x2, 552 abordam a redução da jornada de trabalho e 78 estabelecem regimes de compensação dos rep",
+  "numeros": [
+   {
+    "valor": "2.934",
+    "rotulo": "instrumentos coletivos de trabalho registrados entre 1º de novembro e 9 de dezembro"
+   },
+   {
+    "valor": "463",
+    "rotulo": "instrumentos que contemplam a escala 5x2"
+   }
+  ],
+  "fonte": "Exame",
+  "categoria": "Trabalho",
+  "publico": [
+   "CLT",
+   "Profissionais liberais",
+   "Autônomos",
+   "Empresários"
+  ],
+  "dor": "Menor controle sobre a jornada e lucro reduzido",
+  "angulo": "Entender essas mudanças é fundamental para profissionais e empresários que buscam alternativas à dependência de salários fixos, através do aprendizado sobre o mercado financeiro.",
+  "gancho": "*Mudança na jornada de trabalho* e os novos desafios",
+  "ideias": [
+   "Impacto da nova jornada 5x2 no seu bolso",
+   "O que significa a jornada de 42 horas para os trabalhadores?",
+   "Como se preparar para as mudanças na legislação trabalhista?"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "calendario",
+  "potencial": 5,
+  "status": "nova",
+  "coletadoEm": "2026-12-13T22:25:22-03:00",
+  "url": "https://exame.com/brasil/dino-vota-para-inicio-da-escala-5x2-a-partir-de-16-de-dezembro/",
+  "publicadoEm": "2026-12-13T14:51:51-03:00",
+  "data": "2026-12-13",
+  "id": "2026-12-13-trader-12"
+ },
+ {
+  "segmento": "trader",
+  "titulo": "Fim da escala 6x1 e jornada de trabalho",
+  "resumo": "A transição para a escala 5x2 começa em 16 de dezembro, segundo voto de Flávio Dino. Isso impacta a forma como os trabalhadores se organizam em suas jornadas.",
+  "fatos": [
+   "Flávio Dino, do STF, votou para manter a transição da escala 6x1 para 5x2 a partir de 16 de dezembro.",
+   "O cronograma da transição foi definido pelo Congresso Nacional.",
+   "Empresas poderão adotar jornada de 8 horas e 24 minutos sem pagar hora extra pelos 24 minutos adicionais.",
+   "Essas regras valem até 15 de dezembro de 2027, quando a jornada será reduzida para 40 horas semanais.",
+   "Dino argumentou que a nova jornada é uma questão de progresso social, ampliando o tempo para descanso e vida pessoal."
+  ],
+  "explicacao": [
+   "A redução de jornada foi aprovada para melhorar as condições de trabalho no Brasil, permitindo mais dias de descanso.",
+   "Empresas que implementarem a nova jornada não precisarão pagar hora extra dentro do limite estabelecido.",
+   "Com a mudança, os trabalhadores podem ter mais flexibilidade e qualidade de vida, ao invés de dependência exclusiva do salário."
+  ],
+  "materia": "Gostaria de receber as principais notÃ­cias do Brasil e do mundo? Gostaria de receber as principais notÃ­cias do Brasil e do mundo? Acesse seus artigos salvos em Minha Folha , sua Ã¡rea personalizada Acesse os artigos do assunto seguido na Minha Folha , sua Ã¡rea personalizada Gostaria de receber as principais notÃ­cias do Brasil e do mundo? VocÃª tem 7 acessos por dia para dar de presente. Qualquer pessoa que nÃ£o Ã© assinante poderÃ¡ ler. Assinantes podem liberar 7 acessos por dia para conteÃºdos da Folha. O ministro FlÃ¡vio Dino , do STF (Supremo Tribunal Federal), antecipou neste domingo (13) o seu voto no julgamento sobre a transiÃ§Ã£o da escala 6x1 e defendeu manter o inÃ­cio da reduÃ§Ã£o da jornada para a quarta-feira (16). A discussÃ£o estava marcada para comeÃ§ar Ã s 9h de segunda-feira (14), em sessÃ£o extraordinÃ¡ria no plenÃ¡rio virtual da corte. Os demais magistrados terÃ£o atÃ© as 23h59 de terÃ§a (15) para votar. Em seu voto, o ministro destacou que nÃ£o vÃª razÃµes constitucionais para prorrogar o inÃ­cio da transiÃ§Ã£o e afirma que o cronograma estabelecido pelos parlamentares deve ser mantido. Para o magistrado, eventuais dificuldades de implementaÃ§Ã£o devem ser analisadas de acordo com as particularidades de cada caso, e isso nÃ£o deve servir de fundamento para adiar de forma generalizada a nova regra para a jornada de trabalho. AlÃ©m disso, o relator ressaltou os limites da atuaÃ§Ã£o do STF. A corte Ã© frequentemente criticada integrantes do Congresso Nacional por supostamente usurpar as competÃªncias do Legislativo. De acordo com Dino, nÃ£o cabe ao Supremo substituir as opÃ§Ãµes adotadas pelos parlamentares ao elaborar a PEC (proposta de emenda Ã ConstituiÃ§Ã£o) que viabilizou a substituiÃ§Ã£o da escala 6x1, em que o funcionÃ¡rio trabalha durante seis dias da semana e folga apenas em um, pela 5x2, quando o trabalhador tem direito a dois dias de descanso. \"NÃ£o cabe a esta Corte substituir as opÃ§Ãµes legitimamente adotadas pelo Congresso Nacional por aquelas que, na perspectiva do julgador, seriam mais convenientes ou oportunas, tampouco assumir o papel dos demais Poderes na implementaÃ§Ã£o da reforma\", disse o ministro. AlÃ©m de manter o perÃ­odo previamente estabelecido para a transiÃ§Ã£o, Dino votou para admitir que as empresas adotem a jornada diÃ¡ria de 8 horas e 24 minutos mesmo que nÃ£o haja acordo com os sindicatos, sem a necessidade de pagar adicional de hora extra pelos 24 minutos excedentes. A regra de transiÃ§Ã£o determinada pela PEC prevÃª uma jornada de 42 horas durante o primeiro ano. PorÃ©m, para distribuir igualmente essa jornada em cinco dias de trabalho, Ã© necessÃ¡rio ampliar a jornada diÃ¡ria de 8 horas para 8 horas e 24 minutos. Conforme o texto aprovado pelo Congresso, essa possibilidade jÃ¡ era prevista, porÃ©m, apenas mediante acordo ou convenÃ§Ã£o coletiva de trabalho. O magistrado defende permitir que esses 24 minutos excedentes nÃ£o sejam contabilizados para o pagamento de hora extra, mas apenas atÃ© 15 de dezembro de 2027, quando se encerra a primeira etapa da transiÃ§Ã£o. Ã a partir desta data em que passarÃ¡ a valer a reduÃ§Ã£o completa, com 40 horas semanais. O relator tambÃ©m admite a distribuiÃ§Ã£o nÃ£o uniforme das 42 horas semanais entre os cinco dias de trabalho. Dessa vez, mediante negociacÃ£o coletiva. Receba no seu email o que de mais importante acontece na capital federal No Supremo, Dino Ã© relator de aÃ§Ãµes que questionam nÃ£o o fim da escala 6x1 em si, mas o inÃ­cio da sua transiÃ§Ã£o. Quando a proposta foi aprovada, o Congresso Nacional determinou que, a partir de 16 de dezembro, a jornada de trabalho deveria cair de 44 para 42 horas semanais. No entanto, entidades como a CNC (ConfederaÃ§Ã£o Nacional do ComÃ©rcio) e a CNI (ConfederaÃ§Ã£o Nacional da IndÃºstria) questionaram a data. As confederaÃ§Ãµes argumentam que a implementaÃ§Ã£o marcada para dezembro coincide com a temporada de fim de ano, em que os feriados de Natal e Ano Novo se aproximam e as escalas jÃ",
+  "numeros": [
+   {
+    "valor": "42",
+    "rotulo": "horas semanais na nova jornada"
+   },
+   {
+    "valor": "8:24",
+    "rotulo": "jornada diária com novo formato"
+   },
+   {
+    "valor": "15/12/2027",
+    "rotulo": "data limite para implementação completa"
+   }
+  ],
+  "fonte": "Folha Mercado",
+  "categoria": "Trabalho",
+  "publico": [
+   "CLT",
+   "Autônomos",
+   "Profissionais liberais",
+   "Jovens",
+   "Aposentados"
+  ],
+  "dor": "perda de tempo disponível para descanso e família",
+  "angulo": "A transição para a nova jornada oferece oportunidades de flexibilidade e renda extra, uma habilidade valiosa em tempos de incertezas econômicas.",
+  "gancho": "Mudanças no trabalho: *escala 6x1* em risco",
+  "ideias": [
+   "Como a nova jornada impacta seu bolso?",
+   "5x2: Benefícios da nova escala de trabalho",
+   "A importância da liberdade financeira no mercado"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels"
+  ],
+  "cena": "calendario",
+  "potencial": 5,
+  "status": "nova",
+  "coletadoEm": "2026-12-13T22:25:22-03:00",
+  "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/flavio-dino-antecipa-voto-e-defende-manter-inicio-da-escala-5x2-na-quarta-16.shtml",
+  "publicadoEm": "2026-12-13T17:56:00-03:00",
+  "data": "2026-12-13",
+  "id": "2026-12-13-trader-11"
  },
  {
   "segmento": "trader",
