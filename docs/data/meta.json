@@ -1,13 +1,14 @@
 {
  "trader": {
-  "ultimaColeta": "2026-12-14T06:44:21-03:00",
+  "ultimaColeta": "2026-12-15T04:08:49-03:00",
   "novas": 4,
   "atualizadas": 0,
   "status": "ok",
-  "mensagem": "4 pauta(s) nova(s): Fim da escala 6×1: uma nova fase no trabalho; Fim da escala 6x1 e a nova economia do trabalho; Fim da escala 6x1: O que muda para trabalhadores.",
+  "mensagem": "4 pauta(s) nova(s): Mudança na jornada de trabalho impacta o varejo; Fim da escala 6x1: mudança no trabalho em pauta; Fim da escala 6x1 e seus impactos no bolso.",
   "falhas": [],
   "manual": false,
   "historico": [
+   "2026-12-15T04:08:49-03:00",
    "2026-12-14T06:44:21-03:00",
    "2026-12-14T02:59:50-03:00",
    "2026-12-13T22:25:22-03:00",
@@ -18,19 +19,19 @@
    "2026-12-12T04:58:14-03:00",
    "2026-12-11T23:56:37-03:00",
    "2026-12-11T08:13:29-03:00",
-   "2026-12-11T04:53:33-03:00",
-   "2026-12-10T23:56:28-03:00"
+   "2026-12-11T04:53:33-03:00"
   ]
  },
  "vpr": {
-  "ultimaColeta": "2026-12-14T06:44:21-03:00",
-  "novas": 8,
+  "ultimaColeta": "2026-12-15T04:08:49-03:00",
+  "novas": 6,
   "atualizadas": 0,
   "status": "ok",
-  "mensagem": "8 pauta(s) nova(s): CBS altera estratégia do varejo: prepare-se agora!; A crise na mídia e suas consequências financeiras; As marcas mais amadas pelas gerações Z e Alpha.",
+  "mensagem": "6 pauta(s) nova(s): E-commerce deve crescer 24% no Natal de 2026; Mudanças nas tarifas de energia: o que isso significa para os negócios?; Regulamentação da IA pode atrasar até 2028.",
   "falhas": [],
   "manual": false,
   "historico": [
+   "2026-12-15T04:08:49-03:00",
    "2026-12-14T06:44:21-03:00",
    "2026-12-14T02:59:50-03:00",
    "2026-12-13T22:25:22-03:00",
@@ -41,8 +42,7 @@
    "2026-12-12T04:58:14-03:00",
    "2026-12-11T23:56:37-03:00",
    "2026-12-11T08:13:29-03:00",
-   "2026-12-11T04:53:33-03:00",
-   "2026-12-10T23:56:28-03:00"
+   "2026-12-11T04:53:33-03:00"
   ]
  }
 }
