@@ -1,13 +1,17 @@
 {
  "trader": {
-  "ultimaColeta": "2026-12-15T09:23:40-03:00",
-  "novas": 5,
+  "ultimaColeta": "2026-12-15T12:49:54-03:00",
+  "novas": 6,
   "atualizadas": 0,
   "status": "ok",
-  "mensagem": "5 pauta(s) nova(s): Mudanças no horário dos supermercados Bistek afetarão funcionários e clientes; Fim da escala 6x1: apenas 1% foi para 42 horas; Nova escala 5x2 traz mudanças e incertezas para trabalhadores.",
-  "falhas": [],
+  "mensagem": "6 pauta(s) nova(s): Fim da escala 6x1 transforma mercado de trabalho; Fim da escala 6x1 impacta o emprego neste Natal; Fim da escala 6x1 e o impacto no trabalho.",
+  "falhas": [
+   "Agência Senado (ConnectTimeout)",
+   "Agência Câmara (ConnectTimeout)"
+  ],
   "manual": false,
   "historico": [
+   "2026-12-15T12:49:54-03:00",
    "2026-12-15T09:23:40-03:00",
    "2026-12-15T04:08:49-03:00",
    "2026-12-14T06:44:21-03:00",
@@ -18,19 +22,21 @@
    "2026-12-12T22:38:14-03:00",
    "2026-12-12T08:34:09-03:00",
    "2026-12-12T04:58:14-03:00",
-   "2026-12-11T23:56:37-03:00",
-   "2026-12-11T08:13:29-03:00"
+   "2026-12-11T23:56:37-03:00"
   ]
  },
  "vpr": {
-  "ultimaColeta": "2026-12-15T09:23:40-03:00",
-  "novas": 7,
+  "ultimaColeta": "2026-12-15T12:49:54-03:00",
+  "novas": 8,
   "atualizadas": 0,
   "status": "ok",
-  "mensagem": "7 pauta(s) nova(s): Fim da escala 6×1 exigirá adaptação no varejo; Sem Parar fortalece presença digital com Paulo Lopes; Imposto Seletivo: impacto nos preços dos carros em 2027.",
-  "falhas": [],
+  "mensagem": "8 pauta(s) nova(s): CNPJ para autônomos pode impactar suas vendas em 2027; Desvendando o TikTok Shop: como não perder a margem; Investimento em IA pode valer a pena em 2027.",
+  "falhas": [
+   "Consumidor Moderno (RuntimeError)"
+  ],
   "manual": false,
   "historico": [
+   "2026-12-15T12:49:54-03:00",
    "2026-12-15T09:23:40-03:00",
    "2026-12-15T04:08:49-03:00",
    "2026-12-14T06:44:21-03:00",
@@ -41,8 +47,7 @@
    "2026-12-12T22:38:14-03:00",
    "2026-12-12T08:34:09-03:00",
    "2026-12-12T04:58:14-03:00",
-   "2026-12-11T23:56:37-03:00",
-   "2026-12-11T08:13:29-03:00"
+   "2026-12-11T23:56:37-03:00"
   ]
  }
 }
