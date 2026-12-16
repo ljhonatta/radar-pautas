@@ -1,6 +1,479 @@
 [
  {
   "segmento": "vpr",
+  "titulo": "Anúncios de IA do Google já estão no Brasil!",
+  "resumo": "Google inicia exibição de anúncios nos resumos de IA, integrando publicidade e produtos nas respostas. Essa atualização pode impactar vendas e estratégias de marketing.",
+  "fatos": [
+   "Os anúncios começam a ser exibidos nos Resumos de IA e no Modo IA da busca.",
+   "A novidade foi anunciada por Dan Taylor, vice-presidente global de publicidade do Google.",
+   "Além do Brasil, o México também receberá essa atualização.",
+   "Anúncios poderão aparecer em texto ou como produtos do Google Shopping.",
+   "A implementação está em curso desde outubro de 2024 nos EUA."
+  ],
+  "explicacao": [
+   "O Google amplia sua monetização com anúncios integrados nas respostas gera­das pela inteligência artificial.",
+   "Agora, produtos e links patrocinados estarão conectados à pesquisa do usuário, mesmo que não seja diretamente sobre um produto.",
+   "Essa estratégia pode mudar a forma como as empresas se posicionam nas buscas, tornando essencial um planejamento de marketing eficaz."
+  ],
+  "materia": "Busca do Google com IA adiciona anúncios no Brasil (ilustração: Vitor Pádua/Tecnoblog) Resumo IA Google vai exibir anúncios nos resumos de inteligência artificial na Busca no Brasil. A novidade foi anunciada pelo vice-presidente global de publicidade do Google, Dan Taylor, na rede social X. Os anúncios poderão aparecer em formatos de texto ou produtos do Google Shopping. Gerado com IA e revisado pela redação As respostas geradas por inteligência artificial na Busca do Google agora receberão espaço para publicidade no Brasil. A empresa oficializou a atualização nesta quarta-feira (16/12) tanto para os Resumos de IA (AI Overviews), que aparecem no topo dos resultados, quanto para o Modo IA. A novidade foi anunciada pelo vice-presidente global de publicidade do Google, Dan Taylor, pela rede social X. Como parte da estratégia de expansão da monetização das ferramentas de IA da empresa, além do Brasil, o México também passa a receber os anúncios. Today: We’re bringing ads in AI Mode and AI Overviews to users in Brazil and Mexico! In November, we shared that we were taking our AI Search monetization footprint global. This is the next step as we continue to scale. We’re being super intentional about our approach here, so… — Dan Taylor (@edantaylor) December 16, 2026 O movimento acontece quatro meses depois de a OpenAI começar a exibir publicidade no ChatGPT para usuários brasileiros . O Google, por sua vez, diz não ter planos adicioná-los no aplicativo do Gemini, mas vem ampliando a presença da publicidade nas respostas geradas pela mesma tecnologia dentro da Busca. Como serão os anúncios nas IAs do Google? Produtos podem aparecer entre as respostas e até no meio do texto na busca com IA (imagem: reprodução/Google) A novidade vai além dos tradicionais links patrocinados que aparecem em meio aos resultados de uma pesquisa. O Google poderá inserir publicidade dentro dos próprios resumos, levando em consideração tanto a pergunta feita pelo usuário quanto o conteúdo da resposta. A empresa dá como exemplo uma pesquisa sobre por que a água de uma piscina está verde e como limpá-la. Ainda que a busca não seja diretamente por um produto, a resposta da IA pode vir acompanhada de anúncios de aspiradores de piscina ou produtos para combater algas. Ela poderá aparecer em mais de um formato: Anúncios de texto Produtos do Google Shopping, com imagens, preços e links para lojas Em alguns casos, o próprio Gemini poderá gera rum pequeno texto explicando como os anúncios se relacionam com a pesquisa do usuário. Esses mini-textos não poderão ser editados pelos anunciantes, mas terão identificação como “Patrocinado”. Google amplia publicidade desde 2024 Implementação segue desde 2024 (imagem: Vitor Pádua/Tecnoblog) Nos Estados Unidos, os primeiros anúncios dentro dos Resumos de IA começaram a aparecer em outubro de 2024, inicialmente nos smartphones. Em maio de 2025, a empresa anunciou a expansão para computadores e os primeiros testes de publicidade no Modo IA . Já em maio deste ano, a empresa apresentou um formato chamado Highlighted Answers, que permite que anúncios relevantes apareçam entre as recomendações de produtos e serviços feitas pelo Modo IA. A empresa também trabalha na integração de ofertas, cupons e descontos às respostas da ferramenta. Não foi detalhado quais desses formatos mais recentes estarão disponíveis inicialmente no Brasil. Google começa a exibir anúncios nos resumos de IA no Brasil",
+  "numeros": [
+   {
+    "valor": "2",
+    "rotulo": "países com novos anúncios (Brasil e México)"
+   },
+   {
+    "valor": "2024",
+    "rotulo": "ano de início da implementação nos EUA"
+   }
+  ],
+  "fonte": "Tecnoblog",
+  "categoria": "Anúncios",
+  "publico": [
+   "Empresários",
+   "Comércio local",
+   "Prestadores de serviço",
+   "Indústria"
+  ],
+  "dor": "perda de visibilidade e oportunidades de vendas",
+  "angulo": "Com a mudança no Google, é importante entender como gerenciar sua presença online e investir em estratégias eficazes para não ficar para trás.",
+  "gancho": "*Anúncios IA em busca* do Google!",
+  "ideias": [
+   "Como os anúncios do Google impactam seu negócio?",
+   "A importância de se destacar na nova busca com IA.",
+   "Prepare sua estratégia para os novos anúncios de IA!"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels"
+  ],
+  "cena": "celular",
+  "potencial": 3,
+  "status": "nova",
+  "coletadoEm": "2026-12-16T19:51:02-03:00",
+  "url": "https://tecnoblog.net/noticias/google-comeca-a-exibir-anuncios-nos-resumos-de-ia-no-brasil/",
+  "publicadoEm": "2026-12-16T16:53:14-03:00",
+  "data": "2026-12-16",
+  "id": "2026-12-16-vpr-31"
+ },
+ {
+  "segmento": "vpr",
+  "titulo": "Big techs serão taxadas: como isso afeta seu negócio?",
+  "resumo": "A nova lei de tributação sobre big techs pode impactar diretamente os negócios. Entenda as mudanças e como se preparar para elas.",
+  "fatos": [
+   "Governo sancionou a Lei 15.588/2026, regulamentando a tributação sobre big techs.",
+   "A partir de abril de 2027, será criada a CIDE-Digital com alíquota padrão de 5%.",
+   "Empresas com receita global de 750 milhões de euros e R$ 100 milhões no Brasil estão incluídas.",
+   "A alíquota pode ser reduzida em até 75% para empresas que contratem trabalhadores formais.",
+   "A expectativa é de acréscimo de R$ 22 bilhões na arrecadação no próximo ano."
+  ],
+  "explicacao": [
+   "A nova tributação busca gerar receita para ações sociais e desenvolvimento tecnológico.",
+   "Empresas de tecnologia estão sendo questionadas sobre a falta de diálogo na elaboração da lei.",
+   "Profissionais apontam que mais tributos não garantem melhor distribuição de renda."
+  ],
+  "materia": "O Governo Federal sancionou a Lei 15.588/2026 , que regulamenta a tributação sobre big techs , e a publicou no Diário Oficial da União (DOU) nesta quarta-feira, 16. O presidente em exercício, Geraldo Alckmin, sancionou integralmente o projeto de lei (PL) 6.155/2026 , sem vetos. A regulamentação prevê a criação da Contribuição de Intervenção no Domínio Econômico ( CIDE-Digital ), que incidirá sobre grandes empresas de tecnologia a partir de abril de 2027. Serão tributadas as companhias que registraram receita global mínima de 750 milhões de euros e que obtiveram, pelo menos, R$ 100 milhões com serviços digitais no Brasil ou por meio da exploração de dados de pessoas físicas ou jurídicas em 2026. A cobrança incidirá sobre atividades relacionadas à exploração da atenção digital, à utilização econômica de dados, à intermediação digital e aos serviços de segurança da informação e cibernética. A alíquota padrão será de 5% sobre a receita bruta mensal, com recolhimento até o último dia útil do mês. No entanto, ela poderá ser reduzida em até 75%, chegando a 1,25%, para empresas que empreguem trabalhadores com vínculo formal no país. A norma estabelece que os valores arrecadados deverão ser direcionados a ações relacionadas ao ambiente digital, como o combate a fraudes e golpes, o financiamento de políticas de proteção de crianças e adolescentes e a segurança de dados pessoais, entre outras iniciativas. Além de estabelecer a tributação incidente sobre big techs, a Lei eleva a alíquota da Contribuição Social sobre o Lucro Líquido (CSLL) para bancos, estabelece a cobrança de Imposto de Renda (IR) sobre aplicações financeiras antes isentas e define regras para a implementação do Imposto Seletivo. O pacote de mudanças faz parte das iniciativas de ajuste fiscal do governo. Com as mudanças, a previsão é de que a arrecadação tenha um acréscimo de R$ 22 bilhões no próximo ano. Após a aprovação do PL, na última quinta-feira, 10, o Mobile Time consultou empresas e entidades sobre o conteúdo da proposta. O Google apontou que o texto foi votado rapidamente e sem diálogo. O Interactive Advertising Bureau Brasil (IAB) teve opinião semelhante e afirmou que a proposta ainda não estava madura. A entidade pediu mudanças, como a redução da alíquota para 2%, a alteração da base de cálculo para a receita líquida e garantias de transparência sobre o direcionamento dos recursos. Nesta quarta-feira, este veículo questionou a Associação Brasileira de Mobilidade e Tecnologia (Amobitec), que optou por não se pronunciar. Na avaliação de Ricardo Inglez de Souza, sócio do IW Melcheds Advogados, professor da FAAP/SP e presidente da Comissão Especial de Direito da Concorrência e Regulação Econômica da OAB/SP, a Cide-Digital não resolve o problema das contas públicas nem garante a distribuição de renda. “A iniciativa do governo federal tem a pretensão de gerar receita pública para financiar iniciativas sociais e o desenvolvimento tecnológico. No entanto, essa fórmula, na maioria das vezes, não funciona. Mais tributação não significa, necessariamente, maior distribuição de renda ou desenvolvimento tecnológico”, disse o professor da FAAP. Receba gratuitamente a newsletter do Mobile Time e fique bem informado sobre tecnologia móvel e negócios. Cadastre-se aqui! As ilustrações das matérias são produzidas por Mobile Time com IA As principais notícias da indústria móvel, de segunda a sexta, no seu email. Para mais informações sobre a coleta e uso dos dados no Mobile Time, consulte nossa Política de Privacidade",
+  "numeros": [
+   {
+    "valor": "5%",
+    "rotulo": "alíquota padrão da CIDE-Digital"
+   },
+   {
+    "valor": "75%",
+    "rotulo": "possível redução da alíquota"
+   },
+   {
+    "valor": "R$ 22 bilhões",
+    "rotulo": "acréscimo na arrecadação prevista"
+   }
+  ],
+  "fonte": "Mobile Time",
+  "categoria": "Leis e economia",
+  "publico": [
+   "Empresários",
+   "Comércio local",
+   "Prestadores de serviço",
+   "Profissionais liberais"
+  ],
+  "dor": "não se adaptar pode resultar em perda de competitividade",
+  "angulo": "Com essas mudanças, é crucial revisar sua estratégia de marketing digital e presença online para não ficar atrás da concorrência.",
+  "gancho": "A *nova taxa pode impactar seu faturamento*!",
+  "ideias": [
+   "Como a nova lei afeta seu negócio?",
+   "Prepare-se para a CIDE-Digital",
+   "O que muda com a tributação das big techs"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels"
+  ],
+  "cena": "calendario",
+  "potencial": 3,
+  "status": "nova",
+  "coletadoEm": "2026-12-16T19:51:02-03:00",
+  "url": "https://www.mobiletime.com.br/noticias/16/12/2026/governo-sanciona-lei-big/",
+  "publicadoEm": "2026-12-16T18:45:15-03:00",
+  "data": "2026-12-16",
+  "id": "2026-12-16-vpr-30"
+ },
+ {
+  "segmento": "vpr",
+  "titulo": "Queda no varejo exige atenção redobrada dos empresários",
+  "resumo": "O varejo brasileiro sentiu a maior queda mensal desde 2024, com redução de 2,9% em novembro. É hora de rever estratégias de marketing e vendas.",
+  "fatos": [
+   "As vendas do comércio brasileiro caíram 2,9% em novembro em comparação a outubro de 2024.",
+   "Comparado a novembro de 2025, as vendas do varejo também registraram uma queda de 1%.",
+   "Todos os oito segmentos do varejo acompanharam a queda em novembro.",
+   "Os setores mais sensíveis à renda, como supermercados e vestuário, recuaram 5,6% na comparação mensal.",
+   "Segmentos dependentes de crédito, como móveis e eletrodomésticos, tiveram queda de 1,6% no mês."
+  ],
+  "explicacao": [
+   "A queda no varejo é um reflexo das restrições orçamentárias das famílias, limitando compras não financiadas.",
+   "Setores que dependem de crédito estão enfrentando dificuldades, impactando diretamente suas vendas.",
+   "Este cenário demanda uma reavaliação das estratégias de marketing e vendas para se adaptarem à nova realidade econômica."
+  ],
+  "materia": "<p> </p> <p><meta charset=\\\"utf-8\\\"/></p> <p dir=\\\"ltr\\\">As vendas do comércio brasileiro registraram a maior queda mensal desde dezembro de 2024. Segundo pesquisa do banco digital Stone divulgada nesta quarta-feira (16), a redução representa uma porcentagem de 2,9% em novembro ante outubro.</p> <p> </p> <p dir=\\\"ltr\\\">Os dados, baseados em operações via cartões, voucher e Pix dentro do grupo StoneCo, identificaram ainda queda de 1% nas vendas do varejo no mês passado na comparação com novembro de 2025. Segundo a empresa, foi a primeira retração na comparação anual desde fevereiro.</p> <p> </p> <p dir=\\\"ltr\\\">Segundo o economista e pesquisador da Stone, Guilherme Freitas, a queda não atingiu apenas os setores dependentes de crédito, isto é, áreas da economia que precisam de financiamentos e juros mais baixos para que empresas funcionem e os consumidores possam comprar.</p> <p> </p> <p dir=\\\"ltr\\\">Ele também explica que os segmentos sensíveis à renda tiveram a maior queda de sua série, indício de que o orçamento das famílias tem limitado até mesmo compras que não dependem de financiamento. </p> <p> </p> <p dir=\\\"ltr\\\">Segundo a Stone, a média trimestral, que compara os três últimos meses com os três anteriores e desconta efeitos sazonais, mostrou queda de 2% nas vendas, após quatro meses consecutivos de desaceleração. No trimestre encerrado em julho, o indicador tinha mostrado crescimento de 2%.</p> <p> </p> <p dir=\\\"ltr\\\">Todos os oito segmentos do varejo acompanhados pela Stone mostraram queda de vendas em novembro ante outubro.</p> <p> </p> <p dir=\\\"ltr\\\"><strong>CONFIRA:</strong></p> <p> </p> <ul dir=\\\"ltr\\\"> <li>Hipermercados, supermercados, produtos alimentícios, bebidas e fumo (-6,2%);</li> <li>Combustíveis e lubrificantes (5,4%);</li> <li>Tecidos, vestuário e calçados (4,4%);</li> <li>Móveis e eletrodomésticos (3,7%);</li> <li>Artigos de uso pessoal e doméstico (-3,4%);</li> <li>Artigos farmacêuticos (-2,4%);</li> <li>Livros, jornais, revistas e papelaria (-2,1%);</li> <li>Material de construção (-0,8%).</li> </ul> <p> </p> <p dir=\\\"ltr\\\">Segundo o levantamento da Stone, os setores mais sensíveis à renda, como supermercados, produtos alimentícios, artigos farmacêuticos e vestuário, recuaram 5,6% na comparação mensal, passando a registrar retração também na variação trimestral, de 1,5%.</p> <p> </p> <p dir=\\\"ltr\\\">Já os segmentos mais sensíveis a crédito, como móveis, eletrodomésticos e materiais de construção, tiveram queda de 1,6% no mês e de 2% na comparação trimestral.</p> <p> </p> <p dir=\\\"ltr\\\">No comparativo anual, os dois grupos tiveram quedas de 0,9%.</p>",
+  "numeros": [
+   {
+    "valor": "2,9",
+    "rotulo": "queda mensal das vendas"
+   },
+   {
+    "valor": "5,6",
+    "rotulo": "queda nos setores sensíveis à renda"
+   }
+  ],
+  "fonte": "Bahia Notícias",
+  "categoria": "Varejo",
+  "publico": [
+   "Empresários",
+   "Comércio local",
+   "Prestadores de serviço"
+  ],
+  "dor": "Perda de vendas e dificuldade em manter o negócio ativo",
+  "angulo": "Essa situação leva os empresários a perceberem a importância de estratégias de marketing digital bem estruturadas, como gestão de redes e tráfego pago.",
+  "gancho": "Varejo em crise: *Como se adaptar?*",
+  "ideias": [
+   "A importância do marketing na crise do varejo",
+   "Como reverter a queda nas vendas?",
+   "Estratégias para se destacar em tempos difíceis"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "loja",
+  "potencial": 4,
+  "status": "nova",
+  "coletadoEm": "2026-12-16T19:51:02-03:00",
+  "url": "https://www.bahianoticias.com.br/noticia/324760-varejo-brasileiro-registra-maior-queda-mensal-desde-2024-segundo-stone",
+  "publicadoEm": "2026-12-16T17:20:00-03:00",
+  "data": "2026-12-16",
+  "id": "2026-12-16-vpr-29"
+ },
+ {
+  "segmento": "vpr",
+  "titulo": "Mudanças de comportamento da GenZ nas compras de Natal",
+  "resumo": "A Geração Z está priorizando a experiência de compra sobre o preço, um aviso para o varejo. Essa mudança requer atenção e planejamento estratégico por parte das marcas.",
+  "fatos": [
+   "Em 2025, 67% da GenZ consideravam o preço como principal critério de compra de presentes de Natal, caindo para 47% em 2026.",
+   "O percentual de jovens que priorizam a experiência de compra aumentou de 7% em 2025 para 14% em 2026.",
+   "75% dos jovens descobrem promoções pelas redes sociais, que são seu principal canal de contato com ofertas.",
+   "41% dos jovens indicam avaliações e reviews como o fator mais influente na decisão de compra.",
+   "38% dos jovens têm renda mensal de até R$2 mil, refletindo a pressão por estabilidade financeira.",
+   "69% dos jovens de 17 a 21 anos planejam gastar até R$300 em presentes, demostrando a cautela financeira."
+  ],
+  "explicacao": [
+   "A queda na importância do preço para a GenZ reflete uma mudança significativa nos critérios de decisão de compra.",
+   "Além do preço, fatores como experiência de compra, ambiente agradável e funcionalidade se tornaram cruciais.",
+   "A influência das redes sociais também é um fator determinante, com muitos jovens ajustando suas escolhas baseados nas informações encontradas online.",
+   "Essa mudança exige que o varejo se adapte, equilibrando preços competitivos com experiências de compra agradáveis.",
+   "Com os jovens se relacionando precoce e profundamente com as compras de Natal, o planejamento estratégico deve ser antecipado."
+  ],
+  "materia": "O Natal costuma concentrar uma das disputas mais importantes do varejo. Em poucas semanas, marcas e lojistas precisam atrair consumidores, organizar estoques, cumprir prazos de entrega e transformar intenção de compra em vendas. Para a Geração Z , esse período reúne expectativas de presentear, aproveitar ofertas e encontrar produtos que façam sentido para quem vai receber. Mas os critérios que orientam essas escolhas também estão passando por mudanças. A versão de 2026 da pesquisa anual de Black Friday e Natal do Observatório de Novas Gerações , da Trope-se , mostra que o preço continua sendo o principal fator na escolha de onde comprar presentes de Natal , embora tenha perdido parte de sua força em relação ao ano anterior. Em 2025, 67% dos jovens apontavam o preço como o aspecto que mais pesava na escolha da loja. Em 2026, esse percentual caiu para 47%. Essa redução indica uma ampliação dos critérios considerados na decisão, mas não significa que o consumidor tenha deixado de priorizar o orçamento. Ao mesmo tempo, a experiência de compra ganhou espaço : o percentual da juventude que aponta esse aspecto como o mais importante na escolha da loja passou de 7%, em 2025, para 14%, em 2026. Embora ainda esteja distante do preço, o crescimento mostra que outros elementos começam a participar com mais força da decisão. Encontrar um ambiente agradável, ter facilidade para localizar produtos e conseguir concluir a compra sem complicações também pode fazer diferença na escolha do estabelecimento. Essa mudança precisa ser compreendida dentro de um contexto em que o consumidor continua atento aos gastos, mas não avalia uma compra apenas pelo valor anunciado. Uma loja pode oferecer preços competitivos e, ainda assim, perder espaço se a experiência for pouco funcional. Da mesma forma, uma jornada agradável não compensa necessariamente um produto que ultrapassa o orçamento disponível. O desafio para o varejo está em equilibrar essas dimensões, sem tratar preço e experiência como fatores excludentes. A influência digital também participa dessa transformação, já que segundo o estudo, 75% dos jovens descobrem promoções pelas redes sociais , que aparecem como o principal caminho de contato com ofertas. Quando o assunto é influência na decisão de compra, 41% apontam avaliações e reviews como o fator de maior peso, enquanto 12% citam creators. Além disso, 56% apontam já terem comprado alguma vez por indicação de influenciadores. O comportamento da GenZ durante o período natalino também revela uma relação cada vez mais antecipada com as oportunidades de compra. Para as marcas, esse movimento exige planejamento de comunicação e operação com maior antecedência. Concentrar toda a estratégia natalina em dezembro pode significar perder consumidores que já aproveitaram a Black Friday para resolver parte das compras. Ao mesmo tempo, é importante compreender que antecipar a aquisição de presentes não significa antecipar o espírito natalino. A pesquisa mostra que 48% dos jovens consideram que seu Natal se parece pouco ou nada com aquele retratado nos comerciais, considerando as notas mais baixas da escala de identificação. Existe, portanto, uma distância entre a representação tradicional da data e a maneira como parte dessa geração efetivamente a vivencia. Esse dado ajuda a entender por que campanhas baseadas exclusivamente em imagens idealizadas de famílias reunidas, celebrações e consumo podem não gerar identificação com todos os jovens. A GenZ é formada por pessoas com diferentes condições financeiras, estruturas familiares, rotinas e relações com as datas comemorativas. Para algumas, o Natal representa um momento de encontro e troca de presentes. Para outras, a data pode ter um significado mais discreto ou ser organizada de acordo com as possibilidades de cada momento. As diferenças dentro da própria geração também ajudam a explicar essas escolhas. A pesquisa GenZ faz 30 anos , também do Observatório de Novas Gerações, mostra que apenas 39% dos jovens s",
+  "numeros": [
+   {
+    "valor": "67 a 47",
+    "rotulo": "redução da importância do preço"
+   },
+   {
+    "valor": "7 a 14",
+    "rotulo": "crescimento da ênfase em experiências"
+   },
+   {
+    "valor": "75",
+    "rotulo": "% que encontram promoções nas redes sociais"
+   },
+   {
+    "valor": "69",
+    "rotulo": "% que gastam até R$300 em presentes"
+   }
+  ],
+  "fonte": "Consumidor Moderno",
+  "categoria": "Consumo",
+  "publico": [
+   "Comércio local",
+   "Indústria",
+   "Profissionais liberais"
+  ],
+  "dor": "Perder oportunidades com novos padrões de consumo da GenZ",
+  "angulo": "Esta mudança no comportamento de compra da GenZ demonstra a necessidade urgente de revisão de estratégias de marketing e vendas.",
+  "gancho": "*Mudança no consumo da GenZ* impulsiona novas estratégias",
+  "ideias": [
+   "Como a experiência de compra pode aumentar suas vendas?",
+   "GenZ: a nova face do consumo no Natal",
+   "O que sua marca precisa para atrair a GenZ?"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "loja",
+  "potencial": 4,
+  "status": "nova",
+  "coletadoEm": "2026-12-16T19:51:02-03:00",
+  "url": "https://consumidormoderno.com.br/genz-criterios-compras-natal-2026/",
+  "publicadoEm": "2026-12-16T16:15:16-03:00",
+  "data": "2026-12-16",
+  "id": "2026-12-16-vpr-28"
+ },
+ {
+  "segmento": "vpr",
+  "titulo": "Black Friday: alta de 57% revela importância do mobile commerce",
+  "resumo": "Os pedidos em aplicativos de varejo subiram 57% na Black Friday, destacando a necessidade de canais próprios no varejo. Isso mostra o potencial do mobile commerce para alavancar vendas.",
+  "fatos": [
+   "Os pedidos por aplicativos de varejo cresceram 57% na Black Friday de 2026.",
+   "O e-commerce brasileiro teve um crescimento de 10,5% no mesmo período.",
+   "44% dos compradores pelos apps já eram clientes das marcas.",
+   "9,7% do GMV dos aplicativos veio de sessões iniciadas por notificações push.",
+   "Marcas que personalizaram seus apps tiveram uma taxa de conversão 50% superior.",
+   "Instalações de aplicativos cresceram 17,9% no dia 27 em relação a 2025.",
+   "69% dos compradores nos apps estavam fazendo sua primeira compra.",
+   "O GMV dos apps cresceu 37,7% em novembro em comparação ao ano passado."
+  ],
+  "explicacao": [
+   "O aumento nas vendas por aplicativos de varejo mostra a crescente importância dos canais próprios.",
+   "As marcas que investiram na personalização de seus aplicativos para a Black Friday tiveram um desempenho superior.",
+   "A experiência do usuário nos apps afeta diretamente a decisão de compra e pode aumentar a lealdade do cliente."
+  ],
+  "materia": "Os pedidos realizados por meio de aplicativos de varejo cresceram 57% na Black Friday de 2026, em 27 de novembro, segundo levantamento da Kobe, empresa líder em mobile commerce no Brasil. O avanço foi cinco vezes superior ao registrado pelo e-commerce brasileiro, que cresceu 10,5% no mesmo período. O estudo, realizado com dados de aplicativos desenvolvidos pela empresa, também identificou que 44% dos consumidores que compraram pelos apps na data já eram clientes das marcas, evidenciando a importância dos canais próprios para mobilizar a base de consumidores e ampliar as vendas em grandes campanhas promocionais. O levantamento também identificou que 9,7% do GMV (volume bruto de vendas) dos aplicativos no dia da Black Friday veio de sessões iniciadas por notificações push, ante 6,4% na média do mês. Em quatro marcas de três categorias diferentes, esse recurso respondeu por uma participação entre 12% e 18% do GMV diário. Os resultados mostram como os aplicativos podem funcionar como canais de ativação de consumidores que já possuem algum relacionamento com a marca, utilizando estratégias de comunicação direta e CRM. \"Em uma data em que o custo de mídia sobe para todas as marcas, a base instalada permite mobilizar consumidores que já conhecem a empresa e reduzir a dependência de novos investimentos em aquisição. O resultado da Black Friday também reflete o relacionamento construído ao longo do ano\", afirma Fabio Barboza Filho, CEO e cofundador da Kobe. Outro destaque do levantamento está na relação entre a experiência oferecida nos aplicativos e o desempenho comercial. As marcas que personalizaram seus apps para a Black Friday, com adaptações na página inicial, vitrines de ofertas e etapas da jornada de compra, registraram uma taxa de conversão média 50% superior à dos aplicativos que não fizeram essas mudanças. As adaptações envolveram diferentes momentos da jornada, como a apresentação de ofertas segmentadas, páginas de produtos mais completas, ferramentas de comparação e checkouts com dados previamente salvos. A proposta é facilitar a busca por produtos, a avaliação das condições comerciais e a finalização dos pedidos. \"Em grandes datas promocionais, o consumidor chega com mais opções para comparar e menos tempo para decidir. A experiência dentro do aplicativo precisa acompanhar esse comportamento, com informações acessíveis, ofertas relevantes e uma jornada de compra simples. Quando a marca conhece sua base e utiliza os dados para organizar essa experiência, consegue aproveitar melhor a audiência que já conquistou\", complementa Fabio. Os dados da Kobe também apontam que a relevância comercial dos aplicativos ultrapassa o dia oficial da Black Friday, sendo uma tendência para o mês todo. Em novembro, o GMV dos apps analisados cresceu 37,7% em relação ao mesmo mês de 2025, considerando as operações presentes nos dois períodos. Desse total, 92,3% foi gerado fora do dia 27, evidenciando a distribuição das vendas ao longo do calendário promocional. A campanha também teve papel importante na aquisição de novos consumidores. As instalações de aplicativos cresceram 17,9% no dia 27 em relação à Black Friday de 2025. Considerando todo o mês, 69% dos compradores nos apps estavam realizando sua primeira compra por esses canais, enquanto o número de novos compradores avançou 36% na comparação anual. Para a Kobe, os resultados reforçam a importância de incluir o mobile commerce no planejamento comercial durante todo o ano. A construção de uma base própria, o acompanhamento dos indicadores de desempenho, a personalização das ofertas e a ativação de clientes por meio de push e CRM são elementos que podem ampliar o potencial de vendas dos aplicativos em diferentes períodos do calendário varejista. \"Os resultados da Black Friday precisam ser observados também pelo que deixam para os meses seguintes. Cada novo consumidor que instala o aplicativo e realiza sua primeira compra passa a fazer parte de uma base que pode ser trabalhada em outras campan",
+  "numeros": [
+   {
+    "valor": "57",
+    "rotulo": "crescimento nos pedidos por aplicativos"
+   },
+   {
+    "valor": "10,5",
+    "rotulo": "crescimento do e-commerce"
+   },
+   {
+    "valor": "44",
+    "rotulo": "percentual de clientes que já eram da marca"
+   },
+   {
+    "valor": "50",
+    "rotulo": "aumento da taxa de conversão ao personalizar apps"
+   },
+   {
+    "valor": "17,9",
+    "rotulo": "crescimento nas instalações de aplicativos"
+   }
+  ],
+  "fonte": "TI INSIDE Online",
+  "categoria": "Varejo",
+  "publico": [
+   "Empresários",
+   "Comércio local",
+   "Prestadores de serviço",
+   "Profissionais liberais"
+  ],
+  "dor": "perda de vendas sem canais próprios e personalizados",
+  "angulo": "A importância de investir em plataformas próprias e personalizadas, como aplicativos, é crucial para atingir e reter clientes durante campanhas promocionais.",
+  "gancho": "Aumente suas vendas com *canais próprios*",
+  "ideias": [
+   "A importância do mobile commerce para o varejo",
+   "Como personalizar aplicativos pode aumentar vendas",
+   "O que a Black Friday ensina sobre fidelização de clientes"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "celular",
+  "potencial": 4,
+  "status": "nova",
+  "coletadoEm": "2026-12-16T19:51:02-03:00",
+  "url": "https://tiinside.com.br/16/12/2026/black-friday-registra-alta-de-57-nos-pedidos-em-aplicativos-e-reforca-importancia-dos-canais-proprios-para-o-varejo/",
+  "publicadoEm": "2026-12-16T18:55:09-03:00",
+  "data": "2026-12-16",
+  "id": "2026-12-16-vpr-27"
+ },
+ {
+  "segmento": "vpr",
+  "titulo": "A nova escala de trabalho 5x2 e o varejo",
+  "resumo": "A implementação da escala 5x2 no varejo está gerando desafios e adaptações. As empresas precisam se preparar para garantir operações eficientes e manter a produtividade.",
+  "fatos": [
+   "A nova escala 5x2 começa a valer em 14 de dezembro de 2026, afetando o varejo.",
+   "Frederico Trajano, CEO do Magalu, expressou preocupação com o prazo de adaptação, que é considerado curto.",
+   "RD Saúde e C&A já se anteciparam às mudanças e implementaram a escala em suas operações.",
+   "C&A registrou queda de 11,7% nas faltas de colaboradores e aumento de 12,2% no engajamento após teste da nova escala.",
+   "O custo de adaptação é uma preocupação, mas também traz oportunidades para o comércio.",
+   "Renato Meirelles destaca que mais tempo livre pode aumentar o consumo."
+  ],
+  "explicacao": [
+   "A nova regulamentação busca otimizar a jornada de trabalho, oferecendo mais folgas aos colaboradores.",
+   "Empresas que se adaptam com antecedência podem evitar impactos financeiros negativos.",
+   "O caso da C&A mostra que uma boa gestão da mudança pode resultar em menos faltas e maior engajamento.",
+   "Pequenos comerciantes podem enfrentar dificuldades, mas a reestruturação pode resultar em benefícios a longo prazo.",
+   "Com mais tempo livre, os consumidores têm mais possibilidades de frequentar lojas e serviços."
+  ],
+  "materia": "Início ▸ Marketing ▸ Como o varejo reage à nova escala 5×2? Enquanto algumas marcas se anteciparam, outras questionaram prazo para adaptações às novas regras trabalhistas Roseani Rocha i 16 de dezembro de 2026 - 17h35 RD Saúde tem 3,7 mil lojas (Crédito: Divulgação) Após decisão do Supremo Tribunal Federal, começou a valer nesta quarta-feira a implementação da escala de trabalho 5 x 2 (cinco dias trabalhados para dois de descanso) que impacta, principalmente o segmento de varejo. Na abertura do upfront do Magalu, realizado nesta manhã, Frederico Trajano, CEO do grupo, citou a tia, fundadora da rede, e ressaltou que ela havia trabalhado 7×0, mas não se alongou no assunto. Antes, mais especificamente em 10 de novembro, na teleconferência de resultados do terceiro trimestre, Trajano havia manifestado preocupação com o prazo de adaptação, considerado muito curto pela companhia. Segundo ele, o Magalu ainda esperava que o governo e as autoridades ampliassem esse prazo, mas a empresa já trabalhava para implementar a mudança sem impacto financeiro. Os principais pontos apresentados pela direção foram a contratação de uma consultoria externa para redesenhar as escalas de trabalho, especialmente em lojas físicas, centros de distribuição e call centers; e projetos-piloto, iniciados ainda em novembro em lojas e CDs. A previsão era adotar os novos modelos em toda a operação em 14 de dezembro. “Estamos trabalhando em escala 7×0 para tentar nos preparar para a mudança para a escala 5×2”, disse o CEO na ocasião. Outras duas redes de diferentes setores, procuradas pela reportagem de Meio & Mensagem, disseram ter se antecipado à medida do governo: a RD Saúde (dona das redes de farmácias Raia e Drogasil) e a varejista de moda C&A. C&A apontou, na fase de testes do modelo, queda de 11,7% nas faltas de funcionários e alta de 12,2% no engajamento (Crédito: Divulgação) Em comunicado, a RD, que possui 3.770 farmácias distribuídas por cerca de 700 municípios, afirma que a implantação da 5×2 vem sendo antecipada desde 2025. Segundo a rede, entre as mudanças para atender à nova legislação estão ajustes de jornadas, escalas e, em alguns casos, horários de funcionamento de determinadas unidades, “sempre respeitando as características de cada negócio, farmácias ou centros de distribuição, assegurando a continuidade da assistência farmacêutica, do abastecimento e do atendimento aos clientes”. E finaliza reforçando “seu compromisso com o cumprimento da legislação, a valorização de seus colaboradores e a manutenção da excelência operacional em todas as suas atividades.” Já a C&A, no início deste mês, afirmou ter adotado a escala 5×2 em todas as 345 unidades da rede. Segundo a companhia, o modelo havia sido testado em 62 delas e, no período, as faltas de colaboradores caíram 11,7%, enquanto o engajamento das equipes cresceu 12,2%. Um aspecto que se tornou ponto de atenção, durante os testes, foi que a redução das horas disponíveis aumentaria o custo da operação, sendo que o modelo apresentou melhor desempenho nas lojas de maior porte. Além disso, os gestores destacaram que o domingo concentrava o maior desafio, por reunir o maior fluxo de famílias nos shoppings e uma das folgas das equipes. As soluções buscadas passam por apoios tecnológicos: adoção de uma ferramenta de planejamento que organiza as escalas dos associados conforme a demanda do dia da semana e expansão do autoatendimento no caixa. “Começar antes do prazo foi uma escolha pensada justamente para o período de maior movimento do ano. Com a nova rotina já em funcionamento, as equipes chegam ao Natal adaptadas, com gerências preparadas por um programa de treinamento para organizar turnos e folgas de acordo com a realidade de cada loja. As unidades mantêm os mesmos dias e horários de funcionamento, e, para os dias de maior volume, como os fins de semana, a C&A conta com modelos de trabalho complementares”, afirma Carol Borghesi, vice-presidente de gente, cultura e ASG da C&A. Fundador e CEO do Institut",
+  "numeros": [
+   {
+    "valor": "11,7",
+    "rotulo": "% de queda nas faltas na C&A"
+   },
+   {
+    "valor": "12,2",
+    "rotulo": "% de aumento no engajamento na C&A"
+   }
+  ],
+  "fonte": "Meio & Mensagem",
+  "categoria": "Varejo",
+  "publico": [
+   "Comércio local"
+  ],
+  "dor": "perda de produtividade e desafios na adaptação operacional",
+  "angulo": "Com as novas regras, o varejo precisa se adaptar rapidamente para continuar competitivo. Serviços de gestão e planejamento são cruciais para enfrentar essas mudanças.",
+  "gancho": "você está preparado para a *nova rotina do varejo*?",
+  "ideias": [
+   "Como a nova escala 5x2 pode afetar seu negócio?",
+   "Adaptação no varejo: desafios e oportunidades",
+   "C&A e RD Saúde: como se anteciparam às mudanças?"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels"
+  ],
+  "cena": "calendario",
+  "potencial": 4,
+  "status": "nova",
+  "coletadoEm": "2026-12-16T19:51:02-03:00",
+  "url": "https://www.meioemensagem.com.br/marketing/varejo-reage-a-escala-5-x-2",
+  "publicadoEm": "2026-12-16T17:35:36-03:00",
+  "data": "2026-12-16",
+  "id": "2026-12-16-vpr-26"
+ },
+ {
+  "segmento": "vpr",
+  "titulo": "WhatsApp e o futuro do varejo no Brasil",
+  "resumo": "O WhatsApp está transformando o varejo brasileiro, com 85% das empresas usando o app para vendas. A inteligência artificial melhora a experiência de compra, unindo atendimento e recomendações.",
+  "fatos": [
+   "85% das empresas do varejo utilizam aplicativos de mensagens para negócios.",
+   "O WhatsApp pode funcionar como uma extensão da loja física.",
+   "A inteligência artificial agêntica promete revolucionar a experiência de compra.",
+   "Experiências como a do WhatsApp da Lu, do Magalu, mostram a nova abordagem do atendimento.",
+   "Atendentes virtuais ampliam o atendimento comercial sem a necessidade de mais vendedores."
+  ],
+  "explicacao": [
+   "O WhatsApp é cada vez mais adotado como canal de vendas, facilitando a interação com consumidores.",
+   "Com a inteligência artificial, a personalização do atendimento se torna mais eficiente, permitindo sugestões de produtos de acordo com as necessidades do cliente.",
+   "Esse modelo permite que comerciantes atendam além do horário comercial, aumentando as vendas sem custos adicionais."
+  ],
+  "materia": "Por que o WhatsApp pode protagonizar a próxima transformação do varejo brasileiro — Foto: Viviane França/Canaltech O Brasil está se preparando para uma nova fase no varejo, impulsionada pela popularidade do WhatsApp como canal de vendas. Com 85% das empresas do setor de comércio utilizando aplicativos de mensagens para negociar, o país já demonstra um forte hábito de fazer negócios por meio de conversas. Essa prática pode ser acelerada com a crescente implementação da inteligência artificial agêntica, que promete revolucionar a experiência de compra. Tradicionalmente, os consumidores interagem com vendedores de maneira direta, mas a tecnologia permite que o WhatsApp funcione como uma extensão da loja física. Em vez de baixar um novo aplicativo ou aprender a usar uma plataforma complexa, o cliente apenas inicia uma conversa. A partir daí, a interação se torna mais dinâmica e personalizada. A inteligência artificial agêntica se diferencia dos chatbots convencionais ao interpretar objetivos e realizar tarefas com maior autonomia. Por exemplo, um cliente pode enviar uma foto do ambiente que deseja reformar, e o agente virtual pode sugerir produtos, consultar estoques e até calcular quantidades necessárias. Experiências como a do WhatsApp da Lu, do Magalu, mostram como essa tecnologia pode unir descobertas de produtos, recomendações e etapas da compra em um único espaço. A ampliação da capacidade de atendimento comercial, que antes dependia da contratação de mais vendedores, agora pode ser realizada com o uso inteligente de agentes virtuais. Isso permite que pequenos comerciantes atendam fora do horário comercial e grandes redes gerenciem picos de demanda sem a necessidade de aumentar proporcionalmente a estrutura de atendimento. No entanto, o sucesso dessas iniciativas não deve ser medido apenas pelo volume de mensagens respondidas. É crucial avaliar a conversão, a margem por pedido e a eficácia na resolução das solicitações. Um agente que atenda milhares de consumidores, mas não ofereça recomendações relevantes, pode acabar apenas ampliando a ineficiência da operação. À medida que a inteligência artificial se torna mais acessível, a capacidade de oferecer respostas sofisticadas não será mais um diferencial. O que realmente distinguirá uma operação de outra será a qualidade das informações e serviços que os agentes poderão acessar. Uma IA que converse bem, mas não tenha informações precisas, não proporcionará uma boa experiência ao usuário. O futuro do varejo digital passa por um resgate da conversa como ponto de partida para vendas, uma prática que sempre funcionou bem nas lojas físicas. O Brasil, com sua cultura de vendas baseadas em conversas, está pronto para liderar essa transformação no varejo. CN Multimidia e Marketing Ltda. CNPJ: 36.360.043/0001-25 Conselho Editorial: Antônio William Saliba, William Argolo Saliba e Cid Miranda CEO: William Argolo - (31) 98600-3599 E-mail: financeiro@cartadenoticias.com.br Direção de Jornalismo: William Saliba - (31) 98744-3030 E-mail: awsaliba@cartadenoticias.com.br Redação E-mail: redacao@cartadenoticias.com.br WhatsApp: (31) 98744-3030 Assessoria Jurídica: Vitor Bizarro - (31) 98828-9999 E-mail: juridico@cartadenoticias.com.br 2026 © CARTA DE NOTÍCIAS - Todos os Direitos Reservados. - Desenvolvido por: Lucca Tecnologia - Hospedado por: Onex Data Center 2026 © CARTA DE NOTÍCIAS - Todos os Direitos Reservados. - Desenvolvido por: Lucca Tecnologia - Hospedado por: Onex Data Center",
+  "numeros": [
+   {
+    "valor": "85",
+    "rotulo": "percentual de empresas de varejo que usam aplicativos de mensagens"
+   }
+  ],
+  "fonte": "Carta de Notícias",
+  "categoria": "Varejo",
+  "publico": [
+   "Empresários",
+   "Comércio local",
+   "Prestadores de serviço"
+  ],
+  "dor": "perder clientes para concorrentes mais ágeis",
+  "angulo": "Entender como o WhatsApp pode otimizar a experiência do consumidor e tornar as vendas mais eficientes pode motivar empresários a investir em automação e gestão adequada.",
+  "gancho": "A *transformação do varejo* começa aqui!",
+  "ideias": [
+   "WhatsApp: o novo vendedor do seu negócio",
+   "Como a IA pode melhorar suas vendas?",
+   "Transforme seu atendimento com inovação"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "loja",
+  "potencial": 5,
+  "status": "nova",
+  "coletadoEm": "2026-12-16T19:51:02-03:00",
+  "url": "https://cartadenoticias.com.br/2026/brasil/por-que-o-whatsapp-pode-protagonizar-a-proxima-transformacao-do-varejo-brasileiro/",
+  "publicadoEm": "2026-12-16T18:37:40-03:00",
+  "data": "2026-12-16",
+  "id": "2026-12-16-vpr-25"
+ },
+ {
+  "segmento": "vpr",
+  "titulo": "WhatsApp e a transformação do varejo brasileiro",
+  "resumo": "O Brasil pode acelerar a transformação no varejo com o uso do WhatsApp, integrando compras e inteligência artificial. Negociações via mensagens já são comuns entre os consumidores.",
+  "fatos": [
+   "85% das empresas do setor de comércio e reparação de veículos que venderam online usaram aplicativos de mensagens como canal comercial.",
+   "O comércio conversacional já é parte da rotina dos brasileiros, facilitando consultas e negociações.",
+   "Agentes de IA podem identificar produtos, consultar estoques e calcular preços, proporcionando uma experiência de compra única.",
+   "O uso de agentes de IA pode permitir atendimento fora do horário comercial e melhorar a eficiência sem aumentar a estrutura.",
+   "A qualidade do relacionamento com o cliente será crucial na batalha comercial futura."
+  ],
+  "explicacao": [
+   "O Brasil já possui hábitos estabelecidos para compras via aplicativos de mensagens, tornando a adoção de novas tecnologias mais fácil.",
+   "Agentes de inteligência artificial podem automatizar e melhorar o atendimento ao cliente, indo além das interações limitadas de chatbots tradicionais.",
+   "Essa mudança promete melhorar a experiência do consumidor, garantindo recomendações mais precisas e atendimento rápido.",
+   "O varejo deve ser cauteloso com a autonomia desses agentes e manter um equilíbrio entre automação e atendimento humano.",
+   "A transformação no varejo pode resgatar a conversa como forma de venda, mantendo a essência do comércio brasileiro."
+  ],
+  "materia": "Por que o WhatsApp pode protagonizar a próxima transformação do varejo brasileiro Por Rodrigo Schiavini — Enquanto o mercado internacional discute como a inteligência artificial vai transformar a maneira de comprar, o Brasil já possui uma característica que pode acelerar esse movimento: o hábito de fazer negócios por meio de conversas. Pedir fotos de produtos, consultar preços, negociar condições de pagamento e solicitar recomendações pelo WhatsApp são comportamentos incorporados à rotina dos brasileiros. Para muitos comerciantes, o aplicativo já funciona como uma extensão da loja física. Segundo a pesquisa TIC Empresas 2025, do Cetic.br, 85% das empresas do setor de comércio e reparação de veículos que venderam pela internet utilizaram aplicativos de mensagens como canal comercial. Com o avanço da inteligência artificial agêntica, ou Agentic AI, esse comportamento ganha uma nova dimensão. Um canal historicamente dependente da disponibilidade de vendedores começa a reunir condições para se tornar uma operação de vendas em escala. O Brasil já superou uma importante barreira de adoção Um dos maiores desafios na introdução de novas tecnologias é convencer o consumidor a mudar seus hábitos. No caso do comércio conversacional brasileiro, boa parte desse trabalho já foi feita. O consumidor não precisa baixar outro aplicativo, aprender a navegar por uma plataforma ou sequer compreender o funcionamento da inteligência artificial. Basta iniciar uma conversa. A diferença está no que acontece a partir desse momento. Enquanto os chatbots tradicionais operam a partir de fluxos pré definidos, os agentes de IA conseguem interpretar objetivos, consultar diferentes sistemas e executar tarefas com determinados níveis de autonomia. Em uma loja de materiais de construção, por exemplo, um consumidor pode enviar uma foto do ambiente que pretende reformar, informar suas dimensões e estabelecer um orçamento. O agente pode identificar produtos compatíveis, consultar estoques, calcular quantidades e apresentar alternativas. Experiências como o WhatsApp da Lu, do Magalu, já ilustram a possibilidade de reunir descobertas de produtos, recomendações e etapas da compra em uma mesma conversa. O potencial está em recuperar uma característica do comércio tradicional que nem sempre foi preservada pelo e-commerce: a capacidade de compreender necessidades que o próprio consumidor tem dificuldade de traduzir em uma pesquisa. A economia do atendimento está mudando Durante muito tempo, ampliar a capacidade de atendimento comercial significou contratar mais vendedores, expandir horários de funcionamento e investir em treinamento. Essa relação impôs limites ao crescimento das operações que dependem de interações individuais com os consumidores. Com agentes inteligentes, parte dessa expansão pode acontecer sem um aumento proporcional da estrutura de atendimento. Pequenos comerciantes podem atender fora do horário comercial, grandes redes podem absorver picos de demanda e vendedores podem dedicar mais tempo a negociações complexas. Mas seria um equívoco avaliar o sucesso dessas iniciativas apenas pelo volume de mensagens respondidas ou pelo percentual de atendimentos automatizados. Conversão, margem por pedido, custo por atendimento e resolução efetiva das solicitações precisam ganhar protagonismo nessa análise. Um agente capaz de atender milhares de consumidores simultaneamente, mas incapaz de oferecer recomendações relevantes ou concluir transações, apenas amplia a escala de uma operação ineficiente. O verdadeiro potencial econômico da IA agêntica está na combinação entre produtividade comercial e qualidade da experiência. A próxima disputa será pela qualidade do relacionamento À medida que os modelos de inteligência artificial se tornam mais acessíveis, a capacidade de produzir respostas sofisticadas tende a deixar de ser um diferencial competitivo por si só. O que distinguirá uma operação da outra será a qualidade das informações e dos serviços aos quais esses agent",
+  "numeros": [
+   {
+    "valor": "85",
+    "rotulo": "percentual de empresas que usam WhatsApp para vendas"
+   }
+  ],
+  "fonte": "Canaltech",
+  "categoria": "Varejo",
+  "publico": [
+   "Empresários",
+   "Comércio local",
+   "Prestadores de serviço"
+  ],
+  "dor": "Medo de ficar para trás na evolução das vendas",
+  "angulo": "A mudança no comportamento do consumidor destaca a necessidade de uma presença digital forte e integrada com plataformas de vendas, como o WhatsApp.",
+  "gancho": "Descubra como o *WhatsApp pode transformar vendas*",
+  "ideias": [
+   "WhatsApp: O novo vendedor do seu negócio",
+   "Como AI e WhatsApp estão mudando o comércio",
+   "Venda mais e melhor com atendimento via WhatsApp"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "loja",
+  "potencial": 5,
+  "status": "nova",
+  "coletadoEm": "2026-12-16T19:51:02-03:00",
+  "url": "https://canaltech.com.br/mercado/por-que-o-whatsapp-pode-protagonizar-a-proxima-transformacao-do-varejo-brasileiro/",
+  "publicadoEm": "2026-12-16T18:00:00-03:00",
+  "data": "2026-12-16",
+  "id": "2026-12-16-vpr-24"
+ },
+ {
+  "segmento": "vpr",
   "titulo": "Vendas nas redes sociais: como evitar problemas?",
   "resumo": "O crescimento das vendas online exige cuidados com organização e segurança. Sem processos definidos, pequenos empreendedores podem enfrentar sérios problemas financeiros e de atendimento.",
   "fatos": [
@@ -1279,6 +1752,243 @@
   "publicadoEm": "2026-12-15T15:32:46-03:00",
   "data": "2026-12-15",
   "id": "2026-12-16-vpr-01"
+ },
+ {
+  "segmento": "trader",
+  "titulo": "Novo projeto de lei pode afetar seu bolso",
+  "resumo": "A proposta de Auxílio Menopausa busca apoiar mulheres, mas não revela seu custo ao contribuinte. Isso pode impactar o orçamento público.",
+  "fatos": [
+   "O Projeto de Lei 6.150 de 2026 foi apresentado pela deputada Tabata Amaral em 7 de dezembro.",
+   "O projeto cria o Auxílio Menopausa, mas não apresenta estimativas de custo.",
+   "Mulheres em situação de vulnerabilidade socioeconômica terão prioridade para receber o benefício.",
+   "O projeto também altera a CLT, permitindo faltas de até 3 dias para consultas relacionadas à menopausa, sem perda salarial.",
+   "Os critérios de elegibilidade para o auxílio ainda precisam ser definidos em regulamentação futura.",
+   "A concessão do auxílio dependerá da disponibilidade orçamentária e financeira do Estado."
+  ],
+  "explicacao": [
+   "A proposta surge para atender a demandas específicas de saúde de mulheres que passam pelo climatério e menopausa, especialmente em contextos de vulnerabilidade.",
+   "Apesar de sua intenção positiva, a falta de uma estimativa clara sobre o custo pode gerar preocupações sobre a pressão fiscal e seus reflexos em outras áreas.",
+   "As novas regras na CLT trarão segurança para o atendimento médico sem perda de salário, mas também podem gerar custos adicionais para as empresas."
+  ],
+  "materia": "Projeto inclui transferência de recursos e outros benefícios, mas não informa quanto custará aos pagadores de impostos; estabelece prioridade a mulheres em vulnerabilidade socioeconômica A deputada Tabata Amaral (PSB-SP) apresentou um projeto de lei para criar o Auxílio Menopausa e estabelecer medidas de apoio a mulheres durante o climatério e a menopausa. Protocolado em 7 de dezembro, o Projeto de Lei 6.150 de 2026 não apresenta estimativa de impacto financeiro nem informa quanto a iniciativa poderá custar aos cofres públicos. Eis a íntegra do projeto (PDF – 106 kB). O projeto cria um benefício para ajudar a pagar despesas relacionadas às necessidades decorrentes do climatério e da menopausa. O auxílio poderá ser oferecido por meio de transferência de recursos, custeio de produtos e serviços ou outras modalidades de apoio. O texto estabelece prioridade para mulheres em situação de vulnerabilidade socioeconômica. Os critérios de elegibilidade, inclusive os relacionados à renda e à composição familiar, deverão ser definidos em regulamentação posterior. A deputada não estabeleceu um valor para o benefício nem estimou quantas mulheres poderiam recebê-lo. Também não apresentou uma metodologia para calcular o impacto financeiro da medida. O artigo 4º do projeto determina que a concessão do auxílio deverá observar a disponibilidade orçamentária e financeira. Já o artigo 10 estabelece que medidas que impliquem aumento de despesa pública deverão ser precedidas, quando exigível, de estimativa do impacto orçamentário e financeiro. Na justificativa, Tabata afirma que a implementação deverá respeitar os critérios legais, orçamentários e financeiros e ser compatível com a capacidade de financiamento do Estado. “Sua implementação deverá observar os critérios legais, orçamentários e financeiros aplicáveis, permitindo que o benefício seja estruturado de maneira responsável e compatível com a capacidade de financiamento do Estado” , diz a deputada. O Poder360 procurou a assessoria da deputada Tabata Amaral por aplicativo de mensagem para perguntar se há cálculos sobre o custo da medida e o número de mulheres que poderão ser beneficiadas. Não houve resposta até a publicação desta reportagem. O texto será atualizado caso uma manifestação seja enviada a este jornal digital. Além do auxílio financeiro, o projeto altera a CLT (Consolidação das Leis do Trabalho) para permitir que mulheres faltem ao serviço por até 3 dias a cada período de 12 meses, sem prejuízo do salário, para consultas, exames ou acompanhamento relacionados ao climatério e à menopausa. A ausência deverá ser comprovada. A proposta também permite que empregadores ofereçam benefícios para custear, total ou parcialmente, despesas relacionadas à menopausa. Nesses casos, o auxílio não terá natureza salarial se respeitar as condições previstas na CLT. a) Para receber as informações solicitadas, você nos autoriza a usar o seu nome, endereço de e-mail e/ou telefone e assuntos de interesse (a depender da opção assinalada e do interesse indicado). Independentemente da sua escolha, note que o Poder360 poderá lhe contatar para assuntos regulares. b) Caso não deseje oferecer o seu consentimento para as divulgações do Poder360, é possível seguir sem receber as informações assinaladas acima. Você poderá, a qualquer momento, se descadastrar de nossos contatos ou revogar o consentimento dado abaixo pelos nossos canais de atendimento. c) O Poder360 garantirá o exercício de quaisquer direitos e prerrogativas de proteção de dados pessoais em conformidade com a Lei 13.709/2018. Mais informações, leia nossa Política de Privacidade . O Poder360 enviou um e-mail para você confirmar a inscrição. Clique no link enviado para o seu e-mail para concluir o cadastro. Não chegou ainda? Dê uma olhada na caixa de spam se a mensagem não tiver aparecido em alguns minutos.",
+  "numeros": [
+   {
+    "valor": "3 dias",
+    "rotulo": "de faltas permitidas para consultas"
+   },
+   {
+    "valor": "12 meses",
+    "rotulo": "período para faltas na CLT"
+   }
+  ],
+  "fonte": "Poder360",
+  "categoria": "Leis",
+  "publico": [
+   "CLT",
+   "Profissionais liberais",
+   "Autônomos"
+  ],
+  "dor": "preocupação com novos gastos e burocracias",
+  "angulo": "Com a possibilidade de novas despesas e mudanças nas regras trabalhistas, entender o mercado financeiro pode ser uma saída para diversificar seu rendimento e não ficar refém apenas do salário.",
+  "gancho": "Conheça o *impacto do novo projeto*",
+  "ideias": [
+   "Auxílio Menopausa: impactos na sua renda",
+   "O que muda com o novo projeto de lei?",
+   "Como o Auxílio Menopausa pode afetar o mercado."
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "congresso",
+  "potencial": 3,
+  "status": "nova",
+  "coletadoEm": "2026-12-16T19:51:02-03:00",
+  "url": "https://www.poder360.com.br/poder-congresso/sem-estimar-custo-tabata-propoe-auxilio-menopausa-e-licenca-na-clt/",
+  "publicadoEm": "2026-12-16T19:37:10-03:00",
+  "data": "2026-12-16",
+  "id": "2026-12-16-trader-24"
+ },
+ {
+  "segmento": "trader",
+  "titulo": "Alta de impostos pode impactar empregos em 2027",
+  "resumo": "A CNI alerta sobre o aumento da carga tributária e suas consequências para empregos e renda. A situação econômica deve se agravar com o pacote fiscal proposto.",
+  "fatos": [
+   "A CNI estima que o pacote fiscal custa R$ 4 em aumento tributário para cada R$ 1 reduzido em despesas.",
+   "O Custo Brasil já representa R$ 3,5 trilhões por ano.",
+   "O presidente da CNI, Ricardo Alban, afirmou que a conta não ficará restrita às empresas.",
+   "Mudanças na carga tributária e redução da jornada de trabalho afetam a competitividade do setor produtivo.",
+   "A CNI defende mais tempo para adaptação às novas regras e ajustes para aumentar arrecadação sem elevar impostos."
+  ],
+  "explicacao": [
+   "O pacote fiscal proposto visa ajustar a economia, mas a CNI considera que ele prioriza aumentos de impostos em detrimento da redução de despesas.",
+   "Essa alteração pode desencadear um aumento nos preços e diminuirá a expectativa de geração de empregos.",
+   "O acúmulo de mudanças legislativas pode desencorajar investimentos, afetando diretamente a receita de trabalhadores de todas as categorias."
+  ],
+  "materia": "Entidade estima que pacote fiscal custa R$ 4 em aumento da carga tributária para cada R$ 1 de potencial redução de despesas A CNI (Confederação Nacional da Indústria) afirmou nesta 4ª feira (16.dez.2026) que o ajuste fiscal aprovado pelo Congresso, a redução da jornada de trabalho e a implementação da reforma tributária ameaçam a geração de empregos, renda e o crescimento econômico em 2027. Segundo a entidade, o pacote fiscal representa uma inversão de prioridades, uma vez que custa R$ 4 em aumento da carga tributária para cada R$ 1 de potencial redução de despesas públicas. A confederação estima que o Custo Brasil já representa R$ 3,5 trilhões por ano. “ É um equívoco acreditar que essa conta ficará restrita às empresas. O encarecimento da produção tende a se refletir nos preços, nos investimentos e na geração de empregos ”, declarou o presidente da CNI, Ricardo Alban. A entidade também defendeu mais tempo para a adaptação das empresas à redução da jornada de trabalho e à reforma tributária. Avalia que o acúmulo de mudanças compromete a competitividade do setor produtivo em um cenário de desaceleração da economia. A CNI defende medidas para ampliar a arrecadação sem elevar a carga tributária. Entre as propostas estão: “ O ajuste fiscal precisa ser feito, mas não às custas do futuro do Brasil ”, declarou a confederação. a) Para receber as informações solicitadas, você nos autoriza a usar o seu nome, endereço de e-mail e/ou telefone e assuntos de interesse (a depender da opção assinalada e do interesse indicado). Independentemente da sua escolha, note que o Poder360 poderá lhe contatar para assuntos regulares. b) Caso não deseje oferecer o seu consentimento para as divulgações do Poder360, é possível seguir sem receber as informações assinaladas acima. Você poderá, a qualquer momento, se descadastrar de nossos contatos ou revogar o consentimento dado abaixo pelos nossos canais de atendimento. c) O Poder360 garantirá o exercício de quaisquer direitos e prerrogativas de proteção de dados pessoais em conformidade com a Lei 13.709/2018. Mais informações, leia nossa Política de Privacidade . O Poder360 enviou um e-mail para você confirmar a inscrição. Clique no link enviado para o seu e-mail para concluir o cadastro. Não chegou ainda? Dê uma olhada na caixa de spam se a mensagem não tiver aparecido em alguns minutos.",
+  "numeros": [
+   {
+    "valor": "R$ 4",
+    "rotulo": "aumento da carga tributária"
+   },
+   {
+    "valor": "R$ 1",
+    "rotulo": "potencial redução de despesas públicas"
+   },
+   {
+    "valor": "R$ 3,5 trilhões",
+    "rotulo": "Custo Brasil anual"
+   }
+  ],
+  "fonte": "Poder360",
+  "categoria": "Impostos",
+  "publico": [
+   "Empresários",
+   "CLT",
+   "Profissionais liberais",
+   "Autônomos"
+  ],
+  "dor": "preocupações com o futuro financeiro e estabilidade do emprego",
+  "angulo": "Aprender a operar no mercado financeiro pode ser a solução para não depender de um cenário instável de impostos e mudanças constantes.",
+  "gancho": "Impulsione sua renda em tempos de *aumento de impostos*",
+  "ideias": [
+   "O que os novos impostos significam para você?",
+   "Prepare-se para um cenário econômico desafiador",
+   "Como aumentar sua renda sem depender do salário?"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "imposto",
+  "potencial": 4,
+  "status": "nova",
+  "coletadoEm": "2026-12-16T19:51:02-03:00",
+  "url": "https://www.poder360.com.br/poder-economia/cni-diz-que-alta-de-impostos-ameaca-empregos-e-renda-em-2027/",
+  "publicadoEm": "2026-12-16T19:07:09-03:00",
+  "data": "2026-12-16",
+  "id": "2026-12-16-trader-23"
+ },
+ {
+  "segmento": "trader",
+  "titulo": "Aneel aprova custo de R$ 48 bilhões para consumidores em 2027",
+  "resumo": "Novas políticas do setor elétrico devem impactar consumidores com R$ 47,8 bilhões em 2027, refletindo na conta de luz mensal.",
+  "fatos": [
+   "Aneel aprovou um orçamento de R$ 56,447 bilhões para a Conta de Desenvolvimento Energético em 2027.",
+   "O custo das políticas públicas para o setor elétrico será de R$ 47,8 bilhões aos consumidores em 2027.",
+   "Esse valor se refere à CDE-Uso, que é incluída na conta de luz.",
+   "A elevação de 7% no gasto em relação a 2026 foi aprovada em reunião extraordinária.",
+   "O ECR foi criado para limitar subsídios quando gastos excedem o teto do fundo.",
+   "Em 2027, o custo do ECR será de R$ 7,638 bilhões.",
+   "A CDE é um fundo responsável por financiar subsídios e programas do setor elétrico."
+  ],
+  "explicacao": [
+   "As novas políticas visam subsídios e programas para energia elétrica, impactando diretamente a conta de luz dos brasileiros.",
+   "Com um aumento de 7% em relação ao orçamento do ano anterior, os consumidores sentirão o peso nos próximos anos.",
+   "O ECR atuará cortando benefícios quando os gastos ultrapassarem limites estabelecidos, afetando duas categorias de agentes em 2027.",
+   "Essas mudanças refletem a necessidade de equilibrar o orçamento frente ao aumento de custos no setor elétrico.",
+   "Portanto, é essencial buscar formas alternativas de renda, como investir no mercado financeiro, para compensar esses aumentos."
+  ],
+  "materia": "Aneel aprova Orçamento Anual da Conta de Desenvolvimento Energético, com alta de 7% em relação a 2026 As políticas públicas voltadas ao setor de energia elétrica devem custar R$ 47,8 bilhões aos consumidores em 2027. O montante corresponde à chamada CDE-Uso, embutida na tarifa mensal da conta de luz, e integra o Orçamento da CDE (Conta de Desenvolvimento Energético), aprovado nesta 4ª feira (16.dez.2026) pela diretoria da Aneel (Agência Nacional de Energia Elétrica), em reunião extraordinária. A CDE é um fundo setorial que destina recursos para financiar políticas públicas aprovadas pelo governo e pelo Congresso, subsídios e programas do setor elétrico, como tarifa social, Luz para Todos e incentivos a fontes renováveis. A maior parte desse montante é custeada pelos consumidores por meio da CDE-Uso. A conta para o ano que vem terá R$ 56,447 bilhões , alta de 7% na comparação com a aprovada para 2026, enquanto a CDE-Uso ficou praticamente estável em relação ao ano passado . Outra parcela da CDE é composta pelo ECR (Encargo Complementar de Recursos), mecanismo recém-criado pela agência que corta parte de subsídios quando o gasto ultrapassa o teto dos recursos do fundo. A diretoria da Aneel também aprovou o valor de R$ 7,638 bilhões para o ECR em 2027. Leia a íntegra do voto da relatora do processo, diretora Agnes Costa (PDF – 802 kB). Como a lei fixa limites orçamentários para categorias de subsídios custeadas pela CDE, quando o gasto passa do teto, o mecanismo do ECR atua reduzindo proporcionalmente o benefício bruto concedido a cada categoria cujas despesas ultrapassaram o teto. O encargo incide sobre o valor do subsídio, nunca acima do próprio benefício. Em 2027, o custo do ECR vai recair exclusivamente sobre duas categorias de agentes: O restante dos valores da CDE que não são pagos pelos consumidores nem pelo ECR virá dos pagamentos por UBP (Uso de Bem Público), multas aplicadas pela Aneel a agentes e recursos remanescentes de exercícios anteriores. Em 2027, essa receita somará R$ 1,010 bilhão. a) Para receber as informações solicitadas, você nos autoriza a usar o seu nome, endereço de e-mail e/ou telefone e assuntos de interesse (a depender da opção assinalada e do interesse indicado). Independentemente da sua escolha, note que o Poder360 poderá lhe contatar para assuntos regulares. b) Caso não deseje oferecer o seu consentimento para as divulgações do Poder360, é possível seguir sem receber as informações assinaladas acima. Você poderá, a qualquer momento, se descadastrar de nossos contatos ou revogar o consentimento dado abaixo pelos nossos canais de atendimento. c) O Poder360 garantirá o exercício de quaisquer direitos e prerrogativas de proteção de dados pessoais em conformidade com a Lei 13.709/2018. Mais informações, leia nossa Política de Privacidade . O Poder360 enviou um e-mail para você confirmar a inscrição. Clique no link enviado para o seu e-mail para concluir o cadastro. Não chegou ainda? Dê uma olhada na caixa de spam se a mensagem não tiver aparecido em alguns minutos.",
+  "numeros": [
+   {
+    "valor": "47,8 bilhões",
+    "rotulo": "custo para consumidores em 2027"
+   },
+   {
+    "valor": "56,447 bilhões",
+    "rotulo": "orçamento da CDE em 2027"
+   },
+   {
+    "valor": "7,638 bilhões",
+    "rotulo": "custo do ECR em 2027"
+   },
+   {
+    "valor": "7%",
+    "rotulo": "aumento em relação a 2026"
+   }
+  ],
+  "fonte": "Poder360",
+  "categoria": "Custo de vida",
+  "publico": [
+   "CLT",
+   "Autônomos",
+   "Aposentados",
+   "Jovens"
+  ],
+  "dor": "aumento na conta de luz impactando o orçamento familiar",
+  "angulo": "Com os custos de energia aumentando, é mais arriscado depender apenas do salário. Aprender sobre o mercado financeiro pode ajudar a conquistar novos rendimentos.",
+  "gancho": "Receita de *R$ 48 bilhões* a mais na sua",
+  "ideias": [
+   "Como o custo da energia elétrica afeta seu bolso?",
+   "Entenda o aumento da conta de luz em 2027!",
+   "Como a CDE e o ECR impactam seus gastos?"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels"
+  ],
+  "cena": "imposto",
+  "potencial": 4,
+  "status": "nova",
+  "coletadoEm": "2026-12-16T19:51:02-03:00",
+  "url": "https://www.poder360.com.br/poder-energia/politicas-para-setor-eletrico-custarao-r-48-bi-aos-consumidores-em-2027/",
+  "publicadoEm": "2026-12-16T19:18:51-03:00",
+  "data": "2026-12-16",
+  "id": "2026-12-16-trader-22"
+ },
+ {
+  "segmento": "trader",
+  "titulo": "Fim da escala 6x1 e seus impactos financeiros",
+  "resumo": "A transição da escala 6x1 para 5x2 pode provocar a redução de vale-transporte e alimentação. Entenda como isso afeta o seu bolso e os benefícios recebidos.",
+  "fatos": [
+   "A mudança para a escala 5x2 resulta em um dia a menos de trabalho semanal.",
+   "Os trabalhadores terão redução nos valores do vale-transporte e do vale-alimentação.",
+   "Embora não haja corte no salário, os auxílios são proporcionais aos dias trabalhados.",
+   "O novo modelo de trabalho visa oferecer um dia extra de descanso.",
+   "Essa mudança gera impacto financeiro direto nos benefícios pagos pelas empresas."
+  ],
+  "explicacao": [
+   "Ao adotar o modelo 5x2, muitos trabalhadores conquistam um dia extra de descanso, mas perdem parte do valor dos auxílios.",
+   "A legislação protege apenas o salário contra cortes, não se aplicando aos benefícios de transporte e alimentação.",
+   "Na prática, com um dia a menos de trabalho, os valores de vale-transporte e alimentação diminuem proporcionalmente."
+  ],
+  "materia": "Legislação proíbe corte no salário com o modelo 5x2, mas benefícios são calculados conforme os dias trabalhados Os trabalhadores brasileiros que passam da escala 6x1 para o modelo 5x2 terão redução nos valores do vale-transporte e do vale-alimentação ou refeição. Embora a legislação proíba o corte no salário, os auxílios são pagos proporcionalmente aos dias efetivamente trabalhados, conforme explicou o jornalista Pedro Campos no Jornal Gente. Com a entrada em vigor da escala 5x2 no Brasil, muitos profissionais comemoraram a conquista de um dia extra de descanso sem perda salarial. A mudança na rotina semanal, porém, provoca um impacto direto no cálculo dos benefícios pagos pelas empresas. Na prática, o trabalhador que cumpria seis dias de expediente por semana e passa a atuar em cinco terá um dia a menos contabilizado no pagamento dos auxílios . Como a folga adicional elimina o deslocamento e a refeição ligados ao serviço, o valor total depositado diminui ao fim do mês. Durante o programa Jornal Gente, o jornalista Pedro Campos detalhou que a legislação protege apenas o salário contra cortes na transição de escala. Segundo ele, o mesmo critério não se aplica aos auxílios de transporte e alimentação. \"Não pode ter redução de salário, mas uma coisa que ninguém te contou é que vai ter redução de auxílio-alimentação e do vale-transporte. O dia que você não for trabalhar, a empresa não vai pagar esse dia, o empregador não é obrigado\", afirmou o jornalista. Campos destacou ainda que a regra de pagamento considera exclusivamente os dias de atividade do funcionário. \"Os dias contabilizados para esse tipo de benefício são os dias trabalhados. Se você vai trabalhar um dia a menos, vai ter menos dinheiro no seu vale-transporte e no seu vale-alimentação\", completou. Além de esclarecer o impacto financeiro nos benefícios dos trabalhadores, Pedro Campos criticou a motivação por trás da adoção do novo modelo de trabalho no país . Na avaliação do jornalista, a mudança de escala tem um \"objetivo claramente eleitoral para fazer média com a população\".",
+  "numeros": [
+   {
+    "valor": "5x2",
+    "rotulo": "modelo de trabalho"
+   }
+  ],
+  "fonte": "Band",
+  "categoria": "Trabalho",
+  "publico": [
+   "CLT",
+   "Autônomos",
+   "Profissionais liberais"
+  ],
+  "dor": "redução nos benefícios pode apertar o bolso",
+  "angulo": "Aprender sobre o mercado financeiro pode ajudar a diversificar sua renda e compensar essas perdas financeiras.",
+  "gancho": "Impactos da *escala 5x2* no seu bolso",
+  "ideias": [
+   "Como a nova escala afeta seus benefícios?",
+   "Entenda a mudança para a escala 5x2.",
+   "O que a transição 6x1 para 5x2 significa financeiramente?"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels"
+  ],
+  "cena": "funil",
+  "potencial": 5,
+  "status": "nova",
+  "coletadoEm": "2026-12-16T19:51:02-03:00",
+  "url": "https://www.band.com.br/economia/fim-da-escala-6x1-pode-reduzir-vales-transporte-e-alimentacao-entenda",
+  "publicadoEm": "2026-12-16T18:25:50-03:00",
+  "data": "2026-12-16",
+  "id": "2026-12-16-trader-21"
  },
  {
   "segmento": "trader",
