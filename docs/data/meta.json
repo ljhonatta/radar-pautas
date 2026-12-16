@@ -1,36 +1,16 @@
 {
  "trader": {
-  "ultimaColeta": "2026-12-16T06:39:04-03:00",
-  "novas": 5,
-  "atualizadas": 0,
-  "status": "ok",
-  "mensagem": "5 pauta(s) nova(s): Mudança na jornada de trabalho: impactos no bolso; Mudança na jornada de trabalho: o que você precisa saber; A inflação impacta seu bolso e negócios.",
-  "falhas": [],
-  "manual": false,
-  "historico": [
-   "2026-12-16T06:39:04-03:00",
-   "2026-12-16T04:35:53-03:00",
-   "2026-12-16T01:34:36-03:00",
-   "2026-12-15T12:49:54-03:00",
-   "2026-12-15T09:23:40-03:00",
-   "2026-12-15T04:08:49-03:00",
-   "2026-12-14T06:44:21-03:00",
-   "2026-12-14T02:59:50-03:00",
-   "2026-12-13T22:25:22-03:00",
-   "2026-12-13T06:20:07-03:00",
-   "2026-12-13T03:11:02-03:00",
-   "2026-12-12T22:38:14-03:00"
-  ]
- },
- "vpr": {
-  "ultimaColeta": "2026-12-16T06:39:04-03:00",
+  "ultimaColeta": "2026-12-16T16:42:02-03:00",
   "novas": 4,
   "atualizadas": 0,
   "status": "ok",
-  "mensagem": "4 pauta(s) nova(s): Como o 'imposto do pecado' muda suas vendas; A importância da busca interna nos e-commerces; Varejo registra recuo de 2,9% em novembro.",
-  "falhas": [],
+  "mensagem": "4 pauta(s) nova(s): Fim da escala 6x1: o que muda para o trabalhador; Mudanças na escala de trabalho e o impacto nas férias; 5x2: novos desafios para pequenos empresários.",
+  "falhas": [
+   "Google Notícias 'reforma tributária empresas' (HTTPError)"
+  ],
   "manual": false,
   "historico": [
+   "2026-12-16T16:42:02-03:00",
    "2026-12-16T06:39:04-03:00",
    "2026-12-16T04:35:53-03:00",
    "2026-12-16T01:34:36-03:00",
@@ -41,8 +21,30 @@
    "2026-12-14T02:59:50-03:00",
    "2026-12-13T22:25:22-03:00",
    "2026-12-13T06:20:07-03:00",
-   "2026-12-13T03:11:02-03:00",
-   "2026-12-12T22:38:14-03:00"
+   "2026-12-13T03:11:02-03:00"
+  ]
+ },
+ "vpr": {
+  "ultimaColeta": "2026-12-16T16:42:02-03:00",
+  "novas": 8,
+  "atualizadas": 0,
+  "status": "ok",
+  "mensagem": "8 pauta(s) nova(s): Fim da escala 6x1: impacto no custo salarial; Imposto sobre herança vai dobrar; planeje-se agora!; Novo imposto para big techs afeta seus negócios.",
+  "falhas": [],
+  "manual": false,
+  "historico": [
+   "2026-12-16T16:42:02-03:00",
+   "2026-12-16T06:39:04-03:00",
+   "2026-12-16T04:35:53-03:00",
+   "2026-12-16T01:34:36-03:00",
+   "2026-12-15T12:49:54-03:00",
+   "2026-12-15T09:23:40-03:00",
+   "2026-12-15T04:08:49-03:00",
+   "2026-12-14T06:44:21-03:00",
+   "2026-12-14T02:59:50-03:00",
+   "2026-12-13T22:25:22-03:00",
+   "2026-12-13T06:20:07-03:00",
+   "2026-12-13T03:11:02-03:00"
   ]
  }
 }

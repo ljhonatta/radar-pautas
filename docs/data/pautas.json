@@ -1,6 +1,467 @@
 [
  {
   "segmento": "vpr",
+  "titulo": "Vendas nas redes sociais: como evitar problemas?",
+  "resumo": "O crescimento das vendas online exige cuidados com organização e segurança. Sem processos definidos, pequenos empreendedores podem enfrentar sérios problemas financeiros e de atendimento.",
+  "fatos": [
+   "81% das empresas brasileiras que venderam pela internet utilizaram aplicativos de mensagens.",
+   "42% desses negócios usaram redes sociais como canal de vendas.",
+   "49% dos consumidores realizaram compras em redes sociais nos últimos 12 meses.",
+   "35% citam praticidade como motivo para escolher compras online.",
+   "O Código de Defesa do Consumidor garante direito de arrependimento em até sete dias."
+  ],
+  "explicacao": [
+   "As redes sociais se tornaram uma vitrine acessível, mas cuidado é necessário.",
+   "A informalidade pode gerar vulnerabilidades, dificultando a gestão financeira.",
+   "Usar links de pagamento online pode ajudar a registrar operações de forma organizada."
+  ],
+  "materia": "A formalização dos pagamentos, o registro dos pedidos e a proteção dos dados ajudam a evitar golpes e problemas nas transações comerciais digitais As vendas pelas redes sociais ganharam espaço entre os pequenos negócios brasileiros e ampliaram as possibilidades de comercialização sem a necessidade de uma loja física. Segundo a pesquisa TIC Empresas 2024, realizada pelo Centro Regional de Estudos para o Desenvolvimento da Sociedade da Informação (Cetic.br), 81% das empresas brasileiras que venderam pela internet utilizaram aplicativos de mensagens, como WhatsApp e chats do Facebook. As redes sociais também apareceram como canal de vendas para 42% desses negócios. O comportamento dos consumidores acompanha essa mudança. Uma pesquisa da Confederação Nacional de Dirigentes Lojistas (CNDL) e do SPC Brasil, identificou 49% dos consumidores com compras feitas pelo Facebook, Instagram, YouTube, WhatsApp ou TikTok nos 12 meses anteriores. A praticidade e a rapidez foram apontadas por 35% dos entrevistados como motivos para escolher esses canais. Os preços e as ofertas também influenciaram a decisão de 31% dos participantes. A facilidade de anunciar produtos, conversar com clientes e negociar pedidos também exige cuidados com a organização das vendas. A ausência de processos definidos pode provocar erros de cobrança, perda de informações, conflitos sobre entregas e dificuldades na identificação de pagamentos. O empreendedor precisa manter registros das negociações, informar as condições de compra e proteger os dados recebidos durante o atendimento. A Agência Nacional de Proteção de Dados (ANPD) disponibiliza orientações específicas sobre segurança da informação destinadas aos agentes de tratamento de pequeno porte. O crescimento das vendas pelas redes sociais exige atenção à etapa de recebimento. Muitos pequenos empreendedores começam a comercializar produtos por meio de conversas privadas, publicações e grupos de mensagens. Esse formato facilita o contato com o público, mas pode dificultar o acompanhamento financeiro quando o vendedor não registra os pedidos e as transações de maneira organizada. A Diretora Geral de Pagamentos da Vindi, Monisi Costa, aponta a informalidade como um dos principais desafios enfrentados pelos pequenos negócios nesse ambiente. \"As redes sociais abriram uma vitrine acessível para milhões de pequenos empreendedores, mas a informalidade que facilita a entrada também cria vulnerabilidades operacionais. O maior desafio não é vender, mas sim, transformar a venda em recebimento comprovável e rastreável.\" A falta de controle pode deixar o empreendedor sem informações sobre pagamentos concluídos, cobranças pendentes e transações contestadas. Monisi explica como a ausência de registros afeta a gestão financeira. \"Quando a cobrança é feita por mensagem, sem registro estruturado, o empreendedor perde visibilidade sobre o que foi pago, o que está pendente e o que eventualmente caiu em disputa.\" Uma alternativa é utilizar um link de pagamento online , que permite encaminhar uma cobrança ao cliente durante a negociação e manter um registro da operação. A escolha dos meios de recebimento também influencia a organização do negócio. Uma plataforma de pagamento online pode reunir informações sobre cobranças, confirmações e histórico de transações, reduzindo a dependência de anotações dispersas em conversas. Monisi recomenda o uso de serviços capazes de registrar as operações e facilitar a consulta dos pagamentos. \"Usar um link de pagamento online gerado por uma plataforma de pagamento online certificada resolve esse problema, fazendo com que cada transação tenha registro, confirmação automática e histórico consultável, o que facilita o controle e a gestão, além de proteger tanto o vendedor quanto o comprador em caso de contestação.\" A segurança também depende da postura do comprador antes de concluir uma negociação. Perfis com poucas informações, ausência de avaliações e ofertas muito abaixo dos preços praticados no mercado p",
+  "numeros": [
+   {
+    "valor": "42",
+    "rotulo": "vendas nas redes sociais"
+   },
+   {
+    "valor": "49",
+    "rotulo": "consumidores que compraram em redes"
+   }
+  ],
+  "fonte": "Cartão de Visita News",
+  "categoria": "Varejo",
+  "publico": [
+   "Empresários",
+   "Comércio local",
+   "Prestadores de serviço"
+  ],
+  "dor": "perda de controle financeiro e vulnerabilidades nas vendas",
+  "angulo": "Essa necessidade de organização e segurança nas vendas online mostra como o marketing digital e a automação são essenciais para garantir um bom fluxo de caixa e satisfação do cliente.",
+  "gancho": "Crescimento das *vendas nas redes sociais*",
+  "ideias": [
+   "Cuidado com vendas informais!",
+   "Segurança nas transações digitais",
+   "Como evitar problemas nas vendas online"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "funil",
+  "potencial": 3,
+  "status": "nova",
+  "coletadoEm": "2026-12-16T16:42:02-03:00",
+  "url": "https://cartaodevisita.r7.com/conteudo/63832/vendas-pelas-redes-sociais-crescem-como-alternativa-para-empreendedores-veja-os-cuidados",
+  "publicadoEm": "2026-12-16T15:48:57-03:00",
+  "data": "2026-12-16",
+  "id": "2026-12-16-vpr-23"
+ },
+ {
+  "segmento": "vpr",
+  "titulo": "O impacto do TikTok Shop no e-commerce brasileiro",
+  "resumo": "O TikTok Shop agora é uma potência no e-commerce, movimentando R$ 1,58 bilhão. Empresários precisam se adaptar a esse novo cenário para não ficarem para trás.",
+  "fatos": [
+   "O TikTok Shop movimentou cerca de R$ 1,58 bilhão em junho de 2026.",
+   "Quando chegou ao Brasil em maio de 2025, a plataforma registrava R$ 5 milhões em vendas mensais.",
+   "O crescimento das vendas foi de quase 300 vezes em pouco mais de um ano.",
+   "Cerca de 60% das vendas ocorrem pela vitrine do aplicativo.",
+   "Vídeos e transmissões ao vivo representam aproximadamente 20% das vendas cada.",
+   "53% dos líderes de marketing consideram redes sociais o principal canal de descoberta de marcas em 2027.",
+   "85% dos consumidores aceitam que IA compare preços, mas apenas 7% permitiriam compras sem autorização."
+  ],
+  "explicacao": [
+   "A ascensão do TikTok Shop reflete uma transformação no comércio eletrônico brasileiro, que agora se baseia na 'compra por descoberta'.",
+   "Essa dinâmica exige que os lojistas tenham uma estrutura robusta para lidar com o aumento súbito de demanda.",
+   "A confiança nas recomendações de influenciadores e a eficácia das transmissões ao vivo são fatores cruciais para as vendas.",
+   "A inteligência artificial está se tornando uma ferramenta fundamental, e as marcas devem considerar sua integração em suas estratégias de marketing."
+  ],
+  "materia": "US$ 200 milhões em chips da Nvidia são encontrados em caminhões roubados na Califórnia Trump diz a Xi que os EUA estão dispostos a exportar mais chips para a China, segundo Xinhua Anthropic, OpenAI, Meta, SpaceX e Alphabet são processadas por quatro estados devido a preocupações com segurança Fontes dizem que Huang, da Nvidia, admitiu ter tido casos com mais estrangeiras Trump afirma ter conversado com Xi sobre as alegações contra o CEO da Nvidia, Jensen Huang Publicado 16/12/2026 • 13:55 | Atualizado há 3 horas No quadro de tecnologia e inovação, o colunista Igor Lopes analisou como as redes sociais estão transformando o comércio eletrônico brasileiro. Plataformas como TikTok e Kwai deixaram de ser apenas ambientes de entretenimento e passaram a funcionar como vitrines de produtos, permitindo que os consumidores comprem sem sair dos aplicativos. Leia também: Acordo de US$ 300 milhões do TikTok teria financiado obras de Trump, diz jornal O TikTok Shop movimentou cerca de R$ 1,58 bilhão em junho de 2026, segundo estimativas compiladas pelo BTG. Quando chegou ao Brasil, em maio de 2025, a plataforma registrava aproximadamente R$ 5 milhões em vendas mensais. O crescimento foi de quase 300 vezes em pouco mais de um ano. Um dos motivos é a chamada compra por descoberta: em vez de procurar um produto, o consumidor encontra ofertas enquanto navega pelo feed. Vídeos que mostram pessoas utilizando roupas, cosméticos e utensílios também ajudam a demonstrar os produtos e influenciar a decisão de compra. A confiança nos criadores de conteúdo é outro fator importante. Uma pesquisa da agência Summit aponta que 76% dos líderes de marketing consideram a relação de confiança entre influenciadores e seguidores na escolha de parceiros comerciais. Apenas 19% priorizam o número de seguidores. As transmissões ao vivo também ganharam espaço. No TikTok Shop, cerca de 60% das vendas acontecem pela vitrine do aplicativo, enquanto vídeos e lives representam aproximadamente 20% cada, segundo estimativas do BTG. Siga o Times | CNBC no Google e receba as principais notícias do Brasil e do Mundo. Apesar das oportunidades, o modelo exige estrutura dos lojistas. Pequenos vendedores podem enfrentar problemas com estoque, embalagens e entregas quando uma publicação viraliza e gera mais pedidos do que conseguem atender. A inteligência artificial também deve influenciar o futuro do comércio. Uma pesquisa da Summit mostra que 53% dos líderes de marketing consideram as buscas dentro das redes sociais o principal canal de descoberta de marcas em 2027. Já os consumidores ainda demonstram cautela com compras realizadas por agentes de IA. Segundo dados da Visa apresentados por Igor Lopes, 85% aceitam que a tecnologia compare preços, mas apenas 7% permitiriam que ela finalizasse uma compra sem autorização. Nesse cenário, as marcas também precisam investir no GEO, estratégia que busca aumentar a presença de empresas e produtos nas respostas de ferramentas de inteligência artificial. 🔷 Canal 562 ClaroTV+ | Canal 562 Sky | Canal 592 Vivo | Canal 187 Oi | Operadoras regionais 🔷 ONLINE: www.timesbrasil.com.br | YouTube 🔷 FAST Channels: Samsung TV Plus, LG Channels, TCL Channels, Pluto TV, Roku, Zapping | Novos Streamings Siga o Times Brasil - Licenciado Exclusivo CNBC no Anthropic, OpenAI, Meta, SpaceX e Alphabet são processadas por quatro estados devido a preocupações com segurança BC informa vazamento de dados de chaves Pix em sistema do MP do Paraná Coreia do Norte volta a lançar míssil balístico em direção ao mar OpenAI lança Skydive, IA que controla computadores por comandos de voz Incêndio na 25 de Março é extinto após quase 50 horas de combate ao fogo em São Paulo",
+  "numeros": [
+   {
+    "valor": "300 vezes",
+    "rotulo": "crescimento de vendas no TikTok Shop"
+   },
+   {
+    "valor": "60%",
+    "rotulo": "vendas pela vitrine do aplicativo"
+   },
+   {
+    "valor": "20%",
+    "rotulo": "vendas via vídeos e lives"
+   }
+  ],
+  "fonte": "Times Brasil | CNBC",
+  "categoria": "Leis e economia",
+  "publico": [
+   "Empresários",
+   "Comércio local",
+   "Prestadores de serviço"
+  ],
+  "dor": "Ficar para trás em um mercado em rápida transformação",
+  "angulo": "A ascensão do TikTok Shop é um alerta. Empresários precisam urgentemente de estratégias eficazes em marketing digital para se destacar.",
+  "gancho": "*TikTok Shop*: Revolução no e-commerce brasileiro",
+  "ideias": [
+   "Como se adaptar ao TikTok Shop?",
+   "A nova era da compra por descoberta",
+   "Por que seu negócio precisa estar no TikTok?"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels"
+  ],
+  "cena": "celular",
+  "potencial": 3,
+  "status": "nova",
+  "coletadoEm": "2026-12-16T16:42:02-03:00",
+  "url": "https://timesbrasil.com.br/brasil/tiktok-shop-movimenta-r-158-bilhao-por-mes-e-ganha-espaco-no-e-commerce-brasileiro/",
+  "publicadoEm": "2026-12-16T13:55:00-03:00",
+  "data": "2026-12-16",
+  "id": "2026-12-16-vpr-22"
+ },
+ {
+  "segmento": "vpr",
+  "titulo": "Queda de vendas no varejo impacta negócios em 2026",
+  "resumo": "As vendas do comércio varejista caíram 2,9% em novembro em relação a outubro, a maior queda em quase dois anos. Essa situação gera um desafio significativo para empresários.",
+  "fatos": [
+   "As vendas do comércio varejista caíram 2,9% em novembro comparado a outubro.",
+   "Essa é a queda mais intensa desde dezembro de 2024, mês da Black Friday.",
+   "Na comparação com novembro de 2025, houve um recuo de 1%, o primeiro negativo desde fevereiro.",
+   "A média trimestral caiu 2% após quatro meses seguidos de desaceleração.",
+   "Todos os oito segmentos do varejo tiveram queda, com hipermercados e supermercados caindo 6,2%."
+  ],
+  "explicacao": [
+   "A desaceleração nas vendas é reflexo da pressão sobre o orçamento das famílias, que limita até compras que não dependem de financiamento.",
+   "A criação de empregos formais está perdendo força, enquanto a renda comprometida com dívidas atingiu novos recordes.",
+   "Os juros altos e as expectativas de inflação pioraram, afetando o consumo e a capacidade de crédito dos consumidores."
+  ],
+  "materia": "Seja bem-vindo Estado de Goiás,16/12/2026 As vendas do comércio varejista brasileiro caíram 2,9% em novembro na comparação com outubro, segundo o Índice do Varejo Stone (IVS), informou o InfoMoney. Descontados os efeitos sazonais, foi a retração mensal mais intensa desde dezembro de 2024, justamente no mês da Black Friday. Na comparação com novembro de 2025, o índice recuou 1%, o primeiro resultado negativo nessa base desde fevereiro. A média trimestral, que compara os três últimos meses com os três anteriores, caiu 2% depois de quatro meses seguidos de desaceleração. Para Guilherme Freitas, economista e pesquisador da Stone, o resultado chama a atenção pela intensidade e pela abrangência da queda. Segundo ele, os segmentos sensíveis à renda tiveram a maior queda de sua série, sinal de que a pressão sobre o orçamento das famílias está limitando até compras que não dependem de financiamento. O economista avalia que o cenário ajuda a explicar o comportamento dos consumidores. Embora o mercado de trabalho ainda tenha indicadores historicamente favoráveis, a criação de empregos formais perdeu força e o comprometimento da renda das famílias com dívidas atingiu novo recorde. Os juros reais seguem em patamar restritivo e as expectativas de inflação pioraram. “Com menos espaço no orçamento e crédito ainda caro, o consumo tende a perder sustentação”, afirmou Freitas. Todos os segmentos recuaram Na comparação mensal, os oito segmentos tiveram queda. A maior foi a de hipermercados, supermercados, produtos alimentícios, bebidas e fumo (-6,2%), seguida por combustíveis e lubrificantes (-5,4%), tecidos, vestuário e calçados (-4,4%) e móveis e eletrodomésticos (-3,7%). Os segmentos mais sensíveis à renda caíram 5,6% no mês, enquanto os mais sensíveis ao crédito recuaram 1,6%. Na análise por estado, 23 das 27 unidades da federação tiveram retração. Entre os resultados positivos, o maior avanço foi o do Acre (15,6%), seguido por Amazonas (4,5%) e Sergipe (2,2%). As vendas do comércio varejista brasileiro caíram 2,9% em novembro na comparação com outubro, segundo o Índice do Varejo Stone (IVS), informou o InfoMoney. Descontados os efeitos sazonais, foi a retração mensal mais intensa desde dezembro de 2024, justamente no mês da Black Friday. Na comparação com novembro de 2025, o índice recuou 1%, o primeiro resultado negativo nessa base desde fevereiro. A média trimestral, que compara os três últimos meses com os três anteriores, caiu 2% depois de quatro meses seguidos de desaceleração. Para Guilherme Freitas, economista e pesquisador da Stone, o resultado chama a atenção pela intensidade e pela abrangência da queda. Segundo ele, os segmentos sensíveis à renda tiveram a maior queda de sua série, sinal de que a pressão sobre o orçamento das famílias está limitando até compras que não dependem de financiamento. O economista avalia que o cenário ajuda a explicar o comportamento dos consumidores. Embora o mercado de trabalho ainda tenha indicadores historicamente favoráveis, a criação de empregos formais perdeu força e o comprometimento da renda das famílias com dívidas atingiu novo recorde. Os juros reais seguem em patamar restritivo e as expectativas de inflação pioraram. “Com menos espaço no orçamento e crédito ainda caro, o consumo tende a perder sustentação”, afirmou Freitas. Na comparação mensal, os oito segmentos tiveram queda. A maior foi a de hipermercados, supermercados, produtos alimentícios, bebidas e fumo (-6,2%), seguida por combustíveis e lubrificantes (-5,4%), tecidos, vestuário e calçados (-4,4%) e móveis e eletrodomésticos (-3,7%). Os segmentos mais sensíveis à renda caíram 5,6% no mês, enquanto os mais sensíveis ao crédito recuaram 1,6%. Na análise por estado, 23 das 27 unidades da federação tiveram retração. Entre os resultados positivos, o maior avanço foi o do Acre (15,6%), seguido por Amazonas (4,5%) e Sergipe (2,2%). Tenha todas as novidades na palma da sua mão.",
+  "numeros": [
+   {
+    "valor": "2,9%",
+    "rotulo": "queda nas vendas em novembro"
+   },
+   {
+    "valor": "6,2%",
+    "rotulo": "maior queda em hipermercados e supermercados"
+   },
+   {
+    "valor": "1%",
+    "rotulo": "recuperação negativa em comparação anual"
+   }
+  ],
+  "fonte": "Goiás 246",
+  "categoria": "Varejo",
+  "publico": [
+   "Empresários",
+   "Comércio local",
+   "Restaurantes"
+  ],
+  "dor": "Receio de vendas em queda e redução no faturamento",
+  "angulo": "Com a venda em baixa, empresários devem investir em marketing e gestão digital para se diferenciar e sobreviver no mercado.",
+  "gancho": "*Queda de vendas* afeta seu negócio!",
+  "ideias": [
+   "Entenda a queda no varejo",
+   "Como o cenário econômico impacta seu comércio",
+   "A importância do marketing em tempos de crise"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "funil",
+  "potencial": 3,
+  "status": "nova",
+  "coletadoEm": "2026-12-16T16:42:02-03:00",
+  "url": "https://www.goias246.com.br/noticia/36121/economia-e-empresas/varejo-cai-2-9-em-novembro-mes-da-black-friday-e-tem-maior-queda-em-quase-dois-anos.html",
+  "publicadoEm": "2026-12-16T15:04:00-03:00",
+  "data": "2026-12-16",
+  "id": "2026-12-16-vpr-21"
+ },
+ {
+  "segmento": "vpr",
+  "titulo": "Queda nas vendas do varejo alerta empresários",
+  "resumo": "As vendas do varejo no Brasil caíram 2,9% em novembro, a maior retração mensal desde 2024, afetando diversos setores. Com a pressão no orçamento, empresários precisam se adaptar para sobreviver.",
+  "fatos": [
+   "As vendas do varejo brasileiro caíram 2,9% em novembro em relação a outubro.",
+   "Esta é a maior queda mensal desde dezembro de 2024.",
+   "Na comparação anual, a retração foi de 1%.",
+   "Supermercados, alimentação e bebidas tiveram uma queda de 6,2%.",
+   "Os setores sensíveis à renda recuaram 5,6%, enquanto setores dependentes de crédito tiveram queda de 1,6%."
+  ],
+  "explicacao": [
+   "A queda nas vendas reflete a pressão sobre o orçamento das famílias, que limita até compras que não exigem financiamento.",
+   "Todos os setores analisados enfrentaram queda, o que sugere um cenário difícil para o varejo.",
+   "Empresários precisam repensar suas estratégias de marketing e vendas para se adaptarem a essa nova realidade."
+  ],
+  "materia": "As vendas do varejo brasileiro recuaram 2,9% em novembro ante outubro, a maior queda mensal desde dezembro de 2024, segundo pesquisa da Stone divulgada nesta quarta-feira (16). Na comparação anual, houve retração de 1%. Todos os oito segmentos analisados registraram queda mensal , com destaque para supermercados, alimentos e bebidas (-6,2%), combustíveis e lubrificantes (-5,4%) e vestuário e calçados (-4,4%). Os setores mais sensíveis à renda recuaram 5,6% , enquanto aqueles dependentes de crédito registraram queda de 1,6%. Segundo a Stone, a pressão sobre o orçamento das famílias tem limitado até compras que dispensam financiamento. A Azul anunciou, nesta quarta-feira (16), um acordo de interline com Air France e KLM, permitindo que passageiros combinem voos entre a Europa e o Brasil com conexões operadas pela companhia brasileira em uma única passagem. A parceria contemplará 20 destinos, sendo 19 no Brasil e um no Uruguai, com conexões pelos aeroportos de Guarulhos, Fortaleza, Salvador e Galeão, no Rio de Janeiro. O Banco Central (BC) informou, nesta quarta-feira (16), um incidente de segurança envolvendo dados pessoais vinculados a chaves Pix, decorrente de acessos indevidos ao sistema do Ministério Público do Paraná. Segundo a autarquia, apenas informações cadastrais foram expostas, sem comprometimento de senhas, saldos, movimentações financeiras ou outros dados protegidos por sigilo bancário. A Agência Nacional do Petróleo, Gás Natural e Biocombustíveis (ANP) aprovou, nesta quarta-feira (16), a regulamentação do Programa Nacional de Combustível Sustentável de Aviação (ProBioQAV). A partir de 2027, as companhias aéreas deverão reduzir em 1% as emissões anuais de gases de efeito estufa em voos domésticos com o uso de combustível sustentável. A meta aumentará progressivamente até atingir 10% em 2037. O Fundo Monetário Internacional (FMI) aprovou, nesta terça-feira (15), a liberação imediata de US$ 900 milhões (R$ 5,2 bilhões) à Argentina, como parte do acordo de crédito de US$ 20 bilhões firmado em abril de 2025. A instituição destacou que o governo de Javier Milei superou a meta de acumulação de reservas internacionais e manteve o processo de desaceleração da inflação. O FMI também concedeu uma dispensa pelo descumprimento da meta de resultado fiscal primário. O presidente em exercício, Geraldo Alckmin (PSB), sancionou, nesta terça-feira (15), sem vetos, a Lei nº 15.588, que integra o pacote de ajuste fiscal do governo federal e estabelece novas medidas de arrecadação. O texto institui a Cide-Digital, com alíquota de 5% sobre a receita bruta das big techs com faturamento mundial de pelo menos 750 milhões de euros e receita mínima de R$ 100 milhões no Brasil nas atividades abrangidas pela lei.",
+  "numeros": [
+   {
+    "valor": "2,9",
+    "rotulo": "queda nas vendas do varejo"
+   }
+  ],
+  "fonte": "Vero Notícias",
+  "categoria": "Varejo",
+  "publico": [
+   "Empresários",
+   "Comércio local"
+  ],
+  "dor": "Receitas em queda e dificuldade de vendas no varejo",
+  "angulo": "A queda nas vendas mostra a necessidade de um marketing mais agressivo e planejamento estratégico, onde a VPR Vision Prime pode ajudar.",
+  "gancho": "Como a *queda nas vendas* impacta seu negócio?",
+  "ideias": [
+   "Retração no varejo: o que você pode fazer?",
+   "Como o marketing pode ajudar seu negócio na crise",
+   "5 dicas para vendas no varejo na baixa"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "queda",
+  "potencial": 3,
+  "status": "nova",
+  "coletadoEm": "2026-12-16T16:42:02-03:00",
+  "url": "https://veronoticias.com/economia/vendas-do-varejo-caem-29-em-novembro-maior-retracao-mensal-desde-2024/",
+  "publicadoEm": "2026-12-16T15:33:47-03:00",
+  "data": "2026-12-16",
+  "id": "2026-12-16-vpr-20"
+ },
+ {
+  "segmento": "vpr",
+  "titulo": "Como o Sebrae impulsiona o crédito para pequenos empresários",
+  "resumo": "O Sebrae já concedeu mais de R$ 18 bilhões em crédito para micro e pequenas empresas em quatro anos. Isso transforma o cenário do empreendedorismo no Brasil e mostra a importância do crédito nesse setor.",
+  "fatos": [
+   "O crédito garantido pelo Sebrae ultrapassou R$ 18 bilhões em quatro anos.",
+   "80% das micro e pequenas empresas não tinham acesso a crédito antes dessa iniciativa.",
+   "A estratégia incluiu novos fundos garantidores, parcerias com instituições financeiras e apoio específico para mulheres empreendedoras.",
+   "O número de pequenos negócios cresceu de 2,5 milhões em 2006 para 25 milhões em 2026.",
+   "O Sebrae registrou um aumento de atendimentos de 22 milhões em 2022 para 70 milhões em 2026."
+  ],
+  "explicacao": [
+   "Acesso a crédito é crucial para o desenvolvimento das micro e pequenas empresas, permitindo que antecipem investimentos e aumentem suas operações.",
+   "A estratégia do Sebrae é focada em garantir operações financeiras, facilitando o acesso ao crédito para aqueles que não têm garantia suficiente para os empréstimos tradicionais.",
+   "Com o crescimento do número de MEIs e pequenas empresas, o Sebrae potencializa a inclusão financeira e o empreendedorismo, transformando vidas e contribuindo para a economia brasileira."
+  ],
+  "materia": "O volume de crédito concedido para micro e pequenas empresas com aval do Sebrae ultrapassa a soma de R$ 18 bilhões em quatro anos com o uso dos fundos garantidores do Sebrae, como o Fundo de Aval às Micro e Pequenas Empresas (Fampe). O presidente do Sebrae, Décio Lima, atribui esse resultado à estratégia da instituição de crédito orientado e assistido , que virou referência internacional como exemplo de humanização do financiamento aos pequenos negócios. “O retrato do Brasil é que dois terços da economia são crédito e 80% das micro e pequenas empresas não tinham acesso a ele”, afirma. “O crédito é fundamental para antecipar os investimentos e garantir os processos de inclusão para a pequena economia”, acrescenta. A estratégia do Sebrae para a expansão do crédito concedido a pequenos negócios se baseou em quatro eixos: Criação de novos fundos garantidores, como Fundo Garantidor FG BNDES-Sebrae e Fampe Microcrédito; Fortalecimento com os sistemas cooperativos (Sicoob, Sicredi e Cresol) e com os bancos de desenvolvimento de atuação regional/estadual (Banco do Nordeste, Banco de Desenvolvimento de Minas Gerais, agências de fomento); Articulação com instituições financeiras de grande porte (Bradesco, Itaú, Banco BTG Pactual) e com os bancos digitais (Stone, Mercado Pago, Ifood Pago, Nubank); Criação de uma estratégia de garantia para as mulheres empreendedoras (Fampe Mulheres), com garantia de 100% da operação junto aos bancos credenciados.com uso dos fundos garantidores do Sebrae. O Sebrae não concede empréstimos diretamente: oferece garantia complementar a operações contratadas junto a instituições financeiras parceiras. O mecanismo ajuda empreendedores que têm dificuldade para apresentar as garantias exigidas pelos bancos para acessar financiamentos. Mutirão Acredita percorreu as principais cidades do país | Foto: Larissa Carvalho. Expansão do empreendedorismo O avanço do crédito ocorre em um cenário de expansão do empreendedorismo. Em 2006, ano de criação da Lei Geral da Micro e Pequena Empresa, o país contava com 2,5 milhões de pequenos negócios. No ano em que se comemoram as duas décadas da Lei Geral, o número de microempreendedores individuais (MEI), micro e pequenas empresas (MPE) escalou para 25 milhões. O fortalecimento do empreendedorismo, segundo Décio Lima, é resultado de medidas como a criação do MEI em 2008. “Essa iniciativa, já no segundo mandato do presidente Lula, como desdobramento desse marco legal, foi especialmente revolucionária. Deu a milhões de brasileiros a possibilidade de ter o seu CNPJ, contribuir para a Previdência, emitir notas fiscais e construir seu próprio caminho de autonomia econômica”, comenta Décio. “Os pequenos negócios respondem por mais da metade dos empregos com carteira assinada e mais de 96% das empresas no Brasil. Falar do desenvolvimento sem colocar a micro e pequena empresa no centro da estratégia é desconsiderar esta potência que transforma a vida de milhões de brasileiros, que distribui renda, que retirou grande parte da população brasileira do mapa da fome e da miséria”, destaca o presidente do Sebrae. Apoio aos empreendedores Acompanhando a expansão do empreendedorismo, o Sebrae registra um número recorde de atendimentos a pessoas que querem abrir uma empresa ou já têm um negócio. A instituição passou de 22 milhões de atendimentos, em 2022, para mais de 70 milhões em 2026, um aumento de mais de 200%. Além de facilitar o acesso ao crédito, o Sebrae oferece informações, orientação e capacitações para ajudar os empreendedores sobre reorganização de equipes diante da escala 5×2 e reforma tributária, incluindo a atualização dos sistemas de emissão de notas fiscais e a avaliação dos impactos das novas regras. Página especial sobre Reforma Tributária Simulador da Reforma Tributária E-book “Reforma Tributária e os pequenos negócios” Agendamento de consultoria da CNR Curso online “Reforma Tributária” , desenvolvido pelo Sebrae/RJ Além desses materiais, o Sebrae dispõe também de suporte dire",
+  "numeros": [
+   {
+    "valor": "18 bilhões",
+    "rotulo": "crédito concedido pelo Sebrae"
+   },
+   {
+    "valor": "25 milhões",
+    "rotulo": "pequenos negócios totais em 2026"
+   },
+   {
+    "valor": "70 milhões",
+    "rotulo": "atendimentos do Sebrae até 2026"
+   }
+  ],
+  "fonte": "Agência Sebrae",
+  "categoria": "Leis e economia",
+  "publico": [
+   "Empresários",
+   "Comércio local",
+   "Prestadores de serviço",
+   "Profissionais liberais"
+  ],
+  "dor": "falta de crédito e apoio para pequenos negócios",
+  "angulo": "Com a expansão do crédito, é fundamental que empresários contem com estratégias de marketing eficazes para se destacar e aproveitar essas oportunidades de crescimento.",
+  "gancho": "Descubra como *o crédito transforma pequenas empresas*!",
+  "ideias": [
+   "Como o crédito potencializa o seu negócio?",
+   "Seu negócio está pronto para aproveitar as oportunidades de crédito?",
+   "A importância do apoio financeiro para micro e pequenas empresas"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "alta",
+  "potencial": 4,
+  "status": "nova",
+  "coletadoEm": "2026-12-16T16:42:02-03:00",
+  "url": "https://agenciasebrae.com.br/cultura-empreendedora/credito-garantido-pelo-sebrae-ultrapassa-r-18-bilhoes-em-quatro-anos/",
+  "publicadoEm": "2026-12-16T09:54:22-03:00",
+  "data": "2026-12-16",
+  "id": "2026-12-16-vpr-19"
+ },
+ {
+  "segmento": "vpr",
+  "titulo": "Novo imposto para big techs afeta seus negócios",
+  "resumo": "O governo sancionou a Cide-Digital, que começa a valer em abril de 2027, impactando as receitas de serviços digitais. Entenda como isso pode afetar seus preços.",
+  "fatos": [
+   "A Cide-Digital foi sancionada em 15 de novembro de 2023 pelo presidente em exercício, Geraldo Alckmin.",
+   "A alíquota será de 5% sobre a receita bruta mensal de plataformas que atingem faturamento global de pelo menos 750 milhões de euros.",
+   "Empresas precisarão ter receita de pelo menos R$ 100 milhões em atividades tributáveis no Brasil.",
+   "A cobrança começará em 1º de abril de 2027 e é parte de um pacote de ajuste fiscal do governo.",
+   "A expectativa é arrecadar R$ 7 bilhões em 2027, que serão destinados a várias iniciativas de proteção e fiscalização na internet."
+  ],
+  "explicacao": [
+   "A criação da Cide-Digital visa aumentar a arrecadação fiscal, afetando empresas de tecnologia e marketplaces.",
+   "Com a nova alíquota, o custo pode ser repassado aos vendedores e, consequentemente, ao consumidor final.",
+   "Empresas menores podem enfrentar dificuldades financeiras para arcar com esses novos custos, impactando a competitividade."
+  ],
+  "materia": "Projeto foi criticado por entidades do setor de tecnologia (ilustração: Vitor Pádua/Tecnoblog) Resumo IA A alíquota é de 5% sobre a receita bruta mensal dos serviços abrangidos pela lei. A cobrança exige faturamento global de pelo menos 750 milhões de euros, cerca de R$ 4,6 bilhões na cotação atual, e receita de ao menos R$ 100 milhões com as atividades tributáveis ligadas ao Brasil. Em marketplaces e outros serviços de intermediação, a contribuição incide sobre a remuneração da plataforma, como a comissão cobrada do vendedor. Gerado com IA e revisado pela redação O presidente em exercício, Geraldo Alckmin, sancionou sem vetos a lei que cria a Cide-Digital, contribuição federal sobre receitas de grandes plataformas com serviços como publicidade e intermediação de vendas. A sanção aconteceu na terça-feira (15), e o texto saiu no Diário Oficial da União nesta quarta-feira (16). A cobrança começa em 1º de abril de 2027. A Lei nº 15.588/2026 faz parte do pacote de ajuste fiscal do governo federal. O Executivo estima arrecadar R$ 7 bilhões com a contribuição em 2027. Entre os destinos previstos para os recursos estão a proteção de crianças e adolescentes na internet, a fiscalização do uso de dados pessoais, o combate a golpes digitais e o apoio ao jornalismo. Quem vai pagar a Cide-Digital? A empresa ou o grupo econômico precisa cumprir dois critérios de receita bruta no ano anterior. O faturamento global deve ser de pelo menos 750 milhões de euros, cerca de R$ 4,65 bilhões pela cotação de 15 de dezembro. Já a receita com serviços digitais tributáveis ligados ao Brasil deve chegar a pelo menos R$ 100 milhões. A regra vale para companhias brasileiras e estrangeiras. Caberá à Receita Federal divulgar a lista das empresas enquadradas. A alíquota de 5% afeta receitas de anúncios exibidos a usuários no Brasil e da exploração comercial de dados de pessoas ou empresas localizadas no país. Na intermediação de vendas ou serviços, a cobrança se aplica quando, ao menos, uma das partes está no Brasil. A lei inclui, entre as atividades de intermediação, a operação de marketplaces e lojas de aplicativos. O texto exclui a venda direta de bens e serviços pelo próprio fornecedor, como a de um varejista que vende pela internet produtos do seu estoque. Também prevê exceções para serviços de telecomunicações e para o fornecimento de conteúdo digital licenciado. A alíquota poderá ser reduzida em até 75% para empresas que utilizem amplamente mão de obra com vínculo empregatício no Brasil. Como o custo pode chegar ao consumidor? Nos marketplaces, o tributo incide sobre a comissão que a plataforma recebe por intermediar a venda (imagem: Vitor Pádua/Tecnoblog) O consumidor pode sentir o efeito se houver repasse aos preços. Se uma venda de R$ 100 render R$ 10 de comissão a um marketplace, por exemplo, os 5% incidem sobre a comissão. Nesse caso, a contribuição seria de R$ 0,50. A plataforma pode absorver o custo ou reajustar o que cobra de lojistas, prestadores de serviços e anunciantes. Se um lojista pagar uma comissão maior, ele poderá repassar parte desse custo ao consumidor. Durante a tramitação, entidades como a Associação Brasileira das Empresas de Software (ABES) pediram estudos de impacto e alertaram que empresas menores poderiam arcar com parte do custo. O vice-presidente executivo de comércio do Mercado Livre na América Latina, Fernando Yunes, afirmou que a medida poderia pressionar os preços ao atingir as comissões cobradas dos vendedores . Na publicidade, a Meta já anunciou que passaria a repassar os custos de PIS/Cofins e ISS a quem anuncia no Facebook e no Instagram, a partir de janeiro de 2026. Um eventual repasse da Cide-Digital dependerá da política de cada plataforma. Governo sanciona novo imposto sobre big techs; veja o que muda",
+  "numeros": [
+   {
+    "valor": "5%",
+    "rotulo": "alíquota da Cide-Digital"
+   },
+   {
+    "valor": "750 milhões de euros",
+    "rotulo": "faturamento global mínimo"
+   },
+   {
+    "valor": "R$ 100 milhões",
+    "rotulo": "receita tributável mínima no Brasil"
+   }
+  ],
+  "fonte": "Tecnoblog",
+  "categoria": "Leis e economia",
+  "publico": [
+   "Empresários",
+   "Comércio local",
+   "Prestadores de serviço",
+   "Profissionais liberais"
+  ],
+  "dor": "temor de aumento na carga tributária e preços elevados",
+  "angulo": "A Cide-Digital pode fazer seu custo aumentar, exigindo mais atenção em gestão de redes e marketing para adequar-se.",
+  "gancho": "O que *significa esse novo imposto* para seu negócio?",
+  "ideias": [
+   "Como o novo imposto pode impactar seu setor",
+   "Preparação para a Cide-Digital em 2027",
+   "Aumento de custos: como se planejar?"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "imposto",
+  "potencial": 4,
+  "status": "nova",
+  "coletadoEm": "2026-12-16T16:42:02-03:00",
+  "url": "https://tecnoblog.net/noticias/comeca-a-valer-o-novo-imposto-sobre-big-techs-veja-o-que-muda/",
+  "publicadoEm": "2026-12-16T13:32:13-03:00",
+  "data": "2026-12-16",
+  "id": "2026-12-16-vpr-18"
+ },
+ {
+  "segmento": "vpr",
+  "titulo": "Imposto sobre herança vai dobrar; planeje-se agora!",
+  "resumo": "A Reforma Tributária pode dobrar o imposto sobre herança. Isso demanda planejamento antecipado, mesmo por quem ainda está em plenas condições de decidir sobre seus bens.",
+  "fatos": [
+   "O brasileiro está vivendo mais, levando à necessidade de planejamento sucessório.",
+   "A Reforma Tributária prevê aumento progressivo no ITCMD, o imposto sobre herança.",
+   "Projeções indicam que a carga tributária pode dobrar ou até quadruplicar, dependendo do estado.",
+   "A autocuratela e o testamento vital estão em alta como ferramentas de planejamento.",
+   "Vários estados já aprovaram ou estão para aprovar novas faixas de ITCMD, aumentando a pressão tributária."
+  ],
+  "explicacao": [
+   "Com o aumento da longevidade, a necessidade de organizar a sucessão se torna urgente.",
+   "A Reforma Tributária traz novos impostos que impactam diretamente as heranças, tornando imperativo planejar, enquanto a carga tributária ainda é menor.",
+   "A autocuratela permite que a pessoa escolha quem a representará quando não puder mais decidir, evitando disputas judiciais e altos custos."
+  ],
+  "materia": "O brasileiro está vivendo mais, e o Fisco já fez essa conta. Entre a conquista de ganhar décadas extras de vida e a Reforma Tributária que pode dobrar o imposto sobre herança, nasceu um mercado novo, o do documento jurídico feito para quem ainda está no controle total da própria vida, mas já se prepara para o dia em que talvez não esteja. Até pouco tempo atrás, planejamento sucessório era visto como assunto de gente rica, tratado perto do fim da vida ou só depois de um susto de saúde, mas isso mudou. Viver mais tempo não significa manter plena capacidade física e mental até o fim: na prática, significa mais anos convivendo com algum grau de dependência, seja por doença neurodegenerativa, seja só pelo avanço da idade. Ao mesmo tempo, a Reforma Tributária trouxe alíquotas progressivas para o ITCMD (Imposto sobre Transmissão Causa Mortis e Doação de Quaisquer Bens ou Direitos), o imposto sobre herança e doação, com projeções de que a carga pode dobrar ou até quadruplicar, dependendo do estado e do tamanho do patrimônio. O resultado é uma urgência que não existia antes: organizar tudo agora, enquanto há lucidez e o imposto ainda custa menos. Nesse cenário, o instrumento que mais cresceu foi a autocuratela. É uma escritura pública, lavrada em cartório, na qual a pessoa ainda plenamente capaz escolhe, hoje, quem vai cuidar dela e administrar seus bens se um dia perder o discernimento, por Alzheimer, por um AVC (Acidente Vascular Cerebral) ou por qualquer condição que comprometa a capacidade de decidir. Não existe ainda lei específica que batize o instituto, e a prática segue em construção: ganhou espaço no notariado e na doutrina com base na autonomia privada e na dignidade da pessoa humana, mas o debate sobre até onde um juiz pode, no futuro, rever o que foi decidido enquanto a pessoa estava lúcida continua em aberto. Na prática, trata-se de escolher o próprio curador antes de precisar de um, em vez de deixar essa escolha para uma disputa judicial entre parentes, que costuma ser cara, demorada e emocionalmente destrutiva. Junto com a autocuratela, cresce também o uso combinado do testamento vital, que reúne as diretivas antecipadas de vontade sobre tratamento médico. A lógica é a mesma: decidir agora, com consciência plena, o que vai acontecer depois, em vez de deixar a família adivinhando ou brigando no corredor do hospital. Escritórios de advocacia e cartórios já tratam os dois documentos como peças do mesmo planejamento, pensado para quem pretende viver, e viver bem, as décadas extras que a longevidade está entregando. A pressão tributária tem prazo. Vários estados já aprovaram ou estão perto de aprovar novas faixas progressivas de ITCMD, bem acima dos percentuais praticados até hoje. Isso fez disparar a procura por doação em vida com reserva de usufruto, holding familiar e outras estruturas que antecipam a sucessão enquanto as regras atuais ainda valem. Quem deixar para resolver isso na emergência vai pagar a conta da inércia diretamente no imposto. Para a advocacia, isso desenha um serviço mais completo. O testamento tradicional virou só uma peça de um pacote que responde a três perguntas: quem cuida de mim se eu não puder mais decidir, que limite médico deve ser respeitado se eu não conseguir falar, e como meu patrimônio passa adiante pagando o menor imposto possível dentro da lei. Quem ainda oferece só o testamento clássico está deixando dinheiro na mesa e deixando o cliente mal orientado. No fim, esse movimento mostra que a longevidade não é só conquista médica, mas também conta jurídica. Viver mais tempo com segurança exige decidir hoje o que antes só se decidia na urgência. Quem adia esse planejamento não está evitando o assunto, só está empurrando a decisão para um momento em que talvez não consiga mais decidir nada. Valeria Toriyama é advogada e consultora jurídica em direito empresarial, especializada em direito digital, proteção de dados (LGPD) e compliance. *Este texto reproduz a opinião do autor e não reflete necess",
+  "numeros": [
+   {
+    "valor": "dobrar a 4x",
+    "rotulo": "aumento do ITCMD"
+   }
+  ],
+  "fonte": "Mercado & Consumo",
+  "categoria": "Leis e economia",
+  "publico": [
+   "Empresários",
+   "Profissionais liberais",
+   "Prestadores de serviço"
+  ],
+  "dor": "perda financeira devido a impostos elevados e falta de planejamento",
+  "angulo": "Compreender a urgência de planejamento sucessório pode levar você a buscar uma assessoria competente para evitar perder dinheiro com impostos altos.",
+  "gancho": "*Aumentos no imposto* de herança: saiba como se proteger!",
+  "ideias": [
+   "Você está preparado para o aumento do ITCMD?",
+   "Planejamento sucessório: a hora é agora!",
+   "Evite surpresas no futuro: organize seu patrimônio hoje!"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "calendario",
+  "potencial": 5,
+  "status": "nova",
+  "coletadoEm": "2026-12-16T16:42:02-03:00",
+  "url": "https://mercadoeconsumo.com.br/16/12/2026/artigos/imposto-de-heranca-pode-dobrar-e-isso-muda-a-hora-certa-de-se-planejar/",
+  "publicadoEm": "2026-12-16T12:00:39-03:00",
+  "data": "2026-12-16",
+  "id": "2026-12-16-vpr-17"
+ },
+ {
+  "segmento": "vpr",
+  "titulo": "Fim da escala 6x1: impacto no custo salarial",
+  "resumo": "A redução da jornada de trabalho pode elevar custos para empresas, afetando preços e consumo. Confira como se preparar para esta mudança.",
+  "fatos": [
+   "A Emenda Constitucional nº 141/2026 reduz a jornada de 44 para 42 horas semanais a partir de 16 de dezembro de 2026.",
+   "Em 16 de dezembro de 2027, o limite da jornada será reduzido para 40 horas semanais.",
+   "Esse ajuste representa um aumento de aproximadamente 4,8% no custo salarial por hora para empresas.",
+   "O impacto total nos custos dependerá da capacidade de reorganização de operações e ganhos de produtividade.",
+   "Média de 14,8 milhões de trabalhadores será beneficiada com a mudança.",
+   "Empresas de setores como comércio e serviços vão precisar de adaptação, podendo aumentar contratações ou horas extras."
+  ],
+  "explicacao": [
+   "A mudança na jornada de trabalho foi implementada para melhorar a qualidade de vida dos trabalhadores, mas pode ter efeitos diretos nas empresas.",
+   "As empresas que precisarem manter o mesmo nível de atendimento poderão ter que aumentar sua equipe ou ajustar seus horários de funcionamento.",
+   "Isso pode levar a um repasse de custos aos preços, impactando o consumo e a inflação.",
+   "Além disso, a adaptação a essa nova rotina pode gerar oportunidades para a adoção de automação e otimização na gestão."
+  ],
+  "materia": "Redução da jornada começa nesta quarta-feira (16), e especialistas avaliam possíveis impactos sobre preços, emprego, produtividade e consumo O fim da escala 6x1 entra em sua primeira etapa nesta quarta-feira, 16 de dezembro de 2026. Com a implementação da Emenda Constitucional nº 141/2026, a jornada máxima de trabalho passa de 44 para 42 horas semanais, com direito a dois dias de descanso remunerado e sem redução salarial. Em 16 de dezembro de 2027, o limite será reduzido para 40 horas semanais. A mudança representa um aumento de aproximadamente 4,8% no custo salarial por hora para empresas que adotavam a jornada de 44 horas. Com a redução para 40 horas, esse percentual chegará a 10%, considerando a manutenção do salário. Os impactos sobre os custos totais das empresas, entretanto, dependerão da capacidade de reorganização das operações, dos ganhos de produtividade e da necessidade de novas contratações. Segundo o Ministério do Trabalho e Emprego (MTE), a medida deverá beneficiar 14,8 milhões de trabalhadores que cumpriam a escala 6x1 e outros 21,7 milhões que já tinham dois dias de folga, mas trabalhavam 44 horas semanais. Comércio e serviços enfrentam desafios de adaptação Setores que dependem de atendimento presencial e funcionamento durante toda a semana estão entre os mais expostos às mudanças. Supermercados, restaurantes, bares, hotéis, estabelecimentos comerciais e empresas de logística poderão precisar reorganizar equipes, contratar profissionais ou rever seus horários de funcionamento. “Para manter o mesmo horário de funcionamento, as empresas vão precisar contratar mais, pagar horas extras ou reorganizar as escalas, e parte desse custo será repassada aos preços”, afirma André Matos, CEO da MA7 Capital. Para Mohamad Abou Wadi, sócio-fundador da PIB The New College, a simples redistribuição das atividades entre cinco dias de trabalho pode não ser suficiente para preservar a qualidade das operações. “A primeira reação de muitas empresas deve ser redistribuir as tarefas entre os cinco dias de trabalho. O risco é concentrar o mesmo volume de atividades em menos horas sem mudar a forma de trabalhar. Em supermercados, restaurantes e centrais de atendimento, isso pode aparecer em filas maiores, erros e perda de vendas”, explica. O especialista avalia que ganhos de produtividade e contratações direcionadas aos períodos de maior demanda podem ajudar a preservar a qualidade do atendimento. Os efeitos da redução da jornada sobre o mercado de trabalho dependerão das características de cada atividade econômica. Enquanto algumas empresas poderão ampliar suas equipes para manter a capacidade operacional, outras poderão investir em automação, reduzir horários de atendimento ou adiar investimentos. “No emprego, o efeito é menos óbvio, já que algumas empresas precisarão contratar mais, enquanto outras poderão reduzir vagas, automatizar processos ou adiar investimentos. O consumo pode ganhar algum impulso com mais tempo livre, mas isso não significa necessariamente maior poder de compra”, afirma Sidney Lima, analista da Ouro Preto Investimentos. O eventual repasse de custos aos preços também poderá influenciar a inflação de serviços e, consequentemente, as decisões de política monetária em 2027. Edgar Araújo, CEO da Azumi Investimentos, ressalta, entretanto, que os impactos não serão uniformes. “Os possíveis efeitos sobre custos, preços, emprego e produtividade dependerão da capacidade de adaptação das empresas, do comportamento da demanda e das condições de implementação das mudanças.” Para o executivo, eventuais reflexos sobre a inflação serão apenas um dos fatores considerados pelo Banco Central, juntamente com outras condições da economia brasileira e internacional. Pequenas empresas precisam rever estratégias A capacidade financeira das pequenas e médias empresas será outro elemento importante durante a transição. Segundo Alberto Friggi, CEO da Friggi & Secco, estabelecimentos comerciais poderão testar novos horários e reorganizar ",
+  "numeros": [
+   {
+    "valor": "10",
+    "rotulo": "percentual de aumento no custo salarial por hora"
+   },
+   {
+    "valor": "14,8 milhões",
+    "rotulo": "trabalhadores beneficiados pela mudança"
+   }
+  ],
+  "fonte": "Adnews",
+  "categoria": "Leis e economia",
+  "publico": [
+   "Empresários",
+   "Comércio local",
+   "Prestadores de serviço"
+  ],
+  "dor": "aumento de custos e pressão sobre o lucro",
+  "angulo": "Entender como a nova jornada pode impactar seu negócio é essencial. Descubra como se adaptar e manter competitividade com o uso de tecnologias.",
+  "gancho": "como o fim da *escala 6x1* afetará seu negócio?",
+  "ideias": [
+   "Estão prontos para a *nova jornada de trabalho*?",
+   "Fim da escala 6x1: o que *esperar?*",
+   "Como adaptar seu *negócio* a novas leis?"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "calendario",
+  "potencial": 5,
+  "status": "nova",
+  "coletadoEm": "2026-12-16T16:42:02-03:00",
+  "url": "https://adnews.com.br/post/fim-da-escala-6x1-custo-salarial-por-hora-sobe-10-ate-2027",
+  "publicadoEm": "2026-12-16T13:36:26-03:00",
+  "data": "2026-12-16",
+  "id": "2026-12-16-vpr-16"
+ },
+ {
+  "segmento": "vpr",
   "titulo": "Varejo Brasil enfrenta queda de 2,9% nas vendas em novembro",
   "resumo": "As vendas do comércio varejista caíram 2,9% em novembro, a maior queda em quase dois anos. Essa retração impacta setores variados e reflete dificuldades econômicas que afetam o consumo.",
   "fatos": [
@@ -818,6 +1279,230 @@
   "publicadoEm": "2026-12-15T15:32:46-03:00",
   "data": "2026-12-15",
   "id": "2026-12-16-vpr-01"
+ },
+ {
+  "segmento": "trader",
+  "titulo": "6x1 ainda é realidade para 46,4% dos trabalhadores",
+  "resumo": "Mais da metade dos acordos de trabalho não se adaptou ao fim da escala 6x1. Isso afecta diretamente os trabalhadores em suas jornadas e rendimentos.",
+  "fatos": [
+   "46,4% dos acordos de trabalho ainda não atendem a nova regulamentação do fim da escala 6x1.",
+   "Essa situação impacta diretamente os profissionais que buscam mais flexibilidade em suas jornadas.",
+   "A falta de adaptação gera insegurança sobre direitos e condições de trabalho."
+  ],
+  "explicacao": [
+   "O fim da escala 6x1 é uma mudança que visa oferecer mais flexibilidade aos trabalhadores.",
+   "No entanto, a realidade mostra que quase metade dos acordos de trabalho ainda não se adequou a essa nova norma.",
+   "Isso resulta em jornadas extenuantes e menos qualidade de vida, afetando o bolso de muitos."
+  ],
+  "materia": "",
+  "numeros": [],
+  "fonte": "UOL Economia",
+  "categoria": "Emprego e renda",
+  "publico": [
+   "CLT",
+   "Autônomos",
+   "Aposentados"
+  ],
+  "dor": "jornadas longas e falta de flexibilidade",
+  "angulo": "Entender o mercado financeiro pode ajudar a buscar alternativas para gerenciar melhor a renda e a carga de trabalho.",
+  "gancho": "*Fim da escala 6x1* ainda não aconteceu",
+  "ideias": [
+   "Como a escala 6x1 impacta sua vida?",
+   "O que fazer quando seu trabalho não se adapta?",
+   "Alternativas ao emprego CLT: conheça o mercado financeiro."
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels"
+  ],
+  "cena": "calendario",
+  "potencial": 3,
+  "status": "nova",
+  "coletadoEm": "2026-12-16T16:42:02-03:00",
+  "url": "https://economia.uol.com.br/noticias/redacao/2026/12/16/mais-da-metade-dos-acordos-de-trabalho-ja-atende-ao-fim-da-escala-6x1.htm",
+  "publicadoEm": "2026-12-16T15:12:31-03:00",
+  "data": "2026-12-16",
+  "id": "2026-12-16-trader-20"
+ },
+ {
+  "segmento": "trader",
+  "titulo": "5x2: novos desafios para pequenos empresários",
+  "resumo": "A nova jornada de trabalho 5x2 pressiona as margens de lucro das franquias, especialmente os pequenos empresários, que precisam adaptar suas operações e custos. Entenda como isso impacta seu negócio.",
+  "fatos": [
+   "A jornada 5x2 e a redução para 42 horas semanais começaram em 16 de outubro de 2023.",
+   "Os pequenos empresários representam 88% dos franqueados no Brasil.",
+   "Franquias como Burguesinha Brechó Chic e Divino Fogão estão ampliando suas equipes para atender a nova escala.",
+   "A alteração pode aumentar os gastos com pessoal em até 7% em algumas redes.",
+   "A Associação Brasileira de Franchising estima um custo adicional de R$ 6,8 bilhões para o setor com a nova jornada."
+  ],
+  "explicacao": [
+   "A mudança na jornada de trabalho exigiu que muitos empresários revisassem suas operações e escalas, resultando em aumento de custos.",
+   "Para manter a qualidade e atendimento, alguns negócios, como o Divino Fogão, estão ampliando suas equipes em até 17%.",
+   "Essa adaptação não é apenas uma questão de contratação, mas também de reorganizar turnos e planejamento financeiro.",
+   "No longo prazo, a mudança requer que franqueadores e franqueados revisem contratos e condições comerciais para se manterem sustentáveis.",
+   "As adaptações afetam diretamente o fluxo de caixa, comprometendo as margens já apertadas."
+  ],
+  "materia": "Foto: tiko33 / Magnific (Freepik) A entrada em vigor da escala 5x2 e a redução da jornada semanal de 44 para 42 horas estão levando redes de franquias a rever custos, dimensionamento de equipes e modelos de funcionamento. A mudança começou nesta quarta-feira (16) e exige que empresas adaptem as escalas para garantir dois dias de descanso remunerado por semana, sem redução salarial. O impacto é especialmente relevante para pequenos empresários, que representam 88% dos franqueados no país, segundo dados citados pela Associação Brasileira de Franchising (ABF). Para esses negócios, o aumento das despesas com pessoal pode pressionar as margens e exigir ajustes na operação. Um dos exemplos é o Burguesinha Brechó Chic, franquia administrada por André e Vivian Frossard em São Paulo. Para acomodar as duas folgas semanais, o casal ampliou a equipe de quatro para cinco funcionários. Com a contratação, a expectativa é que a folha de pagamento passe a representar 15% do faturamento da loja, ante os atuais 12%. Os empresários pretendem absorver o aumento sem repassá-lo imediatamente aos preços. Restaurantes projetam aumento no quadro de funcionários Na rede Divino Fogão, que possui mais de 260 unidades no país, os testes de diferentes modelos de jornada indicaram a necessidade de ampliar as equipes para manter o atendimento. Em uma unidade com média de 18 funcionários, a adoção da escala 5x2 exigiu a contratação de dois a três profissionais adicionais. A estimativa da franqueadora é que estabelecimentos desse porte precisem chegar a 21 trabalhadores, um aumento de aproximadamente 17% no quadro. A rede calcula que a mudança poderá elevar os gastos com folha de pagamento entre 5% e 7%. O impacto varia conforme os cargos contratados, os salários praticados em cada região e as características de cada restaurante. Entre as alternativas adotadas está a utilização de profissionais multifuncionais, que podem assumir atividades diferentes conforme a necessidade da unidade. Um coordenador de loja, por exemplo, pode auxiliar no atendimento durante as folgas de outros empregados. A empresa também estuda mudanças no cardápio para reduzir despesas sem comprometer a qualidade dos produtos e desenvolveu uma ferramenta para que os franqueados simulem escalas e calculem a quantidade de funcionários necessária em cada modelo. Horários de funcionamento também entram na revisão A adaptação pode ser mais complexa para negócios instalados em shopping centers, que precisam respeitar os horários de funcionamento dos empreendimentos. A manutenção do atendimento durante toda a semana exige reorganização dos turnos e cobertura das folgas. No Divino Fogão, algumas unidades conseguiram estabelecer dias fixos de descanso, enquanto outras mantiveram o sistema de rodízio. Em geral, as duas folgas são distribuídas entre o início e o meio da semana, e poucas lojas conseguiram adotar dias consecutivos de descanso. Apesar das mudanças nas equipes, os horários de funcionamento dos restaurantes foram mantidos. Setor estima impacto bilionário com redução da jornada A Associação Brasileira de Franchising estima que a redução da jornada semanal para 40 horas poderá gerar até R$ 6,8 bilhões por ano em custos adicionais para o setor, caso as empresas precisem recompor integralmente as horas de trabalho reduzidas. Diante desse cenário, a entidade recomenda que franqueadoras e franqueados revisem contratos, manuais operacionais e projeções financeiras. A negociação de royalties e de outras condições comerciais também pode entrar nas discussões para preservar a sustentabilidade das unidades. A transição da jornada ocorre em etapas. Desde 16 de dezembro de 2026, o limite semanal passou de 44 para 42 horas, com dois dias de descanso remunerado. A partir de 16 de dezembro de 2027, o teto será reduzido para 40 horas semanais, mantida a garantia de dois dias de repouso. A mudança exige que as empresas considerem não apenas a contratação de novos funcionários, mas também a reorganização das e",
+  "numeros": [
+   {
+    "valor": "6,8 bilhões",
+    "rotulo": "custos adicionais para o setor"
+   },
+   {
+    "valor": "88%",
+    "rotulo": "percentual de pequenos franqueados"
+   },
+   {
+    "valor": "17%",
+    "rotulo": "aumento no quadro de funcionários"
+   }
+  ],
+  "fonte": "Contábeis",
+  "categoria": "Negócios",
+  "publico": [
+   "Empresários",
+   "CLT",
+   "Profissionais liberais",
+   "Autônomos"
+  ],
+  "dor": "custos crescentes que impactam a lucratividade",
+  "angulo": "Com as novas regras de jornada e crescimento dos custos, a dependência de um salário fixo pode ser arriscada. Conhecer o mercado financeiro se torna essencial para gerar uma renda mais flexível e menos amarrada.",
+  "gancho": "*Mudanças* que afetam seu bolso!",
+  "ideias": [
+   "Franquias: como se adaptar à nova jornada?",
+   "Aumento de custos: o que fazer?",
+   "Aprenda a lidar com impactos financeiros no seu negócio."
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "calendario",
+  "potencial": 4,
+  "status": "nova",
+  "coletadoEm": "2026-12-16T16:42:02-03:00",
+  "url": "https://www.contabeis.com.br/noticias/81849/escala-5x2-pressiona-custos-e-operacao-de-franquias/",
+  "publicadoEm": "2026-12-16T14:30:01-03:00",
+  "data": "2026-12-16",
+  "id": "2026-12-16-trader-19"
+ },
+ {
+  "segmento": "trader",
+  "titulo": "Mudanças na escala de trabalho e o impacto nas férias",
+  "resumo": "A nova escala 5x2 pode restringir o início das férias dos trabalhadores, gerando preocupações para muitos que dependem desse período de descanso. Saiba como isso pode afetar seu planejamento.",
+  "fatos": [
+   "A nova escala 5x2 entrou em vigor no dia 16.",
+   "Trabalhadores precisam conciliar os dias de folga com as regras da CLT sobre o início das férias.",
+   "A CLT proíbe que as férias comecem dois dias antes de folgas ou feriados.",
+   "Empresas enfrentam dificuldades para organizar as férias devido à nova escala.",
+   "Pequenos negócios podem ter mais desafios para programar férias com equipe reduzida."
+  ],
+  "explicacao": [
+   "A nova regra altera o acesso às datas de início das férias, restringindo opções na prática.",
+   "Trabalhadores em escalas com duas folgas semanais terão menos dias disponíveis para começar as férias.",
+   "Isso pode complicar o planejamento para funcionários e empresas, principalmente em meses com feriados.",
+   "Os empregadores devem observar as escalas individuais e o calendário de feriados ao gerenciar férias."
+  ],
+  "materia": "Gostaria de receber as principais notÃ­cias do Brasil e do mundo? Gostaria de receber as principais notÃ­cias do Brasil e do mundo? Acesse seus artigos salvos em Minha Folha , sua Ã¡rea personalizada Acesse os artigos do assunto seguido na Minha Folha , sua Ã¡rea personalizada Gostaria de receber as principais notÃ­cias do Brasil e do mundo? VocÃª tem 7 acessos por dia para dar de presente. Qualquer pessoa que nÃ£o Ã© assinante poderÃ¡ ler. Assinantes podem liberar 7 acessos por dia para conteÃºdos da Folha. A nova escala 5x2, que comeÃ§ou a valer nesta quarta-feira (16), pode restringir as datas em que os trabalhadores conseguem iniciar as fÃ©rias. A partir de agora, Ã© preciso conciliar os dois dias de repouso semanal remunerado da nova escala com a regra da CLT (ConsolidaÃ§Ã£o das Leis do Trabalho) que impede que as fÃ©rias comecem dois dias antes de uma folga ou de um feriado. O MinistÃ©rio do Trabalho e Emprego publicou orientaÃ§Ãµes sobre como a mudanÃ§a afeta a marcaÃ§Ã£o. Em um dos exemplos, o governo diz que Ana, auxiliar de escritÃ³rio que folga aos sÃ¡bados e domingos, nÃ£o pode comeÃ§ar as fÃ©rias na quinta nem na sexta-feira. Para ela, as opÃ§Ãµes sÃ£o de segunda a quarta. JÃ¡ em outro exemplo apresentado pelo governo, Bruno, vendedor de uma loja de shopping que descansa Ã s quartas e aos domingos, nÃ£o pode iniciar as fÃ©rias na segunda, na terÃ§a, na sexta ou no sÃ¡bado. Os exemplos mostram que a quantidade de datas disponÃ­veis depende da distribuiÃ§Ã£o das folgas na escala de cada funcionÃ¡rio. Um vÃ­deo que circulou nas redes sociais mostra uma empresÃ¡ria relatando dificuldades para organizar a concessÃ£o de fÃ©rias dos funcionÃ¡rios diante da nova escala. Ela reclama da reduÃ§Ã£o nas opÃ§Ãµes de dias em que os funcionÃ¡rios podem iniciar o perÃ­odo de descanso, especialmente em mÃªs com feriado, como dezembro e em casos de empresas que entram em fÃ©rias coletivas. O direito a atÃ© 30 dias de fÃ©rias permanece. Advogadas trabalhistas ouvidas pela reportagem apontam que negÃ³cios com equipes menores e operaÃ§Ãµes que dependem de cobertura contÃ­nua podem enfrentar desafios maiores. NÃ£o. A mudanÃ§a para a escala 5x2 nÃ£o altera o direito a atÃ© 30 dias de fÃ©rias remuneradas apÃ³s cada perÃ­odo de 12 meses de trabalho. O descanso deve ser concedido nos 12 meses seguintes Ã aquisiÃ§Ã£o do direito. A quantidade de dias pode ser reduzida em caso de faltas injustificadas, conforme os limites previstos na CLT. O artigo 134, parÃ¡grafo 3Âº, da CLT proÃ­be que as fÃ©rias comecem nos dois dias que antecedem um feriado ou um dia de repouso semanal remunerado. Com dois dias de descanso por semana, mais datas podem ficar impedidas. A regra foi incluÃ­da pela reforma trabalhista de 2017, quando o modelo mais comum previa uma folga semanal. As datas dependem dos dias de folga de cada trabalhador. Quem descansa aos sÃ¡bados e domingos, por exemplo, nÃ£o pode comeÃ§ar as fÃ©rias na quinta ou na sexta-feira. Restam, em princÃ­pio, segunda, terÃ§a e quarta-feira. JÃ¡ para quem folga Ã s quartas e aos domingos, a advogada Andrea Sucupira considera que segunda e terÃ§a ficam bloqueadas pela folga de quarta, enquanto sexta e sÃ¡bado sÃ£o impedidos pela folga de domingo. Como quarta e domingo tambÃ©m sÃ£o dias de repouso, a quinta-feira seria a Ãºnica opÃ§Ã£o naquela semana. Essa interpretaÃ§Ã£o considera tambÃ©m o precedente normativo 100 do TST (Tribunal Superior do Trabalho), que trata do inÃ­cio das fÃ©rias em relaÃ§Ã£o ao repouso semanal. A aplicaÃ§Ã£o da regra Ã s duas folgas, porÃ©m, ainda exige atenÃ§Ã£o jurÃ­dica. O feriado tambÃ©m restringe o inÃ­cio das fÃ©rias. Se houver um feriado na quinta-feira, por exemplo, terÃ§a e quarta nÃ£o poderÃ£o ser escolhidas para comeÃ§ar o descanso. Em escalas de revezamento, Ã© necessÃ¡rio verificar os dias de repouso previstos para cada trabalhador. As datas proibidas podem mudar de uma semana para outra. Por isso, a empresa precisa cruzar a escala individual com o calendÃ¡rio de feri",
+  "numeros": [
+   {
+    "valor": "2",
+    "rotulo": "dias de repouso por semana"
+   },
+   {
+    "valor": "30",
+    "rotulo": "dias de férias por ano"
+   }
+  ],
+  "fonte": "Folha Mercado",
+  "categoria": "Emprego e renda",
+  "publico": [
+   "CLT",
+   "Autônomos",
+   "Profissionais liberais"
+  ],
+  "dor": "o risco de planejar férias e não conseguir descansos adequados",
+  "angulo": "Com as novas regras, o mercado financeiro se mostra uma opção de renda extra, sem as amarras da carga horária convencional. Conhecer essa área pode ser um diferencial.",
+  "gancho": "*Férias mais difíceis* com a nova escala de trabalho",
+  "ideias": [
+   "O impacto da nova escala nas suas férias",
+   "Como o mercado financeiro pode ser a solução",
+   "Férias: o que mudou com a nova regra 5x2"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Stories"
+  ],
+  "cena": "calendario",
+  "potencial": 4,
+  "status": "nova",
+  "coletadoEm": "2026-12-16T16:42:02-03:00",
+  "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/escala-5x2-pode-mudar-inicio-das-ferias-dos-trabalhadores-entenda.shtml",
+  "publicadoEm": "2026-12-16T15:08:00-03:00",
+  "data": "2026-12-16",
+  "id": "2026-12-16-trader-18"
+ },
+ {
+  "segmento": "trader",
+  "titulo": "Fim da escala 6x1: o que muda para o trabalhador",
+  "resumo": "Com a nova lei, trabalhadores têm direito a duas folgas na semana, mas muitas empresas resistem a se adaptar. Entenda como se proteger caso seu patrão não cumpra a norma.",
+  "fatos": [
+   "A lei que encerra a escala 6x1 entrou em vigor em 16 de outubro.",
+   "Agora, a carga horária máxima semanal é reduzida de 44 para 42 horas.",
+   "Os empregadores devem oferecer dois dias de folga por semana, uma preferencialmente no domingo.",
+   "Casos de descumprimento da norma estão sendo relatados por funcionários nas redes sociais.",
+   "Empresas que não se adaptarem podem ser multadas, porém, os primeiros 90 dias priorizarão a orientação.",
+   "Trabalhadores devem reunir provas e contatar o RH para resolver questões relacionadas à nova jornada."
+  ],
+  "explicacao": [
+   "A nova lei busca garantir um melhor equilíbrio entre vida pessoal e profissional, oferecendo mais folgas ao trabalhador.",
+   "Empresas devem se adaptar imediatamente ou enfrentar punições legais e administrativas.",
+   "Caso o trabalhador enfrente problemas com estas novas regras, é fundamental reunir evidências e buscar ajuda profissional para garantir seus direitos."
+  ],
+  "materia": "Profissionais relatam casos de empresas que não vão adotar nova escala e propõem “comprar” o segundo dia de folga. Entenda o que pode ser feito A lei que estabelece o fim da escala 6x1 entrou em vigor nesta quarta-feira (16). Por meio da Emenda Constitucional nº 141, trabalhadores agora têm o direito de folgar dois dias na semana, sem qualquer redução de salário. Porém, funcionários podem se deparar com empresas resistentes ao descanso adicional e têm canais para reportar à justiça . Para recapitular: o que começou nesta quarta é a primeira fase da nova jornada de trabalho . Por enquanto, a carga horária máxima permitida cai de 44 horas para 42 horas semanais. Além disso, a empresa precisa dar duas folgas na semana, que não precisam ser em um dia seguido do outro, mas uma delas é preferencialmente no domingo. No ano que vem, em dezembro de 2027, começa a segunda fase, que diminui o teto da jornada para 40 horas semanais. Durante a negociação da lei, o Ministério do Trabalho (MTE) abriu algumas exceções para profissões específicas que, por motivos técnicos e da natureza do trabalho, impediriam o regime de 5x2 e com carga horária diária de 8h24. Nesses casos, que podem ser conferidos nas matérias abaixo, fica permitida a criação de acordos ou convenções coletivas com um sistema de compensação diferenciado. Dois dias de folga e menos horas de trabalho: o que muda com a escala 5×2 a partir desta quarta Fim da 6×1 pode ser adiado? Procurador-geral da República pede mais prazo para empresas se adaptarem e Lula rebate O que não pode é, sem nenhum acordo sindical, um empregador definir que não seguirá as regras gerais do fim da escala 6x1. Nos últimos dias, diversos trabalhadores relataram nas redes sociais casos de empresas em desacordo com a nova norma: Em entrevista ao Seu Dinheiro, uma profissional que preferiu não se identificar conta que a empresa onde trabalha se pronunciou somente na terça-feira (15), um dia antes do início das novas regras, sobre como ficaria a jornada. A companhia tem uma equipe de cerca de 50 pessoas e funciona de segunda-feira a sábado. “A empresa disse que compraria nossa segunda folga da semana por um tempo porque ainda não conseguiu se adaptar. Eles nos falaram que 60 dias não foram suficientes e achavam que o início da norma seria adiado, então não prepararam nada”, conta. Os 60 dias aos quais ela se refere são o prazo dado pela legislação para que as empresas se adaptassem desde que as novas regras foram promulgadas, no dia 16 de outubro. Além disso, o adiamento mencionado se trata de um julgamento que foi levado ao Supremo Tribunal Federal ( STF ) a pedido da Confederação Nacional do Comércio (CNC) e da Confederação Nacional da Indústria (CNI). A votação encerrou ontem (15) com a decisão de manter o início da norma para esta quarta . Segundo a funcionária, os gestores da empresa afirmaram que vão tentar organizar a logística da escala durante o recesso de fim de ano, mas preveem que a compra de folgas possa se estender até o mês de fevereiro. “Falaram que não é certeza que vão conseguir terminar de montar a nova escala nos 15 dias de recesso, então vão pagar o excedente do dia que deveria ser folga por fora da folha de pagamento.” Ela também conta que, apesar de a empresa comentar que não pode obrigar o funcionário a seguir essa proposta, não deu outra alternativa para que os trabalhadores escolhessem. A prática, porém, é proibida. “Não existe um prazo extra para as empresas adotarem a nova escala de trabalho, elas precisam se adaptar desde já. Alguns empregadores estão oferecendo comprar folgas, mas é um direito indisponível, não existe uma previsão legal que permita isso”, explica a advogada trabalhista Rogeana França. Neste caso da profissional que conversou com o Seu Dinheiro, outra inconsistência legal é a remuneração fora da folha de pagamento. Esta é uma prática que configura fraude trabalhista e os funcionários também devem se atentar a esse tipo de proposta dos empregadores. O próprio MTE di",
+  "numeros": [
+   {
+    "valor": "42",
+    "rotulo": "horas semanais permitidas"
+   },
+   {
+    "valor": "90",
+    "rotulo": "dias de orientação antes de multas"
+   },
+   {
+    "valor": "2",
+    "rotulo": "número de folgas semanais garantidas"
+   }
+  ],
+  "fonte": "Seu Dinheiro",
+  "categoria": "Trabalho",
+  "publico": [
+   "CLT",
+   "Profissionais liberais",
+   "Autônomos"
+  ],
+  "dor": "aumento da carga horária e carga de trabalho",
+  "angulo": "Aprender sobre o mercado financeiro pode oferecer liberdade e renda extra, aliviando a pressão das novas regras trabalhistas.",
+  "gancho": "*Problemas com a nova escala?* Entenda seus direitos!",
+  "ideias": [
+   "Novo modelo de trabalho: você está preparado?",
+   "Seu salário pode mudar com a nova jornada!",
+   "Dirija seu próprio destino: aprenda sobre o mercado financeiro!"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "calendario",
+  "potencial": 5,
+  "status": "nova",
+  "coletadoEm": "2026-12-16T16:42:02-03:00",
+  "url": "https://www.seudinheiro.com/2026/carreiras/lei-do-fim-da-6x1-ja-esta-em-vigor-o-que-trabalhadores-podem-fazer-se-o-patrao-descumprir-as-novas-regras-giov/",
+  "publicadoEm": "2026-12-16T15:25:00-03:00",
+  "data": "2026-12-16",
+  "id": "2026-12-16-trader-17"
  },
  {
   "segmento": "trader",
