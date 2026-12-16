@@ -1,13 +1,16 @@
 {
  "trader": {
-  "ultimaColeta": "2026-12-16T01:34:36-03:00",
-  "novas": 4,
+  "ultimaColeta": "2026-12-16T04:35:53-03:00",
+  "novas": 7,
   "atualizadas": 0,
   "status": "ok",
-  "mensagem": "4 pauta(s) nova(s): Mudança na jornada de trabalho e suas consequências; Fim da escala 6x1: hora de se adaptar ao novo trabalho; Mudança na escala de trabalho: impactos para o bolso.",
-  "falhas": [],
+  "mensagem": "7 pauta(s) nova(s): Nova escala 5x2 impacta negócios e franquias; Mudanças na jornada doméstica: o que esperar?; Nova jornada de trabalho arrisca renda de trabalhadores.",
+  "falhas": [
+   "Google Notícias 'Senado aprova empresas' (HTTPError)"
+  ],
   "manual": false,
   "historico": [
+   "2026-12-16T04:35:53-03:00",
    "2026-12-16T01:34:36-03:00",
    "2026-12-15T12:49:54-03:00",
    "2026-12-15T09:23:40-03:00",
@@ -18,19 +21,19 @@
    "2026-12-13T06:20:07-03:00",
    "2026-12-13T03:11:02-03:00",
    "2026-12-12T22:38:14-03:00",
-   "2026-12-12T08:34:09-03:00",
-   "2026-12-12T04:58:14-03:00"
+   "2026-12-12T08:34:09-03:00"
   ]
  },
  "vpr": {
-  "ultimaColeta": "2026-12-16T01:34:36-03:00",
-  "novas": 4,
+  "ultimaColeta": "2026-12-16T04:35:53-03:00",
+  "novas": 7,
   "atualizadas": 0,
   "status": "ok",
-  "mensagem": "4 pauta(s) nova(s): Intenção de consumo em queda indica necessidade de marketing; Investimento em marketing digital cresce na América Latina; Robôs na Padaria: a nova era no atendimento.",
+  "mensagem": "7 pauta(s) nova(s): Reforma tributária exige mudanças nas franquias e mensalidades; Mudança na jornada de trabalho afeta pequenos negócios; Futuro do comércio e o papel da IA no varejo.",
   "falhas": [],
   "manual": false,
   "historico": [
+   "2026-12-16T04:35:53-03:00",
    "2026-12-16T01:34:36-03:00",
    "2026-12-15T12:49:54-03:00",
    "2026-12-15T09:23:40-03:00",
@@ -41,8 +44,7 @@
    "2026-12-13T06:20:07-03:00",
    "2026-12-13T03:11:02-03:00",
    "2026-12-12T22:38:14-03:00",
-   "2026-12-12T08:34:09-03:00",
-   "2026-12-12T04:58:14-03:00"
+   "2026-12-12T08:34:09-03:00"
   ]
  }
 }

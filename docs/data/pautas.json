@@ -1,6 +1,385 @@
 [
  {
   "segmento": "vpr",
+  "titulo": "Meta usa estratégia polêmica para treinar IA",
+  "resumo": "A Meta planejou destruir até 20 milhões de livros físicos para digitalizar seu conteúdo e treinar modelos de IA, afetando o mercado de livros e scanners.",
+  "fatos": [
+   "A Meta projetou a destruição de até 20 milhões de livros físicos para treinar sua IA.",
+   "O projeto, chamado Project Vellum, foi revelado por documentos internos acessados pelo jornal Politico.",
+   "A Meta adquiriu 1 milhão de livros, com custo entre US$ 20 milhões e US$ 80 milhões, para digitalização.",
+   "Executivos discutiram a criação de um centro de digitalização no Texas, dada a quantidade de livros.",
+   "A digitalização se baseou em uma decisão judicial que considerou a prática de 'uso justo'.",
+   "As editoras processam a Meta, alegando que comprar livros físicos é mais barato que adquirir licenças."
+  ],
+  "explicacao": [
+   "A estratégia da Meta é impulsionada pela necessidade de treinar suas IAs, como o Muse Spark.",
+   "A digitalização de livros físicos questiona os limites do uso justo e direitos autorais.",
+   "A prática pode afetar o mercado editorial e de equipamentos, como scanners.",
+   "Caso a Justiça não valide a estratégia, a Meta poderá enfrentar consequências financeiras significativas.",
+   "O debate sobre o uso de conteúdos digitais sem compensação financeira está cada vez mais em evidência."
+  ],
+  "materia": "Meta planejou destruir até 20 milhões de livros físicos para treinar sua IA A Meta planejou comprar e destruir até 20 milhões de livros físicos em poucos meses para treinar seus modelos de inteligência artificial (IA), segundo documentos internos da empresa revelados pelo jornal Politico nesta segunda-feira (14). A estratégia consistia em cortar as lombadas dos livros e passar as páginas soltas por scanners industriais para digitalizar o conteúdo das obras. O Project Vellum veio a público após a retirada do sigilo de documentos de processos judiciais movidos por autores e editoras contra a dona do Facebook nos Estados Unidos. Segundo o Politico, os dados obtidos com o projeto foram utilizados no treinamento da família de modelos de IA Muse Spark. Ainda não se sabe quantos exemplares foram efetivamente adquiridos e destruídos pela empresa. Meta chegou a afetar a oferta mundial de scanners Uma das apresentações internas da Meta previa a aquisição de 1 milhão de livros por valores entre US$ 20 milhões e US$ 80 milhões em um intervalo de uma a duas semanas. A companhia também mantinha uma “lista de ouro” de obras prioritárias, composta principalmente por livros didáticos das áreas de ciência, tecnologia, engenharia e matemática. O volume de exemplares que a empresa pretendia digitalizar era tão grande que executivos chegaram a discutir a criação de um centro de digitalização no Texas, nos Estados Unidos. “Também estamos começando a afetar a oferta global de scanners”, escreveram funcionários da Meta em um documento interno, em tradução livre. Segundo os funcionários, a companhia e seus fornecedores já haviam comprado ou reservado todo o estoque de novos equipamentos previsto para os dois meses seguintes. Por que a Meta queria destruir livros físicos? A resposta passa por uma decisão judicial de junho de 2025 envolvendo a Anthropic, desenvolvedora do chatbot Claude. Na ocasião, o juiz federal dos Estados Unidos William Alsup considerou que a digitalização de livros adquiridos legalmente pela Anthropic se enquadrava no princípio de fair use (uso justo, em tradução livre), que permite o uso de obras protegidas por direitos autorais sem autorização prévia em determinadas circunstâncias. Um dos fatores que pesaram na decisão foi justamente a destruição dos exemplares físicos após a digitalização . Dessa forma, a Anthropic substituía um livro impresso por uma versão digital, sem aumentar o número de cópias disponíveis em seu acervo. O magistrado também considerou legítimo o uso das obras para treinamento de IA, mas rejeitou a mesma justificativa para a criação de uma biblioteca com livros pirateados . A decisão foi citada em uma apresentação interna da Meta que explicava os motivos para digitalizar livros. Segundo as editoras que processam a empresa, comprar exemplares físicos também sairia mais barato do que adquirir licenças para utilizar o conteúdo das obras. O que diz a Meta? Procurada pelo Politico, a Meta não revelou o orçamento do Project Vellum e recorreu ao caso da concorrente para defender a iniciativa. “Os tribunais já consideraram essa prática como uso justo, como vimos no caso da Anthropic”, afirmou um porta-voz da companhia, em tradução livre. A decisão favorável à desenvolvedora do Claude, contudo, não garante que a Justiça americana adote o mesmo entendimento nos processos envolvendo a Meta. Veja também no Canaltech: 5 apps para gerenciamento de rotina que você pode criar com o Muse",
+  "numeros": [
+   {
+    "valor": "20 milhões",
+    "rotulo": "livros a serem destruídos"
+   },
+   {
+    "valor": "US$ 20 a 80 milhões",
+    "rotulo": "custo do projeto"
+   },
+   {
+    "valor": "1 milhão",
+    "rotulo": "livros adquiridos para digitalização"
+   }
+  ],
+  "fonte": "Canaltech",
+  "categoria": "Inteligência artificial",
+  "publico": [
+   "Empresários",
+   "Comércio local",
+   "Prestadores de serviço",
+   "Profissionais liberais"
+  ],
+  "dor": "perda de controle sobre direitos autorais e mercado",
+  "angulo": "Em um cenário onde direitos autorais estão sob pressão, é vital que você tenha uma presença digital forte e bem estruturada para mitigar riscos e garantir visibilidade.",
+  "gancho": "*Destruição de livros* gera polêmica na Meta",
+  "ideias": [
+   "IA e o futuro dos livros",
+   "O que as editoras devem temer?",
+   "Sucesso no digital: sua estratégia?"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "calendario",
+  "potencial": 3,
+  "status": "nova",
+  "coletadoEm": "2026-12-16T04:35:53-03:00",
+  "url": "https://canaltech.com.br/inteligencia-artificial/meta-planejou-destruir-ate-20-milhoes-de-livros-fisicos-para-treinar-sua-ia/",
+  "publicadoEm": "2026-12-15T17:12:00-03:00",
+  "data": "2026-12-15",
+  "id": "2026-12-16-vpr-11"
+ },
+ {
+  "segmento": "vpr",
+  "titulo": "Segurança na era digital: o que empresários precisam saber",
+  "resumo": "A recente revelação sobre os relacionamentos de Jensen Huang, da Nvidia, levanta questões sobre a segurança e a integridade das informações na era da inteligência artificial.",
+  "fatos": [
+   "Jensen Huang, CEO da Nvidia, admitiu ter mantido relacionamentos com mulheres estrangeiras durante depoimento ao Congresso dos Estados Unidos.",
+   "Parlamentares questionam se esses relacionamentos podem ter exposto Huang a chantagem de serviços de inteligência estrangeiros.",
+   "As preocupações estão ligadas à segurança nacional, visto que a Nvidia é crucial no setor de inteligência artificial.",
+   "Huang possui autorizações de segurança do governo americano que exigem a comunicação de contatos estrangeiros.",
+   "A Nvidia já enfrenta questionamentos sobre falhas de segurança nacional em suas relações comerciais."
+  ],
+  "explicacao": [
+   "As relações pessoais de líderes empresariais podem impactar a segurança da informação, especialmente em empresas envolvidas em tecnologia sensível.",
+   "Conexões internacionais podem ser alvo de análises rigorosas por autoridades, devido ao potencial de chantagem ou vazamento de informações.",
+   "A revelação de Huang destaca a necessidade de cuidado extremado nas interações que podem afetar a segurança corporativa e nacional."
+  ],
+  "materia": "Jensen Huang , CEO da Nvidia , admitiu em um depoimento sigiloso ao Congresso dos Estados Unidos ter mantido relações sexuais com outras mulheres estrangeiras além da empresária chinesa Alice Huang . A revelação levou parlamentares estadunidenses a questionarem se os relacionamentos poderiam ter exposto o executivo a chantagem ou à pressão de serviços de inteligência de outros países. As informações foram publicadas pelo The New York Times , com base em pessoas familiarizadas com a apresentação de Huang à Comissão de Inteligência da Câmara dos Representantes. Segundo essas fontes, o executivo reconheceu ter mantido relações com uma mulher em Taiwan e pelo menos outra estrangeira. Não foram divulgados os nomes nem as datas dos encontros. A revelação amplia as preocupações de autoridades estadunidenses com a segurança nacional, já que a Nvidia é uma das empresas mais importantes do setor de inteligência artificial (IA). A companhia também está no centro de disputas envolvendo a exportação de chips avançados e o acesso da China a tecnologias estratégicas. Depoimentos de Huang são examinados pelo Congresso O novo depoimento chamou a atenção de parlamentares por causa de respostas anteriores do executivo; Em uma sessão pública no Senado, realizada neste mês, Huang reconheceu ter mantido relacionamentos extraconjugais com uma subordinada da Nvidia e com Alice Huang, empresária chinesa que, segundo avaliações de agências de inteligência estadunidenses, teria tido contato com o serviço de inteligência da China; Em um depoimento anterior à Comissão de Relações Exteriores da Câmara, o executivo foi questionado sobre outros relacionamentos com mulheres estrangeiras desde janeiro de 2023. Na ocasião, respondeu: “Não acredito que sim”; A resposta agora é analisada à luz das novas informações. Entretanto, ainda não está claro quando ocorreram os relacionamentos mencionados no depoimento sigiloso. Caso tenham acontecido antes de janeiro de 2023, não haveria necessariamente contradição entre as declarações; John Fisher, porta-voz de Huang, afirmou que os depoimentos do executivo são consistentes. Segundo ele, a declaração anterior de que Huang não havia mantido outros relacionamentos extraconjugais com estrangeiras depois de 2023 é correta; O advogado do executivo também questionou, durante a sessão anterior, a pertinência das perguntas sobre a vida pessoal de seu cliente. O presidente da comissão, deputado republicano Brian Mast, justificou os questionamentos citando os relacionamentos de Huang com pessoas que teriam conexões com a China e com a inteligência chinesa. Relacionamentos levantam dúvidas sobre segurança Uma das principais preocupações é a possibilidade de que relacionamentos pessoais possam ser utilizados por governos estrangeiros para pressionar ou chantagear pessoas com acesso a informações sigilosas. O problema é especialmente relevante porque Huang informou ao Congresso que possuía autorizações de segurança concedidas por diferentes departamentos do governo estadunidense. O executivo afirmou ter uma credencial de nível ultrassecreto e também contou com uma autorização Q do Departamento de Energia, relacionada ao trabalho da Nvidia com o Laboratório Nacional de Los Alamos. A autorização Q foi concedida em 2019 e revogada depois que Huang deixou o cargo de CEO, em meados de novembro. Regras federais exigem que pessoas com credenciais de segurança comuniquem contatos estrangeiros considerados suspeitos. Bill Leonard, ex-funcionário do governo que dirigiu o Escritório de Supervisão de Segurança da Informação, afirmou ao Times que relações íntimas com estrangeiros durante viagens internacionais devem ser comunicadas. Durante o depoimento sigiloso, Huang também disse ter pouca lembrança dos formulários de segurança que precisava preencher. O executivo afirmou anteriormente que funcionários da Nvidia o orientaram a não declarar determinados contatos estrangeiros. Trump e Jensen Huang, CEO da Nvidia – Imagem: The White House/Joyce N.",
+  "numeros": [
+   {
+    "valor": "1",
+    "rotulo": "CEO da Nvidia admitiu relacionamentos extraconjugais"
+   }
+  ],
+  "fonte": "Olhar Digital",
+  "categoria": "Inteligência artificial",
+  "publico": [
+   "Empresários",
+   "Indústria"
+  ],
+  "dor": "temor de vazamento de informações confidenciais",
+  "angulo": "Com a crescente presença de IA, é essencial que empresários atualizem suas políticas de segurança para evitar riscos e vazamentos.",
+  "gancho": "Segurança de dados: *você está preparado?*",
+  "ideias": [
+   "Protegendo sua empresa com IA",
+   "A importância de relacionamentos seguros para empresários",
+   "Como evitar riscos de segurança na tecnologia"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels"
+  ],
+  "cena": "calendario",
+  "potencial": 3,
+  "status": "nova",
+  "coletadoEm": "2026-12-16T04:35:53-03:00",
+  "url": "https://olhardigital.com.br/2026/12/15/pro/nvidia-jensen-huang-admite-outros-relacionamentos-com-estrangeiras-em-depoimento/",
+  "publicadoEm": "2026-12-15T22:43:15-03:00",
+  "data": "2026-12-15",
+  "id": "2026-12-16-vpr-10"
+ },
+ {
+  "segmento": "vpr",
+  "titulo": "O futuro do varejo e a necessidade de adaptação",
+  "resumo": "Frederico Trajano discute o impacto da IA no comércio na NRF 2027. Varejistas precisam se adaptar para manter a conexão com os consumidores.",
+  "fatos": [
+   "Frederico Trajano participará da NRF Retail’s Big Show 2027, em Nova York, para debater comércio agêntico.",
+   "A sessão será realizada no Mirakl Stage, no Javits North, no dia 12 de janeiro, entre 12h15 e 12h45.",
+   "O debate abordará como assegurar a descoberta de produtos em um cenário com agentes de IA.",
+   "O Magazine Luiza transformou seu modelo de negócio, integrando lojas físicas e e-commerce sob a gestão de Trajano desde 2016.",
+   "A empresa vem explorando aplicações de IA, como compras via WhatsApp, melhorando a experiência do consumidor."
+  ],
+  "explicacao": [
+   "O crescimento da inteligência artificial no varejo vem mudando a forma como os consumidores pesquisam e compram produtos.",
+   "Agentes de IA adquirindo produtos em nome dos consumidores traz uma nova dinâmica para o comércio, questionando a interação entre varejistas e clientes.",
+   "Isso exige uma abordagem proativa dos varejistas, que precisarão investir em tecnologia e insights para melhorar sua presença no mercado."
+  ],
+  "materia": "Como os varejistas vão manter o relacionamento com os consumidores quando agentes de Inteligência Artificial (IA) passarem a pesquisar, comparar e comprar produtos em nome deles? Essa é uma das questões que Frederico Trajano, CEO do Magazine Luiza, levará ao palco da NRF Retail’s Big Show 2027 , em Nova York. O executivo participará de um debate sobre o futuro do comércio na era dos agentes de IA, abordando como as empresas podem preservar o controle sobre a descoberta de produtos, transformar dados próprios em inteligência e criar novas fontes de receita sem perder a conexão direta com os clientes. Com o título “Who Owns the Future of Commerce? How Retailers Can Own Discovery, Intelligence and Monetization in an Agentic World” (“Quem será dono do futuro do comércio? Como os varejistas podem controlar a descoberta, a inteligência e a monetização em um mundo de comércio agêntico”), a sessão terá também a participação de Regina Ye, cofundadora e CEO da Topsort. O encontro está programado para o Mirakl Stage, no Javits North, sala 406, na terça-feira, 12 de janeiro, entre 12h15 e 12h45. A conversa parte de uma mudança que começa a ganhar espaço no varejo: a atuação de agentes de IA capazes de pesquisar opções, comparar produtos e executar compras em nome dos consumidores. Nesse contexto, uma das questões centrais é quem será responsável pela descoberta de produtos quando a busca inicial acontecer fora dos canais próprios dos varejistas. Outro ponto será o uso de dados proprietários para aprimorar, de forma integrada, mecanismos de busca, recomendações e publicidade. Os executivos também discutirão como transformar essas capacidades em novas fontes de receita sem perder o vínculo direto com os consumidores. Transformação digital do Magalu A participação de Trajano ganha relevância pelo histórico de transformação do Magazine Luiza, que passou de uma varejista tradicional para um ecossistema digital de compra e venda. Sob sua liderança, a companhia avançou na integração entre lojas físicas, comércio eletrônico, marketplace e serviços digitais. O processo se tornou estudo de caso na Harvard Business School, nos Estados Unidos. Trajano ingressou no Magalu em 2000, depois de iniciar sua carreira no mercado financeiro, e assumiu o cargo de CEO em 2016. Desde então, recebeu reconhecimentos como Homem do Ano, pela revista GQ, e Empreendedor do Ano, pelo Valor Econômico. A companhia também vem explorando aplicações de IA na jornada de compra, incluindo iniciativas de compras pelo WhatsApp. A experiência do Magalu nesse campo deve contribuir para o debate sobre como os varejistas podem utilizar novas tecnologias sem perder protagonismo na relação com o consumidor. A NRF 2027 será realizada em Nova York e reunirá varejistas, empresas de tecnologia, marcas e especialistas para discutir as transformações do setor. A Mercado&Consumo embarca para a cidade com a delegação da Gouvêa Experience e fará uma cobertura especial do evento, acompanhando os principais debates e tendências para o varejo brasileiro. Imagem: Mercado&Consumo O post Frederico Trajano leva Magalu à NRF 2027 para debater comércio agêntico apareceu primeiro em Mercado&Consumo .",
+  "numeros": [],
+  "fonte": "Mercado & Consumo",
+  "categoria": "Varejo",
+  "publico": [
+   "Comércio local",
+   "Empresários",
+   "Prestadores de serviço"
+  ],
+  "dor": "Perda de conexão direta com o consumidor",
+  "angulo": "Entender como a inovação trazida pela IA pode impactar seu negócio é essencial. Explore como a gestão de dados e canais digitais pode preservar seu lugar no mercado.",
+  "gancho": "*Quem vai controlar o futuro do comércio?*",
+  "ideias": [
+   "Prepare-se para a era da IA no varejo",
+   "Como manter a conexão com o cliente na era digital?",
+   "A transformação do Magalu: lições para o seu negócio"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "congresso",
+  "potencial": 4,
+  "status": "nova",
+  "coletadoEm": "2026-12-16T04:35:53-03:00",
+  "url": "https://mercadoeconsumo.com.br/15/12/2026/nrf-retails-big-show/frederico-trajano-leva-magalu-a-nrf-2027-para-debater-comercio-agentico/",
+  "publicadoEm": "2026-12-15T18:34:01-03:00",
+  "data": "2026-12-15",
+  "id": "2026-12-16-vpr-09"
+ },
+ {
+  "segmento": "vpr",
+  "titulo": "Inteligência Artificial já gera R$ 50 milhões em vendas",
+  "resumo": "A Nuvemshop reporta vendas de R$ 50 milhões por agentes de IA em 2026, destacando a importância dessa tecnologia no e-commerce.",
+  "fatos": [
+   "A Nuvemshop atendeu mais de 180 mil marcas na América Latina.",
+   "Vendas iniciadas por agentes de IA somaram R$ 50 milhões em 2026.",
+   "Pedidos com assistentes de IA cresceram 8,1 vezes no primeiro semestre de 2026 comparado a 2025.",
+   "Mais de 7 mil lojas usaram IA para registrar conversões.",
+   "O ChatGPT foi responsável por 96,3% das vendas recomendadas por IA.",
+   "54% dos brasileiros utilizam IA para pesquisar produtos e tomar decisões de compra."
+  ],
+  "explicacao": [
+   "O uso de inteligência artificial no varejo está em ascensão, facilitando a busca e a compra de produtos pelos consumidores.",
+   "A Nuvemshop implementou um protocolo que permite que agentes de IA acessem informações das lojas, mantendo o controle nas mãos dos varejistas.",
+   "A crescente adoção dessa tecnologia indica uma mudança significativa no comportamento do consumidor, tornando essencial para empresas investirem em soluções de IA."
+  ],
+  "materia": "15/12/2026 17h12 • Atualizado 9 horas atrás A Nuvemshop, plataforma de comércio eletrônico que atende mais de 180 mil marcas na América Latina, afirma que as vendas iniciadas por agentes de inteligência artificial somaram R$ 50 milhões em 2026. O avanço ocorre em meio à chegada do Muse, agente de IA da Meta ( M1TA34 ) integrado ao ecossistema do WhatsApp, e à disputa das empresas para aproximar assistentes virtuais das compras online. Segundo dados divulgados pela companhia, os pedidos originados por assistentes de IA cresceram 8,1 vezes no primeiro semestre deste ano, na comparação com o mesmo período de 2025. O tráfego vindo de ferramentas de inteligência artificial generativa avançou 17 vezes, e mais de 7 mil lojas da plataforma registraram conversões por esse canal. A maior parte das vendas recomendadas por IA ainda veio de uma única ferramenta: o ChatGPT, com a ferramenta dots, foi responsável por 96,3% delas, de acordo com a Nuvemshop. A empresa aposta que a chegada de novos assistentes, como o Muse, e o alcance do WhatsApp entre os consumidores podem ampliar os canais usados para descobrir produtos. Inscreva-se gratuitamente e receba em primeira mão a manchete de amanhã do InfoMoney Para conectar os catálogos das lojas a esses assistentes, a Nuvemshop adotou o Universal Commerce Protocol (UCP), um padrão aberto para comércio agêntico. A tecnologia permite que agentes consultem informações como especificações de produtos, disponibilidade em estoque e opções de entrega, sem que cada marca precise desenvolver uma integração própria. A presença de Maria Soler divide opiniões entre funcionários, enquanto a companhia tenta recuperar o crescimento e reduzir custos A estratégia da plataforma é manter com as lojas o controle sobre a etapa final da compra. Os agentes podem ajudar o consumidor a encontrar produtos e organizar o pedido, mas o pagamento, a emissão fiscal e os dados do cliente permanecem nos canais das próprias marcas, segundo a empresa. Em nota, Laíza Buchala, diretora de Product Marketing da Nuvemshop, afirma que a infraestrutura precisa permitir que as marcas sejam encontradas pelos assistentes de IA sem retirar do varejista o controle sobre aspectos como Pix, parcelamento e relacionamento com o cliente. A tendência também aparece em pesquisa da própria Nuvemshop. O relatório NuvemCommerce indica que 54% dos brasileiros já usam inteligência artificial para pesquisar produtos e tomar decisões de compra. Com base nesse movimento, a empresa projeta que recomendações feitas por IA possam responder por cerca de 20% das visitas às lojas virtuais nos próximos anos. Jornalista com experiência na cobertura de negócios e empreendedorismo. Apresenta o podcast Do Zero ao Topo",
+  "numeros": [
+   {
+    "valor": "50 milhões",
+    "rotulo": "vendas geradas por IA"
+   },
+   {
+    "valor": "8,1 vezes",
+    "rotulo": "crescimento de pedidos com IA"
+   },
+   {
+    "valor": "7 mil",
+    "rotulo": "lojas que registraram conversões através da IA"
+   },
+   {
+    "valor": "54%",
+    "rotulo": "brasileiros que usam IA para compras"
+   }
+  ],
+  "fonte": "InfoMoney",
+  "categoria": "Inteligência artificial",
+  "publico": [
+   "Empresários",
+   "Comércio local"
+  ],
+  "dor": "falta de vendas e modernização do negócio",
+  "angulo": "A necessidade de um site otimizado e gestão adequada de redes sociais é crucial para não ficar para trás nesse cenário competitivo.",
+  "gancho": "você está *perdendo vendas para a IA*?",
+  "ideias": [
+   "Entenda como a IA pode transformar suas vendas",
+   "Prepare-se: a IA está dominando o e-commerce",
+   "O que você precisa saber sobre IA nas compras"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "funil",
+  "potencial": 4,
+  "status": "nova",
+  "coletadoEm": "2026-12-16T04:35:53-03:00",
+  "url": "https://www.infomoney.com.br/business/muse-e-dots-agentes-de-ia-ja-movimentaram-r-50-milhoes-em-vendas-na-nuvemshop/",
+  "publicadoEm": "2026-12-15T17:12:03-03:00",
+  "data": "2026-12-15",
+  "id": "2026-12-16-vpr-08"
+ },
+ {
+  "segmento": "vpr",
+  "titulo": "Futuro do comércio e o papel da IA no varejo",
+  "resumo": "Frederico Trajano, CEO do Magazine Luiza, discute como a IA impacta a relação entre varejistas e consumidores na NRF 2027 em Nova York.",
+  "fatos": [
+   "Frederico Trajano, CEO do Magazine Luiza, participará da NRF 2027 em Nova York.",
+   "O debate será sobre a relação entre varejistas e consumidores em um mundo com agentes de IA.",
+   "O evento ocorrerá no Javits North, sala 406, em 12 de janeiro de 2027, das 12h15 às 12h45.",
+   "A conversa abordará a descoberta de produtos fora dos canais tradicionais dos varejistas.",
+   "Trajano liderou a transformação do Magalu de uma varejista tradicional para um ecossistema digital."
+  ],
+  "explicacao": [
+   "A participação de Trajano na NRF 2027 é crucial em um cenário onde agentes de IA podem pesquisar e comprar em nome dos consumidores.",
+   "A discussão terá foco em como os varejistas podem manter a conexão direta com seus clientes.",
+   "A transformação digital do Magazine Luiza serve como exemplo para outros varejistas que buscam inovar."
+  ],
+  "materia": "Como os varejistas vão manter o relacionamento com os consumidores quando agentes de Inteligência Artificial (IA) passarem a pesquisar, comparar e comprar produtos em nome deles? Essa é uma das questões que Frederico Trajano, CEO do Magazine Luiza, levará ao palco da NRF Retail’s Big Show 2027 , em Nova York. O executivo participará de um debate sobre o futuro do comércio na era dos agentes de IA, abordando como as empresas podem preservar o controle sobre a descoberta de produtos, transformar dados próprios em inteligência e criar novas fontes de receita sem perder a conexão direta com os clientes. Com o título “Who Owns the Future of Commerce? How Retailers Can Own Discovery, Intelligence and Monetization in an Agentic World” (“Quem será dono do futuro do comércio? Como os varejistas podem controlar a descoberta, a inteligência e a monetização em um mundo de comércio agêntico”), a sessão terá também a participação de Regina Ye, cofundadora e CEO da Topsort. O encontro está programado para o Mirakl Stage, no Javits North, sala 406, na terça-feira, 12 de janeiro, entre 12h15 e 12h45. A conversa parte de uma mudança que começa a ganhar espaço no varejo: a atuação de agentes de IA capazes de pesquisar opções, comparar produtos e executar compras em nome dos consumidores. Nesse contexto, uma das questões centrais é quem será responsável pela descoberta de produtos quando a busca inicial acontecer fora dos canais próprios dos varejistas. Outro ponto será o uso de dados proprietários para aprimorar, de forma integrada, mecanismos de busca, recomendações e publicidade. Os executivos também discutirão como transformar essas capacidades em novas fontes de receita sem perder o vínculo direto com os consumidores. Transformação digital do Magalu A participação de Trajano ganha relevância pelo histórico de transformação do Magazine Luiza, que passou de uma varejista tradicional para um ecossistema digital de compra e venda. Sob sua liderança, a companhia avançou na integração entre lojas físicas, comércio eletrônico, marketplace e serviços digitais. O processo se tornou estudo de caso na Harvard Business School, nos Estados Unidos. Trajano ingressou no Magalu em 2000, depois de iniciar sua carreira no mercado financeiro, e assumiu o cargo de CEO em 2016. Desde então, recebeu reconhecimentos como Homem do Ano, pela revista GQ, e Empreendedor do Ano, pelo Valor Econômico. A companhia também vem explorando aplicações de IA na jornada de compra, incluindo iniciativas de compras pelo WhatsApp. A experiência do Magalu nesse campo deve contribuir para o debate sobre como os varejistas podem utilizar novas tecnologias sem perder protagonismo na relação com o consumidor. A NRF 2027 será realizada em Nova York e reunirá varejistas, empresas de tecnologia, marcas e especialistas para discutir as transformações do setor. A Mercado&Consumo embarca para a cidade com a delegação da Gouvêa Experience e fará uma cobertura especial do evento, acompanhando os principais debates e tendências para o varejo brasileiro. Imagem: Mercado&Consumo O post Frederico Trajano leva Magalu à NRF 2027 para debater comércio agêntico apareceu primeiro em Mercado&Consumo .",
+  "numeros": [
+   {
+    "valor": "12 de janeiro de 2027",
+    "rotulo": "data do evento"
+   },
+   {
+    "valor": "12h15 às 12h45",
+    "rotulo": "horário do debate"
+   }
+  ],
+  "fonte": "Mercado & Consumo",
+  "categoria": "Inteligência artificial",
+  "publico": [
+   "Empresários"
+  ],
+  "dor": "Perda de relacionamento com consumidores e clientes",
+  "angulo": "A transformação digital é essencial para o varejo moderno; entenda como isso se aplica ao seu negócio.",
+  "gancho": "O futuro do comércio: *quem controla a descoberta de",
+  "ideias": [
+   "IA: a nova aliada do varejo?",
+   "Como manter o contato com o consumidor na era digital",
+   "Transformação digital: o exemplo do Magazine Luiza"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels"
+  ],
+  "cena": "congresso",
+  "potencial": 4,
+  "status": "nova",
+  "coletadoEm": "2026-12-16T04:35:53-03:00",
+  "url": "https://mercadoeconsumo.com.br/15/12/2026/nrf-retails-big-show/frederico-trajano-leva-magalu-a-nrf-2027-para-debater-comercio-agentico/",
+  "publicadoEm": "2026-12-15T18:34:01-03:00",
+  "data": "2026-12-15",
+  "id": "2026-12-16-vpr-07"
+ },
+ {
+  "segmento": "vpr",
+  "titulo": "Mudança na jornada de trabalho afeta pequenos negócios",
+  "resumo": "A nova escala 5×2 exige que micro e pequenas empresas reestruturem suas operações para garantir produtividade e qualidade no atendimento. A digitalização se torna aliada nesse processo.",
+  "fatos": [
+   "A escala 5×2 entra em vigor em 16 de agosto de 2023.",
+   "A mudança impacta micro e pequenas empresas, exigindo revisão dos horários e processos internos.",
+   "O Sebrae propõe que as empresas usem digitalização e inteligência artificial para melhorar a produtividade.",
+   "A Fecomércio-PE recomenda diagnósticos das estruturas de funcionamento para adaptar escalas de trabalho.",
+   "O planejamento é essencial para garantir a continuidade nas operações sem comprometer o atendimento."
+  ],
+  "explicacao": [
+   "A adoção da escala 5×2 foi implementada para favorecer a qualidade de vida dos trabalhadores.",
+   "Empresas precisam se adaptar rapidamente a essa nova jornada, principalmente as que dependem de atendimento presencial.",
+   "A digitalização e o uso de tecnologias são essenciais para reduzir tarefas repetitivas e aumentar a eficiência das equipes."
+  ],
+  "materia": "O Portal de Economia e Negócios do Nordeste O Portal de Economia e Negócios do Nordeste A adoção da escala 5×2, que entra em vigor nesta quarta-feira (16) em todo o Brasil, exige que micro e pequenas empresas revisem a organização das equipes, os horários de funcionamento e os processos internos para manter a produtividade e a qualidade do atendimento. Com estruturas mais enxutas e menor capacidade de absorver custos adicionais, os pequenos negócios terão de buscar alternativas para garantir a continuidade das operações diante da nova jornada de trabalho. Para o presidente do Sebrae, Décio Lima, a mudança representa também uma oportunidade de conciliar a valorização dos trabalhadores com o desenvolvimento econômico. Na avaliação dele, o fim da escala 6×1 coloca a qualidade de vida e a dignidade dos trabalhadores no centro das relações de trabalho e pode estimular a economia. >> Siga o canal da Movimento Econômico no WhatsApp “O país reconhece, com o fim da escala 6×1, que a qualidade de vida dos trabalhadores e a dignidade dos milhões de brasileiros e brasileiras está em primeiro lugar. A medida vai estimular a economia e o desenvolvimento dos pequenos negócios com um ambiente muito mais humanizado, uma economia saudável, com a garantia do aumento da renda do povo brasileiro”, afirma. A transição para a escala 5×2, entretanto, exigirá mudanças na gestão dos empreendimentos, principalmente nos setores que dependem de atendimento presencial e funcionamento contínuo, como comércio de bairro, alimentação fora do lar, prestação de serviços e pequenas oficinas. Nesses segmentos, a distribuição dos dois dias de descanso semanal demanda planejamento para evitar que a redução dos dias trabalhados comprometa a cobertura das equipes. Décio Lima avalia que os empreendedores já contam com recursos que podem facilitar essa reorganização. A digitalização e o uso da inteligência artificial, segundo ele, estão entre os caminhos para reduzir tarefas repetitivas, melhorar processos e ampliar a capacidade produtiva das equipes. “A adaptação já está em curso. Cada vez mais os pequenos negócios fazem uso da digitalização e da inteligência artificial para impulsionar suas atividades. Autoatendimento, cardápios digitais, sistemas de gestão e ferramentas tecnológicas reduzem tarefas repetitivas, melhoram processos e permitem que as equipes produzam mais e melhor”, destaca. Na avaliação da Fecomércio-PE, o primeiro passo para os empresários é realizar um diagnóstico da estrutura de funcionamento de cada estabelecimento. Não existe um modelo único de organização que atenda a todos os segmentos, já que as demandas de uma farmácia, de um supermercado e de uma pequena loja de rua são diferentes. O economista da entidade, Rafael Lima, recomenda que os empreendedores comecem pela revisão dos contratos e das jornadas praticadas, identificando a carga horária de cada funcionário e as necessidades de funcionamento dos setores. A partir desse levantamento, será possível elaborar escalas de revezamento, distribuir os horários de entrada e saída e organizar as folgas de maneira que o estabelecimento mantenha o atendimento nos períodos de maior movimento. “A principal orientação da Fecomércio-PE é que os empresários entendam que a mudança exige planejamento e também representa uma oportunidade para as empresas revisarem seus processos internos, organizarem melhor suas equipes e adaptarem seus horários de funcionamento”, afirma Rafael Lima. Outro ponto importante é a possibilidade de escalonar as jornadas. Nem todos os funcionários precisam começar e encerrar o expediente simultaneamente. A adoção de horários diferenciados pode ampliar a cobertura nos momentos de maior demanda e evitar que a empresa fique desfalcada em determinados períodos. O comércio também poderá continuar funcionando aos domingos, desde que sejam respeitadas as regras específicas de repouso semanal, revezamento e negociação coletiva aplicáveis a cada atividade. A Fecomércio-PE orienta ainda que ",
+  "numeros": [],
+  "fonte": "Movimento Econômico",
+  "categoria": "Varejo",
+  "publico": [
+   "Comércio local",
+   "Prestadores de serviço"
+  ],
+  "dor": "Ineficiência na gestão pode levar à perda de clientes.",
+  "angulo": "Com a nova jornada de trabalho, empresários devem atentar para a reestruturação necessária e a importância de ferramentas digitais para otimizar processos.",
+  "gancho": "Desafios da *nova jornada de trabalho* para pequenos negócios",
+  "ideias": [
+   "Como a escala 5×2 impacta seu negócio?",
+   "Adapte-se à nova jornada de trabalho com tecnologia!",
+   "Dicas de planejamento para o seu pequeno negócio"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "calendario",
+  "potencial": 5,
+  "status": "nova",
+  "coletadoEm": "2026-12-16T04:35:53-03:00",
+  "url": "https://movimentoeconomico.com.br/trabalho/2026/12/16/escala-5x2-desafia-pequenos-negocios-a-rever-operacoes/",
+  "publicadoEm": "2026-12-16T04:16:00-03:00",
+  "data": "2026-12-16",
+  "id": "2026-12-16-vpr-06"
+ },
+ {
+  "segmento": "vpr",
+  "titulo": "Reforma tributária exige mudanças nas franquias e mensalidades",
+  "resumo": "A reforma tributária impacta diretamente contratos e cobranças em franquias. Negócios com mensalidades devem adaptar suas finanças para evitar prejuízos e inadimplência.",
+  "fatos": [
+   "A reforma tributária forçará redes de franquias a revisar contratos e preços.",
+   "Empresas com mensalidades, como academias e escolas, precisarão adaptar seus sistemas financeiros.",
+   "Mudanças nos royalties afetarão as relações entre franqueadores e franqueados.",
+   "Os reajustes nas mensalidades podem levar a cancelamentos e migração de planos.",
+   "A automatização das cobranças é crucial para reduzir erros e melhorar controle financeiro."
+  ],
+  "explicacao": [
+   "As alterações na tributação exigem que as empresas revisem contratos e sistemas de cobrança.",
+   "Se não anteverem as mudanças, as empresas podem enfrentar dificuldades financeiras futuras.",
+   "A complexidade aumenta com a quantidade de unidades e modalidades de serviço, requerendo um planejamento financeiro apurado."
+  ],
+  "materia": "A reforma tributária levará as redes de franquias a rever contratos, royalties e preços, mas seus efeitos também serão sentidos na administração das cobranças e dos recebimentos. Empresas que trabalham com mensalidades e assinaturas, como academias, escolas e serviços de saúde, terão de adaptar seus processos financeiros às mudanças na tributação e aos possíveis reajustes nos valores cobrados dos consumidores. Nas franquias, a questão envolve duas relações comerciais: De um lado, estão as franqueadoras, que recebem royalties e outras taxas dos franqueados. De outro, as unidades que cobram diretamente dos consumidores por produtos e serviços. Alterações nos contratos e nos preços exigirão ajustes nos sistemas financeiros, principalmente nas operações que administram milhares de pagamentos recorrentes. Uma academia, por exemplo, pode ter clientes com planos mensais, trimestrais e anuais, contratados em momentos diferentes e sujeitos a condições específicas. Se houver necessidade de reajustar os valores, será preciso considerar os contratos vigentes, as datas de renovação e as regras de cobrança. O mesmo ocorre em escolas e empresas de benefícios em saúde, que trabalham com mensalidades, serviços adicionais e alterações frequentes nos planos contratados. Em redes com muitas unidades, a administração dessas informações se torna mais complexa. Sistemas que não se comunicam, controles manuais e planilhas dificultam a conciliação dos pagamentos e o acompanhamento das receitas. Uma mudança nos critérios de cobrança de royalties, por exemplo, pode exigir ajustes em diferentes etapas da operação financeira. O setor de benefícios em saúde oferece um exemplo dessa complexidade. Uma empresa com nove unidades e planos de expansão por franquias regionais precisou reorganizar a administração de mensalidades, mudanças de planos e serviços adicionais. O projeto de modernização foi implantado em aproximadamente um mês e substituiu uma estrutura de cerca de 60 arquivos por três integrações via API. A iniciativa também estabeleceu a meta de reduzir em 80% o tempo necessário para incluir novos serviços. Embora o projeto tenha sido desenvolvido antes e independentemente das exigências da reforma tributária, a experiência ajuda a compreender as dificuldades enfrentadas por empresas que precisam administrar diferentes modalidades de cobrança. Quanto maior o número de unidades, contratos e serviços, mais trabalhoso se torna implementar mudanças sem comprometer a rotina financeira. A revisão dos preços também exige atenção aos efeitos sobre a inadimplência. Reajustes de mensalidades podem provocar cancelamentos, atrasos ou migração para planos mais baratos. As empresas precisarão acompanhar esses movimentos para avaliar se as alterações realizadas estão produzindo os resultados esperados. Sem informações organizadas sobre os recebimentos, será difícil identificar se uma eventual queda na receita está relacionada ao aumento da inadimplência, à perda de clientes ou às mudanças nas condições comerciais. Outro aspecto importante é a relação entre franqueadoras e franqueados. A revisão dos royalties pode alterar os valores pagos pelas unidades e exigir mudanças na forma de calcular e administrar essas cobranças. As redes também precisarão avaliar como os custos tributários serão distribuídos e quais ajustes contratuais serão necessários, respeitando as regras aplicáveis a cada operação. A adaptação não pode ficar restrita aos departamentos fiscal e contábil. As decisões tomadas nessas áreas terão consequências para os contratos, os sistemas de pagamento, o atendimento aos clientes e o planejamento financeiro das unidades. É necessário que essas equipes trabalhem com informações consistentes e conheçam as condições comerciais praticadas pela rede. Também será preciso considerar o período de transição da reforma. A convivência entre regras tributárias antigas e novas poderá exigir ajustes sucessivos nos processos administrativos. Empresas que dependem de proce",
+  "numeros": [
+   {
+    "valor": "80%",
+    "rotulo": "redução no tempo de inclusão de novos serviços desse projeto de modernização"
+   },
+   {
+    "valor": "9 unidades",
+    "rotulo": "exemplo de empresa adaptando mensalidades e planos"
+   }
+  ],
+  "fonte": "Mercado & Consumo",
+  "categoria": "Leis e economia",
+  "publico": [
+   "Empresários",
+   "Prestadores de serviço"
+  ],
+  "dor": "prejuízos financeiros devido à falta de adaptação",
+  "angulo": "A necessidade de automatizar e organizar processos financeiros se torna evidente para não perder clientes e receitas.",
+  "gancho": "A reforma tributária *pode impactar seu negócio*!",
+  "ideias": [
+   "Como se preparar para as mudanças tributárias",
+   "Franquias: O que muda com a reforma",
+   "Gestão eficiente em tempos de mudança"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "calendario",
+  "potencial": 5,
+  "status": "nova",
+  "coletadoEm": "2026-12-16T04:35:53-03:00",
+  "url": "https://mercadoeconsumo.com.br/16/12/2026/artigos/como-a-reforma-tributaria-afeta-a-cobranca-de-royalties-e-mensalidades-nas-franquias/",
+  "publicadoEm": "2026-12-16T03:03:01-03:00",
+  "data": "2026-12-16",
+  "id": "2026-12-16-vpr-05"
+ },
+ {
+  "segmento": "vpr",
   "titulo": "Preparação para 2027: como crescer com estratégia",
   "resumo": "Para que o empresário cresça em 2027, é fundamental organizar a empresa, conhecer os números e investir em marketing. O crescimento exige coragem e planejamento.",
   "fatos": [
@@ -235,6 +614,410 @@
   "publicadoEm": "2026-12-15T15:32:46-03:00",
   "data": "2026-12-15",
   "id": "2026-12-16-vpr-01"
+ },
+ {
+  "segmento": "trader",
+  "titulo": "Fim da escala 6x1: impacto nos pequenos negócios",
+  "resumo": "O fim da escala 6x1 traz preocupações para pequenos empresários. Isso pode afetar a organização dos negócios e a renda dos trabalhadores.",
+  "fatos": [
+   "A profissional Paula Calil alerta sobre as consequências do fim da escala 6x1.",
+   "Esse modelo de trabalho sempre foi utilizado para a escala de turnos.",
+   "Com essa mudança, os pequenos negócios precisam se adaptar rapidamente."
+  ],
+  "explicacao": [
+   "O fim da escala 6x1 foi implementado para atender demandas de trabalho mais flexíveis.",
+   "Essa alteração pode gerar incertezas sobre como manter a eficiência nas operações.",
+   "Os empresários podem enfrentar desafios na gestão de suas equipes e na manutenção da produtividade."
+  ],
+  "materia": "",
+  "numeros": [],
+  "fonte": "rdmonline.com.br",
+  "categoria": "Negócios",
+  "publico": [
+   "Empresários",
+   "CLT"
+  ],
+  "dor": "prejuízos na gestão e na produtividade dos negócios",
+  "angulo": "O cenário atual mostra que depender apenas de métodos tradicionais pode ser arriscado; aprender sobre o mercado financeiro traz novas possibilidades.",
+  "gancho": "O *impacto do fim da escala* nos negócios",
+  "ideias": [
+   "Como o fim da escala 6x1 afeta seu negócio?",
+   "Mudanças que empresários precisam saber",
+   "Adapte-se às novas regras do trabalho!"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "calendario",
+  "potencial": 3,
+  "status": "nova",
+  "coletadoEm": "2026-12-16T04:35:53-03:00",
+  "url": "https://rdmonline.com.br/paula-calil-alerta-para-impacto-do-fim-da-escala-6x1-nos-pequenos-negocios/",
+  "publicadoEm": "2026-12-15T19:03:00-03:00",
+  "data": "2026-12-15",
+  "id": "2026-12-16-trader-11"
+ },
+ {
+  "segmento": "trader",
+  "titulo": "Fim da escala 6x1: impacta trabalhadores e empresas",
+  "resumo": "A nova regra de jornada reduz horas sem diminuir salários. Isso pode ser uma oportunidade para quem busca renda extra no mercado financeiro. Entenda como.",
+  "fatos": [
+   "O STF confirmou o fim da escala 6x1 a partir de 16 de outubro, reduzindo a jornada de 44 para 42 horas semanais.",
+   "Cerca de 14,8 milhões de trabalhadores que seguem essa escala serão afetados pela mudança.",
+   "A partir de 16 de dezembro de 2027, a jornada máxima será de 40 horas semanais.",
+   "As empresas poderão distribuir as 42 horas em cinco dias, com jornadas diárias de até 8 horas e 24 minutos.",
+   "O valor da hora normal de trabalho aumentará, gerando uma hora extra de R$ 20,45 para R$ 21,43 já na primeira etapa.",
+   "A emenda não permite redução salarial, mantendo o valor do salário mesmo com menos horas trabalhadas.",
+   "Empresas têm 90 dias para renegociar benefícios concedidos aos trabalhadores em razão das novas regras."
+  ],
+  "explicacao": [
+   "A mudança na jornada de trabalho é uma resposta a demandas por mais qualidade de vida e equilíbrio para os trabalhadores.",
+   "A flexibilização das regras permite que as empresas adequem suas escalas de forma que não impactem negativamente a remuneração dos funcionários.",
+   "A nova configuração pode facilitar a busca por oportunidades no mercado financeiro, já que a jornada de trabalho se torna mais flexível.",
+   "Trabalhadores agora podem ter dois dias de descanso, podendo planejar suas finanças e investimentos de forma mais efetiva.",
+   "Essa mudança sinaliza uma nova era na relação entre empregador e empregado, com impactos diretos no estilo de vida e planejamento financeiro."
+  ],
+  "materia": "Com a confirmação pelo Supremo Tribunal Federal (STF) das regras de transição para o fim da escala 6x1, começa a valer nesta quarta-feira (16) a redução da jornada máxima de trabalho de 44 para 42 horas semanais. A mudança assegura aos trabalhadores dois dias de repouso semanal remunerado, sem diminuição dos salários. A medida é a primeira etapa prevista na Emenda Constitucional 141/2026, promulgada pelo Congresso Nacional em 16 de outubro. Daqui a um ano, em 16 de dezembro de 2027, o limite de horas trabalhadas por semana cairá para 40 horas. Segundo o Ministério do Trabalho e Emprego (MTE), cerca de 14,8 milhões de trabalhadores cumprem atualmente a escala de seis dias de trabalho para um de descanso. Outros 21,7 milhões que já trabalham no regime 5x2, mas cumprem jornada de 44 horas semanais, também terão a carga horária reduzida. Desde a promulgação da emenda, uma série de decisões judiciais e atos do governo alterou ou detalhou a aplicação das novas regras, com implicações sobre a distribuição das folgas, o pagamento de horas extras e a organização das escalas de trabalho. Confira o que muda para trabalhadores e empregadores. Durante o período de um ano a partir desta quarta, as empresas poderão distribuir as 42 horas semanais em cinco jornadas diárias de oito horas e 24 minutos. A possibilidade foi assegurada por decisão do ministro Flávio Dino, do STF , mesmo na ausência de acordo ou convenção coletiva de trabalho. Os 24 minutos que excedem a oitava hora diária não precisarão ser remunerados como horas extras, desde que respeitado o limite de 42 horas semanais. Ao término da transição, a distribuição uniforme das 40 horas semanais em cinco dias de trabalho corresponderá a uma jornada de oito horas diárias. Sim, desde que sua jornada atual seja superior ao novo limite semanal. É o caso de trabalhadores que hoje cumprem oito horas e 48 minutos por dia, de segunda a sexta-feira. Quem já trabalha 40 horas semanais ou menos, por sua vez, não terá redução automática da carga horária. A emenda constitucional estabelece um novo limite de horas trabalhadas, e não uma redução geral de jornada. Já quem cumpre jornada inferior a 40 horas distribuída ao longo de seis dias da semana também passa a ter direito a dois dias de repouso semanal, observadas as regras de compensação e as particularidades de cada atividade. Não. A emenda constitucional não exige que os dois dias de descanso sejam consecutivos nem que ocorram necessariamente aos sábados e domingos. O domingo foi definido como dia preferencial de repouso. Assim, supermercados, restaurantes, shopping centers, hotéis e outros estabelecimentos poderão continuar funcionando nos fins de semana, desde que organizem as escalas de seus funcionários de modo a assegurar os períodos de descanso previstos na legislação. Sim. Embora a nova regra assegure dois dias de descanso remunerado por semana, o STF flexibilizou a possibilidade de compensação das folgas por meio de acordos ou convenções coletivas de trabalho. A decisão permite que os dias de descanso sejam distribuídos em períodos mais longos, sem a obrigação de compensá-los dentro do mesmo mês, como previa originalmente a emenda constitucional. Na prática, um trabalhador poderá ter apenas uma folga em determinada semana e usufruir de dias adicionais de descanso posteriormente, conforme as condições estabelecidas na negociação coletiva. A possibilidade de compensação não autoriza, porém, a manutenção permanente do regime de seis dias de trabalho para um de descanso. Não. A emenda constitucional proíbe expressamente a redução salarial em decorrência da diminuição da jornada de trabalho e da ampliação dos períodos de descanso. A garantia também se aplica aos pisos salariais das categorias profissionais. Como o trabalhador passará a cumprir uma jornada menor sem alteração do salário mensal, o valor da hora trabalhada aumentará. Nesta primeira etapa da transição, a hora normal de trabalho ficará aproximadamente 4,8% mais cara para o empre",
+  "numeros": [
+   {
+    "valor": "14,8 milhões",
+    "rotulo": "trabalhadores afetados pela nova jornada"
+   },
+   {
+    "valor": "42 horas",
+    "rotulo": "nova carga horária semanal"
+   }
+  ],
+  "fonte": "Gazeta do Povo",
+  "categoria": "Trabalho",
+  "publico": [
+   "CLT",
+   "Profissionais liberais",
+   "Autônomos",
+   "Empresários"
+  ],
+  "dor": "diminuição da renda mensal e insegurança financeira",
+  "angulo": "Com a mudança na jornada, há a possibilidade de explorar novas fontes de renda. A mentoria de Wendell Guimarães pode ajudar você a aprender a trabalhar no mercado financeiro, aumentando sua segurança financeira.",
+  "gancho": "Você está *preparado para menos horas* e mais oportunidades?",
+  "ideias": [
+   "Jornada reduzida: como isso afeta seu bolso?",
+   "Trabalhador, saiba como aproveitar essa mudança!",
+   "O que muda com o fim da escala 6x1?"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "calendario",
+  "potencial": 4,
+  "status": "nova",
+  "coletadoEm": "2026-12-16T04:35:53-03:00",
+  "url": "https://www.gazetadopovo.com.br/economia/fim-escala-6x1-16-12-2026-o-que-voce-precisa-saber/",
+  "publicadoEm": "2026-12-15T21:05:00-03:00",
+  "data": "2026-12-15",
+  "id": "2026-12-16-trader-10"
+ },
+ {
+  "segmento": "trader",
+  "titulo": "Fim da escala 6x1 afeta seu bolso",
+  "resumo": "O STF decidiu pela transição à escala 5x2 a partir de amanhã, reduzindo a carga horária e garantindo mais descanso, mas com impactos nas operações empresariais.",
+  "fatos": [
+   "O STF concluiu o julgamento em 15/11 com placar de 7 a 3 pela manutenção da transição para a escala 5x2.",
+   "A mudança inicia em 16/11, reduzindo a jornada semanal de 44 para 42 horas com dois dias de descanso remunerado.",
+   "A segunda fase, que reduz a carga para 40 horas, está prevista para 16/12/2027.",
+   "Ministros rejeitaram pedidos de adiamento feitos por entidades como CNC e CNI.",
+   "A decisão foi apoiada por ministros como Flávio Dino, que afirmaram que as dificuldades operacionais não justificam adiamentos."
+  ],
+  "explicacao": [
+   "O julgamento do STF visa consolidar direitos trabalhistas através da redução da jornada de trabalho.",
+   "Empresas terão um prazo curto para se adaptarem às novas regras, o que pode causar tensão no ambiente de trabalho.",
+   "A nova regulamentação pode impactar diretamente a gestão de horários e folgas, desafiando empresas a se reorganizarem."
+  ],
+  "materia": "O Supremo Tribunal Federal (STF) concluiu nesta terça-feira (15), o julgamento para manter o início da transição para a escala 5×2 já nesta quarta-feira (16) , rejeitando os pedidos de adiamento feitos por entidades empresariais. O placar ficou em 7 a 3 . Os três votos contrários à posição vencedora foram: Os sete votos pela manutenção do calendário foram: A maioria foi consolidada com o voto do ministro Dias Toffoli , que acompanhou o relator, O ministro Flávio Dino . Antes dele, já haviam votado no mesmo sentido os ministros Alexandre de Moraes, Cármen Lúcia, Gilmar Mendes e Cristiano Zanin . O relator antecipou seu voto no domingo (13), defendendo a manutenção do cronograma aprovado pelo Congresso Nacional. Com seis votos favoráveis, a Corte já atingiu o quórum necessário para formar maioria (seis votos são suficientes). Ainda faltam votar os ministros Edson Fachin, Luiz Fux, André Mendonça e Nunes Marques , O julgamento analisa quatro ações apresentadas por entidades empresariais que questionam o prazo para adaptação das empresas. Os pedidos envolvem o adiamento da implementação das novas regras da jornada de trabalho. Na primeira etapa, o limite semanal passa de 44 para 42 horas, com garantia de dois dias de descanso remunerado e sem redução salarial. A segunda etapa está prevista para 16 de dezembro de 2027, quando a jornada máxima será reduzida para 40 horas semanais. O voto de Flávio Dino também estabelece parâmetros para a distribuição das 42 horas em cinco dias de trabalho, com jornadas de até 8 horas e 24 minutos, na ausência de acordo ou convenção coletiva que determine outra organização. A votação ocorre no plenário virtual do STF e tem prazo para terminar às 23h59 desta terça-feira (15). Até o momento, cinco ministros já se posicionaram de forma favorável ao cronograma aprovado pelo Congresso: Os demais ministros ainda podem registrar seus votos no sistema eletrônico até as 23h59 desta terça-feira (15) . O Supremo Tribunal Federal formou maioria de 6 votos a 0 contra o adiamento da escala 5×2 . O relator Flávio Dino foi acompanhado pelos ministros Alexandre de Moraes, Cármen Lúcia, Gilmar Mendes, Cristiano Zanin, Dias Toffoli e Edson Fachin. Os ministros rejeitaram os pedidos apresentados por entidades empresariais, entre elas a Confederação Nacional do Comércio (CNC), a Confederação Nacional da Indústria (CNI) e a Confederação das Associações Comerciais e Empresariais do Brasil (CACB), que questionavam o prazo para adaptação das empresas às novas regras. O entendimento majoritário mantém a transição prevista para começar nesta quarta-feira (16). Na primeira etapa, o limite da jornada semanal passa de 44 para 42 horas, com dois dias de descanso remunerado e sem redução salarial. A partir de dezembro de 2027, o teto será de 40 horas semanais. O relator defendeu que dificuldades operacionais das empresas não justificam adiar a aplicação de direitos sociais previstos na mudança constitucional. Entre os pontos estabelecidos em seu voto estão: O Supremo Tribunal Federal (STF) chegou a cinco votos a zero pela manutenção do início da escala 5×2 nesta quarta-feira (16) . O ministro Cristiano Zanin acompanhou o voto do relator, Flávio Dino, contrário ao adiamento da primeira etapa da transição para o novo regime de trabalho. Além de Zanin, já votaram pela manutenção do calendário os ministros Alexandre de Moraes, Cármen Lúcia e Gilmar Mendes. Com isso, o placar parcial passou a ser de 5 a 0 pela aplicação das regras previstas para 16 de dezembro. O julgamento analisa quatro ações apresentadas por entidades empresariais que questionam o prazo para adaptação das empresas. Os pedidos envolvem o adiamento da implementação das novas regras da jornada de trabalho. Na primeira etapa, o limite semanal passa de 44 para 42 horas, com garantia de dois dias de descanso remunerado e sem redução salarial. A segunda etapa está prevista para 16 de dezembro de 2027, quando a jornada máxima será reduzida para 40 horas semanais. O voto de F",
+  "numeros": [
+   {
+    "valor": "7 a 3",
+    "rotulo": "votos do STF"
+   },
+   {
+    "valor": "44 para 42",
+    "rotulo": "jornada máxima semanal (horas)"
+   },
+   {
+    "valor": "16 de dezembro de 2027",
+    "rotulo": "nova jornada máxima (40 horas)"
+   }
+  ],
+  "fonte": "TVT News",
+  "categoria": "Trabalho",
+  "publico": [
+   "CLT",
+   "Empresários",
+   "Autônomos"
+  ],
+  "dor": "Impacto negativo no gerenciamento de equipes e custos operacionais.",
+  "angulo": "Com as novas regras, aprender sobre o mercado financeiro pode ser a chave para criar novas fontes de renda que não dependem de horários fixos.",
+  "gancho": "*Novo regime* afeta seu emprego!",
+  "ideias": [
+   "Como o novo regime de trabalho impacta seu projeto?",
+   "Escolas de traders: liberdade financeira em tempos incertos",
+   "O futuro do trabalho e o mercado financeiro"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Stories"
+  ],
+  "cena": "calendario",
+  "potencial": 4,
+  "status": "nova",
+  "coletadoEm": "2026-12-16T04:35:53-03:00",
+  "url": "https://tvtnews.com.br/stf-julga-escala-5x2-dois-votos-contra-adiamento/",
+  "publicadoEm": "2026-12-15T23:43:00-03:00",
+  "data": "2026-12-15",
+  "id": "2026-12-16-trader-09"
+ },
+ {
+  "segmento": "trader",
+  "titulo": "Nova jornada 5x2: como isso impacta seu bolso?",
+  "resumo": "A nova jornada de trabalho 5x2 entra em vigor, aumentando as folgas e ajustando a carga horária. Descubra o que muda para trabalhadores e como isso afeta o mercado.",
+  "fatos": [
+   "A jornada de trabalho passa a ser de 42 horas semanais a partir de 16 de outubro de 2026.",
+   "A emenda constitucional 141 foi aprovada pelo Congresso e confirmada pelo STF.",
+   "A carga horária cairá para 40 horas semanais em dezembro de 2027.",
+   "Os trabalhadores terão duas folgas semanais, sendo preferencial uma delas aos domingos.",
+   "O período de transição permite jornadas diárias de até 8h24 sem pagamento de horas extras."
+  ],
+  "explicacao": [
+   "A mudança visa proporcionar mais descanso aos trabalhadores ao instituir uma nova jornada de trabalho.",
+   "Com a nova escala, a quantidade de dias trabalhados por semana diminui, mas a carga horária ainda é questionada em algumas categorias.",
+   "Os empregadores devem negociar com sindicatos para implementar as mudanças, respeitando as novas regras."
+  ],
+  "materia": "Gostaria de receber as principais notÃ­cias do Brasil e do mundo? Gostaria de receber as principais notÃ­cias do Brasil e do mundo? Acesse seus artigos salvos em Minha Folha , sua Ã¡rea personalizada Acesse os artigos do assunto seguido na Minha Folha , sua Ã¡rea personalizada Gostaria de receber as principais notÃ­cias do Brasil e do mundo? VocÃª tem 7 acessos por dia para dar de presente. Qualquer pessoa que nÃ£o Ã© assinante poderÃ¡ ler. Assinantes podem liberar 7 acessos por dia para conteÃºdos da Folha. A jornada de trabalho passa a ser de 42 horas semanais nesta quarta-feira (16) em todo o paÃ­s, com adoÃ§Ã£o da escala 5x2 , conforme prevÃª a emenda constitucional 141 , aprovada pelo Congresso Nacional e confirmada pelo STF (Supremo Tribunal Federal). Em dezembro de 2027, a carga horÃ¡ria cairÃ¡ para 40 horas semanais. Ã o fim da escala 6x1 , cujo debate comeÃ§ou em 2019, ganhou forÃ§a em 2024, e culminou na aprovaÃ§Ã£o da medida em outubro. NÃ£o haverÃ¡ reduÃ§Ã£o de salÃ¡rio. Especialistas ouvidos pela Folha consideraram a redaÃ§Ã£o da emenda constitucional pouco clara e afirmam que o prazo para negociar âde 60 dias contados a partir de outubroâ foi curto. A orientaÃ§Ã£o desses profissionais, no entanto, Ã© que empregadores adotem a nova escala e a nova jornada e deem andamento a negociaÃ§Ãµes coletivas com sindicatos de trabalhadores para estabelecer suas novas escalas, considerando as necessidades de cada empresa e de seus funcionÃ¡rios. A escala 6x1 Ã© a escala na qual se trabalham seis dias com um de descanso na semana. Esse tipo de jornada de trabalho era permitido pela ConstituiÃ§Ã£o. A emenda constitucional 141 mudou isso: estabeleceu dois repousos semanais remunerados, um deles preferencialmente aos domingos. O objetivo dos autores da PEC Ã© permitir que o trabalhador descanse mais. A emenda, publicada em 16 de outubro de 2026, estabeleceu um perÃ­odo de transiÃ§Ã£o para o fim da escala 6x1, a implantaÃ§Ã£o da 5x2 e a reduÃ§Ã£o da carga horÃ¡ria no paÃ­s de 44 horas para 42 horas semanais. Segundo a emenda, decreto do governo federal e portarias, a mudanÃ§a ocorrerÃ¡ da seguinte forma: Uma newsletter com informaÃ§Ãµes exclusivas para quem precisa tomar decisÃµes No perÃ­odo de transiÃ§Ã£o, pode ser que o trabalhador tenha uma jornada diÃ¡ria de pouco mais de oito horas, sem que essas horas sejam pagas como extras. O motivo Ã© que, sem o trabalho em um dia a mais, essas horas devem ser acomodadas na nova jornada. Portanto, a jornada diÃ¡ria poderÃ¡ ser de 8h24 no perÃ­odo de transiÃ§Ã£o, sem que os 24 minutos que excedem a jornada constitucional de oito horas sejam considerados extras. Acordos e convenÃ§Ãµes coletivas poderÃ£o prever ajustes diferentes, desde que respeitadas a ConstituiÃ§Ã£o, a CLT (ConsolidaÃ§Ã£o das Leis do Trabalho) e decisÃµes do STF (Supremo Tribunal Federal). Trabalhadores que jÃ¡ tÃªm a jornada reduzida nÃ£o terÃ£o nova diminuiÃ§Ã£o. Quem jÃ¡ tem escala 5x2 tambÃ©m nÃ£o serÃ¡ afetado em um primeiro momento, apenas no que diz respeito Ã reduÃ§Ã£o da carga horÃ¡ria, ou seja, deverÃ¡ trabalhar menos horas. A escala de trabalho deverÃ¡ ser reorganizada de forma a permitir que os profissionais trabalhem por cinco dias e folguem dois dias. A folga ao domingo nÃ£o Ã© e nunca foi obrigatÃ³ria, apesar de a ConstituiÃ§Ã£o indicar preferÃªncia por folga nesse dia. Categorias essenciais, que trabalham aos domingos e feriados, deverÃ£o ter escalas de trabalho e revezamento que permitam o descanso. Quando hÃ¡ trabalho nesse dia, a empresa deve organizar escala de revezamento e garantir a folga compensatÃ³ria em outro dia da semana. Caso nÃ£o haja a folga nem outro tipo de compensaÃ§Ã£o prevista em acordo ou convenÃ§Ã£o coletiva, as horas devem ser pagas em dobro. Todos os trabalhadores com carteira assinada, da cidade e do campo, tÃªm direito Ã nova escala de descanso. Isso inclui empregados domÃ©sticos, profissionais de categorias especiais, ocupantes de cargos de confianÃ§a e o chamado superempre",
+  "numeros": [
+   {
+    "valor": "42",
+    "rotulo": "horas semanais de trabalho"
+   },
+   {
+    "valor": "60",
+    "rotulo": "dias para negociações coletivas"
+   }
+  ],
+  "fonte": "Folha Mercado",
+  "categoria": "Emprego e renda",
+  "publico": [
+   "CLT",
+   "Autônomos",
+   "Profissionais liberais"
+  ],
+  "dor": "temor de redução de jornada sem compensação justa",
+  "angulo": "Com a nova jornada de trabalho, conhecer o mercado financeiro pode ser a chave para gerar renda sem depender da carga horária fixa.",
+  "gancho": "*Nova jornada 5x2*: como se adaptar?",
+  "ideias": [
+   "Você já está preparado para a nova jornada?",
+   "5x2: O que muda no seu dia a dia?",
+   "Aprenda a investir e faça sua renda crescer!"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "calendario",
+  "potencial": 4,
+  "status": "nova",
+  "coletadoEm": "2026-12-16T04:35:53-03:00",
+  "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/veja-o-que-muda-para-trabalhadores-e-empregadores-com-o-fim-da-escala-6x1.shtml",
+  "publicadoEm": "2026-12-15T23:11:00-03:00",
+  "data": "2026-12-15",
+  "id": "2026-12-16-trader-08"
+ },
+ {
+  "segmento": "trader",
+  "titulo": "Nova jornada de trabalho arrisca renda de trabalhadores",
+  "resumo": "O Sindicato dos Metalúrgicos do ABC firmou acordos que reduzem a jornada de trabalho para 42 horas semanais. Essa mudança pode impactar a renda de trabalhadores com a nova escala de horários.",
+  "fatos": [
+   "O Sindicato dos Metalúrgicos do ABC negociou 80 acordos coletivos para 15,3 mil trabalhadores.",
+   "A nova jornada de trabalho passa de 44 horas para 42 horas por semana e começará em 16 de outubro de 2026.",
+   "Salários não podem ser reduzidos com a nova jornada de 5x2.",
+   "Em dezembro de 2027, a jornada será reduzida para 40 horas semanais.",
+   "A maioria das empresas se adaptou à nova realidade, embora micro e pequenas empresas ainda enfrentem dificuldades."
+  ],
+  "explicacao": [
+   "A adoção da escala 5x2 é resultado da aprovação do fim da escala 6x1 na Câmara dos Deputados.",
+   "Embora a nova jornada reduza a carga horária, pode haver impactos na renda, já que a adaptação não é uniforme entre todas as empresas.",
+   "As empresas foram notificadas sobre as mudanças e estão em processo de negociação para se adaptar.",
+   "A expectativa é que essas condições sejam revisadas conforme a saúde econômica das empresas e o mercado."
+  ],
+  "materia": "Gostaria de receber as principais notÃ­cias do Brasil e do mundo? Gostaria de receber as principais notÃ­cias do Brasil e do mundo? Acesse seus artigos salvos em Minha Folha , sua Ã¡rea personalizada Acesse os artigos do assunto seguido na Minha Folha , sua Ã¡rea personalizada Gostaria de receber as principais notÃ­cias do Brasil e do mundo? VocÃª tem 7 acessos por dia para dar de presente. Qualquer pessoa que nÃ£o Ã© assinante poderÃ¡ ler. Assinantes podem liberar 7 acessos por dia para conteÃºdos da Folha. O Sindicato dos MetalÃºrgicos do ABC fechou 80 acordos coletivos de trabalho que envolvem 95 fÃ¡bricas e garantem a escala 5x2 para mais de 15,3 mil trabalhadores. As negociaÃ§Ãµes abrangem quase 100% da categoria e tiveram inÃ­cio em junho, apÃ³s a aprovaÃ§Ã£o do fim da escala 6x1 na CÃ¢mara dos Deputados. A escala 5x2 passa a ser adotada em todo o paÃ­s nesta quarta-feira (16), com reduÃ§Ã£o da jornada de trabalho semanal de 44 horas para 42 horas, conforme prevÃª a emenda constitucional 141. SalÃ¡rios nÃ£o podem ser reduzidos e, em dezembro de 2027, a jornada cairÃ¡ para 40 horas por semana. Segundo Wellington Damasceno, presidente do sindicato, a maioria das empresas nÃ£o teve dificuldade para se adaptar Ã nova realidade e onde hÃ¡ atividades mais complexas, o debate foi caso a caso, com adaptaÃ§Ãµe s. \"A maioria da base conseguiu adotar a folga de sÃ¡bado e domingo, sonho do trabalhador brasileiro\", afirma. Damasceno diz que as principais dificuldades na negociaÃ§Ã£o estÃ£o em atender as micro e pequenas empresas, que trabalham com as grandes montadoras. Na regiÃ£o, todas as montadoras jÃ¡ tinham jornada reduzida. A categoria tem uma base de 72,6 mil metalÃºrgicos, na qual o modelo reduzido de jornada jÃ¡ beneficiava cerca de 26 mil. \"No caso das micro e pequenas empresas, nossa maior dificuldade Ã© nÃ£o alcanÃ§ar todas elas. EntÃ£o, vamos fazer acordo pela federaÃ§Ã£o, com convenÃ§Ã£o coletiva para proteger os trabalhadores\", diz. Receba no seu email o que de mais importante acontece na economia; aberta para nÃ£o assinantes. O sindicalista afirma ainda que outros pontos que pesaram na negociaÃ§Ã£o foram empresas com algum tipo de turno especial, como forjaria, fundiÃ§Ã£o e injeÃ§Ã£o grÃ¡fica, por exemplo, casos em que havia dificuldade de ligar forno e desligar o forno e o sindicato entendeu haver necessidade de uma negociaÃ§Ã£o diferente. \"Quem nÃ£o vai ter folga aos sÃ¡bados sÃ£o atividades de manutenÃ§Ã£o, mas normalmente jÃ¡ existem turnos alternativos para esses trabalhadores. HÃ¡ casos de empresa que o trabalhador vai fazer de segunda a sexta num mÃªs e no outro mÃªs de terÃ§a a sÃ¡bado. Depois, invertem a cada mÃªs. Isso ocorre justamente quando a manutenÃ§Ã£o precisa atuar em dias que nÃ£o tem trabalho\", explica. O sindicato comeÃ§ou a procurar as empresas logo apÃ³s a aprovaÃ§Ã£o da proposta de reduÃ§Ã£o da jornada na CÃ¢mara dos Deputados, em junho deste ano. Em outubro, quando a medida jÃ¡ havia sido aprovada no Senado e promulgada, todos os empregadores jÃ¡ haviam sido notificados e as negociaÃ§Ãµes estavam abertas. Com base em modelos de jornada elaborados pelo Dieese (Departamento Intersindical de EstatÃ­stica e Estudos SocioeconÃ´micos), a entidade apresentou alternativas Ã s companhias. A maioria aceitou o formato considerado padrÃ£o, enquanto os casos com necessidades especÃ­ficas passaram a ser debatidos com negociaÃ§Ãµes prÃ³prias. Segundo Damasceno, algumas empresas jÃ¡ concordaram em adotar diretamente a jornada de 40 horas semanais, sem passar por uma etapa intermediÃ¡ria de 42 horas. NÃ£o hÃ¡, porÃ©m, um levantamento fechado de quantos trabalhadores foram contemplados com essa reduÃ§Ã£o. O presidente do sindicato Ã© um defensor de acordos de longa duraÃ§Ã£o, para atÃ© cinco anos, mas afirma que, em especial no caso do fim da escala 6x1, os documentos podem ser revistos em prazo menor, conforme a realidade de cada setor e as condiÃ§Ãµes econÃ´micas das empresas. Para isso, a entidade propÃµe a i",
+  "numeros": [
+   {
+    "valor": "15.300",
+    "rotulo": "trabalhadores beneficiados"
+   },
+   {
+    "valor": "95",
+    "rotulo": "fábricas envolvidas"
+   },
+   {
+    "valor": "42",
+    "rotulo": "horas semanais após a nova jornada"
+   }
+  ],
+  "fonte": "Folha Mercado",
+  "categoria": "Emprego e renda",
+  "publico": [
+   "CLT",
+   "Autônomos",
+   "Profissionais liberais"
+  ],
+  "dor": "renda condicionada a jornada que pode ser instável",
+  "angulo": "Com as mudanças na jornada de trabalho, a dependência de um salário fixo pode se tornar arriscada. Aprender sobre o mercado financeiro pode ser uma forma de gerar uma renda extra.",
+  "gancho": "*Nova jornada pode afetar sua renda*",
+  "ideias": [
+   "Como a nova jornada de trabalho impacta sua renda?",
+   "A importância de diversificar sua fonte de renda",
+   "Trabalhar menos horas, ganhar mais: é possível?"
+  ],
+  "formatos": [
+   "Reels",
+   "Carrossel",
+   "Stories"
+  ],
+  "cena": "calendario",
+  "potencial": 5,
+  "status": "nova",
+  "coletadoEm": "2026-12-16T04:35:53-03:00",
+  "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/metalurgicos-do-abc-negociam-80-acordos-com-escala-5x2-para-mais-de-153-mil-trabalhadores-em-95-fabricas.shtml",
+  "publicadoEm": "2026-12-16T04:00:00-03:00",
+  "data": "2026-12-16",
+  "id": "2026-12-16-trader-07"
+ },
+ {
+  "segmento": "trader",
+  "titulo": "Mudanças na jornada doméstica: o que esperar?",
+  "resumo": "A nova regra da jornada 5x2 para empregadores domésticos entra em vigor e requer atualizações no eSocial até 15 de janeiro de 2027. Entenda como isso afeta o bolso.",
+  "fatos": [
+   "A nova jornada 5x2 começa a valer em 16 de janeiro de 2027.",
+   "Empregadores devem atualizar o eSocial até 15 de janeiro de 2027.",
+   "47,3% dos trabalhadores domésticos estão na escala 6x1 atualmente.",
+   "A jornada máxima de trabalho cairá de 44 para 42 horas semanais.",
+   "O trabalhador terá direito a dois dias de descanso semanal remunerado.",
+   "Horas extras devem ser pagas com acréscimo mínimo de 50%."
+  ],
+  "explicacao": [
+   "A mudança de escala visa garantir melhores condições de trabalho para empregados domésticos.",
+   "A redução da carga horária significativa impacta o planejamento financeiro dos empregadores.",
+   "Os empregadores precisarão reorganizar as jornadas de trabalho para cumprir as novas normas."
+  ],
+  "materia": "Gostaria de receber as principais notÃ­cias do Brasil e do mundo? Gostaria de receber as principais notÃ­cias do Brasil e do mundo? Acesse seus artigos salvos em Minha Folha , sua Ã¡rea personalizada Acesse os artigos do assunto seguido na Minha Folha , sua Ã¡rea personalizada Gostaria de receber as principais notÃ­cias do Brasil e do mundo? VocÃª tem 7 acessos por dia para dar de presente. Qualquer pessoa que nÃ£o Ã© assinante poderÃ¡ ler. Assinantes podem liberar 7 acessos por dia para conteÃºdos da Folha. Os empregadores domÃ©sticos precisam atualizar o cadastro de seus funcionÃ¡rios no eSocial atÃ© 15 de janeiro de 2027 para se adequar ao fim da escala 6x1 , que entra em vigor nesta quarta-feira (16) . A revisÃ£o Ã© obrigatÃ³ria mesmo para quem jÃ¡ concede duas folgas semanais e cumpre jornada de atÃ© 42 horas, e poderÃ¡ ser feita no sistema a partir desta quarta, quando o governo promete liberar os novos cÃ³digos de registro. A mudanÃ§a de escala atinge quase metade da categoria. Segundo dados do eSocial de 2025 obtidos junto ao MTE (MinistÃ©rio do Trabalho e Emprego), 47,3% dos trabalhadores domÃ©sticos formalizados no paÃ­s estÃ£o registrados em jornadas de seis dias por semana. Outros 46,8% cumprem escala de cinco dias, enquanto jornadas de um a quatro dias somam 5,7%. O peso da escala varia conforme a ocupaÃ§Ã£o. Entre empregados domÃ©sticos nos serviÃ§os gerais, praticamente metade (49,9%) estÃ¡ cadastrada na 6x1, ante 44,1% em cinco dias. Entre cuidadores de idosos, hÃ¡ equilÃ­brio: 47% trabalham seis dias na semana, e 47,4%, cinco. JÃ¡ entre babÃ¡s, predomina a semana de cinco dias (66,8%), frente a 28,4% registradas em seis dias. Em nota publicada pelo MTE, o governo ressalta que, com as novas regras, o trabalhador domÃ©stico passa a ter direito a dois dias de descanso semanal remunerado, preferencialmente com um deles no domingo. AlÃ©m disso, o limite mÃ¡ximo da jornada cai de 44 para 42 horas semanais (com nova reduÃ§Ã£o para 40 horas em um ano), sem que a diminuiÃ§Ã£o da carga horÃ¡ria autorize qualquer desconto ou corte no salÃ¡rio. Ã a mesma regra que serÃ¡ vÃ¡lida para trabalhadores com carteira assinada. Caso o funcionÃ¡rio cumpra hoje 44 horas semanais, o empregador precisarÃ¡ reorganizar a rotina para enquadrÃ¡-la no novo teto de 42 horas. As horas trabalhadas alÃ©m desse limite passam a contar como extras e devem ser pagas com acrÃ©scimo mÃ­nimo de 50%. O ministÃ©trio reforÃ§a que o prazo de 15 de janeiro de 2027 vale apenas para o envio das informaÃ§Ãµes cadastrais ao eSocial. Na prÃ¡tica, as novas regras de jornada e de descanso entram em vigor nesta quarta e precisam ser cumpridas a partir dessa data. VocÃª tem 7 acessos por dia para dar de presente. Qualquer pessoa que nÃ£o Ã© assinante poderÃ¡ ler. Assinantes podem liberar 7 acessos por dia para conteÃºdos da Folha. VocÃª jÃ¡ conhece as vantagens de ser assinante da Folha? AlÃ©m de ter acesso a reportagens e colunas, vocÃª conta com newsletters exclusivas ( conheÃ§a aqui ). TambÃ©m pode baixar nosso aplicativo gratuito na Apple Store ou na Google Play para receber alertas das principais notÃ­cias do dia. A sua assinatura nos ajuda a fazer um jornalismo independente e de qualidade. Obrigado! Mais de 180 reportagens e anÃ¡lises publicadas a cada dia. Um time com mais de 200 colunistas e blogueiros. Um jornalismo profissional que fiscaliza o poder pÃºblico, veicula notÃ­cias proveitosas e inspiradoras, faz contraponto Ã intolerÃ¢ncia das redes sociais e traÃ§a uma linha clara entre verdade e mentira. Quanto custa ajudar a produzir esse conteÃºdo? De 2Âª a 6Âª pela manhÃ£, receba o boletim gratuito com notÃ­cias e anÃ¡lises de economia Ministros analisam quatro aÃ§Ãµes contra prazo para reduÃ§Ã£o da jornada, que cai para 42 horas neste ano Ministro do Planejamento afirma Ã Folha que Ã© 'obsessÃ£o' do governo dar um sinal fiscal forte, que ajude o Banco Central a reduzir os juros Por tradiÃ§Ã£o, declaraÃ§Ã£o final precisa de consenso entre paÃ­ses-membr",
+  "numeros": [
+   {
+    "valor": "42 horas",
+    "rotulo": "nova jornada máxima"
+   },
+   {
+    "valor": "15 de janeiro de 2027",
+    "rotulo": "prazo para atualizar eSocial"
+   },
+   {
+    "valor": "50%",
+    "rotulo": "acréscimo em horas extras"
+   }
+  ],
+  "fonte": "Folha Mercado",
+  "categoria": "Emprego e renda",
+  "publico": [
+   "Empresários",
+   "CLT",
+   "Profissionais liberais",
+   "Autônomos"
+  ],
+  "dor": "A perda de controle sobre os custos com funcionários.",
+  "angulo": "Entender essas obrigações pode ser o primeiro passo para libertar-se da dependência do salário fixo.",
+  "gancho": "A Nova regra que *afeta seu bolso*",
+  "ideias": [
+   "Como a nova jornada mudará seus custos?",
+   "Adequação ao eSocial: por onde começar?",
+   "O impacto da jornada 5x2 na rotina doméstica"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "funil",
+  "potencial": 5,
+  "status": "nova",
+  "coletadoEm": "2026-12-16T04:35:53-03:00",
+  "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/empregador-domestico-tera-que-atualizar-contrato-com-a-nova-jornada-5x2-entenda.shtml",
+  "publicadoEm": "2026-12-16T04:00:00-03:00",
+  "data": "2026-12-16",
+  "id": "2026-12-16-trader-06"
+ },
+ {
+  "segmento": "trader",
+  "titulo": "Nova escala 5x2 impacta negócios e franquias",
+  "resumo": "A nova escala de trabalho 5x2 e a redução das horas semanais trazem desafios financeiros para os empreendedores. Negócios precisam ajustar suas operações para acomodar as novas leis trabalhistas.",
+  "fatos": [
+   "A nova escala 5x2 começa a valer em 16 de outubro de 2025.",
+   "A carga de trabalho foi reduzida de 44 para 42 horas semanais.",
+   "Franqueados de pequeno porte representam 88% do setor.",
+   "Aumento de custos pode chegar a R$ 6,8 bilhões por ano para o setor.",
+   "Alguns franqueados precisarão contratar até três novos funcionários para se adaptar.",
+   "Custo com a folha de pagamento pode aumentar entre 5% e 7% em algumas unidades.",
+   "Jeane, franqueada da Milon, estima que contratar um vendedor extra custará 7% a mais do faturamento."
+  ],
+  "explicacao": [
+   "A nova legislação trabalhista exige que as franquias adaptem suas escalas e, consequentemente, seus custos operacionais.",
+   "Essa mudança representa um desafio, especialmente para pequenas empresas que já operam com margens de lucro reduzidas.",
+   "Os franqueados terão que aumentar suas equipes para acomodar as novas jornadas de trabalho, impactando diretamente a folha de pagamento.",
+   "Empresas que não se adaptarem podem enfrentar dificuldades financeiras, pois os custos podem ser repassados a consumidores na forma de preços mais altos.",
+   "É essencial que os franqueadores revisem seus contratos e operem com projeções financeiras que reflitam a nova realidade do mercado."
+  ],
+  "materia": "SÃ£o Paulo Ter um negÃ³cio prÃ³prio sem precisar comeÃ§ar do zero foi o que levou AndrÃ© Frossard, 40, e a mulher, Vivian Frossard, 42, a investir em uma franquia do Burguesinha BrechÃ³ Chic, inaugurada em marÃ§o de 2025 na AclimaÃ§Ã£o, em SÃ£o Paulo. Agora, os dois enfrentam um novo desafio: adaptar o negÃ³cio ao fim da escala 6x1 . A nova escala 5x2 e reduÃ§Ã£o da jornada dos trabalhadores de 44 horas para 42 horas semanais comeÃ§a a valer nesta quarta-feira (16) em todo o paÃ­s. Para acomodar as duas folgas semanais dos funcionÃ¡rios, o casal ampliou de quatro para cinco o quadro de empregados. Com a nova contrataÃ§Ã£o, a expectativa Ã© que a folha de pagamento, que hoje corresponde a 12% do faturamento da loja, passe a representar 15%. \"NÃ³s vamos tentar absorver esse aumento de custo, porque o pÃºblico entende que o brechÃ³ tem que ser barato\", diz AndrÃ©. Um estudo preliminar da ABF (AssociaÃ§Ã£o Brasileira de Franchising) estima que a reduÃ§Ã£o da jornada de 44 horas para 40 horas semanais poderia representar um custo adicional de atÃ© R$ 6,8 bilhÃµes por ano para o setor, caso fosse necessÃ¡rio recompor integralmente as horas de trabalho perdidas. Assim como AndrÃ© e Vivian, muitos negÃ³cios terÃ£o de sacrificar, ao menos num primeiro momento, parte de suas margens de lucro para absorver o aumento dos gastos com pessoal. E o desafio deve ser maior para os menores. \"Quanto maior e mais robusta a operaÃ§Ã£o, mais possibilidade de conseguir mitigar a necessidade de novas contrataÃ§Ãµes e o aumento de custos. As operaÃ§Ãµes mais enxutas tÃªm menos ferramentas para fazer isso\", diz Eduardo Santinoni, CEO da Y Consultoria. Essa Ã© a realidade de boa parte do setor de franquias . Embora operem sob marcas muitas vezes conhecidas nacionalmente, 88% dos franqueados sÃ£o pequenos empresÃ¡rios, segundo a ABF. Uma vantagem do sistema de franquias nesse processo de adaptaÃ§Ã£o, porÃ©m, Ã© a possibilidade de desenvolver soluÃ§Ãµes em escala e compartilhar experiÃªncias entre os empresÃ¡rios de uma mesma rede. \"Uma franqueadora com 500 unidades, por exemplo, pode testar diferentes modelos de operaÃ§Ã£o em dez ou 15 lojas, identificar as soluÃ§Ãµes mais eficientes e disseminÃ¡-las para toda a rede. Isso permite diluir os custos de desenvolvimento dessas soluÃ§Ãµes\", diz Natan Baril, diretor jurÃ­dico da ABF. Foi o que fez o Divino FogÃ£o. Com mais de 260 unidades no paÃ­s, a maioria em shopping centers, a rede de restaurantes comeÃ§ou a testar diferentes escalas de trabalho em 2025, numa tentativa de reduzir a rotatividade de funcionÃ¡rios e facilitar a contrataÃ§Ã£o de mÃ£o de obra. Os testes mostraram ganhos de produtividade e melhora na satisfaÃ§Ã£o dos funcionÃ¡rios, mas tambÃ©m a necessidade de ampliar as equipes. Segundo Eliane Barbosa, gerente de RH do Divino FogÃ£o e responsÃ¡vel por conduzir esse processo de transiÃ§Ã£o na rede, a adoÃ§Ã£o da escala 5x2 em uma das unidades testadas exigiu a contrataÃ§Ã£o de dois a trÃªs funcionÃ¡rios adicionais. Os restaurantes da rede tÃªm, em mÃ©dia, 18 funcionÃ¡rios. Para uma unidade desse porte, a estimativa da franqueadora Ã© que seja necessÃ¡rio ampliar a equipe para 21 profissionais, um aumento de aproximadamente 17%. A expectativa Ã© que a mudanÃ§a na escala de trabalho eleve os gastos com a folha de pagamento entre 5% e 7%, percentual que pode variar de acordo com os cargos dos profissionais contratados, a realidade salarial de cada regiÃ£o e as particularidades de cada restaurante. A rede nÃ£o divulga quanto a folha representa do faturamento das unidades. AtÃ© entÃ£o, a escala predominante nos restaurantes da rede era a 6x1, com folgas distribuÃ­das ao longo da semana de acordo com as necessidades de cada unidade. Com a adoÃ§Ã£o da 5x2, algumas lojas conseguiram estabelecer dias fixos de descanso, enquanto outras mantiveram o sistema de rodÃ­zio. Em geral, as duas folgas sÃ£o distribuÃ­das entre o inÃ­cio e o meio da semana. Poucas unidades conseguiram estabelecer dois dias consecuti",
+  "numeros": [
+   {
+    "valor": "5% a 7%",
+    "rotulo": "aumento esperado na folha de pagamento"
+   },
+   {
+    "valor": "R$ 6,8 bilhões",
+    "rotulo": "custo adicional por ano para o setor"
+   }
+  ],
+  "fonte": "Folha Mercado",
+  "categoria": "Negócios",
+  "publico": [
+   "Empresários",
+   "CLT",
+   "Profissionais liberais",
+   "Autônomos"
+  ],
+  "dor": "Aumento dos custos com pessoal pode prejudicar a margem de lucro.",
+  "angulo": "As mudanças na legislação mostram como a dependência de modelo tradicional de trabalho pode ser arriscada, destacando a importância de diversificar as fontes de renda.",
+  "gancho": "Descubra como *adaptar seu negócio* à nova realidade",
+  "ideias": [
+   "Mudanças que impactam seu negócio",
+   "Como sobreviver à nova escala de trabalho",
+   "Desafios financeiros para franqueados"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "imposto",
+  "potencial": 5,
+  "status": "nova",
+  "coletadoEm": "2026-12-16T04:35:53-03:00",
+  "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/nova-escala-5x2-leva-franquias-a-rever-custos-e-modelos-de-operacao.shtml",
+  "publicadoEm": "2026-12-16T04:00:00-03:00",
+  "data": "2026-12-16",
+  "id": "2026-12-16-trader-05"
  },
  {
   "segmento": "trader",
