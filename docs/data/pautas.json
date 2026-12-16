@@ -1,6 +1,210 @@
 [
  {
   "segmento": "vpr",
+  "titulo": "Varejo Brasil enfrenta queda de 2,9% nas vendas em novembro",
+  "resumo": "As vendas do comércio varejista caíram 2,9% em novembro, a maior queda em quase dois anos. Essa retração impacta setores variados e reflete dificuldades econômicas que afetam o consumo.",
+  "fatos": [
+   "As vendas do varejo caíram 2,9% em novembro em relação a outubro, segundo o Índice do Varejo Stone.",
+   "É a maior queda mensal desde dezembro de 2024, coincidentemente na Black Friday.",
+   "Na comparação com novembro do ano passado, houve um recuo de 1%, o primeiro resultado negativo desde fevereiro.",
+   "A média trimestral também caiu 2%, após quatro meses de crescimento.",
+   "23 das 27 unidades federativas apresentaram queda, com destaque para Tocantins (-7,1%)."
+  ],
+  "explicacao": [
+   "A queda nas vendas reflete a pressão econômica face a juros altos e crédito caro.",
+   "Os consumidores estão limitados financeiramente, dificultando até as compras que não dependem de financiamento.",
+   "Os segmentos afetados incluem os mais sensíveis à renda, registrando quedas significativas.",
+   "O cenário econômico atual sugere que a tendência de queda pode continuar, necessitando de monitoramento constante."
+  ],
+  "materia": "16/12/2026 06h00 • Atualizado 8 horas atrás As vendas do comércio varejista brasileiro caíram 2,9% em novembro, na comparação com outubro, segundo o Índice do Varejo Stone (IVS). Descontados os efeitos sazonais, foi a retração mensal mais expressiva desde dezembro de 2024, justamente no mês da Black Friday. Na comparação com novembro do ano passado, o índice recuou 1%, o primeiro resultado negativo nessa base desde fevereiro. Leia mais: Varejo patina com juros altos e crédito caro; sem bets, só alimentos crescem A tendência de três meses também passou para o campo negativo. A média trimestral, que compara os três últimos meses com os três anteriores e desconta efeitos sazonais, caiu 2%, depois de quatro meses seguidos de desaceleração. No trimestre encerrado em julho, esse indicador havia crescido 2%. Para Guilherme Freitas, economista e pesquisador da Stone, o resultado de novembro chama a atenção pela intensidade e pela abrangência da queda. “Já descontados os efeitos típicos do mês, entre eles a Black Friday, o varejo teve o recuo mais forte desde dezembro de 2024. Na comparação com novembro de 2025, o calendário pesou um pouco, com um sábado a menos e um feriado a mais em dia útil, mas não explica a magnitude da queda”, afirmou em nota. Um ponto de atenção, segundo Freitas, é que a retração não ficou restrita aos setores mais dependentes de crédito. Os segmentos sensíveis à renda tiveram a maior queda de sua série, sinal de que a pressão sobre o orçamento das famílias está limitando até compras que não dependem de financiamento. “E, na tendência dos últimos três meses, a perda de fôlego já alcança todos os segmentos”, disse. O economista avalia que o cenário econômico ajuda a explicar o comportamento dos consumidores. Embora o mercado de trabalho ainda tenha indicadores historicamente favoráveis, a criação de empregos formais perdeu força, e o comprometimento da renda das famílias com dívidas atingiu um novo recorde. Leia mais: Black Friday frustra, mas Mercado Livre e Magalu saem vencedores, diz XP Além disso, os juros reais seguem em patamar restritivo, e as expectativas de inflação pioraram, o que reduz a perspectiva de alívio nas condições financeiras. “Com menos espaço no orçamento e crédito ainda caro, o consumo tende a perder sustentação. Esse ainda é um movimento que precisa ser acompanhado nos próximos resultados, mas a queda na média trimestral já indica que a desaceleração ganhou consistência”, completou. Na comparação mensal, os oito segmentos recuaram em novembro. A maior queda foi a de Hipermercados, Supermercados, Produtos Alimentícios, Bebidas e Fumo (-6,2%), seguida por Combustíveis e Lubrificantes (-5,4%); Tecidos, Vestuário e Calçados (-4,4%); Móveis e Eletrodomésticos (-3,7%); Outros Artigos de Uso Pessoal e Doméstico (-3,4%); Artigos Farmacêuticos (-2,4%); Livros, Jornais, Revistas e Papelaria (-2,1%); e Material de Construção (-0,8%). Na comparação anual, apenas Material de Construção cresceu, 0,4%, enquanto o segmento de Hipermercados, Supermercados, Produtos Alimentícios, Bebidas e Fumo ficou estável (0%). Entre os que caíram, a maior retração foi a de Tecidos, Vestuário e Calçados (-11%), seguida por Outros Artigos de Uso Pessoal e Doméstico (-4,8%); Livros, Jornais, Revistas e Papelaria (-4,5%); Móveis e Eletrodomésticos (-3,3%); Artigos Farmacêuticos (-2,7%); e Combustíveis e Lubrificantes (-2,4%). Os dois grandes grupos de segmentos também recuaram em novembro. Os mais sensíveis à renda, como supermercados, produtos alimentícios, artigos farmacêuticos e vestuário, caíram 5,6% na comparação mensal e passaram a registrar queda também na média trimestral, de 1,5%. Os mais sensíveis ao crédito, como móveis, eletrodomésticos e material de construção, recuaram 1,6% no mês e 2% no trimestre. Na comparação anual, os dois grupos tiveram o mesmo resultado: queda de 0,9%. Na análise por estado, 23 das 27 unidades da federação tiveram retração em novembro, na comparação mensal. Entre os resultados positivos",
+  "numeros": [
+   {
+    "valor": "2,9",
+    "rotulo": "queda nas vendas em novembro"
+   },
+   {
+    "valor": "23",
+    "rotulo": "unidades da federação com queda"
+   }
+  ],
+  "fonte": "InfoMoney",
+  "categoria": "Varejo",
+  "publico": [
+   "Empresários",
+   "Comércio local",
+   "Prestadores de serviço"
+  ],
+  "dor": "perda de vendas e clientes em tempos difíceis",
+  "angulo": "A retração no varejo evidencia a necessidade de estratégias de marketing e vendas mais robustas para sobreviver a crises.",
+  "gancho": "Varejo em *queda* – o que isso significa?",
+  "ideias": [
+   "Como a economia afeta seu comércio?",
+   "Estratégias para enfrentar a crise de vendas",
+   "A importância de um bom marketing em tempos difíceis"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "queda",
+  "potencial": 4,
+  "status": "nova",
+  "coletadoEm": "2026-12-16T06:39:04-03:00",
+  "url": "https://www.infomoney.com.br/economia/mesmo-com-black-friday-varejo-tem-em-novembro-a-maior-queda-mensal-desde-2024/",
+  "publicadoEm": "2026-12-16T06:00:00-03:00",
+  "data": "2026-12-16",
+  "id": "2026-12-16-vpr-15"
+ },
+ {
+  "segmento": "vpr",
+  "titulo": "Varejo registra recuo de 2,9% em novembro",
+  "resumo": "O varejo teve seu pior desempenho desde 2024, ao recuar 2,9% em novembro. A situação econômica exige atenção redobrada das empresas para não perder espaço no mercado.",
+  "fatos": [
+   "O varejo teve um desempenho negativo de 2,9% em novembro.",
+   "Esse resultado representa o pior mês para o setor desde 2024.",
+   "As condições econômicas atuais têm impactado as vendas."
+  ],
+  "explicacao": [
+   "O recuo no varejo reflete a instabilidade econômica, que tem afetado diretamente o consumo.",
+   "As empresas precisam repensar suas estratégias para se manterem competitivas diante desse cenário difícil.",
+   "A gestão eficaz de marketing se torna fundamental para contornar a queda nas vendas."
+  ],
+  "materia": "",
+  "numeros": [],
+  "fonte": "SpaceMoney",
+  "categoria": "Varejo",
+  "publico": [
+   "Empresários",
+   "Comércio local",
+   "Prestadores de serviço"
+  ],
+  "dor": "Vendas encolhendo em um mercado difícil.",
+  "angulo": "Em tempos de recessão, um bom planejamento de marketing é crucial para a sobrevivência dos negócios.",
+  "gancho": "*Pior resultado desde 2024!* Como isso afeta seu negócio?",
+  "ideias": [
+   "Como reagir à queda no varejo?",
+   "Estratégias de marketing em tempos difíceis",
+   "Sua loja preparada para a crise?"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "queda",
+  "potencial": 4,
+  "status": "nova",
+  "coletadoEm": "2026-12-16T06:39:04-03:00",
+  "url": "https://www.spacemoney.com.br/economia/indicadores-economicos/varejo-recua-novembro-black-friday-indice-stone/",
+  "publicadoEm": "2026-12-16T06:20:00-03:00",
+  "data": "2026-12-16",
+  "id": "2026-12-16-vpr-14"
+ },
+ {
+  "segmento": "vpr",
+  "titulo": "A importância da busca interna nos e-commerces",
+  "resumo": "A busca interna nos sites é uma fonte valiosa de informações sobre as intenções de compra do consumidor, mas muitas empresas não a utilizam de forma estratégica.",
+  "fatos": [
+   "75,6% dos consumidores dizem que procuram outro site se não encontram o produto desejado.",
+   "A busca interna é frequentemente negligenciada por empresas, com dados restritos a relatórios operacionais.",
+   "Uma pesquisa sem resultados pode significar que o produto não está disponível ou que o nome não é reconhecido.",
+   "Melhorias na busca podem melhorar a conversão e reduzir a frustração do consumidor.",
+   "Mudanças no comportamento do consumidor mostram que as pesquisas estão se tornando mais longas e contextualizadas."
+  ],
+  "explicacao": [
+   "Os consumidores usam a busca interna para encontrar produtos específicos, expressando suas necessidades e intenções.",
+   "Quando a busca não funciona, eles podem sentir que o item não está em estoque e procurar na concorrência.",
+   "As empresas precisam adotar uma abordagem estratégica para entender e utilizar os dados gerados pela busca interna."
+  ],
+  "materia": "Início ▸ Proxxima ▸ Produto em estoque, venda perdida O que a busca interna revela sobre o seu catálogo Tiago Dada SEO e CRO manager na Cadastra 16 de dezembro de 2026 - 6h00 Existe um lugar dentro dos sites e e-commerces em que o consumidor diz, com as suas próprias palavras, o que deseja encontrar. Apesar de concentrar informações valiosas sobre necessidades, dúvidas e intenções de compra, esse espaço costuma receber pouca atenção estratégica: a caixa de busca interna. Na maioria das empresas, a busca chega como um recurso nativo da plataforma e acaba distribuída entre áreas como tecnologia, e-commerce e marketing, sem necessariamente ter um responsável de negócio. Quando isso acontece, os dados gerados ficam restritos a relatórios operacionais e deixam de orientar decisões. É uma oportunidade desperdiçada, porque a busca funciona como uma pesquisa contínua sobre o comportamento do consumidor, disponível para a empresa e, muitas vezes, pouco explorada. Os termos pesquisados revelam muito mais do que produtos desejados. Podem mostrar demandas que a empresa já atende, itens que não fazem parte do sortimento, problemas que o cliente pretende resolver e dúvidas sobre frete, troca ou garantia que podem impedir uma compra. Em outras palavras, a busca ajuda a compreender não apenas o que o consumidor quer, mas também o que pode estar dificultando sua decisão. Os sinais de uma experiência que não funciona aparecem nos próprios dados. Uma pesquisa sem resultados, por exemplo, pode indicar que a empresa não vende determinado item, que o produto está cadastrado com outro nome ou que o mecanismo não reconhece abreviações, plurais e erros de digitação. Cada situação exige uma resposta diferente: revisão de sortimento, adequação de linguagem ou melhoria tecnológica. Outros comportamentos também merecem atenção. Quando o usuário reformula uma pesquisa pode estar sinalizando que os resultados apresentados não foram relevantes. Buscas repetidas podem indicar dificuldade para avaliar as opções. Já a saída do site a partir da página de resultados é um sinal importante de desistência, especialmente quando a consulta demonstra intenção de compra. A interpretação, porém, precisa considerar o contexto. Por exemplo: quem pesquisa o horário de funcionamento de uma loja e sai depois de encontrar a informação teve uma experiência bem-sucedida. As empresas organizam catálogos e menus com base em fabricantes, coleções e nomenclaturas técnicas. O consumidor, por sua vez, procura pelo nome popular do produto, por um termo regional ou pela situação que pretende resolver. Um estudo publicado por Furnas e outros pesquisadores, em 1987, já demonstrava a grande variação na escolha espontânea de palavras para designar um mesmo objeto: em diferentes contextos pesquisados, a probabilidade de duas pessoas escolherem o mesmo termo foi inferior a 20%. Essa diferença não é apenas um detalhe de cadastro. Quando não encontra o que procura, o consumidor pode concluir que a loja não vende aquele produto e migrar para um concorrente, mesmo que o item esteja disponível em estoque. Pesquisa da Opinion Box em parceria com a Lett apontou que 75,6% dos consumidores procuram outro site quando não encontram o produto desejado em sua loja virtual preferida. O prejuízo aparece na conversão, mas muitas vezes começa na forma como o catálogo foi organizado. Transformar esse cenário exige, antes de tudo, governança. A empresa precisa definir um responsável pela busca interna e estabelecer uma rotina de análise dos termos pesquisados, classificando os problemas e encaminhando cada oportunidade para a área correspondente. As equipes de UX e CRO podem trabalhar sinônimos, relevância dos resultados e alternativas para páginas sem retorno. Conteúdo pode transformar dúvidas recorrentes em guias, perguntas frequentes e descrições mais completas. A arquitetura da informação pode rever menus e filtros a partir do vocabulário real dos clientes. Os dados também podem orientar decisões de sortime",
+  "numeros": [
+   {
+    "valor": "75,6%",
+    "rotulo": "consumidores que buscam outros sites ao não encontrar produtos"
+   }
+  ],
+  "fonte": "Meio & Mensagem",
+  "categoria": "Varejo",
+  "publico": [
+   "Comércio local",
+   "Indústria"
+  ],
+  "dor": "perda de vendas e clientes para concorrentes",
+  "angulo": "Entender e otimizar a busca interna pode ser a chave para aumentar as vendas e melhorar a experiência do cliente.",
+  "gancho": "Você está ouvindo o que *seus clientes realmente querem?*",
+  "ideias": [
+   "Como a busca interna pode mudar seu e-commerce",
+   "Otimize suas vendas com dados de busca",
+   "Aumente suas conversões ouvindo seus consumidores"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "funil",
+  "potencial": 4,
+  "status": "nova",
+  "coletadoEm": "2026-12-16T06:39:04-03:00",
+  "url": "https://www.meioemensagem.com.br/proxxima/produto-em-estoque-venda-perdida",
+  "publicadoEm": "2026-12-16T06:00:43-03:00",
+  "data": "2026-12-16",
+  "id": "2026-12-16-vpr-13"
+ },
+ {
+  "segmento": "vpr",
+  "titulo": "Como o 'imposto do pecado' muda suas vendas",
+  "resumo": "O Imposto Seletivo impacta profundamente o mercado, pressionando margens de lucro e obrigando empresas a adaptarem suas estratégias. A partir de fevereiro de 2027, os empresários precisarão se reinventar.",
+  "fatos": [
+   "O Imposto Seletivo começará a ser cobrado em 2 de fevereiro de 2027.",
+   "O governo espera arrecadar R$ 42 bilhões no primeiro ano com esse novo tributo.",
+   "Produtos como cigarros, bebidas alcoólicas e refrigerantes serão taxados para desestimular seu consumo.",
+   "A tributação será calculada com base nas alíquotas do Imposto sobre Produtos Industrializados (IPI).",
+   "A partir de 2028, haverá um aumento gradual na carga tributária desses produtos."
+  ],
+  "explicacao": [
+   "O 'imposto do pecado' visa desestimular o consumo de produtos prejudiciais à saúde, unificando a tributação que antes era pulverizada.",
+   "Esse novo regime tributário exigirá que as empresas repensem suas estratégias comerciais, principalmente no que diz respeito ao portfólio.",
+   "A necessidade de adaptação pode impactar diretamente a rentabilidade e o comportamento do consumidor."
+  ],
+  "materia": "Início ▸ Marketing ▸ Como o “imposto do pecado” muda o jogo das marcas Com cobrança a partir de fevereiro de 2027, tributo pressiona margens e leva a indústria a apostar em bebidas premium e sem álcool Amanda Schnaider i 16 de dezembro de 2026 - 6h00 O Imposto Seletivo, popularmente conhecido como “imposto do pecado”, está no centro das discussões no Congresso Nacional, juntamente com o projeto de lei 6.155/2026, que prevê a taxação sobre big techs por meio da Cide-Digital. Criado pela reforma tributária com o objetivo de desestimular o consumo de produtos prejudiciais à saúde e ao meio ambiente, o Imposto Seletivo é um tributo que incidirá sobre produtos como cigarros, bebidas alcoólicas e refrigerantes. A cobrança do imposto em questão está prevista para ter início em 2 de fevereiro de 2027. No primeiro ano de cobrança, o governo pretende arrecadar cerca de R$ 42 bilhões com o novo tributo, apesar de manter a carga tributária atual sobre os produtos atingidos, a fim de evitar uma redução de impostos durante a transição para o novo sistema tributário. No entanto, a partir de 2028, a ideia é aumentar a tributação desses produtos. Para manter a carga tributária atual, as taxas para 2027 serão calculadas com base nas alíquotas do Imposto sobre Produtos Industrializados (IPI), tributo federal cobrado sobre produtos como veículos, aeronaves, embarcações, produtos derivados do tabaco, bebidas alcoólicas e bebidas açucaradas. Tathiane Piscitelli, professora do Núcleo de Direito Tributário da FGV Direito SP, explica que a tributação seletiva com foco na preservação do direito à saúde já existia no Brasil, mas que agora o Imposto Seletivo traz a unificação da incidência que antes era pulverizada em impostos como IPI, PIS, Cofins e ICMS. “A novidade está no fato de que agora temos um único imposto que naturalmente vai se somar o IBS (Imposto sobre Bens e Serviços) e a CBS (Contribuição sobre Bens e Serviços) e essa vai ser a carga tributária, de modo que a incidência não é mais pulverizada”, afirma. A especialista destaca também que a política tributária brasileira para cigarros, que combina uma tributação mais gravosa com outras políticas como proibição de propaganda e restrição de pontos de venda, é considerada “muito bem-sucedida, é um exemplo, inclusive internacional, de eficácia”. Tathiane ressalta que o Brasil é signatário da Convenção-Quadro para o Controle do Tabaco, que obriga o país a adotar medidas tributárias para onerar esses bens e combater o mercado ilícito. Com a reforma tributária, o Imposto Seletivo, na visão da professora, representa uma oportunidade de rever e aprimorar essa política, que, embora já eficiente, necessita de melhorias, como a correção do preço mínimo. PL da Cide-Digital, das big techs, passa pelo Senado No setor de bebidas alcoólicas, Tathiane destaca que o Brasil já possuía uma tributação mais elevada para bebidas destiladas, mas que com o Imposto Seletivo, há uma “evolução interessante” que é a conjugação de alíquotas fixas com alíquotas percentuais para bebidas alcoólicas e a possibilidade de eu graduar a tributação de acordo com o teor alcoólico dos bens dentro de cada categoria. “Em relação às bebidas, conseguimos a aprovação de uma forma de tributação mais justa, olhando justamente para o teor alcoólico e fazendo com que bebidas com menor teor alcoólico fossem menos tributadas, o que pode trazer a experiência do Reino Unido aqui para dentro, de modo que haja uma redução de classificação da perspectiva da indústria e redução do teor alcoólico”, comenta a professora. Por falar em Reino Unido, Tathiane reforça que a tributação seletiva de bens que causam malefícios à saúde é uma prática internacional bastante consolidada, sob nome de “excise tax”. Países da OCDE, por exemplo, já tributam bebidas alcoólicas e produtos derivados do tabaco. “A tributação seletiva de bebidas alcoólicas e produtos derivados do tabaco é adotada em mais de uma centena de países”, complementa Eduardo Menicucci, professor a",
+  "numeros": [
+   {
+    "valor": "R$ 42 bilhões",
+    "rotulo": "arrecadação prevista no primeiro ano"
+   }
+  ],
+  "fonte": "Meio & Mensagem",
+  "categoria": "Leis e economia",
+  "publico": [
+   "Empresários",
+   "Comércio local",
+   "Indústria"
+  ],
+  "dor": "subir impostos e perder clientes com a nova tributação",
+  "angulo": "Com as novas regras, a necessidade de um site eficiente e gestão de tráfego pago para captar públicos se torna fundamental.",
+  "gancho": "O impacto do *imposto do pecado* em suas vendas",
+  "ideias": [
+   "Taxação sobre produtos: Como se preparar?",
+   "Adapte seu portfólio para a nova tributação",
+   "A importância de um site para sobreviver no novo cenário"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels"
+  ],
+  "cena": "calendario",
+  "potencial": 5,
+  "status": "nova",
+  "coletadoEm": "2026-12-16T06:39:04-03:00",
+  "url": "https://www.meioemensagem.com.br/marketing/como-o-imposto-do-pecado-muda-o-jogo-das-marcas",
+  "publicadoEm": "2026-12-16T06:00:12-03:00",
+  "data": "2026-12-16",
+  "id": "2026-12-16-vpr-12"
+ },
+ {
+  "segmento": "vpr",
   "titulo": "Meta usa estratégia polêmica para treinar IA",
   "resumo": "A Meta planejou destruir até 20 milhões de livros físicos para digitalizar seu conteúdo e treinar modelos de IA, afetando o mercado de livros e scanners.",
   "fatos": [
@@ -614,6 +818,286 @@
   "publicadoEm": "2026-12-15T15:32:46-03:00",
   "data": "2026-12-15",
   "id": "2026-12-16-vpr-01"
+ },
+ {
+  "segmento": "trader",
+  "titulo": "Fim da escala 6x1 e o que isso significa",
+  "resumo": "Trabalhadores comemoram a folga extra com o fim da escala 6x1, mas temem possíveis demissões. Entenda as implicações para a renda e o mercado de trabalho.",
+  "fatos": [
+   "Trabalhadores comemoram a folga extra com o fim da escala 6x1.",
+   "Há um clima de preocupação sobre o aumento do desemprego.",
+   "Essa mudança pode impactar a renda de muitos profissionais."
+  ],
+  "explicacao": [
+   "O fim da escala 6x1 surgiu como uma tentativa de melhorar a qualidade de vida dos trabalhadores.",
+   "No entanto, a expectativa de demissões gera apreensão entre os profissionais.",
+   "A alteração pode abrir espaço para que muitos busquem formas alternativas de renda, como o mercado financeiro."
+  ],
+  "materia": "",
+  "numeros": [],
+  "fonte": "UOL Economia",
+  "categoria": "Emprego e renda",
+  "publico": [
+   "CLT",
+   "Profissionais liberais",
+   "Autônomos"
+  ],
+  "dor": "medo de perder o emprego e a segurança financeira",
+  "angulo": "Entender o cenário atual é essencial para quem deseja se livrar de amarras financeiras e buscar novas fontes de renda.",
+  "gancho": "A *folga extra* pode ser arriscada",
+  "ideias": [
+   "O que muda com o fim da escala 6x1?",
+   "Como garantir sua renda em tempos incertos?",
+   "Investir no mercado financeiro: a saída para a insegurança?"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "funil",
+  "potencial": 3,
+  "status": "nova",
+  "coletadoEm": "2026-12-16T06:39:04-03:00",
+  "url": "https://economia.uol.com.br/noticias/redacao/2026/12/16/fim-da-escala-6x1-trabalhadores-comemoram-folga-extra-mas-temem-demissoes.ghtm",
+  "publicadoEm": "2026-12-16T05:30:00-03:00",
+  "data": "2026-12-16",
+  "id": "2026-12-16-trader-16"
+ },
+ {
+  "segmento": "trader",
+  "titulo": "Nova escala 5x2 pode impactar sua renda em 2027",
+  "resumo": "A implementação da jornada de trabalho 5x2 traz preocupações sobre a inflação, que pode aumentar até 1 ponto percentual. Entenda como isso afeta seu bolso e seus negócios.",
+  "fatos": [
+   "A nova jornada de trabalho 5x2 começa hoje, 16/12.",
+   "A carga horária passa de 44 para 40 horas semanais em 2027.",
+   "O aumento dos custos do setor produtivo poderá refletir no consumidor.",
+   "Sergio Vale prevê um aumento de 1,0 ponto percentual na inflação oficial.",
+   "O IPCA pode passar de 6% se um cenário crítico se concretizar.",
+   "53,24% dos instrumentos de trabalho estão em conformidade com as novas regras.",
+   "O Banco Central mantém a Selic em 13,75% devido a essas expectativas inflacionárias."
+  ],
+  "explicacao": [
+   "A mudança na jornada de trabalho visa aumentar o descanso dos trabalhadores, mas gera preocupações sobre a inflação futura.",
+   "Empresas podem repassar custos adicionais, impactando preços para o consumidor.",
+   "Este aumento de custo pode gerar uma pressão inflacionária significativa, principalmente em 2027.",
+   "Com a nova norma, o cidadão pode entender que o mercado financeiro pode ser uma forma de buscar novas fontes de renda.",
+   "A expectativa de inflação também reflete incertezas econômicas, como a valorização do dólar e fenômenos climáticos."
+  ],
+  "materia": "Nesta quarta-feira (16/12), começa a valer a nova jornada de trabalho com escala 5x2. A mudança reduziu a duração da jornada de trabalho, prevendo dois dias de de folga remunerada na semana, sem redução salarial. Siga o canal do Correio Braziliense no WhatsApp e receba as principais notÃ­cias do dia no seu celular. Pela nova regra constitucional, a duração do trabalho normal passa de 44 horas para 40 horas semanais, \"facultada a compensação de horários e a redução da jornada, mediante acordo ou convenção coletiva de trabalho\", mas a implementação será feita em duas etapas. Nessa primeira, a jornada máxima passa a ser de 42 horas semanais; e, na segunda, que entrará em vigor em 16 de outubro de 2027, o limite será de 40 horas semanais. O texto da emenda ainda prevê que o trabalhador terá dois dias de repouso semanal remunerado que deverá ser, preferencialmente, aos domingos. Fique por dentro das notÃ­cias que importam para vocÃª! A medida altera a rotina de empresas e indústrias e, na avaliação de especialistas, deve gerar mais pressão inflacionária em 2027. A razão é o aumento de custos do setor produtivo, que repassará esse acréscimo para o consumidor. Pelos cálculos do economista-chefe da MB Associados, Sergio Vale, a escala 5x2 deve implicar aumento de 1,0 ponto percentual na taxa anual da inflação oficial, medida pelo Índice de Preços ao Consumidor Amplo (IPCA). \"Os custos vão subir no ano que vem, e isso ajuda na composição do IPCA. E, por conta do efeito do fim da escala 6x1, pode haver 1,0 pp a mais de inflação no ano que vem\", alertou Vale, em entrevista ao Correio. Ele prevê que o IPCA deve encerrar este ano em torno de 5%, subindo para 5,7%, em 2027, mas há um viés de alta. \"O IPCA poderá passar de 6% se houver um cenário mais crítico pela frente, que ainda está em aberto, mas está claro que vai acontecer\" alertou o economista. Outros fatores devem contribuir para o aumento das pressões inflacionárias, como o dólar mais valorizado e o impacto do fenômeno climático El Niño nos preços dos alimentos, e impacto de reformas. Essa preocupação com a inflação por conta da mudança na jornada de trabalho apareceu também na ata do Comitê de Política Monetária (Copom), divulgada nessa terça-feira. No documento, o Banco Central incluiu o fim da escala 6x1 e os custos sobre o trabalho como um dos principais motivos para as expectativas de inflação continuarem mais elevadas do que neste ano, para justificar a manutenção da taxa básica da economia (Selic) em 13,75% ao ano na reunião do colegiado na semana passada. De acordo com informações do Ministério do Trabalho e Emprego (MTE), o panorama das negociações coletivas para a nova escala 5x2, do total de 36.878 instrumentos vigentes, 19.634 estão em conformidade com as novas regras, o equivalente a 53,24%. Na contramão, 17.244 instrumentos coletivos estão em desacordo, o equivalente a 46,76% do total. \"Os 19.634 instrumentos em conformidade compreendem aqueles que já estabeleciam jornada de até 40 horas semanais e dois dias de descanso, bem como os 903 instrumentos registrados em adequação à EC nº 141/2026\", explicou o MTE, por meio de nota. O ministro do Trabalho, Luiz Marinho, fará um balanço, na manhã dessa terça-feira em café com jornalistas. Ele pretende apresentar o balanço das ações, políticas públicas e resultados alcançados ao longo da gestão 2023-2026, assim como os resultados do Programa de Alimentação do Trabalhador (PAT), do Crédito do Trabalhador, da Economia Popular e Solidária, do Seguro-Defeso e do Fundo de Garantia do Tempo de Serviço (FGTS). Saiba Mais Economia Brasileiro recebe, em mÃ©dia, 202 tentativas de golpe por ano Economia GOL sofre invasÃ£o hacker e orienta passageiros Economia ExportaÃ§Ãµes do agro batem recorde para novembro e somam US$ 15,4 bilhÃµes Economia SalÃ¡rio mÃ­nimo em 2027: veja o novo valor e o impacto no INSS e no BPC Economia CNI projeta crescimento de 1,5% do PIB em 2026 e prÃ³ximo da estagnaÃ§Ã£o em 2027 Jornalista formada pela CatÃ³lica ",
+  "numeros": [
+   {
+    "valor": "1",
+    "rotulo": "ponto percentual em inflação"
+   },
+   {
+    "valor": "202",
+    "rotulo": "tentativas de golpe por ano"
+   },
+   {
+    "valor": "53,24",
+    "rotulo": "percentual em conformidade com novas regras"
+   }
+  ],
+  "fonte": "Correio Braziliense",
+  "categoria": "Custo de vida",
+  "publico": [
+   "CLT",
+   "Profissionais liberais",
+   "Autônomos",
+   "Aposentados",
+   "Jovens"
+  ],
+  "dor": "aumento de custos e incerteza na renda",
+  "angulo": "Entender o impacto da nova escala no custo de vida pode te motivar a buscar novas possibilidades financeiras que não dependam de um salário fixo.",
+  "gancho": "*A nova jornada de trabalho pode* afetar mais que",
+  "ideias": [
+   "5x2: entenda como isso pode afetar seu bolso",
+   "Inflação e novos empregos: o que muda?",
+   "Aumente sua renda: aprenda sobre o mercado financeiro"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "calendario",
+  "potencial": 3,
+  "status": "nova",
+  "coletadoEm": "2026-12-16T06:39:04-03:00",
+  "url": "https://www.correiobraziliense.com.br/economia/2026/12/7555052-escala-5x2-deve-aumentar-inflacao-em-ate-1-ponto-percentual-diz-analista.html",
+  "publicadoEm": "2026-12-16T05:00:00-03:00",
+  "data": "2026-12-16",
+  "id": "2026-12-16-trader-15"
+ },
+ {
+  "segmento": "trader",
+  "titulo": "A inflação impacta seu bolso e negócios",
+  "resumo": "A divulgação do IPC-S e do fluxo cambial pode afetar seu dia a dia. Entenda como esses dados impactam a economia e suas finanças pessoais.",
+  "fatos": [
+   "Hoje (16), a FGV divulga o Índice de Preços ao Consumidor Semanal (IPC-S) referente à segunda quadrissemana de dezembro.",
+   "Esse índice mede a variação de preços de produtos e serviços, fornecendo indicadores sobre a inflação no Brasil.",
+   "O Banco Central também divulga o fluxo cambial semanal, que mostra a movimentação de dólares no país.",
+   "Esses dados podem influenciar a expectativa sobre a atividade econômica e as decisões do mercado.",
+   "Dados econômicos dos EUA e do Reino Unido também serão divulgados, podendo afetar o cenário geral."
+  ],
+  "explicacao": [
+   "A divulgação dos indicadores econômicos é crucial para entender o comportamento da inflação e do câmbio no Brasil.",
+   "Isso impacta diretamente os consumidores e empresários, pois os preços e a troca de moeda afetam o custo de vida e os negócios.",
+   "Com um cenário econômico instável, depender apenas do salário se torna arriscado, reforçando a importância de entender o mercado financeiro."
+  ],
+  "materia": "A agenda econômica desta quarta-feira (16) tem como destaque os dados de inflação do Reino Unido e os números de vendas no varejo e produção industrial dos Estados Unidos , que podem influenciar as expectativas para os juros e o desempenho dos mercados financeiros. No Brasil , a Fundação Getulio Vargas (FGV) divulga o Índice de Preços ao Consumidor Semanal ( IPC-S ) da segunda quadrissemana de dezembro. O indicador acompanha a variação dos preços de produtos e serviços e ajuda a avaliar o comportamento da inflação no país. Além disso, o Banco Central divulga o fluxo cambial semanal, indicador que mostra a entrada e a saída de dólares do Brasil. Os números ajudam a acompanhar a movimentação de recursos estrangeiros e podem oferecer sinais sobre a dinâmica do câmbio. No exterior, a agenda começa com a divulgação dos índices de preços ao consumidor ( CPI ) e ao produtor (IPP) de novembro do Reino Unido. Enquanto o primeiro mede a inflação enfrentada pelos consumidores, o segundo acompanha a variação dos preços no setor produtivo. Ainda na Europa, serão divulgadas as prévias dos índices de gerentes de compras ( PMIs ) industrial, de serviços e composto de dezembro da zona do euro e do Reino Unido. Já nos Estados Unidos, o destaque fica para as vendas no varejo de novembro, indicador que acompanha o desempenho do consumo das famílias norte-americanas. Também será divulgada a produção industrial de novembro, que mede o desempenho das fábricas, minas e serviços de utilidade pública dos Estados Unidos. O dado pode trazer novos sinais sobre o ritmo da atividade econômica americana. A agenda norte-americana ainda conta com as prévias dos PMIs industrial, de serviços e composto de dezembro. Os resultados ajudam a avaliar as condições dos diferentes setores da economia e podem influenciar as expectativas para as próximas decisões de juros do Federal Rese rve (Fed) . Agenda econômica desta quarta-feira (16) Horário Indicador País 4h Índice de preços ao consumidor (CPI) de novembro Reino Unido 4h Índice de preços ao produtor (IPP) de novembro Reino Unido 6h PMIs industrial, de serviços e composto de dezembro (prévia) Zona do euro 6h30 PMIs industrial, de serviços e composto de dezembro (prévia) Reino Unido 8h IPC-S da segunda quadrissemana de dezembro Brasil 9h Resultados do Questionário Pré-Copom Brasil 10h30 Vendas no varejo de novembro EUA 11h15 Produção industrial de novembro EUA 11h45 PMIs industrial, de serviços e composto de dezembro (prévia) EUA 14h30 Fluxo cambial semanal Brasil",
+  "numeros": [
+   {
+    "valor": "IPC-S da 2ª quadrissemana de dezembro",
+    "rotulo": "Índice de Preços ao Consumidor"
+   }
+  ],
+  "fonte": "Money Times",
+  "categoria": "Negócios",
+  "publico": [
+   "Empresários",
+   "CLT",
+   "Profissionais liberais",
+   "Autônomos",
+   "Aposentados",
+   "Jovens"
+  ],
+  "dor": "O aumento da inflação prejudica o poder de compra.",
+  "angulo": "Conhecer o mercado financeiro pode ser a chave para ter mais controle sobre sua renda, evitando amarras de depender apenas do salário.",
+  "gancho": "Cuidado! *A inflação pode surpreender seu bolso*",
+  "ideias": [
+   "Entenda como a inflação impacta seus gastos",
+   "O que o IPC-S revela sobre sua renda",
+   "Como o fluxo cambial afeta seus negócios"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "imposto",
+  "potencial": 3,
+  "status": "nova",
+  "coletadoEm": "2026-12-16T06:39:04-03:00",
+  "url": "https://www.moneytimes.com.br/agenda-economica-o-que-pode-mexer-com-a-bolsa-e-o-dolar-nesta-quarta-feira-mlem-6/",
+  "publicadoEm": "2026-12-16T06:30:00-03:00",
+  "data": "2026-12-16",
+  "id": "2026-12-16-trader-14"
+ },
+ {
+  "segmento": "trader",
+  "titulo": "Mudança na jornada de trabalho: o que você precisa saber",
+  "resumo": "A jornada de trabalho foi reduzida para 42 horas semanais, impactando diretamente milhões de trabalhadores que estavam na escala 6x1. Entenda como isso pode afetar sua renda.",
+  "fatos": [
+   "A nova jornada de trabalho entrará em vigor em 16 de dezembro de 2026.",
+   "A carga horária reduzida será de 42 horas semanais, com 2 dias de descanso remunerado.",
+   "Novas regras estabelecem final da escala 6x1 e previsão de carga de 40 horas em 2027.",
+   "14,8 milhões de trabalhadores estavam na escala atual.",
+   "O Supremo Tribunal Federal manteve o cronograma de implementação da mudança."
+  ],
+  "explicacao": [
+   "A mudança na jornada de trabalho é uma resposta às novas demandas do mercado e à pressão sobre a qualidade de vida dos trabalhadores.",
+   "Com a redução das horas, espera-se um aumento na produtividade e um impacto nas finanças de empresas que precisam se adaptar à nova realidade.",
+   "Essa transformação pode representar uma oportunidade para trabalhadores e empresários explorarem novas formas de renda e negócios, longe da dependência do salário fixo."
+  ],
+  "materia": "Jornada máxima de trabalho cai de 44 para 42 horas semanais, com direito a 2 dias de descanso remunerado e sem redução salarial A 1ª etapa da transição para o fim da escala 6 X 1 entra em vigor nesta 4ª feira (16.dez.2026). A jornada máxima de trabalho passa de 44 para 42 horas semanais, com 2 dias de descanso remunerado. A carga horária será reduzida para 40 horas em 16 de dezembro de 2027. A mudança foi estabelecida pela Emenda Constitucional 141 de 2026 , promulgada em 16 de outubro. O governo federal editou 1 decreto e 3 portarias para regulamentar a medida. Segundo o Ministério do Trabalho e Emprego, 14,8 milhões de trabalhadores cumpriam a escala 6 X 1. Eis as principais regras da nova jornada de trabalho : O Supremo Tribunal Federal decidiu na 3ª feira (15.dez.2026) pela a manutenção do cronograma de implementação da nova jornada. Os ministros Alexandre de Moraes, Cármen Lúcia, Gilmar Mendes, Cristiano Zanin, Dias Toffoli e Nunes Marques acompanharam o relator Flávio Dino. Luiz Fux, Edson Fachin e André Mendonça divergiram. Leia as íntegras dos votos . O julgamento das ações que contestam o cronograma começou na 2ª feira (14.dez), no plenário virtual, onde não há discussão e os magistrados só depositam seus votos no sistema do Supremo. O julgamento sobre o fim da 6 X 1 foi concluído antes do prazo final, que era as 23h59 de 3ª feira. Entidades empresariais questionaram na Corte o prazo de adaptação às mudanças. A PGR (Procuradoria Geral da República) também defendeu o adiamento do início da transição. O presidente Luiz Inácio Lula da Silva (PT) se manifestou contra a prorrogação. Leia mais sobre a escala 5 X 2 na cobertura do Poder360 . a) Para receber as informações solicitadas, você nos autoriza a usar o seu nome, endereço de e-mail e/ou telefone e assuntos de interesse (a depender da opção assinalada e do interesse indicado). Independentemente da sua escolha, note que o Poder360 poderá lhe contatar para assuntos regulares. b) Caso não deseje oferecer o seu consentimento para as divulgações do Poder360, é possível seguir sem receber as informações assinaladas acima. Você poderá, a qualquer momento, se descadastrar de nossos contatos ou revogar o consentimento dado abaixo pelos nossos canais de atendimento. c) O Poder360 garantirá o exercício de quaisquer direitos e prerrogativas de proteção de dados pessoais em conformidade com a Lei 13.709/2018. Mais informações, leia nossa Política de Privacidade . O Poder360 enviou um e-mail para você confirmar a inscrição. Clique no link enviado para o seu e-mail para concluir o cadastro. Não chegou ainda? Dê uma olhada na caixa de spam se a mensagem não tiver aparecido em alguns minutos.",
+  "numeros": [
+   {
+    "valor": "14,8 milhões",
+    "rotulo": "trabalhadores afetados"
+   },
+   {
+    "valor": "42",
+    "rotulo": "horas semanais na nova jornada"
+   }
+  ],
+  "fonte": "Poder360",
+  "categoria": "Emprego e renda",
+  "publico": [
+   "CLT",
+   "Profissionais liberais",
+   "Autônomos",
+   "Empresários"
+  ],
+  "dor": "temor de perda de renda com as mudanças trabalhistas",
+  "angulo": "Com essa nova realidade, aprender a se movimentar no mercado financeiro se torna essencial, evitando a vulnerabilidade das escalas e salários fixos.",
+  "gancho": "Entenda a nova *jornada de trabalho* e suas implicações",
+  "ideias": [
+   "Nova jornada de trabalho: saiba o que muda",
+   "Impactos do fim da escala 6x1",
+   "Oportunidades no mercado financeiro com a nova lei"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "calendario",
+  "potencial": 4,
+  "status": "nova",
+  "coletadoEm": "2026-12-16T06:39:04-03:00",
+  "url": "https://www.poder360.com.br/poder-economia/escala-5-x-2-entra-em-vigor-nesta-4a-feira-saiba-o-que-muda/",
+  "publicadoEm": "2026-12-16T06:00:35-03:00",
+  "data": "2026-12-16",
+  "id": "2026-12-16-trader-13"
+ },
+ {
+  "segmento": "trader",
+  "titulo": "Mudança na jornada de trabalho: impactos no bolso",
+  "resumo": "A nova jornada de trabalho começa com 42 horas semanais e dois dias de descanso, mas pode aumentar os custos para as empresas e o preço dos serviços.",
+  "fatos": [
+   "A jornada semanal passará de 44 para 42 horas a partir de dezembro de 2026, com dois dias de descanso remunerado.",
+   "A implementação é gradual, reduzindo para 40 horas em dezembro de 2027.",
+   "Cerca de 80% das empresas esperam aumento de custos com folha de pagamento e 62,2% planejam repassar os custos aos consumidores.",
+   "A transição ocorrerá mesmo com críticas de entidades que consideram o prazo para adaptação insuficiente.",
+   "A jornada poderá ser distribuída sem pagamento de horas extras durante a transição, aumentando o valor da hora trabalhada."
+  ],
+  "explicacao": [
+   "Essa mudança na jornada de trabalho tem como objetivo proporcionar mais tempo livre aos trabalhadores, mas traz insegurança para empresários que podem ter que arcar com mais custos operacionais.",
+   "Empresas estão se organizando para manter a sustentabilidade financeira, mesmo com as novas regras.",
+   "Trabalhadores autônomos e profissionais liberais podem ver um reflexo nos preços de serviços devido ao aumento das despesas das empresas."
+  ],
+  "materia": "Escala 6x1: relatório de Leo Prates (Republicanos-BA) será apresentado na próxima segunda-feira, 25 (Marcelo Camargo/Agência Brasil) Publicado em 16 de dezembro de 2026 às 05h00 . A redução da jornada de trabalho de 44 para 42 horas semanais começa em dezembro de 2026, com direito a dois dias de descanso remunerado sem corte salarial. A mudança, prevista na Emenda Constitucional 141, será implementada gradualmente até dezembro de 2027, quando a jornada cairá para 40 horas. Empresas esperam aumento de custos com folha salarial e podem repassar preços aos consumidores. 6A primeira etapa do fim da escala 6x1 começa nesta quarta-feira, 16 de dezembro, e deve provocar mudanças na rotina dos trabalhadores e no funcionamento das empresas brasileiras. A jornada máxima de trabalho passa de 44 para 42 horas semanais, com direito a dois dias de descanso remunerado por semana, sem redução salarial . A mudança está prevista na Emenda Constitucional 141, promulgada pelo Congresso Nacional em outubro, e será implementada de forma gradual. Em dezembro de 2027, o limite semanal será reduzido novamente, para 40 horas. Às vésperas da entrada em vigor das novas regras, entidades empresariais recorreram ao Supremo Tribunal Federal (STF) para tentar adiar o início da transição, sob o argumento de que o prazo concedido pelo Congresso foi insuficiente para a reorganização das operações. O relator das ações, ministro Flávio Dino, votou contra o adiamento e foi acompanhado por outros cinco ministros. A implementação da nova jornada ocorre em meio a preocupações do setor produtivo com o aumento dos custos operacionais. Levantamentos recentes mostram que a maioria das empresas espera uma elevação das despesas com mão de obra, enquanto as contratações ainda estão concentradas no regime de 44 horas semanais. A redução da jornada de trabalho será implementada em duas etapas: As novas regras abrangem trabalhadores com carteira assinada dos setores urbano e rural, incluindo empregados domésticos e funcionários de empresas estatais contratados pela CLT. Servidores públicos estatutários continuam submetidos a regimes próprios. Os dias de descanso não precisam necessariamente coincidir com sábados e domingos, o que permite que estabelecimentos comerciais, restaurantes e outras atividades continuem funcionando durante os fins de semana. A decisão liminar de Dino também permite, na ausência de acordo ou convenção coletiva, a distribuição das 42 horas semanais em cinco jornadas de até oito horas e 24 minutos, sem pagamento de horas extras pelos minutos excedentes durante o período de transição. A redução da carga horária, sem alteração salarial, também eleva o valor da hora trabalhada. O divisor utilizado como referência para o cálculo de horas extras e outros adicionais passa de 220 para 210 nesta primeira etapa e cairá para 200 em dezembro de 2027. O prazo de 60 dias entre a promulgação da emenda constitucional e o início da transição foi um dos principais pontos de questionamento das entidades empresariais no Supremo. Entre as entidades que acionaram a Corte estão a Confederação Nacional do Comércio de Bens, Serviços e Turismo (CNC) e a Confederação Nacional da Indústria (CNI). As entidades argumentaram que o intervalo foi insuficiente para realizar contratações, renegociar acordos coletivos e reorganizar as escalas, especialmente diante do aumento da demanda no comércio durante as festas de fim de ano. A Procuradoria-Geral da República (PGR) também defendeu o adiamento, por dois meses, da primeira etapa da implementação, mas sem alterar o prazo para a redução definitiva da jornada para 40 horas. O governo federal defendeu a manutenção do calendário. O julgamento não discute o restabelecimento da escala 6x1, mas as condições e os prazos para a implementação da reforma trabalhista. Segundo a Pesquisa Firmus, do Banco Central (BC) , referente ao quarto trimestre de 2026, cerca de 80% das empresas brasileiras esperam aumento dos custos com a folha salarial e das de",
+  "numeros": [
+   {
+    "valor": "60 dias",
+    "rotulo": "período para adaptação"
+   },
+   {
+    "valor": "62,2%",
+    "rotulo": "empresas que preveem aumento de preços"
+   }
+  ],
+  "fonte": "Exame",
+  "categoria": "Trabalho",
+  "publico": [
+   "Empresários",
+   "CLT",
+   "Profissionais liberais",
+   "Autônomos"
+  ],
+  "dor": "medo de aumento de custos e perda de clientes",
+  "angulo": "Com as mudanças no mercado de trabalho, depender apenas do salário se torna arriscado. Aprenda a negociação e investimentos no mercado financeiro para criar uma nova fonte de renda.",
+  "gancho": "sua *renda* pode depender menos do salário",
+  "ideias": [
+   "Entenda o impacto da nova jornada de trabalho",
+   "Como a redução de horas afeta seus ganhos?",
+   "Prepare-se para a nova realidade do trabalho"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "calendario",
+  "potencial": 5,
+  "status": "nova",
+  "coletadoEm": "2026-12-16T06:39:04-03:00",
+  "url": "https://exame.com/brasil/fim-da-escala-6x1-comeca-nesta-quarta-feira-veja-o-que-muda-e-os-impactos-na-economia/",
+  "publicadoEm": "2026-12-16T02:00:21-03:00",
+  "data": "2026-12-16",
+  "id": "2026-12-16-trader-12"
  },
  {
   "segmento": "trader",
