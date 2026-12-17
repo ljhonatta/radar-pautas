@@ -1,16 +1,16 @@
 {
  "trader": {
-  "ultimaColeta": "2026-12-17T13:08:07-03:00",
-  "novas": 5,
-  "atualizadas": 0,
+  "ultimaColeta": "2026-12-17T17:12:59-03:00",
+  "novas": 3,
+  "atualizadas": 2,
   "status": "ok",
-  "mensagem": "5 pauta(s) nova(s): Mudança na jornada de trabalho: impacto no bolso; O fim da escala 6x1 e seu impacto na economia; Nova escala 5x2 pode impactar negócios brasileiros.",
+  "mensagem": "3 pauta(s) nova(s) e 2 atualizada(s): Mudanças na escala 6x1 podem impactar seu bolso; Fim da escala 6x1: o que muda nos supermercados?; Selic em 13,75%: o impacto no seu bolso.",
   "falhas": [
-   "Agência Senado (ConnectTimeout)",
-   "Agência Câmara (ConnectTimeout)"
+   "Google Notícias 'imposto de renda' (HTTPError)"
   ],
   "manual": false,
   "historico": [
+   "2026-12-17T17:12:59-03:00",
    "2026-12-17T13:08:07-03:00",
    "2026-12-16T22:57:21-03:00",
    "2026-12-16T19:51:02-03:00",
@@ -21,21 +21,19 @@
    "2026-12-15T12:49:54-03:00",
    "2026-12-15T09:23:40-03:00",
    "2026-12-15T04:08:49-03:00",
-   "2026-12-14T06:44:21-03:00",
-   "2026-12-14T02:59:50-03:00"
+   "2026-12-14T06:44:21-03:00"
   ]
  },
  "vpr": {
-  "ultimaColeta": "2026-12-17T13:08:07-03:00",
-  "novas": 8,
+  "ultimaColeta": "2026-12-17T17:12:59-03:00",
+  "novas": 6,
   "atualizadas": 0,
   "status": "ok",
-  "mensagem": "8 pauta(s) nova(s): Crescimento do consumo exige atenção ao marketing digital; A Reforma Tributária impacta diretamente seu negócio; Como o cenário econômico impacta seu Natal?.",
-  "falhas": [
-   "Consumidor Moderno (RuntimeError)"
-  ],
+  "mensagem": "6 pauta(s) nova(s): 91% dos brasileiros usam IA, mas pagam pouco por isso; A importância da IA para ajustar suas estratégias de marketing; Prazo para cancelamento de opção pelo Simples Nacional se aproxima.",
+  "falhas": [],
   "manual": false,
   "historico": [
+   "2026-12-17T17:12:59-03:00",
    "2026-12-17T13:08:07-03:00",
    "2026-12-16T22:57:21-03:00",
    "2026-12-16T19:51:02-03:00",
@@ -46,8 +44,7 @@
    "2026-12-15T12:49:54-03:00",
    "2026-12-15T09:23:40-03:00",
    "2026-12-15T04:08:49-03:00",
-   "2026-12-14T06:44:21-03:00",
-   "2026-12-14T02:59:50-03:00"
+   "2026-12-14T06:44:21-03:00"
   ]
  }
 }
