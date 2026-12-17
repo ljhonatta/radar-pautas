@@ -1,6 +1,253 @@
 [
  {
   "segmento": "vpr",
+  "titulo": "Novas regras para big techs afetam sua empresa",
+  "resumo": "Projeto aprovado no Senado amplia fiscalização de grandes plataformas digitais, podendo impactar suas vendas. Empresários devem se preparar para as mudanças no mercado digital.",
+  "fatos": [
+   "O Senado Federal aprovou, em 16 de outubro, um projeto que regulamenta as big techs no Brasil.",
+   "A proposta aumenta os poderes do Cade para fiscalizar práticas anticompetitivas.",
+   "Empresas com faturamento acima de R$ 50 bilhões globalmente ou R$ 5 bilhões no Brasil podem ser classificadas como 'agentes de relevância sistêmica'.",
+   "O descumprimento das novas regras pode resultar em sanções significativas para as big techs.",
+   "O projeto visa combater a concentração de poder em poucas plataformas, afetando empresas menores.",
+   "A fiscalização será feita por uma nova superintendência no Cade, que terá prazos e critérios específicos."
+  ],
+  "explicacao": [
+   "O projeto busca regular o mercado digital no Brasil devido à concentração de poder nas mãos de poucas plataformas, como Google e Meta.",
+   "Com regras mais rigorosas, o Cade poderá promover uma concorrência mais justa e criar um ambiente saudável para empresas menores.",
+   "Essas mudanças podem impactar a forma como seu negócio se relaciona com plataformas digitais, afetando vendas e estratégias de marketing."
+  ],
+  "materia": "O Senado Federal aprovou, nesta quarta-feira (16), o texto-base do projeto de lei que estabelece novas regras de concorrência para grandes plataformas digitais, conhecidas como big techs . A proposta amplia os poderes do Conselho Administrativo de Defesa Econômica (Cade) para fiscalizar o setor e adotar medidas preventivas contra práticas que possam prejudicar empresas concorrentes e consumidores. A votação ainda depende da análise dos destaques, que são sugestões de alterações ao texto. De autoria do governo federal, o projeto já havia passado pela Câmara dos Deputados e prevê a criação de uma superintendência especializada em mercados digitais dentro do Cade . A regulamentação trata exclusivamente de questões concorrenciais e não estabelece regras para moderação de conteúdo ou impulsionamento de publicações nas redes sociais . Como funcionarão as novas regras para big techs O projeto permite que o Cade classifique determinadas empresas como “agentes de relevância sistêmica” nos mercados digitais. Para receber essa classificação, os grupos precisam ter faturamento bruto anual superior a R$ 50 bilhões em todo o mundo ou R$ 5 bilhões no Brasil. Além do critério financeiro, as empresas devem atuar como controladoras de acesso ou de ecossistemas digitais e apresentar seis características previstas no projeto, entre elas poder de mercado substancial e acesso a grandes volumes de dados. A classificação não significa que todas as obrigações serão aplicadas automaticamente. Em uma segunda etapa, o Cade deverá analisar cada caso e estabelecer exigências específicas para os serviços, considerando os riscos identificados. Entre as medidas possíveis estão a obrigação de explicar os critérios utilizados para ordenar resultados de buscas, permitir a instalação de aplicativos de terceiros e facilitar a alteração de configurações padrão. As empresas também poderão ter de oferecer a transferência gratuita de dados dos usuários. O texto ainda prevê restrições a determinadas práticas comerciais. Entre elas estão o favorecimento dos próprios produtos em detrimento dos concorrentes, a venda casada e a proibição de impedir que vendedores ofereçam seus produtos por outros canais. Google, Apple, Meta e Amazon podem ser afetadas O projeto não determina quais empresas serão enquadradas nas novas regras. A identificação dos grupos deverá ocorrer posteriormente, caso a proposta seja aprovada, com avaliações individuais realizadas pelo Cade. Google , Apple, Meta e Amazon aparecem como possíveis alvos da regulamentação, mas nenhuma companhia é citada nominalmente no texto. Para conduzir os procedimentos, será criada uma superintendência no Cade responsável pela instrução dos processos e pela fiscalização das obrigações. A decisão definitiva, entretanto, continuará sob responsabilidade do tribunal do órgão. O descumprimento das determinações poderá resultar nas sanções já estabelecidas pela legislação de defesa da concorrência. A classificação como agente de relevância sistêmica terá validade de até seis anos. O superintendente responsável pela nova área será indicado pelo presidente da República, com necessidade de aprovação do Senado. O mandato será de dois anos, com possibilidade de uma recondução. Entre os requisitos para ocupar a função estão ter mais de 30 anos, possuir notório saber jurídico ou econômico e apresentar reputação ilibada. Por que o governo quer regulamentar as big techs A justificativa central do projeto é a concentração de poder em poucas plataformas digitais, que passaram a funcionar como principais portas de entrada para consumidores e empresas. De acordo com o relatório da proposta, um único mecanismo de busca, como Google, Bing ou Yahoo, concentra aproximadamente 94% das pesquisas feitas na internet no Brasil . O documento argumenta que plataformas com grandes bases de usuários e volumes de dados conseguem fortalecer sua posição no mercado e dificultar a entrada de novos concorrentes. Nesse cenário, empresas menores acabam depende",
+  "numeros": [
+   {
+    "valor": "94%",
+    "rotulo": "concentração de pesquisas no Brasil"
+   },
+   {
+    "valor": "6 anos",
+    "rotulo": "validade da classificação como agente de relevância sistêmica"
+   }
+  ],
+  "fonte": "Olhar Digital",
+  "categoria": "Concorrência",
+  "publico": [
+   "Empresários",
+   "Comércio local",
+   "Prestadores de serviço"
+  ],
+  "dor": "Perda de mercado para grandes plataformas digitais",
+  "angulo": "Entender como essas mudanças regulatórias podem alterar suas vendas e estratégias de marketing pode ser essencial para seu negocio.",
+  "gancho": "Como *as novas regras irão afetar seu negócio*?",
+  "ideias": [
+   "Prepare-se para o novo cenário digital",
+   "Entenda as regras que chegam para as big techs",
+   "Como as mudanças nas plataformas podem impactar vendas"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "calendario",
+  "potencial": 4,
+  "status": "nova",
+  "coletadoEm": "2026-12-16T22:57:21-03:00",
+  "url": "https://olhardigital.com.br/2026/12/16/pro/senado-aprova-projeto-que-cria-regras-para-big-techs-no-brasil/",
+  "publicadoEm": "2026-12-16T18:33:19-03:00",
+  "data": "2026-12-16",
+  "id": "2026-12-16-vpr-35"
+ },
+ {
+  "segmento": "vpr",
+  "titulo": "Mudanças nas redes sociais afetam consumidores e empresários",
+  "resumo": "A Meta implementa restrições para o uso de redes sociais por adolescentes, impactando o comportamento do consumidor e podendo afetar as vendas. Empresários precisam estar atentos a essas mudanças.",
+  "fatos": [
+   "Meta inicia mudanças nos EUA para Instagram e Facebook focadas em segurança para adolescentes.",
+   "Mudanças incluem lembretes após 15 minutos de uso, com limites previstos para fevereiro de 2027.",
+   "Um acordo judicial de US$ 17,1 bilhões levou a Meta a implementar novas medidas de proteção para jovens.",
+   "As mudanças pretendem limitar o uso a duas horas diárias e restringir acesso noturno.",
+   "A pressão se estende a TikTok e YouTube para que adotem medidas semelhantes."
+  ],
+  "explicacao": [
+   "As alterações na Meta são resultado de um acordo judicial que visa proteger a saúde mental dos adolescentes.",
+   "Limitando o tempo de uso, a empresa espera reduzir a exposição a conteúdos prejudiciais e promover um uso mais saudável.",
+   "Os empresários devem se preparar para um novo comportamento de consumo, onde os jovens podem passar menos tempo em plataformas tradicionais de social media."
+  ],
+  "materia": "A Meta começou a implementar, nos Estados Unidos, novas ferramentas de segurança para adolescentes no Instagram e no Facebook . As mudanças incluem lembretes para interromper o uso dos aplicativos, opções para substituir recomendações algorítmicas por feeds cronológicos e controles adicionais para os pais. Ao mesmo tempo, a empresa está pressionando concorrentes, como TikTok e YouTube , a adotarem medidas semelhantes. A iniciativa faz parte de um acordo judicial de US$ 17,1 bilhões (aproximadamente R$ 98,4 bilhões), firmado em agosto com 47 estados estadunidenses, o Distrito de Colúmbia e territórios dos Estados Unidos, após acusações de que as plataformas da Meta prejudicariam a saúde mental e a privacidade de crianças e adolescentes. As primeiras mudanças começaram a ser distribuídas nesta quarta-feira (16). Segundo a empresa, os recursos estarão disponíveis para todos os adolescentes até o fim de dezembro. Outras restrições estão previstas para fevereiro de 2027. Instagram e Facebook vão lembrar adolescentes de fazer pausas Uma das novidades é o envio de lembretes depois de cada 15 minutos de uso contínuo do Instagram ou Facebook. Os adolescentes também receberão avisos ao atingir 60 e 90 minutos de utilização, com sugestões para fechar o aplicativo. Outra mudança envolve a organização do feed. Pais que utilizam as ferramentas de supervisão da Meta poderão desativar as recomendações algorítmicas nas contas dos filhos e configurar a exibição de publicações em ordem cronológica. Segundo a empresa, as novas ferramentas estão sendo distribuídas gradualmente e devem chegar a todos os adolescentes estadunidenses até o fim do mês. Meta prepara limite diário de duas horas Um pacote mais amplo de restrições está previsto para fevereiro de 2027. A Meta pretende estabelecer um limite padrão de duas horas diárias de uso das plataformas para adolescentes. As mudanças anunciadas também incluem: Restrição noturna: adolescentes terão o acesso aos aplicativos bloqueado durante a noite; Notificações: alertas serão silenciados durante o horário escolar; Controle dos pais: responsáveis receberão avisos quando houver indícios de que os filhos estão visualizando conteúdos prejudiciais. As medidas fazem parte das obrigações assumidas pela Meta em acordos judiciais relacionados à segurança de crianças e adolescentes. Meta também quer que a medida seja implementada no TikTok e no YouTube – Imagem: Koshiro K/Shutterstock Leia mais: França multa Meta em € 275 milhões por abuso na publicidade online Reino Unido obriga Meta a abrir WhatsApp para IAs concorrentes Meta: Muse ganha voz em português no Brasil Por que a Meta está cobrando TikTok e YouTube? A empresa argumenta que medidas de segurança precisam ser adotadas por todo o setor, não apenas por suas próprias plataformas. Caso contrário, adolescentes poderiam simplesmente transferir o tempo que passam no Instagram e no Facebook para serviços concorrentes. Em uma declaração, a Meta afirmou que as proteções precisam ser estendidas aos aplicativos utilizados pelos jovens para oferecer um padrão mais abrangente e confiável às famílias. A pressão também tem uma dimensão financeira. O acordo judicial prevê uma cláusula que condiciona a expansão das novas proteções à adesão de outras plataformas, incluindo TikTok e YouTube. Até agora, nenhuma das duas empresas confirmou se aceitará os termos. A Meta afirma que, se um adolescente atingir o limite de uso no Instagram ou Facebook, poderá simplesmente migrar para outro aplicativo. Por isso, defende que os jovens não percam as proteções ao trocar de plataforma. Acordo é resultado de uma série de processos A disputa judicial contra as redes sociais ganhou força nos últimos anos, com milhares de ações movidas por estados, famílias e distritos escolares contra empresas como Meta, YouTube, Snapchat e TikTok. Em agosto, a Meta chegou a um acordo com 47 estados estadunidenses, o Distrito de Colúmbia e territórios dos Estados Unidos. A companhia concordou em pagar US",
+  "numeros": [
+   {
+    "valor": "17,1 bilhões",
+    "rotulo": "acordo judicial da Meta"
+   },
+   {
+    "valor": "2 horas",
+    "rotulo": "limite diário para adolescentes"
+   },
+   {
+    "valor": "60 minutos",
+    "rotulo": "aviso de uso na plataforma"
+   },
+   {
+    "valor": "15 minutos",
+    "rotulo": "lembrete de pausa"
+   }
+  ],
+  "fonte": "Olhar Digital",
+  "categoria": "Consumo",
+  "publico": [
+   "Empresários",
+   "Comércio local",
+   "Prestadores de serviço"
+  ],
+  "dor": "Os consumidores podem reduzir o tempo em redes sociais, afetando vendas.",
+  "angulo": "Essas mudanças ressaltam a importância do marketing digital e de um planejamento estratégico para que os negócios se adaptem às novas realidades.",
+  "gancho": "A nova era das *redes sociais para adolescentes*",
+  "ideias": [
+   "Impacto das novas regras no consumo jovem",
+   "Como se adaptar às mudanças das redes sociais?",
+   "Preparando seu negócio para o futuro digital"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "funil",
+  "potencial": 4,
+  "status": "nova",
+  "coletadoEm": "2026-12-16T22:57:21-03:00",
+  "url": "https://olhardigital.com.br/2026/12/16/internet-e-redes-sociais/meta-comeca-a-limitar-uso-de-redes-sociais-por-adolescentes-e-cobra-tiktok-e-youtube/",
+  "publicadoEm": "2026-12-16T20:57:14-03:00",
+  "data": "2026-12-16",
+  "id": "2026-12-16-vpr-34"
+ },
+ {
+  "segmento": "vpr",
+  "titulo": "Novas regras do MCI exigem atenção dos empresários",
+  "resumo": "A ANPD divulgou novas orientações sobre o Marco Civil da Internet, exigindo compliance rigoroso das plataformas digitais e impactando a operação de negócios online.",
+  "fatos": [
+   "O decreto 12.975/2026, publicado em 16 de agosto de 2023, atualiza as obrigações para plataformas digitais.",
+   "As empresas estrangeiras precisam ter sede e representante legal no Brasil para responder a autoridades.",
+   "Provedores devem garantir a remoção de conteúdos ilegais rapidamente para evitar responsabilidade.",
+   "Os relatórios anuais de transparência começam a ser exigidos até 1 de março de 2027.",
+   "Anunciantes terão que manter dados de anúncios por um ano para consultas futuras."
+  ],
+  "explicacao": [
+   "As novas regras surgem para aumentar a transparência e a responsabilidade das plataformas digitais.",
+   "Empresas devem se adaptar às novas exigências de compliance, incluindo a moderação de conteúdo e a guarda de dados.",
+   "O impacto financeiro pode ser grande para quem não se ajustar às normas, principalmente em publicidade e responsabilidades legais."
+  ],
+  "materia": "A ANPD apresentou orientações para empresas de tecnologia e plataformas digitais sobre a elaboração e publicação dos relatórios de transparência referentes à atualização da regulamentação do Marco Civil da Internet ( MCI) . Os detalhes estão no decreto 12.975/2026 publicado nesta quarta-feira, 16. As regras abrangem desde a guarda de registros técnicos e a representação legal das empresas no Brasil até a moderação de conteúdos criminosos, a gestão de riscos sistêmicos e a transparência sobre as atividades das plataformas. O texto atualiza as regras para provedores de conexão e de aplicações na internet, detalhando a ampliação do dever sobre a guarda de registros de conexão e a proteção de dados. Na prática, os provedores deverão guardar, além dos endereços IP, a porta lógica de origem associada, sempre que essa informação for necessária para identificar o terminal de origem. A obrigação é autônoma e não depende de solicitação judicial ou administrativa prévia. As empresas estrangeiras deverão constituir sede e representante legal no Brasil. Esse representante deverá ser uma pessoa com poderes para responder judicial e administrativamente pela empresa, além de prestar esclarecimentos às autoridades e cumprir ordens e penalidades. As plataformas deverão manter canais permanentes e de fácil acesso para receber denúncias de conteúdos ilícitos, abrangendo crimes graves, publicidade enganosa e impulsionamentos pagos inadequados. As plataformas também precisarão adotar medidas proativas para gerenciar riscos sistêmicos e garantir a transparência operacional, respeitando a liberdade de expressão. O decreto estabelece ainda um dever de cuidado em relação à circulação de conteúdos criminosos. Provedores que fazem a intermediação de publicações de terceiros poderão responder por falha sistêmica caso não tornem imediatamente indisponíveis materiais relacionados a crimes graves, como terrorismo, induzimento ao suicídio ou à automutilação, discriminação, homofobia e transfobia, violência contra mulheres, exploração sexual infantil, tráfico de pessoas e crimes contra o Estado Democrático de Direito. No tratamento de denúncias, as empresas terão de confirmar o recebimento, analisar os casos e comunicar suas decisões, com justificativa, ao denunciante e ao autor da publicação. A resposta deverá informar se houve remoção do conteúdo e indicar os meios de contestação. Também deverão adotar medidas para evitar denúncias abusivas e proteger a liberdade de expressão. As plataformas ainda terão de detalhar, nos termos de uso, os procedimentos de notificação e as garantias de devido processo, além de publicar relatórios anuais de transparência. Sobre os relatórios anuais, o primeiro deles deverá ser apresentado até 1 de março de 2027 e ser referente ao período de 20/07 a 31/12/2026, admitindo a inclusão de dados do primeiro semestre de 2026 também. E, a partir de 2027, os relatórios deverão ser apresentados também até 1 de março do ano seguinte. O decreto proíbe a contratação de anúncios e impulsionamentos de conteúdos ilícitos ou criminosos. As empresas também deverão guardar, por um ano, os dados de cada anúncio e de seu respectivo anunciante. Quando conteúdos ilícitos forem distribuídos mediante pagamento ou redes artificiais, presume-se a responsabilidade do provedor, salvo se ele comprovar que agiu de forma rápida e diligente. Já anúncios de publicidade enganosa, abusiva ou fraudulenta deverão ser removidos após notificação. Receba gratuitamente a newsletter do Mobile Time e fique bem informado sobre tecnologia móvel e negócios. Cadastre-se aqui! As ilustrações das matérias são produzidas por Mobile Time com IA Isabel Butcher é editora assistente do Mobile Time As principais notícias da indústria móvel, de segunda a sexta, no seu email. Para mais informações sobre a coleta e uso dos dados no Mobile Time, consulte nossa Política de Privacidade",
+  "numeros": [
+   {
+    "valor": "1 de março de 2027",
+    "rotulo": "prazo para apresentar relatórios anuais"
+   },
+   {
+    "valor": "1 ano",
+    "rotulo": "tempo que anúncios devem ser guardados"
+   }
+  ],
+  "fonte": "Mobile Time",
+  "categoria": "Leis e economia",
+  "publico": [
+   "Empresários",
+   "Comércio local",
+   "Prestadores de serviço",
+   "Profissionais liberais",
+   "Indústria"
+  ],
+  "dor": "Perda de vendas e responsabilidade legal",
+  "angulo": "As mudanças requerem que os empresários reavaliem suas práticas de marketing digital, estimulando a busca por assessoria especializada e soluções em gestão de tráfego e conformidade.",
+  "gancho": "Atenção empresários: *novas regras do MCI*",
+  "ideias": [
+   "Você está preparado para o novo MCI?",
+   "MCI: O que muda para seus negócios?",
+   "Como se adequar às novas regras do MCI"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "calendario",
+  "potencial": 4,
+  "status": "nova",
+  "coletadoEm": "2026-12-16T22:57:21-03:00",
+  "url": "https://www.mobiletime.com.br/noticias/16/12/2026/anpd-relatorio-regra-mci/",
+  "publicadoEm": "2026-12-16T22:17:29-03:00",
+  "data": "2026-12-16",
+  "id": "2026-12-16-vpr-33"
+ },
+ {
+  "segmento": "vpr",
+  "titulo": "Regulação do mercado digital: como isso afeta seu negócio?",
+  "resumo": "O Senado aprovou um projeto que dá ao Cade novos poderes para regular o mercado digital, com impacto direto nos seus negócios. É hora de se preparar para as mudanças.",
+  "fatos": [
+   "O Senado aprovou o PL 4.675/2025 para regular o mercado digital.",
+   "A votação foi apertada: 39 a favor, 34 contra.",
+   "O projeto segue agora para sanção presidencial.",
+   "A nova legislação entra em vigor 60 dias após a assinatura.",
+   "Serão criadas regras específicas para agentes de relevância sistêmica.",
+   "Empresas com faturamento de R$ 5 bilhões no Brasil serão reguladas.",
+   "O cadastramento no Cade pode exigir a atualização de informações regulares."
+  ],
+  "explicacao": [
+   "A aprovação do novo projeto é um marco que redefine a estrutura regulatória para plataformas digitais no Brasil.",
+   "O Cade agora terá autoridade para impor regras que afetam diretamente como as empresas operam online.",
+   "Isso implica que empresas precisam se adaptar para evitar penalidades e garantir competitividade."
+  ],
+  "materia": "O Senado Federal aprovou nesta quarta-feira, 15, o projeto de lei 4.675/2025 que altera a Lei de Defesa Concorrencial (12.529/2011) para dar poderes ao Cade para regular o mercado digital no Brasil, além de criar uma superintendência dedicada ao tema. De acordo com a Agência Senado , o texto teve votação apertada: 74 presentes, incluindo o presidente do senado, Davi Alcolumbre (União/AP), que não vota, exceto em caso de desempate; 39 votaram a favor da aprovação; 34 votaram contra o PL. O documento já havia sido aprovado na Casa Alta no final de novembro, mas voltou para o Senado, após mudanças no projeto de lei feitas na Câmara dos Deputados e aprovadas no começo de dezembro. Em seu retorno, o relator e senador Veneziano Vital do Rêgo (MDB/PB) rejeitou todas as emendas e destaques para manter o texto como fora enviado pela Casa Baixa. Agora, o documento segue para sanção presidencial e entra em vigor 60 dias após ser assinado pela presidência da República. Votação – Oposição x Governo Pela oposição ao governo e ao PL de Mercados Digitais, o senador Magno Malta (PL/ES) afirmou que o texto deveria entrar pela Comissão de Ciência e Tecnologia, mas, em sua visão, “tudo entra extra-pauta e sem discussão”. O líder da oposição e senador Rogério Marinho (PL/RN) afirmou que o projeto de lei entrega ao Cade a atribuição do Parlamento de legislar, pois o dano passa a ser presumido excesso de regularidade e empoderamento em detrimento do papel do Legislativo. As falas dos opositores foram rebatidas pelo relator e pela representante da situação. Rêgo afirmou que o Cade terá basicamente um instrumento preventivo, sem criar agência ou interferir em moderação de conteúdo e/ou liberdade de expressão. Por sua vez, a líder de governo e senadora Teresa Leitão (PT/PE) lembrou que o projeto vem sendo discutido há três anos com consulta pública e revisões. Disse ainda que aprovar a nova regulamentação pode até contrariar o interesse de alguns, mas que o Parlamento precisa considerar o interesse público, assim como o PL se propõe a enfrentar uma dificuldade que o mundo moderno nos trouxe. Repercussão na sociedade civil Em mensagem enviada ao Mobile Time nesta quarta-feira, a Data Privacy Brasil celebrou a aprovação do documento: “Para a Data Privacy Brasil, a aprovação representa um avanço na política de defesa da concorrência e no enfrentamento das assimetrias de poder econômico nos mercados digitais. Na avaliação da organização, o texto aprovado restringe o universo de agentes sujeitos à designação e reduz a margem de atuação do Cade, ao exigir o preenchimento cumulativo dos critérios e limitar as obrigações especiais aos produtos e serviços identificados na decisão”. Por sua vez, a Coalizão Direitos na Rede acredita que aprovação do projeto pelo Congresso Nacional representa um importante avanço para enfrentar a concentração de poder econômico sobre os mercados digitais e a internet no Brasil, contribuindo para o fortalecimento da concorrência e para a construção de um ambiente digital mais equilibrado e democrático. Apesar das alterações no textos original que reduzem o escopo de grupos econômicos passíveis de serem objeto dos processos do Cade e da inclusão de uma previsão de interoperabilidade paga, para além da gratuita, o CDR disse em seu posicionamento que o PL “representa uma contribuição importante e fundamental”: “O projeto, por exemplo, manteve o rol exemplificativo de obrigações especiais, garantindo flexibilidade e adaptabilidade ao Cade para atuar de acordo com a evolução dos mercados digitais. Ademais, foram assegurados mecanismos inovadores de participação social ao longo dos processos de designação e de definição de obrigações especiais, permitindo que diferentes atores e setores da sociedade contribuam para esses processos”, completa. Mercados digitais regulados O projeto de lei que dá mais poderes ao Cade tem como principal medida a criação da Superintendência Especial de Relevância Sistêmica, Livre Concorrência e Defesa do Cons",
+  "numeros": [
+   {
+    "valor": "74",
+    "rotulo": "senadores presentes na votação"
+   },
+   {
+    "valor": "39",
+    "rotulo": "votos a favor"
+   },
+   {
+    "valor": "34",
+    "rotulo": "votos contra"
+   },
+   {
+    "valor": "60",
+    "rotulo": "dias para entrar em vigor após sanção"
+   }
+  ],
+  "fonte": "Mobile Time",
+  "categoria": "Concorrência",
+  "publico": [
+   "Empresários",
+   "Comércio local",
+   "Prestadores de serviço",
+   "Profissionais liberais",
+   "Indústria"
+  ],
+  "dor": "perdas financeiras e competitividade no mercado digital",
+  "angulo": "A nova regulação aumenta a complexidade do ambiente digital. Ignorar essas mudanças pode custar caro, mas estar preparado com estratégia de marketing e tecnologia pode fazer a diferença.",
+  "gancho": "Você está *pronto para as novas regras*?",
+  "ideias": [
+   "Entenda como a nova regulação pode impactar seu e-commerce",
+   "Se adapte às mudanças de forma eficiente",
+   "As novas regras do digital exigem estratégias inovadoras"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "calendario",
+  "potencial": 5,
+  "status": "nova",
+  "coletadoEm": "2026-12-16T22:57:21-03:00",
+  "url": "https://www.mobiletime.com.br/noticias/16/12/2026/senado-mercado-digital/",
+  "publicadoEm": "2026-12-16T22:04:46-03:00",
+  "data": "2026-12-16",
+  "id": "2026-12-16-vpr-32"
+ },
+ {
+  "segmento": "vpr",
   "titulo": "Anúncios de IA do Google já estão no Brasil!",
   "resumo": "Google inicia exibição de anúncios nos resumos de IA, integrando publicidade e produtos nas respostas. Essa atualização pode impactar vendas e estratégias de marketing.",
   "fatos": [
@@ -1755,6 +2002,60 @@
  },
  {
   "segmento": "trader",
+  "titulo": "Supermercados cortam horários e pressionam preços",
+  "resumo": "Grandes redes de supermercados alteram horários em resposta à nova jornada de trabalho, impactando custos e possíveis preços mais altos para o consumidor. Conheça as mudanças!",
+  "fatos": [
+   "A partir de 16 de agosto, redes como Muffato, Condor e Festval encurtaram horários de funcionamento.",
+   "A escala 6x1 foi substituída pela jornada 5x2, diminuindo a carga horária semanal de 44 para 42 horas, sem corte salarial.",
+   "O Grupo Muffato aumentou o uso de automação para operar com menos funcionários.",
+   "Especialistas alertam que o valor pago por hora trabalhada subiu cerca de 4,8%.",
+   "Analistas indicam que o aumento dos custos pode influenciar a inflação de alimentos e bebidas."
+  ],
+  "explicacao": [
+   "A mudança na escala de trabalho foi uma resposta dos supermercados para reduzir custos operacionais e manter a rentabilidade.",
+   "Com a diminuição da carga horária, as empresas estão organizando suas equipes e reduzindo o horário de atendimento ao público.",
+   "Essa situação pode levar à elevação dos preços, pois as margens de lucro no setor são pequenas e o aumento de custos precisa ser compensado de alguma forma."
+  ],
+  "materia": "Grandes redes de supermercados em todo o Brasil começaram a encurtar o expediente e restringir o funcionamento aos domingos a partir desta quarta-feira (16). A medida é uma reação imediata à transição da escala 6x1 para a jornada 5x2, que reduziu a carga horária semanal de 44 para 42 horas sem corte nos salários, levando as empresas a reorganizar equipes para conter o aumento nos custos operacionais. Como as redes de supermercados estão alterando o funcionamento para o público? A estratégia principal adotada por grandes grupos, como Muffato, Condor e Festval, é o encurtamento do expediente, especialmente aos domingos. Em muitas unidades, o atendimento que antes ia até as 20h passou a encerrar às 19h. Outras redes, como o Assaí Atacadista, planejam reduzir o horário diário em mais de uma hora a partir de janeiro. Em estados como Mato Grosso e Bahia, acordos com sindicatos já determinam o fechamento antecipado aos domingos, refletindo a necessidade das empresas de operar com equipes menores para respeitar o novo limite de 42 horas semanais sem estourar o orçamento. Quais medidas as empresas estão tomando para manter a produtividade? Para compensar a menor disponibilidade dos funcionários, o setor está acelerando o uso de tecnologias. O Grupo Muffato, por exemplo, ampliou o uso de automação e lojas autônomas, onde o cliente faz tudo sozinho, permitindo que a unidade opere com menos pessoal. Já o Grupo Mateus priorizou o atendimento nos horários de maior movimento e reduziu o ritmo de abertura de novos supermercados para focar na rentabilidade das lojas atuais. O objetivo é evitar contratações em massa que elevariam demais as despesas, buscando eficiência através da redistribuição de turnos e uso intensivo de máquinas. Existe o risco de os preços subirem para o consumidor final? Especialistas indicam que o repasse de custos para as prateleiras é uma possibilidade real. Como o salário mensal do trabalhador foi mantido, mas ele trabalha menos horas, o valor pago por cada hora trabalhada subiu cerca de 4,8%. O setor de supermercados opera com margens de lucro pequenas e qualquer aumento nas despesas com pessoal pressiona o negócio. Além disso, analistas alertam que esse aumento nos custos do trabalho pode alimentar a inflação de alimentos e bebidas, que já é um item de peso no bolso dos brasileiros, dificultando inclusive a queda das taxas de juros no país. Todas as grandes redes decidiram diminuir o tempo de atendimento? Não, gigantes como Carrefour e Grupo Pão de Açúcar (GPA) decidiram manter seus horários normais por enquanto. O Carrefour implementou a escala 5x2 de forma antecipada em suas mil unidades, incluindo Atacadão e Sam's Club, usando um sistema de revezamento de folgas que não exige que os dias de descanso sejam seguidos. A empresa afirma que conseguiu redistribuir as equipes conforme o fluxo de clientes sem precisar contratar mais ninguém. O GPA segue caminho similar, testando o modelo desde abril para absorver a mudança dentro do quadro atual de quase 30 mil colaboradores. Conteúdo produzido a partir de informações apuradas pela equipe de repórteres da Gazeta do Povo. Para acessar a informação na íntegra e se aprofundar sobre o tema leia a reportagem abaixo.",
+  "numeros": [
+   {
+    "valor": "4,8%",
+    "rotulo": "aumento do custo por hora trabalhada"
+   }
+  ],
+  "fonte": "Gazeta do Povo",
+  "categoria": "Custo de vida",
+  "publico": [
+   "Empresários",
+   "CLT",
+   "Profissionais liberais",
+   "Autônomos",
+   "Aposentados"
+  ],
+  "dor": "crescimento dos custos e redução de renda",
+  "angulo": "Aprender sobre o mercado financeiro pode ser uma alternativa para lidar com a instabilidade da renda e custos crescentes. Conheça como isso pode mudar a sua vida.",
+  "gancho": "*Horários cortados* e aumento de preços",
+  "ideias": [
+   "Redução de horários no varejo: o que isso significa?",
+   "Subida nos preços? Entenda a nova realidade do mercado.",
+   "Por que entender o mercado financeiro é essencial hoje?"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "loja",
+  "potencial": 4,
+  "status": "nova",
+  "coletadoEm": "2026-12-16T22:57:21-03:00",
+  "url": "https://www.gazetadopovo.com.br/economia/supermercados-reduzem-horario-de-atendimento-apos-mudanca-na-escala-de-trabalho/",
+  "publicadoEm": "2026-12-16T21:55:00-03:00",
+  "data": "2026-12-16",
+  "id": "2026-12-16-trader-25"
+ },
+ {
+  "segmento": "trader",
   "titulo": "Novo projeto de lei pode afetar seu bolso",
   "resumo": "A proposta de Auxílio Menopausa busca apoiar mulheres, mas não revela seu custo ao contribuinte. Isso pode impactar o orçamento público.",
   "fatos": [
@@ -1942,13 +2243,13 @@
  {
   "segmento": "trader",
   "titulo": "Fim da escala 6x1 e seus impactos financeiros",
-  "resumo": "A transição da escala 6x1 para 5x2 pode provocar a redução de vale-transporte e alimentação. Entenda como isso afeta o seu bolso e os benefícios recebidos.",
+  "resumo": "A transição da escala 6x1 para 5x2, a partir de 16 de dezembro, impactará os cálculos do descanso semanal remunerado dos professores, afetando seus benefícios financeiros.",
   "fatos": [
    "A mudança para a escala 5x2 resulta em um dia a menos de trabalho semanal.",
    "Os trabalhadores terão redução nos valores do vale-transporte e do vale-alimentação.",
    "Embora não haja corte no salário, os auxílios são proporcionais aos dias trabalhados.",
-   "O novo modelo de trabalho visa oferecer um dia extra de descanso.",
-   "Essa mudança gera impacto financeiro direto nos benefícios pagos pelas empresas."
+   "Essa mudança gera impacto financeiro direto nos benefícios pagos pelas empresas.",
+   "A partir de 16 de dezembro, professores terão dois dias de repouso, e a FEPESP defende que o cálculo do DSR passe de 1/6 para 2/5."
   ],
   "explicacao": [
    "Ao adotar o modelo 5x2, muitos trabalhadores conquistam um dia extra de descanso, mas perdem parte do valor dos auxílios.",
@@ -1983,12 +2284,13 @@
   ],
   "cena": "funil",
   "potencial": 5,
-  "status": "nova",
+  "status": "atualizada",
   "coletadoEm": "2026-12-16T19:51:02-03:00",
   "url": "https://www.band.com.br/economia/fim-da-escala-6x1-pode-reduzir-vales-transporte-e-alimentacao-entenda",
   "publicadoEm": "2026-12-16T18:25:50-03:00",
   "data": "2026-12-16",
-  "id": "2026-12-16-trader-21"
+  "id": "2026-12-16-trader-21",
+  "atualizadoEm": "2026-12-16T22:57:21-03:00"
  },
  {
   "segmento": "trader",
@@ -2037,13 +2339,14 @@
  {
   "segmento": "trader",
   "titulo": "5x2: novos desafios para pequenos empresários",
-  "resumo": "A nova jornada de trabalho 5x2 pressiona as margens de lucro das franquias, especialmente os pequenos empresários, que precisam adaptar suas operações e custos. Entenda como isso impacta seu negócio.",
+  "resumo": "A mudança na jornada de trabalho impacta acordos coletivos em diversos setores, forçando indústrias a reverem quase 5 mil documentos, o que afeta a operação e custos dos negócios.",
   "fatos": [
    "A jornada 5x2 e a redução para 42 horas semanais começaram em 16 de outubro de 2023.",
    "Os pequenos empresários representam 88% dos franqueados no Brasil.",
    "Franquias como Burguesinha Brechó Chic e Divino Fogão estão ampliando suas equipes para atender a nova escala.",
    "A alteração pode aumentar os gastos com pessoal em até 7% em algumas redes.",
-   "A Associação Brasileira de Franchising estima um custo adicional de R$ 6,8 bilhões para o setor com a nova jornada."
+   "A Associação Brasileira de Franchising estima um custo adicional de R$ 6,8 bilhões para o setor com a nova jornada.",
+   "As novas regras afetam 4.950 acordos na indústria que precisam ser revistos, representando 44,5% dos documentos coletivos em vigor no setor."
   ],
   "explicacao": [
    "A mudança na jornada de trabalho exigiu que muitos empresários revisassem suas operações e escalas, resultando em aumento de custos.",
@@ -2090,12 +2393,13 @@
   ],
   "cena": "calendario",
   "potencial": 4,
-  "status": "nova",
+  "status": "atualizada",
   "coletadoEm": "2026-12-16T16:42:02-03:00",
   "url": "https://www.contabeis.com.br/noticias/81849/escala-5x2-pressiona-custos-e-operacao-de-franquias/",
   "publicadoEm": "2026-12-16T14:30:01-03:00",
   "data": "2026-12-16",
-  "id": "2026-12-16-trader-19"
+  "id": "2026-12-16-trader-19",
+  "atualizadoEm": "2026-12-16T22:57:21-03:00"
  },
  {
   "segmento": "trader",
