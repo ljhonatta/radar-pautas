@@ -1,13 +1,16 @@
 {
  "trader": {
-  "ultimaColeta": "2026-12-18T12:58:13-03:00",
-  "novas": 7,
+  "ultimaColeta": "2026-12-18T17:15:51-03:00",
+  "novas": 4,
   "atualizadas": 0,
   "status": "ok",
-  "mensagem": "7 pauta(s) nova(s): Salário mínimo de 2027 pode ser R$ 1.743; Reajuste do salário mínimo e impactos na economia; Salário mínimo a R$ 1.743 em 2027: o que muda?.",
-  "falhas": [],
+  "mensagem": "4 pauta(s) nova(s): A mudança na jornada de trabalho nos portos; Fim da escala 6x1 aumenta preços e riscos para restaurantes; Fim da escala 6x1: setor portuário em colapso?.",
+  "falhas": [
+   "Google Notícias 'CLT direitos trabalhistas' (HTTPError)"
+  ],
   "manual": false,
   "historico": [
+   "2026-12-18T17:15:51-03:00",
    "2026-12-18T12:58:13-03:00",
    "2026-12-17T22:03:08-03:00",
    "2026-12-17T17:12:59-03:00",
@@ -18,19 +21,19 @@
    "2026-12-16T06:39:04-03:00",
    "2026-12-16T04:35:53-03:00",
    "2026-12-16T01:34:36-03:00",
-   "2026-12-15T12:49:54-03:00",
-   "2026-12-15T09:23:40-03:00"
+   "2026-12-15T12:49:54-03:00"
   ]
  },
  "vpr": {
-  "ultimaColeta": "2026-12-18T12:58:13-03:00",
-  "novas": 7,
+  "ultimaColeta": "2026-12-18T17:15:51-03:00",
+  "novas": 6,
   "atualizadas": 0,
   "status": "ok",
-  "mensagem": "7 pauta(s) nova(s): Juros altos e dívidas: um desafio para empresas brasileiras; Queda de preços alivia ceia de Natal, mas ainda é insuficiente; Crescimento de pequenos negócios no Brasil precisa de marketing eficaz.",
+  "mensagem": "6 pauta(s) nova(s): Como o novo Google Gemini impacta seus custos; Natal mais econômico: brasileiros cortam gastos com presentes; Novos anúncios do Google podem mudar o mercado.",
   "falhas": [],
   "manual": false,
   "historico": [
+   "2026-12-18T17:15:51-03:00",
    "2026-12-18T12:58:13-03:00",
    "2026-12-17T22:03:08-03:00",
    "2026-12-17T17:12:59-03:00",
@@ -41,8 +44,7 @@
    "2026-12-16T06:39:04-03:00",
    "2026-12-16T04:35:53-03:00",
    "2026-12-16T01:34:36-03:00",
-   "2026-12-15T12:49:54-03:00",
-   "2026-12-15T09:23:40-03:00"
+   "2026-12-15T12:49:54-03:00"
   ]
  }
 }
