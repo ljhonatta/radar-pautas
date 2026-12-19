@@ -1,13 +1,30 @@
 {
  "trader": {
-  "ultimaColeta": "2026-12-19T12:14:24-03:00",
-  "novas": 6,
+  "ultimaColeta": "2026-12-19T16:28:20-03:00",
+  "novas": 4,
   "atualizadas": 0,
   "status": "ok",
-  "mensagem": "6 pauta(s) nova(s): Mudanças na escala de trabalho impactam o varejo; Fim da escala 6x1 pode afetar o comércio; Mudanças nos horários de shoppings para as festas de fim de ano.",
-  "falhas": [],
+  "mensagem": "4 pauta(s) nova(s): Mudança na jornada de trabalho impacta varejo; Mudança da jornada de trabalho afeta contratações; BC impõe limites ao dinheiro em horários noturnos.",
+  "falhas": [
+   "Agência Senado (ConnectTimeout)",
+   "Agência Câmara (ConnectTimeout)",
+   "Google Notícias 'escala 6x1' (HTTPError)",
+   "Google Notícias 'Receita Federal' (HTTPError)",
+   "Google Notícias 'imposto de renda' (HTTPError)",
+   "Google Notícias 'INSS aposentadoria' (HTTPError)",
+   "Google Notícias 'salário mínimo' (HTTPError)",
+   "Google Notícias 'desemprego IBGE' (HTTPError)",
+   "Google Notícias 'inflação IPCA' (HTTPError)",
+   "Google Notícias 'Copom Selic juros' (HTTPError)",
+   "Google Notícias 'MEI Simples Nacional' (HTTPError)",
+   "Google Notícias 'Câmara aprova projeto trabalhador' (HTTPError)",
+   "Google Notícias 'Senado aprova empresas' (HTTPError)",
+   "Google Notícias 'custo de vida' (HTTPError)",
+   "Google Notícias 'CLT direitos trabalhistas' (HTTPError)"
+  ],
   "manual": false,
   "historico": [
+   "2026-12-19T16:28:20-03:00",
    "2026-12-19T12:14:24-03:00",
    "2026-12-18T21:56:44-03:00",
    "2026-12-18T17:15:51-03:00",
@@ -18,19 +35,33 @@
    "2026-12-16T22:57:21-03:00",
    "2026-12-16T19:51:02-03:00",
    "2026-12-16T16:42:02-03:00",
-   "2026-12-16T06:39:04-03:00",
-   "2026-12-16T04:35:53-03:00"
+   "2026-12-16T06:39:04-03:00"
   ]
  },
  "vpr": {
-  "ultimaColeta": "2026-12-19T12:14:24-03:00",
-  "novas": 5,
+  "ultimaColeta": "2026-12-19T16:28:20-03:00",
+  "novas": 7,
   "atualizadas": 0,
   "status": "ok",
-  "mensagem": "5 pauta(s) nova(s): Mudanças no Marco Legal da IA podem afetar sua empresa; Fim da escala 6×1: como afeta o varejo; AGU processa Meta e TikTok por lucros ilegais.",
-  "falhas": [],
+  "mensagem": "7 pauta(s) nova(s): Varejo amplia marcas próprias em 32% e reduz tradicionais; Regulação dos streaming pode afetar seu bolso; Impactos da economia no mercado e nas vendas.",
+  "falhas": [
+   "Consumidor Moderno (RuntimeError)",
+   "Google Notícias 'Instagram novidade empresas' (HTTPError)",
+   "Google Notícias 'WhatsApp Business' (HTTPError)",
+   "Google Notícias 'Meta anúncios' (HTTPError)",
+   "Google Notícias 'Google anúncios pequenas empresas' (HTTPError)",
+   "Google Notícias 'TikTok Shop' (HTTPError)",
+   "Google Notícias 'inteligência artificial pequenas empresas' (HTTPError)",
+   "Google Notícias 'varejo vendas pesquisa' (HTTPError)",
+   "Google Notícias 'e-commerce Brasil' (HTTPError)",
+   "Google Notícias 'Black Friday varejo' (HTTPError)",
+   "Google Notícias 'Sebrae pequenos negócios' (HTTPError)",
+   "Google Notícias 'comportamento do consumidor pesquisa' (HTTPError)",
+   "Google Notícias 'PEGN empreendedor' (HTTPError)"
+  ],
   "manual": false,
   "historico": [
+   "2026-12-19T16:28:20-03:00",
    "2026-12-19T12:14:24-03:00",
    "2026-12-18T21:56:44-03:00",
    "2026-12-18T17:15:51-03:00",
@@ -41,8 +72,7 @@
    "2026-12-16T22:57:21-03:00",
    "2026-12-16T19:51:02-03:00",
    "2026-12-16T16:42:02-03:00",
-   "2026-12-16T06:39:04-03:00",
-   "2026-12-16T04:35:53-03:00"
+   "2026-12-16T06:39:04-03:00"
   ]
  }
 }

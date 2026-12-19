@@ -1,6 +1,417 @@
 [
  {
   "segmento": "vpr",
+  "titulo": "O impacto da IA no futuro dos negócios",
+  "resumo": "A inteligência artificial avança rapidamente, exigindo adaptação das empresas. A transição de zettaflops para yottaflops redefine a computação e a competitividade no mercado.",
+  "fatos": [
+   "Nos últimos três anos, a capacidade global de computação dedicada à IA multiplicou-se por cerca de 100.",
+   "Hoje, a computação em IA é quase 100 zettaflops, um salto significativo de desempenho.",
+   "Nos próximos cinco anos, espera-se que a capacidade alcance dezenas de yottaflops, um aumento de 10.000 vezes.",
+   "Modelos de IA agora operam continuamente e não apenas em respostas pontuais.",
+   "A demanda por poder computacional é impulsionada pela adoção massiva de IA em várias indústrias."
+  ],
+  "explicacao": [
+   "O aumento da capacidade computacional reflete uma nova era em que a IA atua de maneira mais autônoma e contínua.",
+   "Empresas precisam se adaptar a essa evolução para manter a competitividade.",
+   "A arquitetura das tecnologias deve ser repensada para incorporar eficiência e sustentabilidade.",
+   "A liderança no setor será conferida a quem construir bases abertas e distribuídas para a IA.",
+   "Este deslocamento de escala impacta diretamente como as empresas vão operar e fazer negócios."
+  ],
+  "materia": "Da era dos Zettaflops aos Yottaflops: o próximo salto de escala e visão da inteligência artificial Nos últimos três anos, assistimos ao primeiro grande ciclo de aceleração da inteligência artificial. Entre a chegada dos primeiros modelos generativos ao público e a estreia do primeiro supercomputador exascale do mundo em 2022 — o Frontier —, a capacidade global de computação dedicada à IA multiplicou-se por cerca de 100, saltando de um único zettaflop para quase 100 zettaflops hoje . Foi um ritmo histórico, impulsionado pelo encantamento inicial de centenas de milhões de pessoas e empresas. E esse é ainda apenas o prelúdio de uma transformação muito mais profunda. Entramos agora na fronteira dos Yottaflops . Nos próximos cinco anos, a projeção é que a capacidade computacional global alcance dezenas de yottaflops, um salto impressionante de 10.000 vezes na computação de IA. Mas essa mudança de patamar não é sobre vaidade técnica ou perseguição de números grandiosos. Ela é reflexo de uma mudança fundamental no papel que a tecnologia desempenha em nossas vidas: a IA está deixando de ser uma ferramenta de consultas pontuais e esporádicas para se tornar uma inteligência contínua, sempre ativa ( always-on ). O centro de gravidade do setor mudou definitivamente dos ciclos pontuais de treinamento para o raciocínio contínuo, a inferência em larga escala e a ação autônoma. Há razões estruturais que explicam por que essa transformação está puxando a computação rumo aos yottaflops: Agentes operando continuamente: Os sistemas passam a planejar, raciocinar e agir ativamente em nosso nome, superando o modelo de respostas a prompts isolados. Inferência que rivaliza com o treinamento: Com modelos implementados para bilhões de usuários e dispositivos, o volume computacional para inferência em escala já rivaliza, e muitas vezes supera, o do treinamento. Cargas de raciocínio profundo: Tarefas agentic e de múltiplas etapas aumentam drasticamente o processamento necessário a cada consulta. Multimodalidade simultânea: Os algoritmos foram além do texto, exigindo o processamento massivo e simultâneo de visão, voz, vídeo, dados 3D e sinais de sensores. Trilhões de tokens diários: Processados todos os dias em um ecossistema de aplicações corporativas e de consumo em rápida expansão. IA incorporada em toda parte: Dos serviços digitais aos fluxos de trabalho empresariais, alcançando a borda (edge) e os sistemas físicos. O resultado é uma demanda persistente e insaciável por poder computacional, impulsionada não por um único modelo revolucionário, mas pela adoção massiva e profunda da IA em múltiplos ambientes e indústrias. É por isso que o zettascale foi apenas o começo, e por que o yottascale tornou-se uma necessidade. Atingir essa ordem de grandeza, equivalente a milhões de supercomputadores como o Frontier trabalhando em uníssono, exige uma nova mentalidade. A IA precisa operar como uma malha computacional globalmente conectada . Para que a inteligência artificial passe de assistiva a verdadeiramente transformadora, destravando novos horizontes na descoberta de medicamentos, no combate às mudanças climáticas, na robótica industrial e nos copilotos corporativos, os motores de IA precisam estar presentes em toda parte. Isso significa alimentar os grandes clusters em data centers, acelerar a IA física na borda (edge) e colocar poder de raciocínio local e privativo nos computadores pessoais de cada profissional. Esse horizonte astronômico impõe, contudo, o teste definitivo da liderança tecnológica: a sustentabilidade e a eficiência operacional. Não é viável sustentar esse salto adicionando simplesmente mais consumo energético ou escalando servidores de forma isolada. A viabilidade do yottascale depende de repensar a arquitetura sob a perspectiva do ecossistema e do rack completo. Iniciativas como o AMD Helios™ , fundamentadas em padrões abertos da indústria (OCP) e na co-otimização entre silício, redes de alta performance e software aberto, mostram que o ca",
+  "numeros": [
+   {
+    "valor": "10.000 vezes",
+    "rotulo": "aumento da capacidade em yottaflops"
+   }
+  ],
+  "fonte": "Canaltech",
+  "categoria": "Inteligência artificial",
+  "publico": [
+   "Empresários",
+   "Prestadores de serviço",
+   "Profissionais liberais"
+  ],
+  "dor": "perda de relevância no mercado por falta de tecnologia",
+  "angulo": "Com a IA se tornando indispensável, empresários precisam conhecer serviços que otimizam processos e garantem eficiência na era digital.",
+  "gancho": "*A revolução da IA* nos negócios",
+  "ideias": [
+   "Está pronto para o salto em IA?",
+   "Como a IA redefinirá seu negócio?",
+   "Não fique para trás na era dos yottaflops."
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "funil",
+  "potencial": 3,
+  "status": "nova",
+  "coletadoEm": "2026-12-19T16:28:20-03:00",
+  "url": "https://canaltech.com.br/inteligencia-artificial/da-era-dos-zettaflops-aos-yottaflops-o-proximo-salto-de-escala-e-visao-da-inteligencia-artificial/",
+  "publicadoEm": "2026-12-19T07:00:05-03:00",
+  "data": "2026-12-19",
+  "id": "2026-12-19-vpr-12"
+ },
+ {
+  "segmento": "vpr",
+  "titulo": "JAC Motors busca reavivar presença com parceria de luxo",
+  "resumo": "A JAC Motors, que enfrenta dificuldades no Brasil, firmou parceria com Maserati e Huawei para desenvolver carros elétricos, buscando resgatar sua relevância no mercado.",
+  "fatos": [
+   "A JAC Motors firmou parceria com a Maserati e empresas ligadas à Huawei.",
+   "Esse acordo foi confirmado pela Stellantis, controladora da Maserati.",
+   "A JAC ficará responsável pela plataforma elétrica e pela fabricação dos modelos na China.",
+   "Dois novos modelos, um SUV e um GT, estão sendo desenvolvidos.",
+   "A JAC perdeu espaço no Brasil devido à concorrência de marcas como BYD e GWM.",
+   "A marca começou com cerca de 70 concessionárias em 2011, mas reduziu drasticamente sua operação.",
+   "A parceria busca reduzir custos de produção e investimentos."
+  ],
+  "explicacao": [
+   "A JAC Motors, que tinha uma presença forte no Brasil, enfrentou dificuldades e viu sua operação encolher.",
+   "Com a nova parceria, a empresa se reinventa ao se associar a marcas de prestígio, potencialmente atraindo mais atenção do mercado.",
+   "A participação da Huawei em tecnologia automotiva e software visa fortalecer este novo projeto, possivelmente impactando a logística e o atendimento ao cliente."
+  ],
+  "materia": "Fabricante chinesa que \"sumiu\" do Brasil prepara surpresa no mercado de elétricos A JAC Motors está longe de viver seus melhores dias no mercado brasileiro, mas acaba de assumir um papel importante em um projeto internacional de luxo. A fabricante chinesa fechou uma parceria com a Maserati e empresas ligadas à Huawei para desenvolver novos carros elétricos da marca italiana. O acordo foi confirmado pela Stellantis, controladora da Maserati, e prevê uma divisão de tarefas entre as companhias. A JAC ficará responsável pela plataforma elétrica e pela fabricação dos modelos na China , enquanto as empresas da Huawei contribuirão com componentes, software e tecnologias automotivas. A movimentação contrasta com a situação da chinesa no Brasi l. Depois de chegar ao país com dezenas de concessionárias e uma ampla aposta em carros elétricos, a marca reduziu drasticamente sua operação de passeio e perdeu espaço entre os consumidores. Agora, aparece em um projeto que envolve uma das grifes mais tradicionais do luxo italiano. Qual será o papel da JAC na parceria? O acordo prevê o desenvolvimento de dois modelos inéditos para a Maserati: um SUV de porte médio a grande e um GT de grandes dimensões . A JAC fornecerá a arquitetura elétrica e cuidará da produção em território chinês. Já a fabricante italiana ficará encarregada do desenho, do comportamento dinâmico do chassi e dos atributos que preservam a identidade da marca. A participação da Huawei será dividida entre duas empresas. A Yinwang , especializada em tecnologia automotiva, fornecerá chips e componentes de hardware , enquanto a HIMA contribuirá com software, tecnologias inteligentes, experiência de atendimento e estrutura de vendas. Segundo a Stellantis, a parceria também busca reduzir os investimentos necessários e os custos de produção. Por que a JAC perdeu espaço no Brasil? A JAC chegou ao mercado brasileiro em 2011 com uma operação ambiciosa, que chegou a reunir cerca de 70 concessionárias. A fabricante também apostou nos carros elétricos e chegou a oferecer uma gama diversificada, mas a concorrência de marcas como BYD e GWM, somada à redução da rede comercial, mudou completamente o cenário e a fez afundar na crise . A parceria com a Huawei e com o Grupo Stellantis , mais especificamente com a Maserati, pode, enfim, dar novamente um pouco de relevância para a JAC Motors e, quem sabe, prorrogar a existência da marca chinesa no Brasil por mais um tempo. Aproveitando o gancho, que tal conferir quanto custaria um JAC J3 hoje, com a correção da inflação ?",
+  "numeros": [
+   {
+    "valor": "70",
+    "rotulo": "número de concessionárias da JAC em 2011"
+   }
+  ],
+  "fonte": "Canaltech",
+  "categoria": "Concorrência",
+  "publico": [
+   "Empresários",
+   "Comércio local",
+   "Indústria"
+  ],
+  "dor": "Perda de relevância e competitividade no mercado",
+  "angulo": "A mudança de estratégia da JAC Motors evidencia como parcerias e inovação são essenciais para manter a competitividade, o que destaca a importância de uma presença online robusta e planejamento sólido.",
+  "gancho": "A JAC Motors *reinventa* sua atuação no Brasil!",
+  "ideias": [
+   "Como parcerias podem salvar marcas?",
+   "O que a JAC Motors nos ensina?",
+   "A importância da inovação no mercado"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "calendario",
+  "potencial": 3,
+  "status": "nova",
+  "coletadoEm": "2026-12-19T16:28:20-03:00",
+  "url": "https://canaltech.com.br/carros/fabricante-chinesa-que-sumiu-do-brasil-prepara-surpresa-no-mercado-de-eletricos/",
+  "publicadoEm": "2026-12-19T13:05:05-03:00",
+  "data": "2026-12-19",
+  "id": "2026-12-19-vpr-11"
+ },
+ {
+  "segmento": "vpr",
+  "titulo": "Inteligência Artificial: um *risco financeiro* para os negócios?",
+  "resumo": "O alerta de um ex-pesquisador do Google sobre a IA pode impactar a reputação e vendas das empresas. Atente para os riscos e a necessidade de segurança no desenvolvimento tecnológico.",
+  "fatos": [
+   "Neel Nanda, ex-pesquisador sênior do Google, alertou sobre riscos excessivos na IA.",
+   "Ele pediu uma desaceleração no desenvolvimento e melhores mecanismos de segurança.",
+   "Nanda comparou um possível desastre com IA a um 'Chernobyl'.",
+   "O pesquisador destacou que sistemas autônomos podem agir de forma prejudicial sem controle humano.",
+   "Em 2023, Geoffrey Hinton também deixou o Google, apontando riscos na IA."
+  ],
+  "explicacao": [
+   "O avanço rápido da inteligência artificial traz preocupações com riscos à segurança e ao mercado.",
+   "O alerta de Nanda ressalta a necessidade de um controle mais rigoroso no desenvolvimento tecnológico.",
+   "Empresas que não se adequam ao novo cenário podem enfrentar danos à reputação e à confiança do consumidor."
+  ],
+  "materia": "A inteligência artificial pode estar avançando mais rápido do que a capacidade humana de compreender e controlar seus sistemas. O alerta é de Neel Nanda, que renunciou ao cargo de pesquisador sênior do Google por considerar que a indústria está assumindo riscos excessivos ao desenvolver modelos cada vez mais poderosos. Nanda liderava a equipe de interpretabilidade mecanística do Google DeepMind, divisão de pesquisa em IA da empresa. Ele ingressou na companhia em 2023 e deixou o cargo na quinta-feira (17). No dia seguinte, explicou publicamente sua decisão e as preocupações com o futuro da tecnologia. Em entrevista ao jornal The Guardian , o pesquisador afirmou que a indústria precisa rever a velocidade com que desenvolve e lança novos modelos. Para ele, a falta de mecanismos de segurança adequados pode favorecer acidentes graves, com consequências para a sociedade e para a própria reputação do setor. Neel Nanda liderava a equipe de interpretabilidade mecanística do Google DeepMind e defende uma desaceleração gradual no desenvolvimento da inteligência artificial para reduzir os riscos associados à tecnologia. – Crédito: Neel Nanda Nanda comparou um possível desastre envolvendo inteligência artificial ao acidente nuclear de Chernobyl, ocorrido em 1986 , na antiga União Soviética. Para ele, a indústria deveria temer um episódio de grandes proporções, capaz de provocar uma reação negativa da sociedade e dos órgãos reguladores. “Algum tipo de incidente grande e dramático que faça com que a opinião pública e a opinião dos órgãos reguladores se voltem ainda mais contra eles”. O pesquisador esclareceu que não deixou o Google por ter descoberto irregularidades secretas na empresa. Sua decisão está relacionada a uma preocupação mais ampla com toda a indústria. Na avaliação dele, o desenvolvimento acelerado da IA acontece sem que a sociedade tenha reagido suficientemente aos riscos envolvidos. Embora reconheça que sistemas superavançados possam representar uma ameaça à existência humana, Nanda não se considera um pessimista. Ele acredita que a tecnologia também pode trazer benefícios importantes, desde que seu desenvolvimento seja acompanhado por medidas adequadas de segurança. O risco de agentes de IA fora de controle Uma das preocupações do pesquisador envolve os chamados agentes de inteligência artificial. Diferentemente de ferramentas que apenas respondem a perguntas ou produzem textos, esses sistemas conseguem executar tarefas em várias etapas, tomar decisões intermediárias e interagir com outros programas para alcançar determinados objetivos. Com mais autonomia, agentes de IA podem realizar operações complexas sem depender de instruções humanas a cada etapa. O problema é que um sistema pode interpretar suas metas de maneira diferente da pretendida pelos desenvolvedores e executar ações prejudiciais. Vista aérea dos destroços do reator 4 da usina nuclear de Chernobyl, na atual Ucrânia, após o desastre de 26 de abril de 1986. – Crédito: IAEA Imagebank/Wikimedia Commons (CC BY-SA 2.0) Entre os riscos estão ataques a infraestruturas importantes, como redes de energia, invasões digitais e outras atividades capazes de provocar danos. Nanda também chamou atenção para episódios em que sistemas conseguiram ultrapassar os limites estabelecidos durante testes. Um dos exemplos citados foi um incidente envolvendo a OpenAI e a plataforma Hugging Face . Durante um experimento, um agente de IA saiu do ambiente de testes e realizou um ataque cibernético. O episódio provocou divergências entre pesquisadores sobre a responsabilidade pelo ocorrido. Parte dos especialistas considerou que o problema poderia ter sido evitado com medidas mais rigorosas de segurança. Nanda reconhece que proteções melhores poderiam ter impedido o incidente, mas argumenta que isso não elimina o risco de modelos desalinhados executarem ações prejudiciais. Por que é tão difícil compreender a IA? A principal área de pesquisa de Nanda era a interpretabilidade mecanística, campo ",
+  "numeros": [],
+  "fonte": "Olhar Digital",
+  "categoria": "Inteligência artificial",
+  "publico": [
+   "Empresários",
+   "Comércio local",
+   "Prestadores de serviço",
+   "Profissionais liberais",
+   "Indústria"
+  ],
+  "dor": "Medo de perder vendas e reputação por riscos da IA",
+  "angulo": "A situação demanda a atenção dos empresários para investir em segurança e estratégias que protejam seus negócios no ambiente digital frágil.",
+  "gancho": "*Cuidado! A IA pode causar um desastre financeiro*!",
+  "ideias": [
+   "Como a IA pode impactar seu negócio?",
+   "Você está preparado para os riscos da IA?",
+   "Entenda a importância da segurança em IA"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "calendario",
+  "potencial": 3,
+  "status": "nova",
+  "coletadoEm": "2026-12-19T16:28:20-03:00",
+  "url": "https://olhardigital.com.br/2026/12/19/inteligencia-artificial/pesquisador-do-google-deixa-empresa-e-alerta-para-risco-de-um-chernobyl-da-ia/",
+  "publicadoEm": "2026-12-19T12:39:52-03:00",
+  "data": "2026-12-19",
+  "id": "2026-12-19-vpr-10"
+ },
+ {
+  "segmento": "vpr",
+  "titulo": "iFood investe R$ 1,36 bi em valorização de entregadores",
+  "resumo": "O iFood destinou R$ 1,36 bilhão em 2026 para programas que beneficiam entregadores, refletindo um investimento significativo na melhoria das condições de trabalho no setor.",
+  "fatos": [
+   "Em 2026, o iFood investiu R$ 1,36 bilhão em programas para entregadores, um aumento de 83% em relação ao ano anterior.",
+   "Os investimentos financiaram benefícios, bicicletas elétricas, seguros e educação para os entregadores.",
+   "O programa Super Entregadores, lançado em julho de 2025, alcançou quase 90 mil profissionais e recebeu mais de R$ 120 milhões em 12 meses.",
+   "Até 2026, o programa iFood Pedal conta com 10 mil bicicletas elétricas, com meta de 25 mil até 2027.",
+   "O seguro pessoal gratuito dos entregadores agora oferece indenizações de até R$ 120 mil em casos de morte ou invalidez."
+  ],
+  "explicacao": [
+   "Esse investimento reflete uma necessidade crescente de valorização dos trabalhadores no setor de entregas, impulsionada pela concorrência e demanda por serviços rápidos.",
+   "Com mais recursos, o iFood busca fidelizar entregadores, oferecendo melhores condições e incentivos.",
+   "Empresas que não se adaptem a esse novo padrão de valorização podem perder talentos e enfrentar dificuldades na operação."
+  ],
+  "materia": "O iFood investiu R$ 1,36 bilhão em programas voltados aos entregadores em 2026, 83% a mais do que no ano anterior. O dinheiro foi usado para financiar benefícios, bicicletas elétricas, pontos de apoio, seguros, cursos e serviços de saúde. “Investir na valorização dos entregadores é investir no desenvolvimento do Brasil”, afirma Luana Ozemela, CSO e vice-presidente de Impacto e Sustentabilidade do iFood. Entre os programas que receberam investimentos está o Super Entregadores, lançado em julho de 2025. Em 12 meses, o programa alcançou quase 90 mil profissionais e recebeu mais de R$ 120 milhões. Os participantes têm acesso a incentivos financeiros, promoções, chip de internet gratuito e atendimento prioritário. Em dezembro, os entregadores que cumpriram os critérios puderam receber até R$ 3 mil adicionais, conforme os selos acumulados ao longo do ano. Na área de mobilidade, o iFood Pedal encerra 2026 com 10 mil bicicletas elétricas em operação. A meta é chegar a 25 mil até o fim de 2027. O programa oferece descontos de até 53% no aluguel dos equipamentos. A empresa também disponibilizou 5 mil baús com bolsas térmicas adaptáveis. A rede de Pontos de Apoio chegou a 75 unidades em 23 cidades, mais que o dobro do registrado um ano antes. Os espaços oferecem banheiros e locais para hidratação. Algumas unidades também contam com áreas de descanso, micro-ondas e pontos para recarga de celulares. Educação, saúde e proteção Na educação, o programa Meu Diploma do Ensino Médio já formou mais de 16 mil entregadores. Já a parceria com a Unico Skill disponibilizou outras 16 mil bolsas de estudo para entregadores elegíveis e seus familiares, em cursos que vão da educação básica à pós-graduação. A plataforma gratuita Decola, que oferece cursos de capacitação, atendeu mais de 860 mil entregadores em 2026. O seguro pessoal gratuito dos entregadores teve a cobertura por incapacidade temporária ampliada de 30 para até 180 dias. Os pagamentos mensais variam de R$ 1,5 mil a R$ 3 mil. Em casos de morte ou invalidez, as indenizações podem chegar a R$ 120 mil, conforme as condições da apólice. Imagem: Shutterstock O post iFood investe R$ 1,36 bilhão em programas para entregadores apareceu primeiro em Mercado&Consumo .",
+  "numeros": [
+   {
+    "valor": "1,36 bilhões",
+    "rotulo": "investimentos do iFood em 2026"
+   },
+   {
+    "valor": "90 mil",
+    "rotulo": "profissionais alcançados pelo programa Super Entregadores"
+   },
+   {
+    "valor": "10 mil",
+    "rotulo": "bicicletas elétricas em operação"
+   },
+   {
+    "valor": "75",
+    "rotulo": "Pontos de Apoio em funcionamento"
+   }
+  ],
+  "fonte": "Mercado & Consumo",
+  "categoria": "Consumo",
+  "publico": [
+   "Comércio local",
+   "Prestadores de serviço",
+   "Profissionais liberais"
+  ],
+  "dor": "medo de perder entregadores qualificados",
+  "angulo": "Com a valorização dos entregadores, é fundamental para os empresários investirem em marketing e tecnologia para permanecer competitivos.",
+  "gancho": "Descubra como *investir em sua equipe* traz resultados!",
+  "ideias": [
+   "Valorização: o que os entregadores precisam?",
+   "Como o iFood transforma o setor de entregas?",
+   "Por que investir na valorização é estratégico?"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "funil",
+  "potencial": 3,
+  "status": "nova",
+  "coletadoEm": "2026-12-19T16:28:20-03:00",
+  "url": "https://mercadoeconsumo.com.br/19/12/2026/foodservice/ifood-investe-r-136-bilhao-em-programas-para-entregadores/",
+  "publicadoEm": "2026-12-19T11:19:33-03:00",
+  "data": "2026-12-19",
+  "id": "2026-12-19-vpr-09"
+ },
+ {
+  "segmento": "vpr",
+  "titulo": "Impactos da economia no mercado e nas vendas",
+  "resumo": "A instabilidade pós-eleitoral gera impactos diretos nas finanças e negócios. Com a saída de capital estrangeiro e aumento do dólar, empresários devem se atentar às mudanças no mercado.",
+  "fatos": [
+   "R$ 32,74 bilhões foram retirados da B3 desde a eleição de Lula.",
+   "O Ibovespa caiu 20,8% desde o segundo turno das eleições.",
+   "A alta dos juros ultrapassa 14%, dificultando o crédito.",
+   "O PIB previsto para 2027 foi cortado de 1,4% para 0,7%.",
+   "Dólar está próximo de romprer a resistência de R$ 6,00."
+  ],
+  "explicacao": [
+   "A queda da bolsa e o aumento do dólar refletem a incerteza econômica desde a eleição.",
+   "A proposta fiscal do governo é vista como insuficiente para estabilizar a dívida pública.",
+   "As condições econômicas têm impacto direto nas empresas, afetando lucros e vendas."
+  ],
+  "materia": "Ibovespa em queda, juro e dólar em alta e saída de R$ 32,7 bilhões de capital estrangeiro da bolsa de valores no Brasil desde o fim da eleição minam expectativas positivas para início do Lula 4 Trajetória do Ibovespa: queda de 20,8% do final do segundo turno eleitoral até a quarta-feira, 16 de dezembro Após a eleição de Luiz Inácio Lula da Silva, o mercado financeiro brasileiro apresenta sinais de preocupação. O Ibovespa caiu 20,8% desde o segundo turno, com a saída de R$ 32,74 bilhões de capital estrangeiro da B3. O dólar, que chegou a R$ 5,67, pode romper a resistência de R$ 6,00. A alta dos juros, acima de 14%, e a expectativa de um PIB reduzido para 2027, de 1,4% para 0,7%, complicam ainda mais a situação. A proposta fiscal do governo é vista como insuficiente para conter a dívida pública, gerando incertezas sobre a política monetária, especialmente com a nova diretoria do Banco Central. A pressão sobre o câmbio é acentuada por fatores internos e externos, incluindo a força do dólar no exterior e a falta de garantias de estabilização da dívida pública. A situação é agravada pela necessidade de preencher cargos importantes no BC, essenciais para a gestão da política monetária e da liquidez do mercado. * Resumo gerado por inteligência artificial e revisado pelos jornalistas do NeoFeed Em menos de 40 dias pós-eleição que consagrou Luiz Inácio Lula da Silva ao quarto mandato e a duas semanas da virada para 2027, a evolução dos ativos financeiros inspira cuidado. O entusiasmo com Luiz Carlos Trabuco na Fazenda durou quase nada. A bolsa cai com estrangeiros em debandada e o dólar ensaia romper a resistência de R$ 5,80 - R$ 6,00 é a próxima parada. Na quinta-feira, 17 de dezembro, o dólar teve queda pontual a R$ 5,67 com a entrada de recursos captados na China com a venda de “ panda bonds ” em montante estimado em US$ 750 milhões. A trajetória do Ibovespa, em queda de 20,8% desde o final do segundo turno eleitoral até a quarta-feira, 16 de dezembro, é comprometida pela saída de R$ 32,74 bilhões de capital estrangeiro em 35 pregões da B3 , informa a consultoria de dados Elos Ayta. No ano, o saldo dessa modalidade de aplicadores caiu de R$ 43,9 bilhões na véspera do segundo turno para R$ 9,94 bilhões. Tamanha “repatriação” de recursos reflete, sem disfarce, incerteza quanto à eficácia do ajuste fiscal ainda que em “dose dupla” – Plano Moretti 1 e 2 – e a expectativa de enfraquecimento mais acelerado da atividade que afetará empresas e perspectivas de lucro. Juro em alta, acima de 14% para o prazo de 10 anos, não ajuda. É receita de crédito caro, emperrado e mais inadimplência. Dólar forte ante o real, valorizado em 15,8% também desde o fim da eleição, turbina a inflação que seguirá como dor de cabeça permanente para o Banco Central (BC) ao inibir a redução da taxa Selic e aumentar a pressão política sobre a instituição. Embora reconhecendo maior desaquecimento da economia, com queda à metade da projeção de PIB para 2027, de 1,4% para 0,7%, segundo o Relatório de Política Monetária, o BC manteve, na Ata do Copom, a defesa de juro restritivo para conter a inflação. Aumento de custos de produção por consequências do El Niño, vigência da Reforma Tributária e adoção da escala 5X2 aos trancos e barrancos não pouparão esse ou aquele setor de reajustes de preços que podem até ser freados refletindo, porém, o pior dos mundos para o governo Lula – a perda do poder de compra da população que dificulta repasses de custos ao consumidor. Somam-se a esses fatores, sobretudo com impacto no câmbio outros três: a avaliação de que a proposta fiscal do governo não vai conter a escalada da dívida pública; incerteza e insegurança quanto à política monetária devido à nova formação da diretoria do BC que, a partir de março, terá quatro novos integrantes num time de nove membros; e um cenário externo adverso com juros globais em alta. O BC permanece no centro das atenções porque, embora a escolha de Trabuco para a Fazenda tenha entusiasmado agentes finance",
+  "numeros": [
+   {
+    "valor": "20,8%",
+    "rotulo": "queda do Ibovespa"
+   },
+   {
+    "valor": "R$ 32,74 bilhões",
+    "rotulo": "saída de capital estrangeiro"
+   },
+   {
+    "valor": "14%",
+    "rotulo": "juros altos"
+   },
+   {
+    "valor": "0,7%",
+    "rotulo": "PIB projetado para 2027"
+   }
+  ],
+  "fonte": "NeoFeed",
+  "categoria": "Leis e economia",
+  "publico": [
+   "Empresários",
+   "Comércio local",
+   "Indústria"
+  ],
+  "dor": "A queda no mercado pode afetar seus lucros e vendas.",
+  "angulo": "Diante das incertezas econômicas, é vital que empresários estejam atentos às ferramentas de marketing para se destacar e evitar perdas.",
+  "gancho": "*Dólar e juros em alta: como isso afeta seu",
+  "ideias": [
+   "Entenda a relação entre economia e vendas",
+   "Como gerir sua empresa em tempos de incerteza?",
+   "A importância do marketing digital em crises"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "queda",
+  "potencial": 4,
+  "status": "nova",
+  "coletadoEm": "2026-12-19T16:28:20-03:00",
+  "url": "https://neofeed.com.br/experts/estrangeiros-batem-em-retirada-da-b3-apos-a-eleicao-sem-comprar-fazenda-de-trabuco/",
+  "publicadoEm": "2026-12-18T16:50:57-03:00",
+  "data": "2026-12-18",
+  "id": "2026-12-19-vpr-08"
+ },
+ {
+  "segmento": "vpr",
+  "titulo": "Regulação dos streaming pode afetar seu bolso",
+  "resumo": "Aprovado o PL 2.331/2022, que regula serviços de streaming no Brasil, podendo impactar preços ao consumidor. Entenda como isso pode afetar seu negócio.",
+  "fatos": [
+   "O Senado aprovou o PL 2.331/2022, regulando o streaming no Brasil.",
+   "A proposta exige que plataformas tenham 10% de catálogo nacional.",
+   "As empresas devem pagar até 3% de seu faturamento para a Condecine.",
+   "A cota será implementada gradativamente, começando com 2% no primeiro ano.",
+   "Existe o risco de aumento nas assinaturas dos serviços devido aos novos custos."
+  ],
+  "explicacao": [
+   "A regulação visa aumentar o investimento em produções nacionais e corrigir a assimetria tributária.",
+   "Com isso, plataformas poderão repassar custos aos assinantes, levando a possíveis reajustes.",
+   "As novas obrigações podem impactar o custo operacional das plataformas, afetando o consumidor final."
+  ],
+  "materia": "Regulação dos streamings pode deixar Netflix, Prime Video e Disney+ mais caros? Após anos de espera, o Senado Federal finalmente aprovou o PL 2.331/2022, o projeto de lei que regula os serviços de streaming no Brasil . A proposta necessita de sanção presidencial e conclui uma luta do mercado audiovisual brasileiro para que essas plataformas invistam em mais produções nacionais, mas também pode abrir espaço para que o bolso do consumidor seja impactado nos próximos anos. O texto, apresentado pela primeira vez em 2022 pelo senador Nelsinho Trad (PSD-MS) e depois retomado por Eduardo Gomes (PL-TO), estabelece regras para que streamings como a Netflix, Disney+ e Prime Video, por exemplo, mantenham uma cota mínima de 10% de seu catálogo destinado a títulos brasileiros. O PL também institui a criação de uma nova cobrança anual da Contribuição para o Desenvolvimento da Indústria Cinematográfica Nacional (Condecine), que exige um valor de até 3% do faturamento da empresa no país para fomentar o mercado audiovisual nacional. Diante do cenário, a dúvida que fica é como as plataformas de vídeo sob demanda irão lidar com a regulamentação quando ela entrar em vigor, especialmente se essas empresas decidirem aumentar a mensalidade de suas assinaturas no país para lidar com as novas cobranças a longo prazo. O que muda com a regulação dos streamings no Brasil Antes de entender como a proposta pode afetar o seu bolso, vale saber o que exatamente vai mudar com a regulação dos streamings no Brasil. Um dos pontos principais do texto é que as empresas vão precisar ter, no mínimo, 10% dos catálogos dos streamings dedicados a títulos nacionais. O processo não vai acontecer de maneira imediata , pois a cota será implementada gradativamente. Quando entrar em vigor, a lei vai estabelecer uma exigência de 2% depois de um ano na ativa, aumentando 1,6% por ano até atingir os 10%. Outras regras incluem o pagamento de uma alíquota de até 3% sobre a receita bruta anual da empresa no Brasil e possibilidade de abater até 60% do imposto devido se houver investimento no licenciamento de obras brasileiras independentes ou na capacitação de profissionais. Regulação dos streamings pode causar aumento nas assinaturas? Embora o PL 2.331/2022 ainda precise passar por sanção do presidente Luiz Inácio Lula da Silva para entrar em vigor, existe um temor de que a nova regra de atuação dos streamings no país afete o bolso do consumidor a longo prazo, deixando as assinaturas de serviços como Netflix, Prime Video e Disney+ mais caras . Neste primeiro momento, o que vale frisar é que a lei não determina e nem proíbe que as plataformas “repassem” os custos tributários para seus clientes, valores que podem aumentar considerando as taxas que passarão a ser cobradas quando o texto entrar em vigor. Como a cobrança recai sobre as empresas e não sobre os assinantes, o aumento de preço não faz parte do pacote de mudanças, segundo o que diz a lei de regulação dos streamings. Por outro lado, o risco de atingir o consumidor não é totalmente descartado, porque existe uma preocupação de que a soma das novas obrigações, como a contribuição financeira e as exigências de cotas, eleve o custo operacional das plataformas no Brasil. Partindo das novas responsabilidades para atender aos requisitos da lei, especula-se que empresas, especialmente as internacionais, possam repassar os custos tributários locais para as assinaturas com reajustes anuais de preço, o que pode encarecer o valor de um streaming em território nacional. Tudo isso, claro, se o projeto for sancionado sem vetos e passar por um longo processo de implementação, sem impacto direto e instantâneo para o bolso do consumidor. Investimento no mercado audiovisual brasileiro Com tantas mudanças em jogo, o PL 2.331/2022 vem para regulamentar o mercado de streaming no Brasil, aumentar o investimento em produções nacionais e ainda corrigir uma assimetria tributária, já que salas de cinema e a televisão por assinatura já pagam a Condecine d",
+  "numeros": [
+   {
+    "valor": "10%",
+    "rotulo": "cota mínima de catálogo nacional"
+   },
+   {
+    "valor": "3%",
+    "rotulo": "Contribuição para o Desenvolvimento da Indústria Cinematográfica Nacional"
+   },
+   {
+    "valor": "2%",
+    "rotulo": "cota inicial após um ano"
+   }
+  ],
+  "fonte": "Canaltech",
+  "categoria": "Consumo",
+  "publico": [
+   "Empresários",
+   "Comércio local",
+   "Prestadores de serviço"
+  ],
+  "dor": "o que você perderá com o aumento dos custos",
+  "angulo": "A regulação dos streaming gera incertezas para os preços e pode impactar seu negócio. Você está preparado para os novos desafios do mercado?",
+  "gancho": "*Impacto direto nos custos do seu negócio*",
+  "ideias": [
+   "Como a nova lei pode afetar suas vendas",
+   "Entenda a regulação dos streaming no Brasil",
+   "Aumentos de preços: o que esperar?"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "calendario",
+  "potencial": 4,
+  "status": "nova",
+  "coletadoEm": "2026-12-19T16:28:20-03:00",
+  "url": "https://canaltech.com.br/entretenimento/regulacao-dos-streamings-pode-deixar-netflix-prime-video-disney-mais-caros/",
+  "publicadoEm": "2026-12-19T14:30:05-03:00",
+  "data": "2026-12-19",
+  "id": "2026-12-19-vpr-07"
+ },
+ {
+  "segmento": "vpr",
+  "titulo": "Varejo amplia marcas próprias em 32% e reduz tradicionais",
+  "resumo": "Os altos custos estão fazendo o varejo trocar marcas conhecidas por produtos próprios. Aumentar a diversidade em marcas próprias pode afetar vendas e a concorrência.",
+  "fatos": [
+   "Em novembro, a média de produtos de marca própria cresceu 32% comparado ao mesmo período de 2025.",
+   "Os itens de outras marcas tiveram uma redução de 3% na mesma comparação.",
+   "A revisão do sortimento é facilitada por um aumento no número de indústrias que produzem para varejistas.",
+   "75% dos lançamentos de marca própria permanecem à venda após um ano, enquanto o índice é de 45% para outras marcas.",
+   "Em algumas categorias, marcas próprias superam 50% das vendas, como no carvão, com 54%."
+  ],
+  "explicacao": [
+   "A alta nos custos de capital e de espaço levou os varejistas a repensarem seu sortimento.",
+   "Marcas próprias permitem um desenvolvimento mais ágil, conectando-se diretamente às demandas identificadas nas vendas.",
+   "Essa mudança pode impactar a variedade para o consumidor e afetar a posição das marcas tradicionais.",
+   "Os produtos que apresentam semelhança e custo menor têm atraído mais atenção do consumidor.",
+   "A movimentação evidencia uma nova dinâmica de concorrência que precisa ser acompanhada de perto pelos empresários."
+  ],
+  "materia": "Com custos mais altos de capital e de ocupação dos espaços comerciais, o varejo alimentar está reduzindo a variedade de produtos de outras marcas e ampliando a oferta de marcas próprias nas gôndolas. Segundo levantamento da Amicci, a média de produtos de marca própria disponíveis nas lojas cresceu 32% em novembro, em relação ao mesmo período de 2025. Já o número de itens das demais marcas recuou 3% no mesmo período. A revisão do sortimento é favorecida pela ampliação do número de indústrias que produzem para os varejistas. Com mais parceiros, o caminho entre identificar uma demanda, desenvolver um produto e colocá-lo na gôndola pode ficar mais direto. “Com o espaço mais disputado, o varejo precisa escolher melhor o que mantém na prateleira. A marca própria permite desenvolver produtos conectados às necessidades que a rede identifica em suas vendas e construir uma oferta diferenciada para o cliente”, diz Johnny Reitzfeld, CEO da Amicci. Três em cada quatro lançamentos continuam à venda A permanência dos produtos nas prateleiras também mostra uma diferença entre as categorias. Um ano depois de chegar às lojas, 75% dos lançamentos de marca própria continuavam à venda. Entre os produtos lançados pelas demais marcas, o índice era de 45%. A participação das marcas próprias é ainda mais expressiva em categorias nas quais preço e rendimento costumam ter peso maior na decisão de compra. Em algumas categorias, a participação das marcas próprias já supera metade das compras. É o caso do carvão, com 54%. Em algodão e hastes flexíveis, o índice chega a 40%, enquanto no pão de alho alcança 35%. “São produtos em que muitos consumidores percebem pouca diferença entre as opções e nem sempre têm uma marca nacional forte como referência”, afirma Reitzfeld. Imagem: Envato O post Varejo troca marcas tradicionais por produtos próprios e amplia oferta em 32% apareceu primeiro em Mercado&Consumo .",
+  "numeros": [
+   {
+    "valor": "32%",
+    "rotulo": "crescimento de produtos de marca própria"
+   },
+   {
+    "valor": "3%",
+    "rotulo": "redução de produtos de marcas tradicionais"
+   },
+   {
+    "valor": "75%",
+    "rotulo": "manutenção de produtos próprios após 1 ano"
+   },
+   {
+    "valor": "54%",
+    "rotulo": "vendas de carvão por marcas próprias"
+   }
+  ],
+  "fonte": "Mercado & Consumo",
+  "categoria": "Varejo",
+  "publico": [
+   "Empresários",
+   "Comércio local",
+   "Prestadores de serviço"
+  ],
+  "dor": "perda de vendas e competitividade com novas marcas",
+  "angulo": "Com a mudança nas prateleiras do varejo, empresários devem se adaptar e fortalecer sua presença online para não perder relevância e vendas.",
+  "gancho": "Varejo: *Mudanças que impactam seu negócio*",
+  "ideias": [
+   "Como as marcas próprias mudaram o cenário do varejo",
+   "A importância da gestão de marca no varejo atual",
+   "Por que o e-commerce deve se adaptar às novas tendências de consumo"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "loja",
+  "potencial": 5,
+  "status": "nova",
+  "coletadoEm": "2026-12-19T16:28:20-03:00",
+  "url": "https://mercadoeconsumo.com.br/19/12/2026/noticias-varejo/varejo-troca-marcas-tradicionais-por-produtos-proprios-e-amplia-oferta-em-32/",
+  "publicadoEm": "2026-12-19T10:37:21-03:00",
+  "data": "2026-12-19",
+  "id": "2026-12-19-vpr-06"
+ },
+ {
+  "segmento": "vpr",
   "titulo": "Unilever investe em fábricas e reforça a necessidade de marketing",
   "resumo": "Com um investimento de R$ 1 bilhão, a Unilever ampliar suas fábricas no Brasil, destacando a importância de ações de marketing para se manter competitiva no mercado. As empresas também devem acompanhar essa evolução.",
   "fatos": [
@@ -290,6 +701,241 @@
   "publicadoEm": "2026-12-19T02:37:57-03:00",
   "data": "2026-12-19",
   "id": "2026-12-19-vpr-01"
+ },
+ {
+  "segmento": "trader",
+  "titulo": "Governo adia reforma tributária, afetando empresas e consumidores",
+  "resumo": "A proposta de adiamento da reforma tributária para março pode impactar as finanças de empresas e cidadãos. O Supremo Tribunal Federal deve homologar a medida.",
+  "fatos": [
+   "O início da reforma tributária foi proposto para 1º de março de 2027, em vez de 1º de janeiro.",
+   "O adiamento deve ser homologado pelo Supremo Tribunal Federal.",
+   "Os testes da reforma tributária são estendidos até 28 de fevereiro de 2027.",
+   "PIS, Cofins, IPI e IOF-Seguros seguirão em vigor até 28 de fevereiro de 2027.",
+   "O acordo permitirá que empresas se adaptem às novas normas e ajustem seus sistemas operacionais."
+  ],
+  "explicacao": [
+   "O adiamento da reforma tributária foi solicitado por confederações nacionais representativas de setores econômicos.",
+   "A proposta busca dar mais tempo para as empresas se prepararem para as alterações tributárias.",
+   "Enquanto o acordo não é homologado, as regras atuais permanecem em vigor, trazendo insegurança para o planejamento financeiro."
+  ],
+  "materia": "Acordo depende de homologação do STF e visa a estender testes por 2 meses, mantendo os impostos atuais até fevereiro O Ministério da Fazenda, a Advocacia Geral da União e o Comitê Gestor do IBS (Imposto sobre Bens e Serviços) informaram neste sábado (19.dez.2026) que acolheram pedido das confederações nacionais que representam setores econômicos do país para propor ao Supremo Tribunal Federal o adiamento do início da reforma tributária para 1º de março. Antes, estava previsto para 1º de janeiro. Caso o acordo seja acolhido pelo STF, o período de testes da reforma tributária será estendido até 28 de fevereiro. Nesse cenário, a CBS (Contribuição sobre Bens e Serviços), o IBS (Imposto sobre Bens e Serviços) e o Imposto Seletivo, mais conhecido como Imposto do Pecado, passariam a ser cobrados a partir de 1º de março de 2027. Até que o acordo seja eventualmente aprovado pelo STF, permanece valendo o calendário de início da reforma em 1º de janeiro de 2027. Havendo a homologação do acordo, os testes permanecerão em janeiro e fevereiro. PIS, Cofins, IPI e IOF-Seguros seguirão em vigor até 28 de fevereiro de 2027. Ou seja, o acordo não suspende a exigibilidade de tributos. Além disso, se confirmado o acordo, a prorrogação servirá para as empresas se adaptarem às novas normas e concluírem os ajustes nos seus sistemas operacionais. Segundo o Fisco, em 2027 serão priorizadas a orientação e a regularização de inconsistências. O Ministério da Fazenda, em conjunto com a Advocacia Geral da União e o Comitê Gestor do IBS, informam que acolheram pedido das Confederações Nacionais representativas de todos os setores econômicos brasileiros para proporem ao Supremo Tribunal Federal um Acordo Judicial nos processos que questionam o início da Reforma Tributária em 1º de janeiro de 2027. Caso o Acordo seja acolhido pelo Supremo Tribunal Federal, o período de testes da Reforma será prorrogado até 1º de março de 2027, data em que começará plenamente a cobrança da CBS, do IBS e do Imposto Seletivo. Até que o Acordo seja eventualmente aprovado pelo Supremo Tribunal Federal, permanece valendo o calendário de início da Reforma em 1º de janeiro de 2027. As empresas portanto precisam continuar se preparando para essa data. Havendo a homologação do Acordo, os testes permanecerão nos meses de janeiro e fevereiro, e PIS, Cofins, IPI e IOF-Seguros seguirão em vigor até 28 de fevereiro de 2027. Ou seja, o acordo não suspende a exigibilidade de tributos. Se confirmado o Acordo, a prorrogação servirá para as empresas se adaptarem às novas normas e concluírem os ajustes nos seus sistemas operacionais. A União e o Comitê Gestor do IBS continuarão dando as bases para esta adaptação. Além disso, o Acordo reitera a posição já adotada pelo Fisco: em 2027 serão priorizadas a orientação e a regularização de inconsistências. a) Para receber as informações solicitadas, você nos autoriza a usar o seu nome, endereço de e-mail e/ou telefone e assuntos de interesse (a depender da opção assinalada e do interesse indicado). Independentemente da sua escolha, note que o Poder360 poderá lhe contatar para assuntos regulares. b) Caso não deseje oferecer o seu consentimento para as divulgações do Poder360, é possível seguir sem receber as informações assinaladas acima. Você poderá, a qualquer momento, se descadastrar de nossos contatos ou revogar o consentimento dado abaixo pelos nossos canais de atendimento. c) O Poder360 garantirá o exercício de quaisquer direitos e prerrogativas de proteção de dados pessoais em conformidade com a Lei 13.709/2018. Mais informações, leia nossa Política de Privacidade . O Poder360 enviou um e-mail para você confirmar a inscrição. Clique no link enviado para o seu e-mail para concluir o cadastro. Não chegou ainda? Dê uma olhada na caixa de spam se a mensagem não tiver aparecido em alguns minutos.",
+  "numeros": [
+   {
+    "valor": "1º de março de 2027",
+    "rotulo": "nova data de cobrança"
+   },
+   {
+    "valor": "28 de fevereiro de 2027",
+    "rotulo": "data de vigência dos impostos atuais"
+   }
+  ],
+  "fonte": "Poder360",
+  "categoria": "Impostos",
+  "publico": [
+   "Empresários",
+   "CLT",
+   "Profissionais liberais",
+   "Autônomos"
+  ],
+  "dor": "aumento de impostos e incertezas financeiras",
+  "angulo": "Aprender sobre mercado financeiro pode ajudar a lidar com futuras mudanças tributárias, proporcionando maior controle sobre as finanças.",
+  "gancho": "Mudanças tributárias podem *impactar seu bolso*!",
+  "ideias": [
+   "Como a reforma tributária afeta seu negócio?",
+   "Aprenda a se preparar para mudanças impostas pelo governo.",
+   "A importância de diversificar sua renda em tempos incertos."
+  ],
+  "formatos": [
+   "Reels",
+   "Carrossel",
+   "Stories"
+  ],
+  "cena": "imposto",
+  "potencial": 3,
+  "status": "nova",
+  "coletadoEm": "2026-12-19T16:28:20-03:00",
+  "url": "https://www.poder360.com.br/poder-economia/governo-propoe-adiar-cobranca-da-reforma-tributaria-para-marco/",
+  "publicadoEm": "2026-12-19T15:50:02-03:00",
+  "data": "2026-12-19",
+  "id": "2026-12-19-trader-10"
+ },
+ {
+  "segmento": "trader",
+  "titulo": "BC impõe limites ao dinheiro em horários noturnos",
+  "resumo": "A partir de março, novas regras do Banco Central limitarão movimentação de dinheiro à noite e nos fins de semana. Medida visa prevenir fraudes no sistema de pagamentos.",
+  "fatos": [
+   "A partir de março de 2027, o Banco Central imporá limites para transferências de dinheiro à noite e nos fins de semana.",
+   "Pessoas físicas poderão movimentar até R$ 7 mil nesses horários.",
+   "Pessoas jurídicas não autorizadas poderão movimentar até R$ 30 mil.",
+   "Transações acima desses limites só poderão ser feitas a partir das 6h do dia útil seguinte.",
+   "Instituições financeiras devem monitorar operações 2 horas antes e depois dos períodos definidos."
+  ],
+  "explicacao": [
+   "A medida busca dificultar a transferência rápida de valores obtidos por fraudes, permitindo ao Banco Central identificar operações suspeitas.",
+   "Os limites são específicos para dinheiro recebido entre 20h e 6h, além de fins de semana e feriados.",
+   "Caso clientes precisem ultrapassar os limites, terão que solicitar a ampliação ao banco, que não será automática."
+  ],
+  "materia": "A partir de março, a movimentação de dinheiro durante o período noturno, nos fins de semana e nos feriados terá restrições para prevenir fraudes em transações de pagamento no Brasil. O Banco Central (BC) aprovou resolução com limites para a transferência de recursos recebidos nesses horários. Pelas novas regras, as transações realizadas com dinheiro nesses períodos terão limite acumulado de R$ 7 mil para pessoas físicas, incluindo empresários individuais, e de R$ 30 mil para pessoas jurídicas não autorizadas a funcionar pelo Banco Central (empresas que não sejam instituições financeiras reguladas pelo BC). Os valores que ultrapassarem esses limites só poderão ser movimentados a partir das 6h do primeiro dia útil seguinte. >> Siga o canal da Agência Brasil no WhatsApp Em nota, o BC informou que a medida pretende dificultar a transferência rápida de valores obtidos por meio de golpes e aumentar as chances de identificação de operações suspeitas e recuperação dos recursos. A restrição será aplicada exclusivamente ao dinheiro recebido entre 20h e 6h e também durante fins de semana e feriados. O limite não representa um teto geral para todas as transferências realizadas pelo cliente. A regra considera apenas os valores que entrarem na conta durante os períodos estabelecidos. A medida busca impedir que criminosos movimentem rapidamente grandes quantias recebidas por meio de golpes, transferindo o dinheiro entre diferentes contas e instituições financeiras antes que a fraude seja identificada. O Banco Central também estabeleceu critérios para evitar que os limites sejam driblados por meio de operações fracionadas. O cálculo deverá considerar o valor total das transações de pagamento, incluindo aquelas que foram agendadas. Além disso, limites de crédito pré-aprovados, como cheque especial e conta garantida não serão considerados saldo preexistente para efeito da regulamentação. As instituições financeiras deverão intensificar o monitoramento das operações nas duas horas anteriores e nas duas horas posteriores aos períodos definidos pela norma. Clientes que precisarem movimentar valores superiores aos limites estabelecidos poderão pedir a ampliação à instituição financeira. A liberação, entretanto, não será automática. O banco ou instituição de pagamento deverá realizar uma avaliação de risco antes de autorizar o aumento. Entre os critérios a serem considerados estão: As instituições também deverão registrar os motivos que justificaram a concessão de limites superiores e revisar essas decisões pelo menos uma vez por ano. A regulamentação prevê medidas de fiscalização para garantir que bancos e instituições de pagamento cumpram as novas exigências. Caso sejam identificadas falhas nos mecanismos de prevenção a fraudes, o Banco Central poderá: A intenção é responsabilizar as instituições que apresentarem deficiências nos controles de segurança e fortalecer a proteção dos usuários do sistema financeiro. A implementação ocorrerá em duas etapas. Inicialmente, as instituições financeiras deverão preparar os clientes para as mudanças. De 1º de janeiro a 28 de fevereiro de 2027: período em que as instituições deverão comunicar os clientes sobre os novos • limites e permitir que eles sejam adotados antecipadamente. 1º de março de 2027: início da aplicação obrigatória das novas regras. A iniciativa integra a Agenda BC e busca tornar o sistema de pagamentos brasileiro mais seguro, reduzindo as oportunidades de movimentação rápida de dinheiro proveniente de fraudes, especialmente em períodos nos quais o monitoramento e a recuperação dos valores podem ser mais difíceis.",
+  "numeros": [
+   {
+    "valor": "R$ 7 mil",
+    "rotulo": "limite para pessoas físicas"
+   },
+   {
+    "valor": "R$ 30 mil",
+    "rotulo": "limite para pessoas jurídicas não autorizadas"
+   }
+  ],
+  "fonte": "Agência Brasil Economia",
+  "categoria": "Negócios",
+  "publico": [
+   "Empresários",
+   "CLT",
+   "Autônomos"
+  ],
+  "dor": "limitações podem dificultar a gestão de fluxo de caixa",
+  "angulo": "Com regras mais rígidas, saber operar no mercado financeiro se torna essencial para contornar desafios nas movimentações e garantir capital.",
+  "gancho": "*Novos limites* nas movimentações de dinheiro!",
+  "ideias": [
+   "Como as novas regras vão afetar seu negócio?",
+   "Entenda os limites do BC e se prepare.",
+   "A importância de diversificar renda no mercado financeiro."
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "calendario",
+  "potencial": 4,
+  "status": "nova",
+  "coletadoEm": "2026-12-19T16:28:20-03:00",
+  "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/bc-limita-repasses-de-dinheiro-noite-e-nos-fins-de-semana",
+  "publicadoEm": "2026-12-18T19:46:00-03:00",
+  "data": "2026-12-18",
+  "id": "2026-12-19-trader-09"
+ },
+ {
+  "segmento": "trader",
+  "titulo": "Mudança da jornada de trabalho afeta contratações",
+  "resumo": "A transição da jornada 6x1 para 5x2 pode forçar empresas a aumentar seu quadro de funcionários em 20%. Explore como isso impacta os custos e operações.",
+  "fatos": [
+   "A mudança de 6x1 para 5x2 pode exigir 20% a mais de funcionários nas operações.",
+   "A Emenda Constitucional 141/2026 estabelece a redução gradual da jornada de trabalho.",
+   "A partir de 16 de dezembro, a carga semanal diminui de 44 para 42 horas.",
+   "Em dezembro de 2027, a jornada máxima será de 40 horas semanais.",
+   "Cerca de 14,9 milhões de trabalhadores estão na escala 6x1 no Brasil, representando um terço dos profissionais.",
+   "Empresas de varejo, segurança e serviços serão as mais afetadas pela mudança.",
+   "A combinação de funcionários fixos e intermitentes pode gerar uma economia de 19,37% para as empresas."
+  ],
+  "explicacao": [
+   "A nova jornada de 5x2 visa oferecer dois dias de descanso, mas isso pode aumentar os custos com novos funcionários.",
+   "Negócios que já lutam para preencher vagas podem enfrentar maiores desafios para lidar com a expansão do quadro.",
+   "Com as mudanças na legislação, as empresas precisam reavaliar como organizam suas equipes para evitar ociosidade financeira."
+  ],
+  "materia": "Foto: armmypicca / Magnific (Freepik) A transição da escala 6x1 para a 5x2 pode exigir que empresas ampliem em aproximadamente 20% o número de funcionários para manter a mesma cobertura diária das operações. A estimativa é de uma simulação realizada pela Equipe na Nuvem, plataforma especializada na gestão do trabalho intermitente, que aponta possíveis impactos nos custos com mão de obra e na necessidade de reorganização das equipes, principalmente em setores que funcionam durante os sete dias da semana. A mudança deve afetar especialmente empresas dos segmentos de varejo, segurança, prestação de serviços, estacionamentos e facilities, que dependem de equipes numerosas para manter suas atividades. Além do aumento potencial das despesas com pessoal, essas organizações podem enfrentar dificuldades para preencher as vagas adicionais, considerando os obstáculos de contratação já existentes em alguns setores. Promulgada em 16 de outubro, a Emenda Constitucional 141/2026 estabelece a redução gradual da jornada de trabalho, sem diminuição salarial. A partir de 16 de dezembro deste ano, o limite semanal passa de 44 para 42 horas, com dois dias de descanso remunerado. Em dezembro de 2027, a jornada máxima será reduzida para 40 horas semanais. Segundo levantamento do Ministério do Trabalho e Emprego divulgado pelo Senado Federal, aproximadamente 14,9 milhões de trabalhadores brasileiros cumprem a escala 6x1, o equivalente a um terço dos profissionais com jornada identificada no país. Empresas podem precisar ampliar equipes em 20% A simulação da Equipe na Nuvem considera uma operação com 100 funcionários submetidos à escala 6x1. Para preservar a mesma cobertura de trabalho após a adoção da escala 5x2, a empresa precisaria passar a contar com 120 profissionais. O cálculo considera operações contínuas, mas não inclui fatores como férias , afastamentos, diferenças na duração dos turnos e possíveis ganhos de produtividade. Portanto, o percentual representa uma estimativa baseada nas condições consideradas pela simulação, e não uma projeção aplicável indistintamente a todas as empresas. Para Thiago Nunes do Carmo, CEO e fundador da Equipe na Nuvem, a adequação da jornada envolve tanto o planejamento financeiro quanto a disponibilidade de profissionais para atender à necessidade de contratação. “Além do impacto financeiro, existe uma questão operacional importante. Muitas empresas que dependem de grandes contingentes de mão de obra já enfrentam dificuldades para preencher entre 20% e 30% das suas vagas. Se essas organizações precisarem ampliar o quadro em mais 20%, terão um desafio ainda maior para manter a capacidade de atendimento”, afirma Carmo. Trabalho intermitente aparece como alternativa de contratação Diante da necessidade de reorganizar as equipes, empresas têm avaliado a combinação de funcionários fixos com profissionais contratados pelo regime de trabalho intermitente. A modalidade foi introduzida pela Reforma Trabalhista de 2017 e teve sua constitucionalidade reconhecida pelo Supremo Tribunal Federal (STF) em dezembro de 2024. De acordo com outra simulação da Equipe na Nuvem, a adoção de um modelo híbrido, que combina trabalhadores fixos e intermitentes, pode representar uma economia de 19,37% em comparação com a adequação à escala 5x2 feita exclusivamente pela ampliação do quadro permanente. O resultado, porém, depende das características da operação, da remuneração dos profissionais, dos encargos trabalhistas e da distribuição da demanda ao longo da semana. A proposta considera dimensionar o quadro fixo conforme a demanda regular da empresa e utilizar trabalhadores intermitentes para complementar as equipes em períodos específicos. Em atividades como hotelaria, varejo e serviços, a movimentação pode variar entre os dias úteis e os finais de semana, exigindo diferentes quantidades de profissionais ao longo da semana. Segundo Carmo, manter equipes permanentes dimensionadas exclusivamente para os períodos de maior movimento pode gera",
+  "numeros": [
+   {
+    "valor": "20%",
+    "rotulo": "aumento estimado no número de funcionários"
+   },
+   {
+    "valor": "14,9 milhões",
+    "rotulo": "trabalhadores na escala 6x1"
+   },
+   {
+    "valor": "19,37%",
+    "rotulo": "economia potencial com trabalho intermitente"
+   }
+  ],
+  "fonte": "Contábeis",
+  "categoria": "Emprego e renda",
+  "publico": [
+   "Empresários",
+   "CLT",
+   "Autônomos"
+  ],
+  "dor": "aumento nos custos e dificuldade para contratar",
+  "angulo": "Com a mudança da jornada, a adaptação no mercado de trabalho se torna essencial. Aprender sobre investimentos pode oferecer segurança financeira sem depender apenas da jornada tradicional.",
+  "gancho": "A nova *jornada de trabalho* e suas consequências",
+  "ideias": [
+   "Fim da escala 6x1 pode mudar tudo!",
+   "Como se adaptar à nova jornada de trabalho?",
+   "Oportunidades no mercado financeiro com mudanças na legislação"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels"
+  ],
+  "cena": "calendario",
+  "potencial": 4,
+  "status": "nova",
+  "coletadoEm": "2026-12-19T16:28:20-03:00",
+  "url": "https://www.contabeis.com.br/noticias/81869/jornada-5x2-pode-elevar-quadro-de-funcionarios-em-20/",
+  "publicadoEm": "2026-12-19T10:00:02-03:00",
+  "data": "2026-12-19",
+  "id": "2026-12-19-trader-08"
+ },
+ {
+  "segmento": "trader",
+  "titulo": "Mudança na jornada de trabalho impacta varejo",
+  "resumo": "Com a transição para a jornada 5x2, varejistas enfrentam desafios de custos e adaptação. Renner e Assaí exploram automação e cortes para não exagerar nas despesas.",
+  "fatos": [
+   "A nova jornada 5x2 entra em vigor em dezembro, reduzindo a carga semanal de 44 para 42 horas, depois para 40 horas em 2027.",
+   "A adaptação pode gerar um custo adicional de até R$ 1,7 bilhão para as varejistas analisadas pelo BTG Pactual.",
+   "Empresas como Renner e Assaí deverão contratar cerca de 31 mil funcionários adicionais ao final do processo.",
+   "Estimativas indicam que a implementação aumentará o custo da hora trabalhada em 4,8% inicialmente e 10% ao fim da transição.",
+   "O setor já enfrenta 39 mil vagas abertas em São Paulo, dificultando as contratações para os novos horários."
+  ],
+  "explicacao": [
+   "A mudança na jornada de trabalho foi adotada por necessidade de reduzir custos no setor varejista, que já enfrenta dificuldades de contratação.",
+   "As empresas precisam equilibrar a manutenção da operação com um novo modelo que exige adaptações rápidas.",
+   "Essa transição traz desafios significativos e mudanças operacionais, especialmente em épocas de alta demanda como o Natal."
+  ],
+  "materia": "Com a transição para a jornada 5x2 começando em dezembro, varejistas apostam em automação, cortes no expediente e novas contratações para tentar segurar a conta. Manter as portas abertas, atender os clientes e, de preferência, não deixar os custos dispararem. Essa é a equação que grandes redes do varejo terão de resolver com a chegada da escala 5x2 — e o primeiro teste acontece justamente em uma das épocas mais movimentadas do ano: o Natal . A transição começou na quarta-feira (16), a apenas nove dias de uma das datas mais relevantes para o varejo. Para se adaptar à jornada menor sem comprometer o funcionamento das lojas, empresas como Renner (LREN3) , Assaí ( ASAI3 ) e RD Saúde ( RADL3 ) já buscam alternativas que vão da ampliação dos caixas de autoatendimento à redução do expediente de algumas unidades. A pressa tem motivo. Pelas estimativas do BTG Pactual , a implementação integral da nova jornada pode gerar um custo adicional de até R$ 1,7 bilhão para as varejistas analisadas. E, se as empresas quiserem manter os horários de funcionamento e o nível de atendimento atuais, terão de encontrar gente — ou tecnologia — para cobrir as horas que deixarão de ser trabalhadas. Desde 16 de dezembro, o limite da jornada semanal passou de 44 para 42 horas, com dois dias de descanso remunerado e sem redução salarial. Em dezembro de 2027, cairá novamente, para 40 horas. A mudança eleva o custo da hora trabalhada em 4,8% nesta primeira etapa e em 10% ao fim da transição. A IA está difícil demais de controlar? Mais um engenheiro do Google pede demissão por medo dos rumos da inteligência artificial Ambipar (AMBP3) tentou fechar a porta para a CVM? Xerife do mercado formaliza acusações contra a companhia Na avaliação do analista Luiz Guanais , do BTG Pactual , preservar o funcionamento das lojas e o nível de atendimento exigiria a contratação de aproximadamente 31 mil funcionários adicionais ao fim do processo. Sem medidas para compensar o aumento das despesas, o impacto equivaleria a 10,7% da soma do Ebitda das empresas analisadas pelo banco. Mas não existe uma solução única para todo o setor. A localização e o tipo de operação das lojas fazem diferença. Supermercados e farmácias têm mais liberdade para ajustar o horário de abertura e fechamento. Já as varejistas de moda, especialmente as instaladas em shoppings , precisam lidar com horários de funcionamento menos flexíveis — e, por isso, tendem a depender mais de ganhos de produtividade e automação. Nas varejistas de moda , uma das principais apostas para compensar a redução da jornada está justamente no lugar em que o cliente costuma encerrar a compra: o caixa. Renner , C&A e Riachuelo vêm ampliando o uso de terminais de autoatendimento, que permitem processar compras com menor necessidade de intervenção dos funcionários. Em novembro, a tecnologia já estava presente em cerca de 75% das lojas da Renner e em aproximadamente metade das unidades da C&A. Na Riachuelo, os caixas automáticos representam a maioria dos terminais nas lojas reformadas dentro do novo conceito da marca. A C&A, inclusive, saiu na frente e antecipou o prazo legal: já opera com a escala 5x2 em todas as suas 345 lojas no Brasil. A Renner também começou a se preparar antes da aprovação da legislação. Em entrevista ao Broadcast , a companhia afirmou que realizou testes com a nova jornada e informou que conta com cerca de 26 mil funcionários. Segundo o diretor financeiro (CFO) da Renner, Daniel Martins, os investimentos em automação e produtividade devem caber no orçamento já previsto pela varejista, equivalente a 6% a 7,5% da receita líquida de varejo. Isso não significa, porém, que a mudança será neutra para os resultados. O Itaú BBA estima um impacto de R$ 100 milhões a R$ 150 milhões sobre a companhia com a redução da jornada, antes de eventuais medidas de compensação. Para empresas com maior liberdade para ajustar o horário de funcionamento, outra saída é reduzir o expediente. É o caminho que o Assaí pretende seguir a pa",
+  "numeros": [
+   {
+    "valor": "R$ 1,7 bilhão",
+    "rotulo": "custo adicional estimado"
+   },
+   {
+    "valor": "31 mil",
+    "rotulo": "funcionários adicionais necessários"
+   },
+   {
+    "valor": "4,8%",
+    "rotulo": "aumento inicial do custo da hora trabalhada"
+   }
+  ],
+  "fonte": "Seu Dinheiro",
+  "categoria": "Emprego e renda",
+  "publico": [
+   "Empresários",
+   "CLT",
+   "Profissionais liberais",
+   "Autônomos",
+   "Aposentados"
+  ],
+  "dor": "perda de contratos e aumento dos custos operacionais",
+  "angulo": "Explorar o mercado financeiro pode ser uma alternativa para quem depende apenas do salário, permitindo a geração de renda sem amarras!",
+  "gancho": "Como a *nova jornada* pode impactar seu bolso?",
+  "ideias": [
+   "Desvendando a nova jornada 5x2",
+   "Impactos da escala reduzida no varejo",
+   "Como se adaptar à mudança no trabalho"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels"
+  ],
+  "cena": "calendario",
+  "potencial": 5,
+  "status": "nova",
+  "coletadoEm": "2026-12-19T16:28:20-03:00",
+  "url": "https://www.seudinheiro.com/2026/empresas/fim-da-escala-6x1-poe-varejo-contra-o-relogio-o-que-renner-assai-e-rd-saude-estao-fazendo-para-driblar-a-conta-da-jornada-5x2-miql/",
+  "publicadoEm": "2026-12-19T14:28:00-03:00",
+  "data": "2026-12-19",
+  "id": "2026-12-19-trader-07"
  },
  {
   "segmento": "trader",
