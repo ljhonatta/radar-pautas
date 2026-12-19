@@ -1,13 +1,14 @@
 {
  "trader": {
-  "ultimaColeta": "2026-12-18T21:56:44-03:00",
-  "novas": 4,
+  "ultimaColeta": "2026-12-19T12:14:24-03:00",
+  "novas": 6,
   "atualizadas": 0,
   "status": "ok",
-  "mensagem": "4 pauta(s) nova(s): Recesso do STF sem pausa: impacto no Judiciário; Dívida Pública pode chegar a R$ 11,5 trilhões; Fim da escala 6x1: desafios para prestadores de saúde.",
+  "mensagem": "6 pauta(s) nova(s): Mudanças na escala de trabalho impactam o varejo; Fim da escala 6x1 pode afetar o comércio; Mudanças nos horários de shoppings para as festas de fim de ano.",
   "falhas": [],
   "manual": false,
   "historico": [
+   "2026-12-19T12:14:24-03:00",
    "2026-12-18T21:56:44-03:00",
    "2026-12-18T17:15:51-03:00",
    "2026-12-18T12:58:13-03:00",
@@ -18,19 +19,19 @@
    "2026-12-16T19:51:02-03:00",
    "2026-12-16T16:42:02-03:00",
    "2026-12-16T06:39:04-03:00",
-   "2026-12-16T04:35:53-03:00",
-   "2026-12-16T01:34:36-03:00"
+   "2026-12-16T04:35:53-03:00"
   ]
  },
  "vpr": {
-  "ultimaColeta": "2026-12-18T21:56:44-03:00",
-  "novas": 7,
+  "ultimaColeta": "2026-12-19T12:14:24-03:00",
+  "novas": 5,
   "atualizadas": 0,
   "status": "ok",
-  "mensagem": "7 pauta(s) nova(s): J&F planeja grau de investimento até 2028; Copa Feminina 2027: Oportunidades para marcas em ascensão; Inauguração da Casa Riachuelo: novo conceito que prioriza a brasilidade.",
+  "mensagem": "5 pauta(s) nova(s): Mudanças no Marco Legal da IA podem afetar sua empresa; Fim da escala 6×1: como afeta o varejo; AGU processa Meta e TikTok por lucros ilegais.",
   "falhas": [],
   "manual": false,
   "historico": [
+   "2026-12-19T12:14:24-03:00",
    "2026-12-18T21:56:44-03:00",
    "2026-12-18T17:15:51-03:00",
    "2026-12-18T12:58:13-03:00",
@@ -41,8 +42,7 @@
    "2026-12-16T19:51:02-03:00",
    "2026-12-16T16:42:02-03:00",
    "2026-12-16T06:39:04-03:00",
-   "2026-12-16T04:35:53-03:00",
-   "2026-12-16T01:34:36-03:00"
+   "2026-12-16T04:35:53-03:00"
   ]
  }
 }
