@@ -1,13 +1,16 @@
 {
  "trader": {
-  "ultimaColeta": "2026-12-19T21:13:02-03:00",
+  "ultimaColeta": "2026-12-20T12:28:07-03:00",
   "novas": 7,
   "atualizadas": 0,
   "status": "ok",
-  "mensagem": "7 pauta(s) nova(s): Fim da escala 6x1 e seu impacto no lucro; Fim da escala 6x1 e seus impactos financeiros; Como os protestos na França afetam seu bolso?.",
-  "falhas": [],
+  "mensagem": "7 pauta(s) nova(s): Mudança na escala de trabalho: o impacto financeiro; Fim da Escala 6x1: impacto no dia a dia; Fim da escala 6x1: impacto no mercado de trabalho.",
+  "falhas": [
+   "Agência Senado (ConnectTimeout)"
+  ],
   "manual": false,
   "historico": [
+   "2026-12-20T12:28:07-03:00",
    "2026-12-19T21:13:02-03:00",
    "2026-12-19T16:28:20-03:00",
    "2026-12-19T12:14:24-03:00",
@@ -18,19 +21,21 @@
    "2026-12-17T17:12:59-03:00",
    "2026-12-17T13:08:07-03:00",
    "2026-12-16T22:57:21-03:00",
-   "2026-12-16T19:51:02-03:00",
-   "2026-12-16T16:42:02-03:00"
+   "2026-12-16T19:51:02-03:00"
   ]
  },
  "vpr": {
-  "ultimaColeta": "2026-12-19T21:13:02-03:00",
-  "novas": 4,
+  "ultimaColeta": "2026-12-20T12:28:07-03:00",
+  "novas": 6,
   "atualizadas": 0,
   "status": "ok",
-  "mensagem": "4 pauta(s) nova(s): Inadimplência e suas consequências para o seu negócio; Consumo nas festas de fim de ano será vital para empresas; Lei das Micro e Pequenas Empresas precisa de atualização.",
-  "falhas": [],
+  "mensagem": "6 pauta(s) nova(s): Aumento do turismo: R$ 55,5 bilhões em 2026; Imóveis baratos saem de anúncios mais rápido, e o que isso significa?; Tecnologia cloud e inteligência artificial: fundamentais para o varejo.",
+  "falhas": [
+   "Consumidor Moderno (RuntimeError)"
+  ],
   "manual": false,
   "historico": [
+   "2026-12-20T12:28:07-03:00",
    "2026-12-19T21:13:02-03:00",
    "2026-12-19T16:28:20-03:00",
    "2026-12-19T12:14:24-03:00",
@@ -41,8 +46,7 @@
    "2026-12-17T17:12:59-03:00",
    "2026-12-17T13:08:07-03:00",
    "2026-12-16T22:57:21-03:00",
-   "2026-12-16T19:51:02-03:00",
-   "2026-12-16T16:42:02-03:00"
+   "2026-12-16T19:51:02-03:00"
   ]
  }
 }
