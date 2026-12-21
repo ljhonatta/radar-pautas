@@ -1,13 +1,14 @@
 {
  "trader": {
-  "ultimaColeta": "2026-12-20T16:43:19-03:00",
-  "novas": 5,
+  "ultimaColeta": "2026-12-20T21:49:14-03:00",
+  "novas": 0,
   "atualizadas": 0,
-  "status": "ok",
-  "mensagem": "5 pauta(s) nova(s): Mudanças vão prejudicar pequenos negócios em 2027; Reforma tributária adiada: impactos para empresas e empresários; Reforma tributária adiada: o que isso significa?.",
+  "status": "erro",
+  "mensagem": "OpenAI sem resposta depois de 3 tentativas",
   "falhas": [],
   "manual": false,
   "historico": [
+   "2026-12-20T21:49:14-03:00",
    "2026-12-20T16:43:19-03:00",
    "2026-12-20T12:28:07-03:00",
    "2026-12-19T21:13:02-03:00",
@@ -18,19 +19,19 @@
    "2026-12-18T12:58:13-03:00",
    "2026-12-17T22:03:08-03:00",
    "2026-12-17T17:12:59-03:00",
-   "2026-12-17T13:08:07-03:00",
-   "2026-12-16T22:57:21-03:00"
+   "2026-12-17T13:08:07-03:00"
   ]
  },
  "vpr": {
-  "ultimaColeta": "2026-12-20T16:43:19-03:00",
-  "novas": 11,
+  "ultimaColeta": "2026-12-20T21:49:14-03:00",
+  "novas": 0,
   "atualizadas": 0,
-  "status": "ok",
-  "mensagem": "11 pauta(s) nova(s): Como a alta de juros impacta o mercado de IA; Inadimplência empresarial atinge 9,5 milhões de empresas no Brasil; Aumento dos juros nos EUA afeta empresas de IA.",
+  "status": "erro",
+  "mensagem": "OpenAI sem resposta depois de 3 tentativas",
   "falhas": [],
   "manual": false,
   "historico": [
+   "2026-12-20T21:49:14-03:00",
    "2026-12-20T16:43:19-03:00",
    "2026-12-20T12:28:07-03:00",
    "2026-12-19T21:13:02-03:00",
@@ -41,8 +42,7 @@
    "2026-12-18T12:58:13-03:00",
    "2026-12-17T22:03:08-03:00",
    "2026-12-17T17:12:59-03:00",
-   "2026-12-17T13:08:07-03:00",
-   "2026-12-16T22:57:21-03:00"
+   "2026-12-17T13:08:07-03:00"
   ]
  }
 }
