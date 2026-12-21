@@ -1,13 +1,17 @@
 {
  "trader": {
-  "ultimaColeta": "2026-12-20T21:49:14-03:00",
+  "ultimaColeta": "2026-12-21T16:34:58-03:00",
   "novas": 0,
   "atualizadas": 0,
   "status": "erro",
   "mensagem": "OpenAI sem resposta depois de 3 tentativas",
-  "falhas": [],
+  "falhas": [
+   "Agência Senado (ConnectTimeout)",
+   "Agência Câmara (ConnectTimeout)"
+  ],
   "manual": false,
   "historico": [
+   "2026-12-21T16:34:58-03:00",
    "2026-12-20T21:49:14-03:00",
    "2026-12-20T16:43:19-03:00",
    "2026-12-20T12:28:07-03:00",
@@ -18,19 +22,21 @@
    "2026-12-18T17:15:51-03:00",
    "2026-12-18T12:58:13-03:00",
    "2026-12-17T22:03:08-03:00",
-   "2026-12-17T17:12:59-03:00",
-   "2026-12-17T13:08:07-03:00"
+   "2026-12-17T17:12:59-03:00"
   ]
  },
  "vpr": {
-  "ultimaColeta": "2026-12-20T21:49:14-03:00",
+  "ultimaColeta": "2026-12-21T16:34:58-03:00",
   "novas": 0,
   "atualizadas": 0,
   "status": "erro",
   "mensagem": "OpenAI sem resposta depois de 3 tentativas",
-  "falhas": [],
+  "falhas": [
+   "Consumidor Moderno (RuntimeError)"
+  ],
   "manual": false,
   "historico": [
+   "2026-12-21T16:34:58-03:00",
    "2026-12-20T21:49:14-03:00",
    "2026-12-20T16:43:19-03:00",
    "2026-12-20T12:28:07-03:00",
@@ -41,8 +47,7 @@
    "2026-12-18T17:15:51-03:00",
    "2026-12-18T12:58:13-03:00",
    "2026-12-17T22:03:08-03:00",
-   "2026-12-17T17:12:59-03:00",
-   "2026-12-17T13:08:07-03:00"
+   "2026-12-17T17:12:59-03:00"
   ]
  }
 }
