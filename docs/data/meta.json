@@ -1,16 +1,16 @@
 {
  "trader": {
-  "ultimaColeta": "2026-12-23T13:55:07-03:00",
+  "ultimaColeta": "2026-12-23T17:59:58-03:00",
   "novas": 0,
   "atualizadas": 0,
   "status": "erro",
   "mensagem": "OpenAI sem resposta depois de 3 tentativas",
   "falhas": [
-   "Google Notícias 'Receita Federal' (HTTPError)",
-   "Google Notícias 'Senado aprova empresas' (HTTPError)"
+   "Google Notícias 'MEI Simples Nacional' (HTTPError)"
   ],
   "manual": false,
   "historico": [
+   "2026-12-23T17:59:58-03:00",
    "2026-12-23T13:55:07-03:00",
    "2026-12-22T22:50:36-03:00",
    "2026-12-22T18:12:39-03:00",
@@ -21,19 +21,24 @@
    "2026-12-20T21:49:14-03:00",
    "2026-12-20T16:43:19-03:00",
    "2026-12-20T12:28:07-03:00",
-   "2026-12-19T21:13:02-03:00",
-   "2026-12-19T16:28:20-03:00"
+   "2026-12-19T21:13:02-03:00"
   ]
  },
  "vpr": {
-  "ultimaColeta": "2026-12-23T13:55:07-03:00",
+  "ultimaColeta": "2026-12-23T17:59:58-03:00",
   "novas": 0,
   "atualizadas": 0,
   "status": "erro",
   "mensagem": "OpenAI sem resposta depois de 3 tentativas",
-  "falhas": [],
+  "falhas": [
+   "Consumidor Moderno (RuntimeError)",
+   "NeoFeed (HTTPError)",
+   "Google Notícias 'Sebrae pequenos negócios' (HTTPError)",
+   "Google Notícias 'PEGN empreendedor' (HTTPError)"
+  ],
   "manual": false,
   "historico": [
+   "2026-12-23T17:59:58-03:00",
    "2026-12-23T13:55:07-03:00",
    "2026-12-22T22:50:36-03:00",
    "2026-12-22T18:12:39-03:00",
@@ -44,8 +49,7 @@
    "2026-12-20T21:49:14-03:00",
    "2026-12-20T16:43:19-03:00",
    "2026-12-20T12:28:07-03:00",
-   "2026-12-19T21:13:02-03:00",
-   "2026-12-19T16:28:20-03:00"
+   "2026-12-19T21:13:02-03:00"
   ]
  }
 }
