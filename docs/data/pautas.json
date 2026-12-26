@@ -1,6 +1,407 @@
 [
  {
   "segmento": "vpr",
+  "titulo": "O Brasil é o 3º no uso de Inteligência Artificial",
+  "resumo": "O uso de IA no Brasil cresce, mas apresenta desafios na compreensão e aplicação. Empresários precisam se adaptar para não ficarem para trás no mercado.",
+  "fatos": [
+   "O Brasil ocupa a 3ª posição global no uso da inteligência artificial, atrás apenas dos EUA e da Índia.",
+   "Diariamente, brasileiros enviam mais de 140 milhões de mensagens ao ChatGPT.",
+   "93% dos brasileiros já utilizam alguma ferramenta de inteligência artificial.",
+   "A IA é vista como a principal força do marketing digital no Brasil.",
+   "53% dos profissionais de marketing afirmam que IA e automação são a tendência mais relevante."
+  ],
+  "explicacao": [
+   "O crescimento do uso de IA reflete a busca por automação e eficiência nos negócios, especialmente no marketing.",
+   "Apesar da popularidade, apenas 54% das pessoas compreendem o que é inteligência artificial.",
+   "A predominância de usuários jovens indica que a adaptação ao uso da IA deve começar cedo, especialmente no contexto profissional."
+  ],
+  "materia": "Uso diário de inteligência artificial avança, mas alerta sobre precisão e consequências no combate à desinformação O Brasil se consolidou como um dos maiores usuários de inteligência artificial no mundo. Um estudo da OpenAI aponta que o país ocupa a 3ª posição global no uso do ChatGPT, ficando atrás apenas dos Estados Unidos e da Índia. O levantamento mostra que, todos os dias, brasileiros enviam mais de 140 milhões de mensagens à plataforma. No cenário mundial, são mais de 2 bilhões de interações diárias, com um total de 700 milhões de usuários semanais, incluindo 5 milhões de perfis corporativos. De acordo com os dados divulgados pela CNN Brasil, os estados que mais fazem uso de IA no Brasil são: São Paulo, Distrito Federal e Santa Catarina, seguidos por Tocantins, Rio de Janeiro, Ceará, Paraná, Amapá, Mato Grosso e Pernambuco. Os principais usos do ChatGPT entre os brasileiros estão ligados à redação e comunicação, aprendizado e capacitação profissional, além de programação, ciência de dados e matemática. Já o perfil dos usuários revela a predominância dos mais jovens: 27% têm entre 18 e 24 anos, e 33% entre 25 e 34 anos. Para os pesquisadores, isso indica que estudantes e profissionais em início de carreira já podem ser considerados “nativos da IA”. Segundo reportagem do Valor, a IA é a principal força do marketing digital no Brasil. O dado foi corroborado pelo Panorama de Marketing 2026 da RD Station: 53% dos respondentes indicam que IA, automação e personalização em escala representam a tendência mais relevante do setor atualmente. Para Nicolas Andrade, chefe de política para América Latina e Caribe da OpenAI, são números que vão além de estatísticas: “são um poderoso testemunho da criatividade e da curiosidade do povo brasileiro”. Os dados também mostram que o Brasil está entre os cinco países que mais desenvolvem aplicativos e serviços conectados ao ChatGPT, evidenciando que o uso da IA no país avança não apenas entre consumidores, mas também na criação de soluções baseadas em inteligência artificial. 93% dos brasileiros já usam IA, mas apenas 54% compreendem o conceito Outro levantamento, desta vez divulgado pela CNN Brasil, reforça o avanço do uso de IA no país, mas também aponta um desafio: a compreensão sobre o tema. Segundo a pesquisa “Consumo e uso de Inteligência Artificial no Brasil”, 82% das pessoas já ouviram falar em IA, mas apenas 54% realmente entendem o termo. Já 18% nunca ouviram falar e 46% não compreendem o conceito. Apesar dessa lacuna, 93% dos brasileiros já utilizam alguma ferramenta de inteligência artificial. Para 75%, a tecnologia já faz parte do cotidiano, e 32% afirmam que a IA está muito presente em suas rotinas. A pesquisa mostra ainda desigualdades regionais: Sudeste: 88% já ouviram falar em IA (maior índice do país). Nordeste: 73% (menor índice). Centro-Oeste: 84%. Norte: 83%. Sul: 80%. A familiaridade também é maior nas regiões metropolitanas (87%) em comparação ao interior (79%), e entre pessoas brancas (85%) em relação a negras (81%). Outro fator determinante é a escolaridade: 97% dos que têm ensino superior já ouviram falar em IA. 91% entre os que concluíram o ensino médio. 61% entre os que têm apenas ensino fundamental. Quanto à classe econômica, a percepção também varia: 94% nas classes A/B. 88% na classe C. 66% nas classes D/E. Outro dado que chama a atenção, segundo a OpenAI, é que os usuários brasileiros que têm seus próprios chatbost têm, majoritariamente, entre 18 e 34 anos. O Sentiment Index, ranking global desenvolvido pela EY para avaliar a adoção da inteligência artificial e a percepção pública sobre essa tecnologia, destaca um índice um pouco maior: 95% dos entrevistados no país indicam já utilizar alguma ferramenta de IA, um índice que supera a média mundial de 85% em dez pontos percentuais. Uso de IA no Brasil cresce, mas ainda há desafios O uso de IA no Brasil já é uma realidade consolidada, tanto no cotidiano das pessoas quanto nas organizações. Ao mesmo tempo em que cre",
+  "numeros": [
+   {
+    "valor": "140 milhões",
+    "rotulo": "mensagens enviadas ao ChatGPT diariamente"
+   },
+   {
+    "valor": "53%",
+    "rotulo": "profissionais que apontam IA como tendência"
+   },
+   {
+    "valor": "93%",
+    "rotulo": "brasileiros que utilizam IA"
+   }
+  ],
+  "fonte": "Confederação Nacional de Dirigentes Lojistas",
+  "categoria": "Inteligência artificial",
+  "publico": [
+   "Empresários",
+   "Comércio local",
+   "Profissionais liberais"
+  ],
+  "dor": "perda de competitividade e eficiência nos negócios",
+  "angulo": "Com a crescente adoção de IA, empresários precisam se preparar digitalmente para explorar suas potencialidades e não perder mercado.",
+  "gancho": "*Brasil lidera em uso de IA* e o que",
+  "ideias": [
+   "Como a IA transforma o marketing?",
+   "Você conhece os desafios do uso de IA?",
+   "Preparado para a revolução da Inteligência Artificial?"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels"
+  ],
+  "cena": "funil",
+  "potencial": 3,
+  "status": "nova",
+  "coletadoEm": "2026-12-26T16:51:44-03:00",
+  "url": "https://cndl.org.br/varejosa/uso-de-ia-no-brasil-pais-e-o-3o-no-mundo-em-utilizacao-de-inteligencia-artificial/",
+  "publicadoEm": "2026-12-26T16:13:17-03:00",
+  "data": "2026-12-26",
+  "id": "2026-12-26-vpr-11"
+ },
+ {
+  "segmento": "vpr",
+  "titulo": "A revolução da IA e o futuro dos negócios",
+  "resumo": "2026 marcou o avanço significativo da inteligência artificial, onde agentes automatizam tarefas, gerando impacto nos negócios. Empresários precisam adaptar-se para não serem superados pela concorrência.",
+  "fatos": [
+   "Em 2026, agentes de IA começaram a assumir tarefas complexas autonomamente, como organizar agendas e desenvolver projetos.",
+   "A Anthropic lançou o Claude Fable 5 e o Claude Mythos 5, que apresentam diferentes níveis de acesso e capacidade para atividades complexas.",
+   "O Muse da Meta, disponibilizado no Brasil, executa tarefas diárias e se conecta a plataformas como Instagram e WhatsApp.",
+   "O Gemini Spark do Google chegou ao Brasil em julho de 2026 e divide tarefas de forma autônoma, integrando-se com serviços do Google.",
+   "O ChatGPT Work da OpenAI, lançado em julho de 2026, pode realizar tarefas complexas e trabalhar por horas de forma autônoma."
+  ],
+  "explicacao": [
+   "A tecnologia de inteligência artificial evoluiu rapidamente, permitindo que ferramentas automatizem tarefas que normalmente requerem intervenção humana.",
+   "As inovações de 2026 não apenas melhoraram a eficiência, mas também levantaram preocupações sobre segurança e privacidade.",
+   "Com o crescimento da autonomia dessas ferramentas, negócios que não adotarem IA podem perder competitividade no mercado."
+  ],
+  "materia": "Por Viviane França • Editado por Jones Oliveira | 26/12/2026 às 14:00 Se 2025 foi marcado pela popularização da inteligência artificial, 2026 ficou conhecido pelo avanço dos agentes de IA . Em vez de apenas responder a perguntas e executar comandos isolados, essas ferramentas começaram a assumir tarefas inteiras, desde organizar a agenda até desenvolver projetos e pesquisar informações por conta própria. A mudança está na autonomia . Com acesso a navegadores, computadores virtuais na nuvem e diferentes aplicativos, os agentes conseguem dividir um objetivo em várias etapas, executar cada uma delas e acompanhar o andamento do trabalho. Alguns continuam funcionando em segundo plano, mesmo quando você fecha o aplicativo ou desliga o computador. Mas os agentes não foram as únicas novidades do ano. As empresas, como OpenAI, Google, Anthropic, Meta e Apple, também apresentaram novos modelos, ferramentas de geração de conteúdo e atualizações para assistentes virtuais. Ao mesmo tempo, o avanço dessas tecnologias trouxe discussões sobre segurança, privacidade e os limites do que uma inteligência artificial pode fazer sem supervisão humana. Veja os 13 lançamentos mais marcantes relacionados à IA em 2026: A Anthropic apresentou dois modelos de inteligência artificial com propostas diferentes: o Claude Fable 5 , destinado ao público geral, e o Claude Mythos 5 , restrito a parceiros selecionados que trabalham com pesquisas avançadas. Embora compartilhem a mesma base tecnológica, as ferramentas têm níveis diferentes de acesso e segurança. O Mythos 5 foi desenvolvido para atividades sensíveis, como pesquisas em cibersegurança e biotecnologia, e integra iniciativas como o Project Glasswing. Já o Fable 5 leva parte desse desempenho aos planos do Claude e à API. O Fable 5 chama a atenção pela capacidade de realizar tarefas complexas de forma autônoma , sem precisar de instruções a cada etapa. Já o Mythos 5 foi usado em pesquisas científicas que, segundo a Anthropic, aceleraram o desenvolvimento de medicamentos em aproximadamente dez vezes. O modelo também identificou vulnerabilidades que passaram despercebidas por especialistas durante 27 anos no OpenBSD e 16 anos no FFmpeg. A Anthropic também incluiu mecanismos de proteção no Fable 5 para limitar o uso de recursos avançados em atividades potencialmente perigosas. Quando identifica pedidos sensíveis relacionados a biologia, química ou cibersegurança ofensiva, o modelo pode encaminhá-los ao Claude Opus 4.8. O usuário recebe uma notificação quando isso acontece. Essas barreiras, porém, também foram alvo de questionamentos. Alguns testes realizados pela Amazon e pela NSA indicaram que seria possível contornar as restrições do Fable 5 com técnicas de jailbreak , potencialmente liberando capacidades avançadas do Mythos. O caso chegou ao governo dos Estados Unidos durante a administração Trump, que emitiu uma diretiva com prazo de 90 minutos para bloquear o acesso aos modelos por cidadãos estrangeiros. O Muse é o agente pessoal de inteligência artificial da Meta , disponibilizado no Brasil em dezembro de 2026. Criado para tarefas do dia a dia, ele funciona em português no Android, iOS, navegador, macOS e WhatsApp, com comandos por texto ou voz. O acesso é gratuito para maiores de 18 anos, dentro de um limite de uso, e há opções de assinatura paga. O agente executa tarefas de forma autônoma , inclusive em segundo plano, usando uma máquina virtual na nuvem para navegar por sites. Você pode acompanhar as ações em tempo real ou assumir o controle. O Muse também tem memória contínua, cinco seções de organização e recursos para pesquisar preços, fazer compras, reservar viagens, criar aplicativos personalizados, documentos e imagens. A ferramenta também se conecta ao Gmail, Google Agenda e Instagram , além de mais de 20 parceiros no Brasil, como Magalu, Shopee, Carrefour e Rappi. O agente acompanha metas, configura lembretes e monitora informações, como a previsão de chuva. Para enviar mensagens, concluir co",
+  "numeros": [
+   {
+    "valor": "90 minutos",
+    "rotulo": "prazo do governo dos EUA para restrições de acesso"
+   },
+   {
+    "valor": "2026",
+    "rotulo": "ano de lançamento do Muse"
+   },
+   {
+    "valor": "31 de julho de 2026",
+    "rotulo": "data de lançamento do Gemini Spark no Brasil"
+   }
+  ],
+  "fonte": "Canaltech",
+  "categoria": "Inteligência artificial",
+  "publico": [
+   "Empresários",
+   "Comércio local",
+   "Prestadores de serviço",
+   "Profissionais liberais"
+  ],
+  "dor": "perda de competitividade e eficiência operacional",
+  "angulo": "O avanço da IA vai obrigar empresas a se atualizarem, e a falta de um site e gestão de tráfego pode significar ficar para trás.",
+  "gancho": "não fique para trás com a *revolução da IA*",
+  "ideias": [
+   "Como a IA pode transformar seu negócio?",
+   "Adapte-se: a nova era da inteligência artificial",
+   "O que sua empresa precisa saber sobre os agentes de IA"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels"
+  ],
+  "cena": "funil",
+  "potencial": 3,
+  "status": "nova",
+  "coletadoEm": "2026-12-26T16:51:44-03:00",
+  "url": "https://canaltech.com.br/inteligencia-artificial/lancamentos-mais-marcantes-ia-em-2026/",
+  "publicadoEm": "2026-12-26T14:00:05-03:00",
+  "data": "2026-12-26",
+  "id": "2026-12-26-vpr-10"
+ },
+ {
+  "segmento": "vpr",
+  "titulo": "Varejo do Pará cai e mostra desafios de consumo",
+  "resumo": "Em outubro, o varejo do Pará recuou 0,3%, enquanto as vendas no Brasil tiveram um leve crescimento. Isso revela um cenário desafiador para o comércio local.",
+  "fatos": [
+   "O varejo do Pará teve uma queda de 0,3% em outubro em comparação a setembro.",
+   "As vendas no Brasil aumentaram 0,1% no mesmo período.",
+   "O resultado paraense ficou 0,4 ponto percentual abaixo da média nacional.",
+   "A única alta no varejo nacional foi em hipermercados e supermercados, com crescimento de 1,1%.",
+   "Equipamentos de informática tiveram a maior queda, de 6,1%, seguidos por livros e papelaria com 2,2% e vestuário com 1,5%.",
+   "O varejo ampliado, que inclui veículos e material de construção, caiu 0,8% em outubro.",
+   "Em 2026, o acumulado continua mostrando uma alta de 1,7% em comparação ao ano anterior."
+  ],
+  "explicacao": [
+   "A queda no varejo do Pará indica um consumo fraco, que pode ser influenciado por fatores como renda e emprego.",
+   "A recuperação do comércio está atrelada à melhora do crédito e condições financeiras das famílias.",
+   "Esta situação reflete um cenário desafiador e necessidade de adaptação por parte dos empresários para garantir vendas."
+  ],
+  "materia": "O comércio varejista do Pará recuou 0,3% em outubro, na comparação com setembro. No mesmo período, as vendas no Brasil avançaram 0,1%. Os dados são da Pesquisa Mensal de Comércio, do IBGE. O resultado paraense ficou 0,4 ponto percentual abaixo da média nacional. No país, sete das oito atividades do varejo registraram queda em outubro. A única alta veio de hipermercados, supermercados, alimentos, bebidas e fumo , com avanço de 1,1%. As maiores retrações nacionais foram em equipamentos de informática e comunicação, com queda de 6,1%. Livros e papelaria recuaram 2,2%, e vestuário e calçados caíram 1,5%. Móveis e eletrodomésticos tiveram queda de 1,4%. Combustíveis e lubrificantes recuaram 1,1% no mês. Na comparação com outubro de 2025, o varejo brasileiro cresceu 1,7%. No acumulado de 2026 até outubro, a alta também foi de 1,7%. O varejo ampliado, que inclui veículos e material de construção, caiu 0,8% em outubro. Frente ao mesmo mês de 2025, o recuo foi de 1,9%. Para o comércio paraense, o dado de outubro mostra consumo ainda fraco. A recuperação depende de renda , emprego e crédito nos próximos meses. Continue acompanhando comércio, consumo e renda na categoria Economia do Portal Canaã , com os principais dados que afetam o bolso das famílias paraenses. Money Carajás — economia, renda e preços para você decidir melhor.",
+  "numeros": [
+   {
+    "valor": "0,3%",
+    "rotulo": "queda no varejo do Pará"
+   },
+   {
+    "valor": "0,1%",
+    "rotulo": "crescimento nacional"
+   },
+   {
+    "valor": "1,1%",
+    "rotulo": "alta em hipermercados e supermercados"
+   },
+   {
+    "valor": "6,1%",
+    "rotulo": "maior queda em equipamentos de informática"
+   }
+  ],
+  "fonte": "Portal Canaã",
+  "categoria": "Varejo",
+  "publico": [
+   "Comércio local",
+   "Empresários"
+  ],
+  "dor": "vendas em queda e falta de consumo",
+  "angulo": "A queda nas vendas indica uma luta constante no varejo, onde a presença online e planejamento estratégico podem ser a chave para a recuperação.",
+  "gancho": "Varejo do Pará em *queda preocupante*",
+  "ideias": [
+   "Como o varejo do Pará se adapta à crise?",
+   "Estratégias para driblar a queda nas vendas",
+   "O papel do marketing no fortalecimento do comércio local"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "loja",
+  "potencial": 3,
+  "status": "nova",
+  "coletadoEm": "2026-12-26T16:51:44-03:00",
+  "url": "https://portalcanaa.com.br/economia/varejo-do-para-recua-03-em-outubro-e-fica-abaixo-do-resultado-do-brasil/",
+  "publicadoEm": "2026-12-26T12:42:00-03:00",
+  "data": "2026-12-26",
+  "id": "2026-12-26-vpr-09"
+ },
+ {
+  "segmento": "vpr",
+  "titulo": "Não fique atrás: mudanças no Mercado Livre afetam suas vendas",
+  "resumo": "O Mercado Livre reduzirá comissões de afiliados em diversas categorias a partir de 2027, impactando influenciadores e empreendedores que utilizam marketing de afiliados. Isso exige atenção ao desempenho nas vendas.",
+  "fatos": [
+   "As comissões de afiliados no Mercado Livre cairão até 50% a partir de 11 de janeiro de 2027.",
+   "Moderadores de moda, beleza e esportes serão os mais impactados, com comissões reduzidas de 16% para 8%.",
+   "Com uma venda de R$ 200, o afiliado ganhará até R$ 16 em vez de R$ 32.",
+   "Haverá uma nova opção de atribuição das vendas em até sete dias, mas com comissões menores.",
+   "A alteração responde à necessidade de reduzir despesas operacionais e se adapta à nova legislação tributária."
+  ],
+  "explicacao": [
+   "As novas comissões são uma resposta do Mercado Livre às mudanças tributárias e à crescente concorrência no e-commerce.",
+   "Comissões mais baixas podem significar menos receita para influenciadores e afiliados, que devem se adaptar rapidamente.",
+   "A nova janela de 7 dias pode ser vantajosa, mas exige vendas adicionais consideráveis para gerar lucro, o que complicará a gestão dos afiliados.",
+   "Empresários devem rever suas estratégias de marketing digital para se manterem competitivos e aumentar suas vendas."
+  ],
+  "materia": "O Mercado Livre (MELI34) vai reduzir as comissÃµes pagas aos participantes do Programa de Afiliados e Criadores no Brasil a partir de 11 de janeiro de 2027. A mudanÃ§a estabelece novos limites de remuneraÃ§Ã£o pela indicaÃ§Ã£o de produtos, com cortes de atÃ© 50% em determinadas categorias, e introduz uma modalidade que amplia para sete dias o prazo de atribuiÃ§Ã£o das vendas. Os segmentos de moda, beleza e esportes serÃ£o os mais afetados pela revisÃ£o da polÃ­tica comercial. Nessas categorias, a comissÃ£o mÃ¡xima financiada pelo Mercado Livre nas vendas diretas cairÃ¡ de 16% para 8%. Na prÃ¡tica, a indicaÃ§Ã£o de um produto de R$ 200, que atualmente pode render R$ 32 ao afiliado, passarÃ¡ a gerar atÃ© R$ 16, desconsiderando eventuais bonificaÃ§Ãµes adicionais. A decisÃ£o deverÃ¡ afetar influenciadores digitais, produtores de conteÃºdo, administradores de comunidades de ofertas e empreendedores que utilizam o marketing de afiliados como fonte de renda. Para o Mercado Livre, a reduÃ§Ã£o representa uma oportunidade de diminuir despesas comerciais e preservar margens operacionais diante das mudanÃ§as tributÃ¡rias e da concorrÃªncia no comÃ©rcio eletrÃ´nico brasileiro. AlÃ©m dos cortes nas categorias de moda, beleza e esportes, a empresa reduzirÃ¡ de 12% para 8% o teto das comissÃµes diretas nos segmentos de casa, bebÃªs e brinquedos. A diminuiÃ§Ã£o corresponde a uma reduÃ§Ã£o de aproximadamente 33,3% na remuneraÃ§Ã£o mÃ¡xima desses produtos. Na categoria de tecnologia, o limite permanecerÃ¡ em 5% para os afiliados que utilizarem a janela tradicional de atribuiÃ§Ã£o de 24 horas. A principal novidade serÃ¡ a possibilidade de escolher um prazo de atribuiÃ§Ã£o de sete dias. Nessa modalidade, as comissÃµes mÃ¡ximas serÃ£o de 6% para moda, beleza, esportes, casa, bebÃªs e brinquedos, enquanto os produtos de tecnologia terÃ£o teto de 3%. Os percentuais representam os limites da remuneraÃ§Ã£o financiada diretamente pela plataforma. Os valores efetivamente recebidos poderÃ£o variar conforme a categoria, o produto, a modalidade da venda e a existÃªncia de campanhas promocionais adicionais. A janela de atribuiÃ§Ã£o determina o intervalo entre o momento em que o consumidor acessa um link de afiliado e a realizaÃ§Ã£o de uma compra elegÃ­vel para pagamento de comissÃ£o. Atualmente, o programa utiliza como padrÃ£o um perÃ­odo de 24 horas. A partir de janeiro, os participantes poderÃ£o optar por uma janela de sete dias, aumentando a possibilidade de monetizar compras realizadas posteriormente, embora recebam percentuais menores sobre cada transaÃ§Ã£o. Segundo as condiÃ§Ãµes divulgadas, os afiliados poderÃ£o experimentar a modalidade de sete dias durante trÃªs meses, com possibilidade de retornar ao sistema anterior nesse intervalo. Encerrado o perÃ­odo de teste, as mudanÃ§as de modalidade ficarÃ£o limitadas a uma vez a cada seis meses. A ampliaÃ§Ã£o do prazo poderÃ¡ beneficiar criadores de conteÃºdo que trabalham com produtos cuja decisÃ£o de compra exige mais tempo, especialmente em canais que publicam anÃ¡lises, comparaÃ§Ãµes e recomendaÃ§Ãµes de produtos. A escolha entre as duas modalidades dependerÃ¡ do comportamento de compra do pÃºblico de cada afiliado. Nas categorias em que a comissÃ£o mÃ¡xima serÃ¡ de 8% em 24 horas e de 6% em sete dias, o prazo ampliado somente proporcionarÃ¡ ganhos superiores se o volume adicional de vendas realizadas apÃ³s o primeiro dia ultrapassar um terÃ§o das vendas registradas nas primeiras 24 horas. Um afiliado que gerar R$ 3 mil em vendas diretas elegÃ­veis durante o primeiro dia, por exemplo, poderÃ¡ receber atÃ© R$ 240 na modalidade tradicional. Para superar esse rendimento com a comissÃ£o de 6%, precisarÃ¡ alcanÃ§ar mais de R$ 4 mil em vendas elegÃ­veis ao longo dos sete dias. Na categoria de tecnologia, a exigÃªncia serÃ¡ maior. Como os percentuais mÃ¡ximos serÃ£o de 5% e 3%, respectivamente, o volume adicional de vendas entre o segundo e o sÃ©timo dia precisarÃ¡ superar 66,7% das vendas realizadas nas pri",
+  "numeros": [
+   {
+    "valor": "5%",
+    "rotulo": "alíquota geral da CIDE-Digital"
+   },
+   {
+    "valor": "50%",
+    "rotulo": "redução máxima das comissões"
+   }
+  ],
+  "fonte": "Gazeta Mercantil",
+  "categoria": "Concorrência",
+  "publico": [
+   "Empresários",
+   "Prestadores de serviço",
+   "Profissionais liberais"
+  ],
+  "dor": "perda de receitas em tempo de mudança",
+  "angulo": "A mudança do Mercado Livre pressiona para um marketing mais eficaz, exigindo um planejamento e gestão de redes sociais eficientes.",
+  "gancho": "*Comissões reduzidas*, o que isso significa para você?",
+  "ideias": [
+   "Entenda a nova comissão do Mercado Livre",
+   "Seus ganhos como afiliado vão mudar!",
+   "Como se preparar para as novas taxas do Mercado Livre?"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "loja",
+  "potencial": 3,
+  "status": "nova",
+  "coletadoEm": "2026-12-26T16:51:44-03:00",
+  "url": "https://gazetamercantil.com/mercado-livre-afiliados-novas-comissoes-2027",
+  "publicadoEm": "2026-12-26T14:11:03-03:00",
+  "data": "2026-12-26",
+  "id": "2026-12-26-vpr-08"
+ },
+ {
+  "segmento": "vpr",
+  "titulo": "Como a nova lei tributária pode afetar seu negócio",
+  "resumo": "Espanha anunciou a duplicação da redução do rendimento tributável para pequenos negócios em 2026. Entenda a importância dessa medida para baratear custos e estimular vendas.",
+  "fatos": [
+   "Em 2026, a redução do rendimento tributável em Espanha passou de 5% para 10%.",
+   "A medida foi ratificada pela câmara baixa do Parlamento espanhol em 22 de dezembro.",
+   "Ela se aplica a pequenos bares, restaurantes e alojamentos que optam pelo regime de módulos.",
+   "Os limites de rendimentos para permanecer no regime simplificado foram mantidos em 250.000 euros.",
+   "Os operadores do setor devem considerar os impactos fiscais antes do prazo de 31 de dezembro."
+  ],
+  "explicacao": [
+   "A aprovação da nova medida visa oferecer maior alívio tributário a pequenos empresários do setor da hotelaria e restauração.",
+   "Com a duplicação da redução, muitos empreendedores poderão planejar melhor seus impostos e custos.",
+   "Isso pode incentivar a permanência no regime simplificado, evitando a migração para uma tributação mais complexa.",
+   "Como consequência, há uma expectativa de melhoria nas margens de lucro e operação desses pequenos negócios."
+  ],
+  "materia": "Espanha duplica para 10% a redução do rendimento tributável em 2026 no regime de módulos Registe-se gratuitamente e consulte os seus favoritos no seu perfil sempre que quiser. A câmara baixa do Parlamento espanhol ratificou um pacote fiscal que concede maior alívio a pequenos bares, restaurantes e alojamentos no ano fiscal de 2026 e mantém, em 2027, o acesso mais alargado ao regime simplificado de tributação das pequenas empresas em Espanha. Na terça-feira, 22 de dezembro, a Deputação Permanente do Congresso dos Deputados validou o Real Decreto-Lei 43/2026, uma medida aprovada pelo Governo em 24 de novembro e publicada em 25 de novembro. A resolução que confirma essa decisão foi publicada no Boletim Oficial do Estado espanhol na quinta-feira, 24 de dezembro. Para os operadores do setor da hotelaria e restauração que pagam imposto sobre o rendimento das pessoas singulares através do sistema de estimativa objetiva espanhol, conhecido como módulos, a principal alteração é o aumento de 5% para 10% da redução geral do rendimento líquido tributável em 2026. Trata-se de um aumento de cinco pontos percentuais, aplicável ao cálculo do pagamento por conta do quarto trimestre de 2026. A medida abrange os operadores independentes de restaurantes e alojamentos que recorrem ao sistema de módulos, um regime amplamente utilizado pelas pequenas empresas, uma vez que calcula o rendimento tributável com base em indicadores padronizados, em vez de recorrer à contabilidade integral de lucros e perdas. O apoio destina-se a empresas como pequenos restaurantes, cafetarias, cafés, bares, hostels e hotéis de categoria inferior que cumpram os limites legais do regime. Ao abrigo das regras previstas nas ordens fiscais para 2026 e 2027, os limites de pessoal para várias atividades do setor da hotelaria e restauração continuam a ser uma condição importante de acesso. Os restaurantes de uma e duas estrelas podem ter até 10 trabalhadores. As cafetarias, os cafés e os bares podem ter até oito. Os hotéis e motéis de uma e duas estrelas podem ter até 10. Os hostels e as pensões podem ter até oito. De acordo com as regras do ministério, a contagem inclui trabalhadores assalariados e não assalariados. A validação parlamentar prolonga também até 2027 os limites mais elevados que permitem às pequenas empresas manter-se no regime de módulos. O limite geral de rendimentos mantém-se em 250 000 euros, em vez de regressar aos 150 000 euros. O limite das operações que têm de ser faturadas a outras empresas ou profissionais mantém-se em 125 000 euros, em vez de 75 000 euros. O limite das compras de bens e serviços também se mantém em 250 000 euros, em vez de 150 000 euros. Estes limites são importantes porque o regresso aos limites gerais mais baixos teria levado muitas pequenas empresas a sair do regime simplificado e a passar para a tributação com base na contabilidade direta. Ao manter os limites mais elevados por mais um ano, o decreto dá maior previsibilidade às pequenas empresas do setor da hotelaria e restauração no planeamento de 2027. O pacote inclui também uma medida para os pequenos empresários tributados pelo regime simplificado de estimativa direta, em vez de pelo sistema de módulos. Em 2026, a dedução para provisões e despesas de difícil justificação aumenta cinco pontos percentuais, com um limite anual de 3 000 euros. O alívio abrange, assim, mais do que as empresas que continuam no regime de estimativa objetiva. Outra disposição entra em vigor em 2027 para determinados contribuintes independentes sujeitos ao regime de estimativa direta. Nas atividades elegíveis, a taxa do pagamento por conta baixa de 20% para 19%. Segundo a medida, a taxa reduzida aplica-se às atividades que cumpram as condições legais, incluindo um volume de negócios anual inferior a 250 000 euros durante o período de referência relevante. O calendário é importante para os contribuintes, uma vez que o final do ano coincide também com um prazo administrativo fundamental. O período extraord",
+  "numeros": [
+   {
+    "valor": "10",
+    "rotulo": "percentagem de redução do rendimento tributável"
+   }
+  ],
+  "fonte": "Vinetur",
+  "categoria": "Leis e economia",
+  "publico": [
+   "Indústria",
+   "Restaurantes"
+  ],
+  "dor": "Temor de altos impostos e pressão financeira",
+  "angulo": "Saiba como essa alteração fiscal pode ajudar seu planejamento financeiro e manter sua empresa competitiva no mercado.",
+  "gancho": "Aumente sua margem com a *nova lei tributária*",
+  "ideias": [
+   "O que muda com a nova tributação?",
+   "5 dicas para se adaptar ao novo regime fiscal",
+   "Como planejar suas finanças para 2026?"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "calendario",
+  "potencial": 3,
+  "status": "nova",
+  "coletadoEm": "2026-12-26T16:51:44-03:00",
+  "url": "https://www.vinetur.com/pt/20261226114085/spain-doubles-the-2026-taxable-income-reduction-to-10-under-its-simplified-regime.html",
+  "publicadoEm": "2026-12-26T10:15:10-03:00",
+  "data": "2026-12-26",
+  "id": "2026-12-26-vpr-07"
+ },
+ {
+  "segmento": "vpr",
+  "titulo": "Mudanças na liderança impactam o varejo e o consumo",
+  "resumo": "A Cia. Müller de Bebidas, entre outras grandes empresas, está passando por mudanças em suas lideranças. Estas movimentações refletem a necessidade de adaptação às exigências do mercado.",
+  "fatos": [
+   "A Cia. Müller de Bebidas nomeou Rafael Zanoni Gonçalves como novo CEO.",
+   "Zanoni tem 28 anos de experiência no setor de bebidas e já atuou em empresas como AB InBev.",
+   "A Arteris confirmou Gabriel López como novo diretor-presidente, cargo que assume em janeiro de 2027.",
+   "A Mars anunciou mudanças na sua estrutura de Marketing no Brasil com dois novos executivos.",
+   "Thiago Alves dos Santos foi nomeado como novo diretor comercial da Chep, responsável por estratégia de crescimento."
+  ],
+  "explicacao": [
+   "As trocas de liderança ocorrem em um período de intensas transformações no varejo e no consumo.",
+   "Empresas estão buscando profissionais com experiência em mudanças e crescimento sustentável.",
+   "Essas mudanças refletem uma adaptação às novas necessidades e desafios do mercado.",
+   "Executivos com trajetória consolidada são escolhidos para liderar estratégias de transformação.",
+   "A movimentação nas lideranças é um sinal claro da necessidade de inovação e adaptação nos negócios."
+  ],
+  "materia": "A Mercado&Consumo traz, semanalmente, as principais movimentações registradas no corpo diretivo de empresas relacionadas ao varejo e ao consumo no Brasil. Nesta semana, Cia. Müller de Bebidas anunciou novo CEO; Arteris confirmou novo diretor-presidente; e a Mars apresentou novo diretor de Marketing. Confira, a seguir, as principais mudanças anunciadas por grandes empresas nesta semana: Cia. Müller de Bebidas A Cia. Müller de Bebidas, fabricante da Cachaça 51, nomeou Rafael Zanoni Gonçalves como novo CEO. Engenheiro formado pela Escola Politécnica da Universidade de São Paulo (USP) e com MBA pela Universidade de Chicago, o executivo acumula 28 anos de experiência internacional nos setores de bebidas e alimentos. Ao longo de quase uma década na AB InBev, Zanoni ocupou diferentes posições de liderança, entre elas a de CFO da Labatt, uma das maiores cervejarias do Canadá, e vice-presidente global de FP&A e Procurement. Nesse período, conduziu projetos de transformação e integração em larga escala. O executivo também liderou processos de transformação na Al Foah, maior produtora de tâmaras do mundo, e na Americana Food, uma das maiores empresas regionais de alimentação do Oriente Médio e Norte da África. Além da trajetória corporativa, é autor do livro Combatendo Reinos da Mediocridade, sobre transformação organizacional. Arteris A Arteris anunciou Gabriel López como novo diretor-presidente, cargo que ele assume em janeiro de 2027. O executivo reúne experiência internacional nos setores de infraestrutura, concessões rodoviárias e aeroportuárias e transmissão de energia. Desde 2021, López atuava como CEO da Quantum Participações, à frente de operações e investimentos no setor de transmissão de energia elétrica. Antes disso, acumulou mais de sete anos de trajetória na própria Arteris, onde ocupou os cargos de diretor de Controladoria Financeira e, posteriormente, diretor Financeiro e de Relações com Investidores (CFO). O executivo também exerceu funções de liderança financeira na Abertis Airports, com atuação em diferentes mercados internacionais. López sucede Fabio Russo Corrêa, que deixa a presidência da companhia em 31 de dezembro de 2026. Durante sua gestão, Corrêa esteve à frente da Arteris em um período de desafios e transformações, contribuindo para avanços estratégicos e conquistas da companhia. Mars Cia. Müller de Bebidas tem novo CEO; confira outras mudanças A Mars anunciou duas mudanças em sua estrutura de Marketing no Brasil. Ricardo Marinho assume a diretoria de Marketing da Mars Pet Nutrition, enquanto Ana Kachel chega à companhia como gerente de Marketing de Pedigree. Ambos iniciaram nas novas posições em dezembro. Com 16 anos de trajetória na Mars, Marinho começou a carreira na empresa como estagiário e acumulou experiência nas áreas de Connected Commerce, marketing e liderança. Antes da promoção, esteve à frente do portfólio de Pedigree e da área de Consumer & Market Insights, conduzindo iniciativas relacionadas ao posicionamento e à atuação da marca no mercado brasileiro. Na nova função, Marinho passa a integrar o time de liderança da operação brasileira, com reporte direto ao General Manager. Ele será responsável pela estratégia de Marketing das marcas Pedigree, Whiskas, Optimum, Dreamies, Sheba, Kitekat e Champ no país. O executivo sucede Ignacio Inda, que, após três anos à frente da equipe brasileira, assume a diretoria de Marketing da Mars Pet Nutrition no México. Ana chega à Mars com experiência em marketing, gestão de marcas, inovação e trade marketing. Ao longo da carreira, passou por empresas como General Mills, Ferrero e Kraft Foods. Antes de ingressar na companhia, ocupava o cargo de gerente de Marketing na Boehringer Ingelheim. Chep A Chep anunciou Thiago Alves dos Santos como novo diretor comercial da operação brasileira. O executivo assume o cargo com a responsabilidade de liderar a estratégia comercial da companhia no país, com foco no crescimento sustentável e no desenvolvimento de novas oportunidades",
+  "numeros": [],
+  "fonte": "Mercado & Consumo",
+  "categoria": "Concorrência",
+  "publico": [
+   "Empresários",
+   "Comércio local",
+   "Prestadores de serviço"
+  ],
+  "dor": "medo de ficar para trás frente à concorrência",
+  "angulo": "Mudanças nos líderes das empresas mostram que o mercado exige adaptação constante, levando empresários a considerar serviços de marketing eficazes.",
+  "gancho": "Entenda como *mudanças na liderança* impactam seu negócio",
+  "ideias": [
+   "A importância de lideranças fortes no varejo",
+   "Como mudanças estratégicas influenciam empresas",
+   "A nova era de marketing e consumo no Brasil"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "calendario",
+  "potencial": 4,
+  "status": "nova",
+  "coletadoEm": "2026-12-26T16:51:44-03:00",
+  "url": "https://mercadoeconsumo.com.br/26/12/2026/gestao/cia-muller-de-bebidas-tem-novo-ceo-confira-outras-mudancas/",
+  "publicadoEm": "2026-12-26T07:00:43-03:00",
+  "data": "2026-12-26",
+  "id": "2026-12-26-vpr-06"
+ },
+ {
+  "segmento": "vpr",
+  "titulo": "Vendas online crescem 23,5% no Natal 2026",
+  "resumo": "O comércio eletrônico brasileiro faturou R$ 8,96 bilhões na última semana antes do Natal, com um crescimento de 23,5% em relação a 2025, destacando a importância de estratégias digitais para os empresários.",
+  "fatos": [
+   "O comércio eletrônico faturou R$ 8,96 bilhões entre 17 e 23 de dezembro de 2026.",
+   "Esse valor representa um aumento de 23,5% em comparação a 2025, quando o total foi de R$ 7,25 bilhões.",
+   "A quantidade de itens pedidos pelos consumidores subiu 23,2%, totalizando 64,5 milhões de itens.",
+   "O valor médio por item permaneceu estável em R$ 138,91.",
+   "O Sudeste concentrou 61,3% das vendas, com R$ 5,49 bilhões.",
+   "A categoria de ar-condicionado e ventilação cresceu 110,2%, totalizando R$ 558 milhões."
+  ],
+  "explicacao": [
+   "O crescimento das vendas online indica uma mudança no comportamento do consumidor que busca conveniência e variedade.",
+   "As categorias que mais se destacaram refletem as necessidades e preferências sazonais, como o calor intenso no Maranhão.",
+   "Os dados revelam a importância de as empresas investirem em estratégias digitais para acompanhar essa demanda crescente."
+  ],
+  "materia": "Comércio eletrônico teve alta de 23,5% na semana antes do Natal. Foto: Fernando Frazão/Agência Brasil O comércio eletrônico brasileiro faturou R$ 8,96 bilhões na semana de 17 a 23 de dezembro, a última antes do Natal. O valor é 23,5% maior que o registrado no mesmo período de 2025, quando as vendas online somaram R$ 7,25 bilhões. Os dados são da Confi/Neotrust, em parceria com a E-Commerce Brasil, e foram divulgados pela Forbes Brasil. O levantamento usa transações reais de mais de 7 mil lojas parceiras, somadas a estimativas de mercado, até as 23h59 do dia 23. A véspera de Natal ficou de fora porque ainda estava em andamento quando os números foram fechados. O crescimento veio da quantidade, e não de preços mais altos. Os consumidores colocaram 64,5 milhões de itens nos carrinhos, alta de 23,2%, enquanto o valor médio por item ficou praticamente igual, em R$ 138,91. No acumulado de 1º a 23 de dezembro, o faturamento chegou a R$ 33,39 bilhões, alta de 15,9%. O dia mais forte do mês até agora foi 12 de dezembro, com R$ 1,84 bilhão em vendas. Na última semana, a quinta-feira (17) liderou, com R$ 1,48 bilhão, seguida pela segunda-feira (21), com R$ 1,42 bilhão. Os eletrodomésticos assumiram a liderança, com R$ 673 milhões, alta de 20,1%, e passaram as roupas, que caíram 3,4% e somaram R$ 657 milhões. O grande destaque foi a categoria de ar-condicionado e ventilação, que mais que dobrou: subiu 110,2% e chegou a R$ 558 milhões, puxada por ventiladores e aparelhos de ar-condicionado. Beleza e perfumaria também cresceram forte, com alta de 62,5% e R$ 466 milhões. Já as canetas para emagrecimento venderam mais unidades, mas faturaram menos, porque o preço médio caiu cerca de 31%. As cinco regiões do país tiveram alta acima de 20% no faturamento. O Sudeste concentrou 61,3% das vendas, com R$ 5,49 bilhões. A região Norte foi a que mais acelerou, com faturamento 24,6% maior e volume de itens 63,5% maior. O levantamento não detalhou os números do Nordeste. Embora o estudo não traga dados por estado, os itens que mais cresceram dizem muito sobre o consumidor maranhense. Com o calor forte e os alertas de temperatura alta emitidos para o Maranhão neste fim de ano, ventiladores e aparelhos de ar-condicionado estão entre os produtos mais procurados também em São Luís e no interior. As compras pela internet também ganham espaço em cidades do interior maranhense onde as lojas físicas têm menos variedade, já que as grandes plataformas entregam em boa parte dos 217 municípios. Para o comércio local, o recado é a necessidade de investir em vendas por aplicativo e redes sociais para não perder clientes. Outro ponto que chama a atenção no levantamento é a alta de beleza e perfumaria, um dos presentes mais comuns no Natal maranhense, assim como a força dos eletrodomésticos, que muitas famílias deixam para comprar no fim do ano, com o dinheiro do 13º salário. A dica para quem compra online é conferir a reputação da loja, desconfiar de preços muito abaixo do mercado e guardar comprovantes, porque o Código de Defesa do Consumidor garante sete dias para desistir de compras feitas pela internet. O CachorrãoTv acompanha o balanço final das vendas de fim de ano.",
+  "numeros": [
+   {
+    "valor": "23,5%",
+    "rotulo": "crescimento nas vendas online"
+   },
+   {
+    "valor": "8,96 bilhões",
+    "rotulo": "faturamento total"
+   },
+   {
+    "valor": "64,5 milhões",
+    "rotulo": "itens vendidos"
+   }
+  ],
+  "fonte": "www.cachorraotv.com.br",
+  "categoria": "Varejo",
+  "publico": [
+   "Empresários",
+   "Comércio local"
+  ],
+  "dor": "Perda de clientes se não investir em vendas online",
+  "angulo": "As vendas digitais estão em ascensão e os empresários precisam se adaptar rapidamente para evitar perdas no mercado.",
+  "gancho": "Natal 2026: *oportunidade de crescimento*",
+  "ideias": [
+   "Por que você precisa investir em e-commerce?",
+   "O impacto do digital nas vendas de fim de ano",
+   "Como otimizar suas vendas online"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels"
+  ],
+  "cena": "calendario",
+  "potencial": 5,
+  "status": "nova",
+  "coletadoEm": "2026-12-26T16:51:44-03:00",
+  "url": "https://www.cachorraotv.com.br/post/natal-2026-vendas-online-sobem-23-5-e-chegam-a-r-8-96-bilh%C3%B5es-na-semana-antes-da-festa",
+  "publicadoEm": "2026-12-26T16:36:00-03:00",
+  "data": "2026-12-26",
+  "id": "2026-12-26-vpr-05"
+ },
+ {
+  "segmento": "vpr",
   "titulo": "Ford e a eletrificação: o que esperar até 2027",
   "resumo": "A Ford planeja lançar novos modelos e versões até 2027, incluindo novidades eletrificadas. O impacto no mercado automotivo é significativo, principalmente em termos de competitividade.",
   "fatos": [
@@ -244,6 +645,239 @@
   "publicadoEm": "2026-12-25T14:19:14-03:00",
   "data": "2026-12-25",
   "id": "2026-12-26-vpr-01"
+ },
+ {
+  "segmento": "trader",
+  "titulo": "Calor extremo: um desafio aos trabalhadores brasileiros",
+  "resumo": "Trabalhar sob altas temperaturas tem se mostrado cada vez mais difícil para milhões de brasileiros, impactando a saúde e a renda. A prevenção é essencial para lidar com as consequências.",
+  "fatos": [
+   "Temperaturas acima de 40°C já são comuns em várias regiões do Brasil, como Teresina e Rio de Janeiro.",
+   "Em situações extremas, pausas de 4 a 7 horas são necessárias para recuperação dos trabalhadores.",
+   "Estudo aponta uma perda de renda potencial de R$ 100 bilhões em 2024 devido à redução da produtividade causada pelo calor.",
+   "34% das perdas de produtividade afetaram a construção civil; 28% a agricultura.",
+   "Trabalhadores com salário fixo podem ver ajustes em suas contratações ou salários devido às perdas relacionadas ao calor."
+  ],
+  "explicacao": [
+   "O aumento das temperaturas é um resultado das mudanças climáticas e do fenômeno El Niño, impactando diretamente os trabalhadores brasileiros.",
+   "Na prática, muitos trabalhadores têm que abrir mão de pausas e estão sujeitos a condições que afetam sua saúde e produtividade.",
+   "Trabalhadores autônomos e profissionais liberais sentem isso diretamente em seus rendimentos, com a necessidade de ajustar suas jornadas de trabalho."
+  ],
+  "materia": "Gostaria de receber as principais notÃ­cias do Brasil e do mundo? Gostaria de receber as principais notÃ­cias do Brasil e do mundo? Acesse seus artigos salvos em Minha Folha , sua Ã¡rea personalizada Acesse os artigos do assunto seguido na Minha Folha , sua Ã¡rea personalizada Gostaria de receber as principais notÃ­cias do Brasil e do mundo? VocÃª tem 7 acessos por dia para dar de presente. Qualquer pessoa que nÃ£o Ã© assinante poderÃ¡ ler. Assinantes podem liberar 7 acessos por dia para conteÃºdos da Folha. Elineuza Gomes Ferreira, 40, trabalha como mototaxista em Manacapuru, no Amazonas . Todos os dias, Ã s 7h, sai Ã s ruas da cidade em busca de passageiros. Roda atÃ© as 13h, faz um intervalo para almoÃ§o e descanso e retoma as atividades das 16h atÃ© as 19h. Nos dias de calor, precisa lidar com o desconforto de usar calÃ§a jeans, camisa de manga longa, luvas, mÃ¡scara, capacete e o colete da profissÃ£o. Ã justamente quando as temperaturas sobem, segundo Ferreira, que a procura por corridas aumenta. Nessas horas, ela diz que abre mÃ£o da pausa para nÃ£o perder dinheiro. \"Continuo direto, porque senÃ£o nÃ£o vou bater a meta diÃ¡ria\", conta. Ferreira Ã© uma das milhares de pessoas que trabalham nas ruas e precisam lidar com as consequÃªncias das altas temperaturas sobre a saÃºde e a renda . Mesmo antes da chegada do verÃ£o, municÃ­pios brasileiros jÃ¡ registravam temperaturas acima dos 40Â°C, como Teresina , no PiauÃ­. No Rio de Janeiro , a sensaÃ§Ã£o tÃ©rmica chegou aos 46Â°C em dezembro. O verÃ£o comeÃ§ou oficialmente em 21 de dezembro, em meio Ã fase de maior intensidade do fenÃ´meno climÃ¡tico El NiÃ±o . O Instituto Nacional de Meteorologia (Inmet) prevÃª temperaturas acima da mÃ©dia em grande parte do paÃ­s nos prÃ³ximos meses. Trabalhar sob o calor, entretanto, tem se tornado mais difÃ­cil. Um estudo da Fundacentro, divulgado em novembro deste ano, analisou dados meteorolÃ³gicos de 22 cidades brasileiras entre 1971 e 2024 e identificou um aumento no tempo de descanso necessÃ¡rio para a recuperaÃ§Ã£o de trabalhadores expostos ao calor. Em situaÃ§Ãµes de temperaturas extremas, os pesquisadores identificaram condiÃ§Ãµes que exigiriam a suspensÃ£o das atividades por quatro a sete horas consecutivas. Em capitais como Manaus , Palmas e Teresina, essas pausas podem corresponder a mais de 70% da jornada diurna, dependendo da intensidade do esforÃ§o fÃ­sico. A necessidade de interromper ou adaptar as atividades diante do aumento das temperaturas traz desafios que vÃ£o alÃ©m da saÃºde ocupacional, com possÃ­veis consequÃªncias para a produtividade, a renda dos trabalhadores e os custos das empresas. No Rio de Janeiro, o calor tambÃ©m significa mais trabalho para JosÃ© Tadeu, de 43 anos, gari da Companhia Municipal de Limpeza Urbana hÃ¡ 16 anos. Com as praias cheias, aumenta a quantidade de lixo deixada pelos banhistas. Tadeu conta que jÃ¡ trabalhou sob sensaÃ§Ã£o tÃ©rmica superior a 40Â°C e percebe um aumento das temperaturas nos Ãºltimos anos. Apesar disso, afirma que consegue manter a produtividade fazendo pequenas pausas durante o expediente. \"A gente consegue, Ã s vezes, parar um pouco na sombra. Mas o trabalho tem que acontecer, mesmo no calor\", diz. Receba no seu email o que de mais importante acontece na economia; aberta para nÃ£o assinantes. JÃ¡ para o jardineiro Everton Martins da Silva, de 26 anos, o calor interfere diretamente no rendimento da equipe. Servidor pÃºblico em PetrÃ³polis, na regiÃ£o serrana, ele mora em Mesquita, na Baixada Fluminense, que tambÃ©m enfrenta altas temperaturas. Segundo Silva, mesmo em PetrÃ³polis, onde as temperaturas sÃ£o geralmente mais amenas, os termÃ´metros chegam aos 35Â°C ou 36Â°C nos dias mais quentes. Para lidar com o calor, os trabalhadores fazem pausas por iniciativa prÃ³pria, alÃ©m do horÃ¡rio destinado ao almoÃ§o. \"Em dias de calor, nossa produtividade cai muito. Ficamos mais cansados, tem pessoas que tÃªm problema de pressÃ£o\", relata. \"Trabalho lÃ¡ hÃ¡ quatro anos e, a cada an",
+  "numeros": [
+   {
+    "valor": "0,8%",
+    "rotulo": "do PIB brasileiro em perdas por calor"
+   },
+   {
+    "valor": "R$ 100 bilhões",
+    "rotulo": "perda de renda em 2024"
+   }
+  ],
+  "fonte": "Folha Mercado",
+  "categoria": "Custo de vida",
+  "publico": [
+   "CLT",
+   "Profissionais liberais",
+   "Autônomos"
+  ],
+  "dor": "perda de rendimento e aumento de despesas",
+  "angulo": "Aprender sobre o mercado financeiro pode ajudar a gerar renda sem depender apenas do trabalho exposto às intempéries.",
+  "gancho": "Saiba como o calor extrema *afeta seu bolso*",
+  "ideias": [
+   "Como o calor impacta sua renda?",
+   "Trabalhando sob altas temperaturas?",
+   "O que o calor extremo significa para seu bolso?"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "funil",
+  "potencial": 3,
+  "status": "nova",
+  "coletadoEm": "2026-12-26T16:51:44-03:00",
+  "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/como-o-calor-extremo-afeta-a-saude-dos-trabalhadores-e-a-economia-brasileira.shtml",
+  "publicadoEm": "2026-12-26T10:09:00-03:00",
+  "data": "2026-12-26",
+  "id": "2026-12-26-trader-08"
+ },
+ {
+  "segmento": "trader",
+  "titulo": "Mudança na jornada de trabalho e seus impactos",
+  "resumo": "A Pague Menos adota nova jornada 5x2 com superfolga e short friday, promovendo qualidade de vida. Essa mudança pode ser um reflexo das novas dinâmicas trabalhistas necessárias para o varejo.",
+  "fatos": [
+   "A Pague Menos implementou a jornada 5x2, reduzindo a escala anterior de 6x1.",
+   "A nova jornada inclui três dias consecutivos de descanso a cada seis semanas, chamada de superfolga.",
+   "Foi instaurada também a short friday, com expediente mais curto nas sextas-feiras.",
+   "Estas mudanças têm como objetivo melhorar a qualidade de vida dos funcionários e reduzir o turnover.",
+   "Segundo o CEO Jonas Marques, a rotatividade de funcionários já está em 32%, abaixo da média do Brasil."
+  ],
+  "explicacao": [
+   "A empresa usou tecnologia para estruturar a nova jornada, garantindo a produtividade sem precisar de contratações extras.",
+   "A redução da jornada pode criar mais flexibilidade para os trabalhadores, permitindo mais equilíbrio entre vida profissional e pessoal.",
+   "Além disso, a diminuição do turnover e do absenteísmo são consequências diretas dessa nova configuração de trabalho, fundamentais para o sucesso no varejo."
+  ],
+  "materia": "Gostaria de receber as principais notÃ­cias do Brasil e do mundo? Gostaria de receber as principais notÃ­cias do Brasil e do mundo? Acesse seus artigos salvos em Minha Folha , sua Ã¡rea personalizada Acesse os artigos do assunto seguido na Minha Folha , sua Ã¡rea personalizada Gostaria de receber as principais notÃ­cias do Brasil e do mundo? Editado por StÃ©fanie Rigamonti, espaÃ§o cobre os bastidores da economia e de negÃ³cios. Com Luana FranzÃ£o. VocÃª tem 7 acessos por dia para dar de presente. Qualquer pessoa que nÃ£o Ã© assinante poderÃ¡ ler. Assinantes podem liberar 7 acessos por dia para conteÃºdos da Folha. Receba no seu email as informaÃ§Ãµes exclusivas da coluna Painel S.A. ApÃ³s usar tecnologia para implementar a jornada 5x2 sem necessidade de contrataÃ§Ãµes extraordinÃ¡rias , a Pague Menos ampliou a medida ao adotar o que chama de superfolga, que sÃ£o trÃªs dias consecutivos de descanso âsempre aos sÃ¡bados, domingos e segundas-feirasâ a cada seis semanas. AlÃ©m disso, a empresa implementou a short friday , horÃ¡rio mais curto Ã s sextas-feiras, na sede da companhia em Fortaleza (CE). Em entrevista ao Painel S.A., o CEO da rede de farmÃ¡cias, Jonas Marques , elogiou os efeitos do fim da escala 6x1 na qualidade de vida dos funcionÃ¡rios e na empresa. Segundo o executivo, a medida tem potencial de reduzir ainda mais o turnover (rotatividade no quadro de funcionÃ¡rios) da companhia e o absenteÃ­smo, frequÃªncia de ausÃªncias no trabalho âproblemas que afetam o varejo como um todo. Marques tambÃ©m falou sobre o mercado de canetas emagrecedoras e as expectativas para o prÃ³ximo ano em meio a um cenÃ¡rio macroeconÃ´mico desafiador, de juros elevados. Quais as perspectivas da Pague Menos para 2027 com a manutenÃ§Ã£o dos juros em patamar elevado? Ã um cenÃ¡rio mais desafiador, porque contÃ¡vamos com a reduÃ§Ã£o na taxa. Mas, mesmo com essa estabilidade, temos que continuar honrando com o compromisso que temos de reduzir nossa alavancagem. Quando eu cheguei na empresa, hÃ¡ trÃªs anos, a relaÃ§Ã£o dÃ­vida lÃ­quida/Ebitda [lucro operacional] era 3,9 vezes. Neste ano estamos fechando em pouco abaixo de 1,8. Agora estamos revendo o nosso modelo. NÃ£o damos guidance [previsÃ£o], mas estamos fechando o orÃ§amento e entendendo o balanÃ§o para abertura de lojas. Porque parar de abrir loja nÃ£o dÃ¡, isso nÃ£o estÃ¡ no nosso dicionÃ¡rio. A rede deve reduzir o ritmo de novas unidades em relaÃ§Ã£o ao previsto inicialmente? Estamos analisando se, em uma perspectiva de manutenÃ§Ã£o de juros, vamos manter o cenÃ¡rio anterior ou reduzir um pouco o nÃºmero de lojas [abertas]. A nova escala 5x2 adiciona mais desafios para o prÃ³ximo ano? NÃ³s implementamos a 5x2 com maestria, porque usamos tecnologia para fazer a escala e rever algumas coisas. Por exemplo, tem loja que estÃ¡ aberta atÃ© 23h, mas que se fechasse Ã s 22h nÃ£o haveria tanto impacto para o consumidor, embora tenha impacto em custo para a empresa. Usando a inteligÃªncia artificial , garantimos a implementaÃ§Ã£o da 5x2 mantendo o salÃ¡rio original e ainda criamos a superfolga. Como vocÃªs fizeram isso? Criamos seis times de rodÃ­zio, tanto nas lojas como nos centros de distribuiÃ§Ã£o, e a cada seis semanas um desses times tem uma superfolga, ou seja, trÃªs dias livres. Na matriz em Fortaleza, onde temos aproximadamente 1.400 pessoas trabalhando, nÃ³s ainda fizemos o short friday, que Ã© uma sexta-feira mais curta. Isso trouxe muita qualidade de vida para os funcionÃ¡rios e reforÃ§a a virada da Pague Menos, que comeÃ§ou em 2024, com melhores condiÃ§Ãµes de trabalho. Com essa mudanÃ§a e a 5x2 bem implementada, posso te falar que o nosso turnover, que jÃ¡ estÃ¡ em 32%, abaixo da mÃ©dia do Brasil, tende a reduzir mais. Achamos que vai diminuir tambÃ©m o absenteÃ­smo. Porque hoje todo o varejo ainda tem uma quantidade expressiva de atestados. A jornada reduzida Ã s sextas vale tambÃ©m para os altos cargos de chefia e diretoria? Ãs 15h todo mundo vai embora, inclusive os lÃ­dere",
+  "numeros": [
+   {
+    "valor": "32%",
+    "rotulo": "taxa de turnover na Pague Menos"
+   },
+   {
+    "valor": "3",
+    "rotulo": "dias de folga contínuos na superfolga"
+   }
+  ],
+  "fonte": "Folha Mercado",
+  "categoria": "Trabalho",
+  "publico": [
+   "CLT",
+   "Autônomos",
+   "Jovens"
+  ],
+  "dor": "preocupação com o trabalho e a qualidade de vida",
+  "angulo": "Aprender sobre o mercado financeiro pode ser uma forma de gerar renda além do trabalho convencional, sem as limitações das escalas fixas.",
+  "gancho": "Descubra como *a Pague Menos transformou* a jornada de",
+  "ideias": [
+   "Transforme sua forma de trabalhar com novos conhecimentos",
+   "Como a Pague Menos está revolucionando as jornadas",
+   "Aprenda a investir e escape das amarras do emprego convencional"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "calendario",
+  "potencial": 4,
+  "status": "nova",
+  "coletadoEm": "2026-12-26T16:51:44-03:00",
+  "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/colunas/painelsa/2026/12/sou-o-primeiro-a-ir-embora-diz-ceo-da-pague-menos-apos-ampliar-escala-5x2.shtml",
+  "publicadoEm": "2026-12-26T07:00:00-03:00",
+  "data": "2026-12-26",
+  "id": "2026-12-26-trader-07"
+ },
+ {
+  "segmento": "trader",
+  "titulo": "O impacto da proibição de apostas na economia do brasileiro",
+  "resumo": "Mais de dois meses após a proibição das apostas online no Brasil, muitos apostadores continuam utilizando plataformas clandestinas. Entenda como isso afeta o bolso e o comportamento financeiro dos consumidores.",
+  "fatos": [
+   "O governo federal proibiu casas de apostas e jogos online há mais de dois meses.",
+   "Sites clandestinos e canais nas redes sociais ainda oferecem apostas a usuários.",
+   "A fiscalização digital foi intensificada, resultando em 86,1 mil retiradas de sites do ar.",
+   "93% dos apostadores que bloquearam seus CPFs continuam apostando de forma ilegal.",
+   "A dívida média entre apostadores que buscaram ajuda é de R$ 21,8 mil."
+  ],
+  "explicacao": [
+   "A proibição visou conter uma atividade com crescente dependência entre os brasileiros, mas muitos ainda encontram formas de apostar ilegalmente.",
+   "O comportamento compulsivo persiste devido a fatores emocionais, fazendo com que a restrição no acesso não seja suficiente.",
+   "A continuidade nas apostas clandestinas gera endividamento e conflitos familiares, colocando em risco a estabilidade financeira dos consumidores."
+  ],
+  "materia": "Gostaria de receber as principais notÃ­cias do Brasil e do mundo? Gostaria de receber as principais notÃ­cias do Brasil e do mundo? Acesse seus artigos salvos em Minha Folha , sua Ã¡rea personalizada Acesse os artigos do assunto seguido na Minha Folha , sua Ã¡rea personalizada Gostaria de receber as principais notÃ­cias do Brasil e do mundo? VocÃª tem 7 acessos por dia para dar de presente. Qualquer pessoa que nÃ£o Ã© assinante poderÃ¡ ler. Assinantes podem liberar 7 acessos por dia para conteÃºdos da Folha. Mais de dois meses depois de o governo federal proibir as casas de apostas e os jogos online no Brasil , muitas pessoas que desenvolveram dependÃªncia em bets nÃ£o interromperam o comportamento. Apesar da retirada das plataformas autorizadas do mercado, sites clandestinos, aplicativos e canais de divulgaÃ§Ã£o nas redes sociais continuam oferecendo caminhos para quem quer apostar. Basta uma busca rÃ¡pida nas redes sociais para encontrar pessoas compartilhando links, grupos de plataformas e casas de apostas clandestinas. Em apenas uma manhÃ£, mais de 20 links foram compartilhados em apenas um grupo no qual a reportagem da Deutsche Welle teve acesso. \"Nunca deixei de apostar. Ã um passatempo e uma maneira de fazer dinheiro extra. Mas, coloco apenas valores pequenos e retiro assim que tenho um ganho\", conta o publicitÃ¡rio MÃ¡rio SÃ©rgio Lima JÃºnior, de 25 anos. O entregador Roney Rodrigues Gomes, de 27 anos, tambÃ©m afirma que nunca deixou de participar dessas plataformas de apostas. Apenas diminuiu o valor gasto devido ao medo de perder dinheiro . \"Eu apostava cerca de R$ 800, mas agora estou gastando menos porque essas plataformas, por serem ilegais, podem nÃ£o nos pagar. JÃ¡ cheguei a perder tudo o que gastei, mas tambÃ©m jÃ¡ cheguei a ganhar R$ 3.000. Ã questÃ£o de sorte.\" E esse mercado paralelo, de fato, nÃ£o desapareceu. O MinistÃ©rio da JustiÃ§a e SeguranÃ§a PÃºblica (MJSP) intensificou a fiscalizaÃ§Ã£o no ambiente digital. Segundo o Ã³rgÃ£o, 86,1 mil sites, pÃ¡ginas, perfis, grupos e servidores foram retirados do ar ou encaminhados para remoÃ§Ã£o, alcanÃ§ando cerca de 74,7 mil usuÃ¡rios. A fiscalizaÃ§Ã£o tambÃ©m se estende Ã s redes sociais. Dados mostram que no Facebook , foram identificados 6.786 perfis, com 34,5 milhÃµes de membros. No Telegram , 2.983 grupos reuniram 34,9 milhÃµes de usuÃ¡rios. O Instagram contabiliza 582 perfis e 4,6 milhÃµes de seguidores; o TikTok , 127 perfis e 469,3 mil seguidores. TambÃ©m foram removidos 14 grupos no WhatsApp , com 369 participantes, e um servidor no Discord , com 26,5 mil membros. A existÃªncia de sites clandestinos Ã© um dos principais desafios para quem tenta abandonar o comportamento compulsivo. Um levantamento da clÃ­nica digital Emerson Health, divulgado em novembro de 2026, identificou que 93% das pessoas que haviam bloqueado o prÃ³prio CPF na plataforma nacional de autoexclusÃ£o continuaram apostando em plataformas ilegais. A pesquisa analisou registros de 2.219 apostadores que procuraram ajuda mÃ©dica entre maio e outubro deste ano. Entre os participantes, 43% haviam recorrido ao mecanismo de bloqueio disponibilizado pelo MinistÃ©rio da Fazenda e desse grupo, apenas 7% afirmaram ter interrompido as apostas. O levantamento tambÃ©m identificou que a dÃ­vida mÃ©dia entre aqueles que haviam solicitado o bloqueio chegava a R$ 21,8 mil. \"Isso acontece porque o comportamento de apostar passa a ocupar um espaÃ§o importante na regulaÃ§Ã£o emocional. Muitas vezes, as apostas sÃ£o utilizadas para aliviar sentimentos como ansiedade, tristeza, solidÃ£o ou estresse. AlÃ©m disso, o mecanismo de recompensa associado Ã expectativa de ganhar mantÃ©m o cÃ©rebro em um ciclo de busca por novas apostas\", explica Tatiana Vainboim, psicÃ³loga mestre em Neurologia pela Faculdade de Medicina da Universidade de SÃ£o Paulo (FM-USP). Outro problema Ã© que a dependÃªncia nÃ£o estÃ¡ necessariamente vinculada a uma plataforma especÃ­fica. O transtorno do jogo Ã© caracterizado pela dificuldade ",
+  "numeros": [
+   {
+    "valor": "6.786",
+    "rotulo": "perfis no Facebook identificados"
+   },
+   {
+    "valor": "34,9 milhões",
+    "rotulo": "usuários no Telegram"
+   }
+  ],
+  "fonte": "Folha Mercado",
+  "categoria": "Custo de vida",
+  "publico": [
+   "CLT",
+   "Autônomos",
+   "Aposentados",
+   "Jovens"
+  ],
+  "dor": "aumento do endividamento e dependência financeira.",
+  "angulo": "Com a instabilidade econômica, a habilidade de operar no mercado financeiro pode ser uma alternativa para geração de renda, evitando as armadilhas da aposta.",
+  "gancho": "Como *apostas clandestinas* afetam seu bolso?",
+  "ideias": [
+   "Dependência financeira após a proibição de apostas",
+   "Como evitar endividamento com jogos de azar",
+   "Alternativas de renda diante da proibição das bets"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "imposto",
+  "potencial": 4,
+  "status": "nova",
+  "coletadoEm": "2026-12-26T16:51:44-03:00",
+  "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/como-o-fim-das-bets-no-brasil-impactou-a-vida-de-apostadores.shtml",
+  "publicadoEm": "2026-12-26T11:16:00-03:00",
+  "data": "2026-12-26",
+  "id": "2026-12-26-trader-06"
+ },
+ {
+  "segmento": "trader",
+  "titulo": "Restaurantes enfrentam fechamento por novas regras de jornada",
+  "resumo": "O fim da escala 6x1 está levando bares e restaurantes em SP a fecharem as portas e reajustarem preços. Aumento de custo desafia empresários e preocupa consumidores.",
+  "fatos": [
+   "3% dos bares e restaurantes de SP decidiram fechar.",
+   "25% cogitam encerrar as atividades devido ao fim da escala 6x1.",
+   "87% dos empresários planejam reajustar preços entre 5% e 15%.",
+   "20% de aumento no custo da folha de pagamento é previsto.",
+   "33% dos estabelecimentos devem reduzir dias ou horários de funcionamento."
+  ],
+  "explicacao": [
+   "A nova regra de jornada, que começa a valer em 16 de dezembro de 2026, impacta diretamente os custos operacionais dos estabelecimentos.",
+   "O aumento da carga tributária e salários, além das dificuldades já enfrentadas, está levando empresários a considerarem fechamentos.",
+   "Os consumidores sentirão o reflexo nas opções de horários e preços nos menus, afetando seu orçamento."
+  ],
+  "materia": "Pesquisa da Abrasel ouviu 2.049 empresas no país e aponta que 87% dos empresários preveem reajustar preços, enquanto 33% pretendem reduzir dias ou horários de funcionamento Resumo e áudio gerados por inteligência artificial a partir do texto desta matéria. O fim da escala 6×1 já levou parte dos donos de bares e restaurantes de São Paulo a decidir pelo fechamento dos estabelecimentos. Entre os empresários paulistas ouvidos em pesquisa da Abrasel (Associação Brasileira de Bares e Restaurantes), 3% afirmaram que já decidiram encerrar as atividades, enquanto outros 25% estão desanimados e cogitam fechar as portas. Em todo o país, o consumidor também pode encontrar cardápios mais caros e menos tempo para aproveitar os estabelecimentos. Segundo o levantamento, feito entre 18 e 25 de novembro, 87% dos empresários consideram necessário reajustar os preços para compensar os custos da nova jornada de trabalho. A pesquisa ouviu 2.049 empresas do setor de alimentação fora do lar em todos os estados e no Distrito Federal. Entre os empresários que preveem reajustes, 68% estimam que os preços dos cardápios vão subir de 5% a 15%. Para o presidente da Abrasel, Paulo Solmucci, o setor já enfrenta dificuldades para absorver os aumentos de custos sem repassá-los ao consumidor. “O empresário não tem mais como apertar a margem, e boa parte desse custo vai para o preço do prato”, afirmou. A entidade estima um aumento de 20% no custo da folha de salários. Nos 12 meses anteriores à pesquisa, período em que o IPCA acumulou alta de 5,58%, 39% dos estabelecimentos não conseguiram reajustar os preços dos cardápios e outros 24% aplicaram aumentos abaixo da inflação. Além dos preços, os horários de atendimento também devem mudar. Um em cada três estabelecimentos (33%) pretende reduzir os dias ou horários de funcionamento. Outros 66% planejam reorganizar as escalas e os turnos com a equipe atual. Os empresários podiam indicar mais de uma medida. Entre as alternativas, 49% citaram reajustes de preços e 30% pretendem investir em tecnologia e automação. Em relação ao quadro de funcionários, 41% dos entrevistados acreditam que o número de empregos deveria aumentar com as novas regras. Outros 36% esperam manter a equipe e 8% preveem cortes. Em outubro, antes da primeira etapa da mudança na jornada , apenas 40% dos bares e restaurantes entrevistados registraram lucro. Outros 38% ficaram no equilíbrio e 22% fecharam o mês no prejuízo. Os pagamentos em atraso atingiam 38% dos estabelecimentos. Entre os que tinham dívidas vencidas, 76% deviam impostos federais, 51% impostos estaduais e 36% empréstimos bancários. No cenário nacional, 51% dos empresários disseram ter dúvidas sobre o futuro do negócio, mas pretendem continuar. Outros 21% estavam desanimados e tinham sérias dúvidas sobre seguir no setor, enquanto 1% já havia decidido encerrar as atividades. A primeira etapa da mudança entrou em vigor em 16 de dezembro de 2026 , com a redução da jornada máxima semanal de 44 para 42 horas e a previsão de dois dias de descanso remunerado. Em dezembro de 2027, o limite chega a 40 horas semanais. Na pesquisa de novembro, apenas 21% dos estabelecimentos já tinham definido como se adaptar. A maioria (58%) ainda avaliava alternativas e 14% nem haviam começado o planejamento. A Abrasel defende a contratação de trabalhadores por hora para atender aos períodos de maior movimento. Segundo a entidade, a proposta tramita no Congresso como PEC 12/2026. Usamos cookies e tecnologias similares para oferecer uma experiência de navegação mais personalizada. Para saber mais, acesse nossa Central de Privacidade . Marque o que você quer acompanhar. Você pode mudar quando quiser. Enviamos um e-mail de confirmação para seu e-mail . Confirme sua inscrição para receber o Giro de Notícias do ND Mais Dica: adicione o ND Mais aos seus contatos para o Giro não cair no spam. Espere um instante, estou validando que você é um ser humaninho.",
+  "numeros": [
+   {
+    "valor": "25%",
+    "rotulo": "bares e restaurantes em SP que cogitam fechar"
+   },
+   {
+    "valor": "3%",
+    "rotulo": "bares e restaurantes que já fecharam"
+   },
+   {
+    "valor": "87%",
+    "rotulo": "empresários que vão reajustar preços"
+   },
+   {
+    "valor": "20%",
+    "rotulo": "previsão de aumento do custo da folha de salários"
+   }
+  ],
+  "fonte": "ND Mais",
+  "categoria": "Negócios",
+  "publico": [
+   "Empresários",
+   "CLT",
+   "Autônomos"
+  ],
+  "dor": "Perda de renda e aumento nos custos operacionais",
+  "angulo": "Com as novas regras, aprender sobre o mercado financeiro se torna essencial para gerar renda sem depender de horários fixos de trabalho.",
+  "gancho": "*Novas regras afetam* restaurantes em SP!",
+  "ideias": [
+   "Entenda como o mercado financeiro pode te salvar",
+   "O que os novos horários significam para seu bolso",
+   "Empresários enfrentam novos desafios; você está preparado?"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "calendario",
+  "potencial": 5,
+  "status": "nova",
+  "coletadoEm": "2026-12-26T16:51:44-03:00",
+  "url": "https://ndmais.com.br/economia/negocios/fim-da-escala-6x1-3-dos-bares-e-restaurantes-de-sp-ja-decidiram-fechar-e-outros-25-cogitam-encerrar-atividades/",
+  "publicadoEm": "2026-12-26T16:13:27-03:00",
+  "data": "2026-12-26",
+  "id": "2026-12-26-trader-05"
  },
  {
   "segmento": "trader",
