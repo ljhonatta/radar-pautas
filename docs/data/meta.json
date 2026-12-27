@@ -1,15 +1,14 @@
 {
  "trader": {
-  "ultimaColeta": "2026-12-27T13:42:11-03:00",
-  "novas": 5,
+  "ultimaColeta": "2026-12-27T17:18:04-03:00",
+  "novas": 7,
   "atualizadas": 0,
   "status": "ok",
-  "mensagem": "5 pauta(s) nova(s): Projeto pode retirar notas de maior valor circulando; Nova faixa do Minha Casa, Minha Vida pode aliviar famílias; PMEs precisam se preparar para 2027 com planejamento financeiro.",
-  "falhas": [
-   "Google Notícias 'custo de vida' (HTTPError)"
-  ],
+  "mensagem": "7 pauta(s) nova(s): Fim da escala 6x1 traz mudanças para 15 milhões; Imóvel próprio fica mais distante com juros altos; Prazo para CNPJ técnico é prorrogado até 2027.",
+  "falhas": [],
   "manual": false,
   "historico": [
+   "2026-12-27T17:18:04-03:00",
    "2026-12-27T13:42:11-03:00",
    "2026-12-26T22:04:34-03:00",
    "2026-12-26T16:51:44-03:00",
@@ -20,21 +19,21 @@
    "2026-12-24T22:57:52-03:00",
    "2026-12-24T17:58:24-03:00",
    "2026-12-24T13:53:33-03:00",
-   "2026-12-23T23:00:24-03:00",
-   "2026-12-23T17:59:58-03:00"
+   "2026-12-23T23:00:24-03:00"
   ]
  },
  "vpr": {
-  "ultimaColeta": "2026-12-27T13:42:11-03:00",
-  "novas": 6,
+  "ultimaColeta": "2026-12-27T17:18:04-03:00",
+  "novas": 2,
   "atualizadas": 0,
   "status": "ok",
-  "mensagem": "6 pauta(s) nova(s): TikTok Shop: 227 mil lojistas até 2026; Natal online gera R$ 8,96 bilhões em vendas; Reforma tributária pode afetar sua empresa.",
+  "mensagem": "2 pauta(s) nova(s): Nova fase tributária pode afetar pequenos negócios; Como a IA pode transformar seu negócio.",
   "falhas": [
    "TecMundo (SSLError)"
   ],
   "manual": false,
   "historico": [
+   "2026-12-27T17:18:04-03:00",
    "2026-12-27T13:42:11-03:00",
    "2026-12-26T22:04:34-03:00",
    "2026-12-26T16:51:44-03:00",
@@ -45,8 +44,7 @@
    "2026-12-24T22:57:52-03:00",
    "2026-12-24T17:58:24-03:00",
    "2026-12-24T13:53:33-03:00",
-   "2026-12-23T23:00:24-03:00",
-   "2026-12-23T17:59:58-03:00"
+   "2026-12-23T23:00:24-03:00"
   ]
  }
 }

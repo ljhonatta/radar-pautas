@@ -1,6 +1,100 @@
 [
  {
   "segmento": "vpr",
+  "titulo": "Como a IA pode transformar seu negócio",
+  "resumo": "O uso da inteligência artificial pode ser a chave para ampliar a presença digital. Um dono de loja de vinhos já está colhendo os frutos dessa inovação e aumentando suas vendas.",
+  "fatos": [
+   "Um empresário do ramo de vinhos utilizou o ChatGPT para desenvolver um site e aplicativo.",
+   "A iniciativa visa aumentar a presença digital do seu negócio.",
+   "A criação das plataformas é uma resposta à necessidade de impulsionar as vendas.",
+   "A inteligência artificial foi peça central no processo de desenvolvimento.",
+   "A abordagem digital se torna essencial para negócios que querem sobreviver no mercado atual."
+  ],
+  "explicacao": [
+   "O desenvolvimento digital é essencial para os negócios hoje, especialmente com a concorrência no varejo.",
+   "Empreendedores que utilizam IA podem criar soluções mais rápidas e eficazes.",
+   "Isso mostra como a inovação pode ser acessível e transformar pequenas empresas.",
+   "A presença digital ampliada impacta diretamente nas vendas e no alcance de novos clientes."
+  ],
+  "materia": "Com ajuda da inteligência artificial, empreendedor desenvolveu versões iniciais de um site e um aplicativo para ampliar a presença digital do negócio e impulsionar as vendas.",
+  "numeros": [],
+  "fonte": "G1",
+  "categoria": "Inteligência artificial",
+  "publico": [
+   "Empresários",
+   "Comércio local",
+   "Prestadores de serviço",
+   "Indústria"
+  ],
+  "dor": "Atraso digital pode levar à perda de vendas.",
+  "angulo": "Historicamente, negócios que se adaptam às novas tecnologias prosperam. Veja como a VPR Vision Prime pode ajudar você a implementar essas soluções.",
+  "gancho": "Descubra como *a inteligência artificial* pode aumentar vendas!",
+  "ideias": [
+   "Como a tecnologia pode mudar seu negócio",
+   "A importância da presença digital",
+   "IA: seu novo aliado nas vendas"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "celular",
+  "potencial": 3,
+  "status": "nova",
+  "coletadoEm": "2026-12-27T17:18:04-03:00",
+  "url": "https://g1.globo.com/empreendedorismo/pegn/video/dono-de-loja-de-vinhos-usa-chatgpt-para-criar-site-e-aplicativo-15366106.ghtml",
+  "publicadoEm": "2026-12-27T15:01:01-03:00",
+  "data": "2026-12-27",
+  "id": "2026-12-27-vpr-08"
+ },
+ {
+  "segmento": "vpr",
+  "titulo": "Nova fase tributária pode afetar pequenos negócios",
+  "resumo": "Pequenos negócios se preparam para uma nova fase tributária em janeiro. Mudanças nas regras podem impactar suas vendas e operações.",
+  "fatos": [
+   "Os pequenos negócios enfrentarão novas regras tributárias a partir de janeiro.",
+   "Essas mudanças podem ter um impacto significativo nas vendas.",
+   "Os proprietários precisam estar atentos para garantir a conformidade e planejamento adequado."
+  ],
+  "explicacao": [
+   "As alterações tributárias visam melhorar a arrecadação e simplificar processos.",
+   "Para pequenos empresários, isso significa a necessidade de adaptar operações e ajustar preços.",
+   "Com as novas regras, é crucial ter uma gestão financeira e planejamento estratégico mais rigorosos."
+  ],
+  "materia": "",
+  "numeros": [],
+  "fonte": "SpaceMoney",
+  "categoria": "Leis e economia",
+  "publico": [
+   "Empresários",
+   "Comércio local",
+   "Prestadores de serviço"
+  ],
+  "dor": "Perda de vendas e dificuldade em se adaptar às novas regras",
+  "angulo": "Essas mudanças tributárias destacam a urgência de um planejamento e uma gestão de marketing eficaz para se manter competitivo.",
+  "gancho": "Prepare-se para a nova *fase tributária*!",
+  "ideias": [
+   "Sua empresa está pronta para a nova tributação?",
+   "Entenda como a mudança impacta seu negócio!",
+   "Faça seu planejamento e evite prejuízos!"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "calendario",
+  "potencial": 4,
+  "status": "nova",
+  "coletadoEm": "2026-12-27T17:18:04-03:00",
+  "url": "https://www.spacemoney.com.br/economia/reforma-tributaria-2027-pequenas-empresas/",
+  "publicadoEm": "2026-12-27T16:48:06-03:00",
+  "data": "2026-12-27",
+  "id": "2026-12-27-vpr-07"
+ },
+ {
+  "segmento": "vpr",
   "titulo": "Netflix: Crescimento em Risco e Repercussões para o Mercado",
   "resumo": "Michael Burry expressa preocupações sobre o futuro da Netflix e suas estratégias. Com a companhia enfrentando desafios, empresários devem estar atentos às implicações no mercado e na economia.",
   "fatos": [
@@ -348,6 +442,427 @@
   "publicadoEm": "2026-12-27T13:15:00-03:00",
   "data": "2026-12-27",
   "id": "2026-12-27-vpr-01"
+ },
+ {
+  "segmento": "trader",
+  "titulo": "Reforma tributária muda cenário para pequenas empresas em 2027",
+  "resumo": "A reforma tributária iniciará em 1º de janeiro de 2027, com a extinção do PIS e Cofins e a implementação da Contribuição sobre Bens e Serviços (CBS), impactando pequenos negócios.",
+  "fatos": [
+   "A reforma tributária começará em 1º de janeiro de 2027.",
+   "O PIS e a Cofins serão extinguidos e substituídos pela CBS.",
+   "Os empresários deverão adaptar processos e sistemas até 2033.",
+   "O IBS terá uma alíquota de transição de 0,1% nos anos de 2027 e 2028.",
+   "O prazo para optar pelos novos regimes termina em 20 de dezembro de 2026.",
+   "A carga tributária dependerá da atividade econômica e do regime escolhido.",
+   "A revisão periódica dos processos será necessária para adaptação contínua."
+  ],
+  "explicacao": [
+   "A reforma visa simplificar e unificar a arrecadação de tributos, impactando diretamente o caixa e a gestão das pequenas empresas.",
+   "Os empresários precisarão tomar decisões estratégicas sobre precificação e escolha de fornecedores, considerando os novos créditos tributários.",
+   "Entender essas mudanças é crucial, pois alíquotas e novos impostos podem afetar seus custos operacionais."
+  ],
+  "materia": "A reforma tributária entra em uma nova etapa em 1º de janeiro de 2027, com a extinção do PIS e da Cofins e o início da cobrança efetiva da Contribuição sobre Bens e Serviços (CBS). As mudanças devem afetar diversas atividades das pequenas e médias empresas, desde a formação de preços até a escolha de fornecedores e a gestão do fluxo de caixa. Embora a transição para o novo sistema tributário avance até 2033, os empresários já precisam adaptar seus processos, sistemas e estratégias comerciais. Segundo Rute Endo, advogada tributarista e sócia-administradora da Ivan Endo Advocacia, analisar apenas as alíquotas pode levar os empresários a conclusões equivocadas. Isso porque os impactos da reforma tributária dependem da atividade econômica, do regime tributário, dos créditos disponíveis e do perfil dos clientes e fornecedores. A partir de janeiro de 2027, a CBS substituirá o PIS e a Cofins. Além disso, o Imposto sobre Bens e Serviços (IBS) terá uma alíquota de transição de 0,1% em 2027 e 2028. Já as empresas do Simples Nacional passarão a emitir documentos fiscais com os campos destinados ao IBS e à CBS. Dessa forma, os empresários precisarão acompanhar as regras do sistema atual e do novo modelo tributário durante parte da transição. Confira o cronograma da reforma tributária: Por isso, a advogada destaca a importância de revisar sistemas, documentos fiscais e processos internos conforme as novas exigências entram em vigor. A reforma tributária mantém o Simples Nacional. No entanto, os empresários precisarão avaliar a forma de recolhimento do IBS e da CBS. A legislação permite que as empresas permaneçam no Simples Nacional para os demais tributos e optem pela apuração regular do IBS e da CBS. Essa escolha influencia tanto o aproveitamento de créditos tributários pela própria empresa quanto a geração de créditos para seus clientes. De acordo com Endo, o prazo para optar pelo regime regular no primeiro semestre de 2027 já terminou. Entretanto, quem realizou a opção ainda pode desistir até 20 de dezembro de 2026. Além disso, uma nova janela de escolha ocorrerá em 2027, com efeitos para o segundo semestre. Para identificar a alternativa mais vantajosa, os empresários precisam considerar os custos da operação, o perfil dos clientes e as despesas administrativas de cada regime. A reforma tributária não significa, necessariamente, um aumento de impostos para todas as pequenas empresas. De acordo com a especialista, a carga tributária dependerá da atividade econômica, do regime escolhido e dos créditos que cada negócio poderá aproveitar. “Duas empresas do mesmo setor podem sentir efeitos diferentes. Uma atende o consumidor final; outra vende para grandes companhias. Uma tem despesas concentradas em pessoal; outra compra muitos insumos”, afirma Endo. Nesse sentido, uma alíquota maior não significa, isoladamente, que a empresa pagará mais impostos. Afinal, os créditos tributários podem reduzir o valor final a recolher. Por isso, a advogada orienta os empresários a realizar simulações com dados reais de receitas, compras e despesas. Assim, poderão identificar os possíveis impactos sobre os impostos, as margens de lucro e o caixa. No regime regular, as empresas poderão aproveitar créditos de IBS e CBS sobre determinadas aquisições, desde que cumpram os requisitos legais. Na prática, esses créditos permitem descontar parte dos tributos incidentes nas etapas anteriores da operação. Para exemplificar, Endo apresenta uma simulação com uma empresa de arquitetura e uma alíquota fictícia de 10%: Nesse exemplo, a empresa desconta os R$ 100 de crédito dos R$ 300 de imposto sobre a prestação do serviço. Entretanto, nem todas as despesas geram créditos tributários. Os salários e encargos trabalhistas, por exemplo, não geram, por si só, créditos de IBS e CBS. Além disso, despesas de uso ou consumo pessoal apresentam restrições. Outro ponto importante envolve a documentação fiscal. Caso o fornecedor emita uma nota fiscal incorretamente, a empresa comprado",
+  "numeros": [
+   {
+    "valor": "0,1",
+    "rotulo": "alíquota do IBS em 2027"
+   },
+   {
+    "valor": "2033",
+    "rotulo": "prazo de adaptação total"
+   },
+   {
+    "valor": "20/12/2026",
+    "rotulo": "data limite para desistir da opção pelo novo regime"
+   }
+  ],
+  "fonte": "BPMoney",
+  "categoria": "Impostos",
+  "publico": [
+   "Empresários",
+   "CLT",
+   "Autônomos"
+  ],
+  "dor": "aumento de impostos e complexidade na gestão financeira",
+  "angulo": "Com as mudanças tributárias, entender o mercado financeiro se torna essencial para pequenas empresas, permitindo uma nova forma de gerar receita e lidar com as obrigações fiscais.",
+  "gancho": "prepare-se: *mudanças tributárias à vista*!",
+  "ideias": [
+   "Como se preparar para a reforma tributária",
+   "Reforma tributária: o que muda para pequenas empresas?",
+   "Entenda o impacto da CBS em seus negócios"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels"
+  ],
+  "cena": "calendario",
+  "potencial": 3,
+  "status": "nova",
+  "coletadoEm": "2026-12-27T17:18:04-03:00",
+  "url": "https://bpmoney.com.br/economia/reforma-tributaria-o-que-muda-para-as-pequenas-empresas-ja-em-janeiro-de-2027/",
+  "publicadoEm": "2026-12-27T16:00:00-03:00",
+  "data": "2026-12-27",
+  "id": "2026-12-27-trader-12"
+ },
+ {
+  "segmento": "trader",
+  "titulo": "Banco do Brasil oferece ajuda financeira após chuvas em MS",
+  "resumo": "Banco do Brasil lança medidas para oferecer suporte financeiro a empresas e famílias afetadas pelas chuvas em Mato Grosso do Sul, com crédito especial e assistência humanitária.",
+  "fatos": [
+   "Banco do Brasil libera R$ 100 mil para assistência humanitária em MS.",
+   "Ajuda inclui flexibilização de crédito e prorrogação de parcelas de dívidas.",
+   "Famílias podem solicitar até 180 dias de carência em crédito consignado.",
+   "Empresas terão condições diferenciadas para postergar pagamentos de crédito.",
+   "Recursos emergenciais também são destinados a produtores rurais e municípios."
+  ],
+  "explicacao": [
+   "As fortes chuvas em Mato Grosso do Sul causaram danos significativos à população e empresas.",
+   "As medidas do Banco do Brasil visam aliviar a pressão financeira enfrentada pelos afetados.",
+   "Os beneficiários podem reorganizar suas finanças e ter mais tempo para quitar dívidas, contribuindo para a recuperação econômica local."
+  ],
+  "materia": "Ajuda: objetivo é oferecer fôlego financeiro às empresas enquanto reorganizam suas atividades e seu fluxo de caixa (Saul Schramm/Secom-MS/Reprodução) Publicado em 27 de dezembro de 2026 às 13h49 . Banco do Brasil anunciou medidas emergenciais para ajudar vítimas das chuvas em Mato Grosso do Sul, incluindo recursos financeiros, flexibilização de créditos e apoio a agricultores e municípios afetados. O Banco do Brasil (BB) anunciou um conjunto de ações emergenciais para atender moradores, empreendedores e agricultores prejudicados pelas fortes chuvas que atingiram Mato Grosso do Sul durante o período de Natal. As iniciativas incluem a destinação de R$ 100 mil para assistência humanitária , flexibilização das condições de crédito, possibilidade de adiar pagamentos de financiamentos e prioridade no atendimento de solicitações de seguros. Para pessoas físicas, o banco prevê a possibilidade de conceder até 180 dias de carência em operações de crédito consignado . A condição poderá ser aplicada tanto a novos empréstimos quanto à renovação de contratos já existentes. A implementação, entretanto, depende de entendimentos com os empregadores e de ajustes operacionais nos convênios responsáveis pela concessão desse tipo de crédito. Quem possui financiamento imobiliário ou empréstimo com imóvel em garantia também poderá pedir a ampliação do prazo para quitar a dívida. A solicitação estará sujeita à análise do banco e à formalização de mudanças no contrato. Para os negócios afetados pelos temporais, a instituição prepara condições diferenciadas para postergar pagamentos de operações de crédito. O objetivo é oferecer fôlego financeiro às empresas enquanto reorganizam suas atividades e seu fluxo de caixa. A iniciativa abrange três modalidades de financiamento: BB Capital de Giro Digital, BB Giro Empresa e BB Financiamento PJ. Os clientes que atenderem aos critérios de elegibilidade poderão acessar as condições depois da conclusão dos ajustes operacionais necessários. Os produtores rurais também estão entre os beneficiários das medidas. O BB prevê liberar recursos emergenciais para operações de custeio e investimento no campo, incluindo financiamentos voltados à construção e à reforma de moradias rurais pelo Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf). Outra frente será a extensão simplificada dos vencimentos de contratos de crédito rural prejudicados pela situação de calamidade. Para identificar os danos nas propriedades e acelerar a avaliação dos pedidos, técnicos do banco serão mobilizados para registrar alertas de safra. A instituição também pretende envolver parceiros que atuam nos municípios atingidos para reforçar o atendimento aos agricultores. No caso do Programa de Garantia da Atividade Agropecuária (Proagro), o banco acionará peritos regionais e priorizará a análise das comunicações de perdas apresentadas por produtores das áreas afetadas. As administrações municipais também receberão suporte da instituição. O atendimento aos gestores públicos será priorizado para orientar a obtenção de recursos destinados à resposta aos desastres e à recuperação das cidades. O BB ainda prestará assistência em todas as etapas relacionadas ao Cartão de Pagamento Defesa Civil, desde a solicitação e personalização até o envio dos cartões. O instrumento permite movimentar recursos destinados às ações emergenciais. Além das medidas financeiras, a Fundação Banco do Brasil anunciou o repasse de R$ 100 mil para iniciativas de assistência humanitária em Mato Grosso do Sul. A entidade também organizará uma mobilização nacional para arrecadar contribuições de clientes, funcionários e demais interessados em ajudar as comunidades atingidas. O dinheiro será direcionado à aquisição de alimentos, produtos de higiene e limpeza e outros materiais essenciais. A entrega ficará a cargo de organizações parceiras da Fundação BB que já trabalham nas regiões afetadas. As contribuições podem ser realizadas por transferência bancária ou Pix, utilizan",
+  "numeros": [
+   {
+    "valor": "R$ 100.000",
+    "rotulo": "ajuda humanitária do BB"
+   },
+   {
+    "valor": "180 dias",
+    "rotulo": "carência para crédito consignado"
+   }
+  ],
+  "fonte": "Exame",
+  "categoria": "Negócios",
+  "publico": [
+   "Empresários",
+   "CLT",
+   "Profissionais liberais",
+   "Autônomos",
+   "Aposentados"
+  ],
+  "dor": "o que fazer quando a renda não é suficiente",
+  "angulo": "Aprender sobre o mercado financeiro pode abrir novas oportunidades de renda, livre das amarras do emprego tradicional.",
+  "gancho": "Ajuda financeira: *entenda como se proteger*",
+  "ideias": [
+   "Como se manter financeiramente estável em crises.",
+   "Dicas de crédito para enfrentar emergências financeiras.",
+   "A importância de diversificar suas fontes de renda."
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "calendario",
+  "potencial": 4,
+  "status": "nova",
+  "coletadoEm": "2026-12-27T17:18:04-03:00",
+  "url": "https://exame.com/brasil/banco-do-brasil-libera-r-100-mil-e-renegocia-dividas-para-atingidos-por-chuvas-em-ms/",
+  "publicadoEm": "2026-12-27T10:49:16-03:00",
+  "data": "2026-12-27",
+  "id": "2026-12-27-trader-11"
+ },
+ {
+  "segmento": "trader",
+  "titulo": "Mudanças no seguro-desemprego a partir de 2027",
+  "resumo": "O valor do seguro-desemprego será reajustado para R$ 1.743 em 2027, beneficiando trabalhadores dispensados sem justa causa. É importante entender como isso impactará as finanças pessoais.",
+  "fatos": [
+   "O novo valor do seguro-desemprego será R$ 1.743, um aumento de R$ 122 em relação ao atual R$ 1.621.",
+   "Este reajuste representa aproximadamente 7,53% e será oficializado no Decreto nº 13.219/2026.",
+   "O novo piso entrará em vigor em 1º de janeiro de 2027.",
+   "Os trabalhadores com parcelas pendentes para 2027 poderão ser beneficiados pelo novo valor.",
+   "O teto do seguro-desemprego em 2026 foi de R$ 2.518,65 e as faixas salariais são ajustadas segundo o INPC."
+  ],
+  "explicacao": [
+   "O aumento do seguro-desemprego acontece devido ao reajuste do salário mínimo, que impacta diretamente o valor do benefício.",
+   "Os trabalhadores que recebem o valor mínimo do seguro-desemprego irão perceber um aumento significativo nas parcelas.",
+   "No entanto, quem recebe valores superiores não terá necessariamente um aumento proporcional.",
+   "As regras para o pagamento e atualização das faixas do benefício são importantes para garantir a transparência.",
+   "Trabalhadores precisam ficar atentos às novas tabelas que serão publicadas pelo Ministério do Trabalho e Emprego."
+  ],
+  "materia": "Adicione nosso site às suas fontes preferidas para acompanhar nossas notícias. 📰 O reajuste do salário mínimo para R$ 1.743 em 2027 também terá impacto direto no valor do seguro-desemprego, benefício destinado aos trabalhadores que perderam o emprego sem justa causa e atendem aos requisitos estabelecidos pela legislação. Com a mudança, o valor mínimo da parcela passará dos atuais R$ 1.621 para R$ 1.743, representando um aumento de R$ 122 mensais, equivalente a aproximadamente 7,53%. O novo salário mínimo foi oficializado pelo Governo Federal por meio do Decreto nº 13.219/2026 , que estabelece o reajuste a partir de 1º de janeiro de 2027. Prazo para autônomos de alta renda emitirem CNPJ técnico vai até março Quem recebe aluguel poderá precisar emitir nota fiscal em 2027? Entenda as novas regras Perdão de dívidas do MEI: entenda quais débitos serão zerados em 2027 Apesar da confirmação do novo piso nacional, os trabalhadores precisam ficar atentos às regras de pagamento e à atualização das demais faixas do seguro-desemprego. Conforme estabelece a legislação brasileira, o seguro-desemprego não pode ser inferior ao salário mínimo considerado para o pagamento do benefício. Com isso, os trabalhadores que recebem o menor valor permitido terão um aumento nas parcelas com a aplicação do novo piso. O teto do benefício e as demais faixas salariais possuem critérios próprios de atualização. Por isso, o percentual de aumento do salário mínimo não será necessariamente aplicado a todos os beneficiários. Embora o novo salário mínimo entre em vigor em 1º de janeiro, existe uma regra específica para a aplicação do reajuste no seguro-desemprego dos trabalhadores formais. De acordo com o artigo 18 da Resolução Codefat nº 957/2022 , o valor do salário mínimo considerado depende da data em que a parcela é disponibilizada ao beneficiário. A regra considera a data de disponibilização do benefício, independentemente do dia em que o trabalhador decidir realizar o saque. Os trabalhadores que começaram a receber o seguro-desemprego em 2026 e ainda possuem parcelas pendentes para 2027 também poderão ser beneficiados pelo aumento do piso nacional. Por exemplo, um trabalhador que recebe atualmente R$ 1.621 e possui uma parcela prevista para 15 de janeiro deverá receber, pelas regras vigentes, pelo menos R$ 1.743. Já quem recebe um valor superior ao novo salário mínimo não terá necessariamente o mesmo percentual de reajuste aplicado à parcela. Na modalidade destinada ao trabalhador formal, o seguro-desemprego normalmente é pago em três, quatro ou cinco parcelas, dependendo do período trabalhado e da quantidade de solicitações anteriores. Considerando o pagamento de todas as parcelas pelo novo valor mínimo, confira quanto o trabalhador poderá receber. Assim, um trabalhador com direito a cinco parcelas no piso poderá receber R$ 610 a mais em comparação com o mesmo número de pagamentos pelo valor mínimo de 2026. O cálculo destinado aos trabalhadores formais considera a média dos salários recebidos nos três meses anteriores à demissão, conforme estabelece a Lei nº 7.998/1990 . O Ministério do Trabalho e Emprego utiliza uma tabela com diferentes faixas salariais para determinar o valor de cada parcela, respeitando os limites mínimo e máximo. Em 2026, o teto do seguro-desemprego foi estabelecido em R$ 2.518,65, conforme a tabela oficial divulgada pelo Ministério do Trabalho e Emprego . A atualização das faixas para 2027 deverá considerar a variação acumulada do Índice Nacional de Preços ao Consumidor (INPC), calculado pelo Instituto Brasileiro de Geografia e Estatística (IBGE). Entre os principais requisitos para receber o benefício na modalidade de trabalhador formal estão: O tempo exigido varia conforme a quantidade de vezes que o trabalhador já solicitou o benefício. Os trabalhadores podem acompanhar a situação do benefício sem precisar comparecer presencialmente a uma unidade de atendimento. Para realizar a consulta, basta seguir os seguintes passos: A consult",
+  "numeros": [
+   {
+    "valor": "1.743",
+    "rotulo": "novo valor do seguro-desemprego"
+   },
+   {
+    "valor": "1.621",
+    "rotulo": "atual valor do seguro-desemprego"
+   },
+   {
+    "valor": "122",
+    "rotulo": "aumento do seguro-desemprego"
+   }
+  ],
+  "fonte": "Notícia Já",
+  "categoria": "Previdência",
+  "publico": [
+   "CLT",
+   "Autônomos",
+   "Aposentados",
+   "Profissionais liberais"
+  ],
+  "dor": "preocupação com a segurança financeira após a demissão",
+  "angulo": "Com o aumento do seguro-desemprego, muitos podem se sentir mais seguros, mas depender apenas disso pode não ser suficiente; aprender sobre o mercado financeiro cria novas oportunidades.",
+  "gancho": "Seguro-desemprego: *muda em 2027*",
+  "ideias": [
+   "Como o novo seguro-desemprego pode ajudar você?",
+   "Está preparado para as mudanças financeiras em 2027?",
+   "Aumentos no seguro-desemprego: saiba como isso afeta você!"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "calendario",
+  "potencial": 4,
+  "status": "nova",
+  "coletadoEm": "2026-12-27T17:18:04-03:00",
+  "url": "https://www.noticiaja.com/noticia/seguro-desemprego-tera-novo-valor-em-2027-com-reajuste-do-salario-minimo-veja-o-que-muda",
+  "publicadoEm": "2026-12-27T15:19:05-03:00",
+  "data": "2026-12-27",
+  "id": "2026-12-27-trader-10"
+ },
+ {
+  "segmento": "trader",
+  "titulo": "Prazo para regularizar CNPJ técnico vai até fevereiro",
+  "resumo": "Autônomos têm até 28 de fevereiro de 2027 para se regularizar ao CNPJ técnico, devido a mudanças nas obrigações tributárias com a Reforma Tributária.",
+  "fatos": [
+   "Profissionais autônomos devem regularizar o CNPJ técnico até 28 de fevereiro de 2027.",
+   "A nova exigência inicia em março de 2027, com a aplicação da CBS e do IBS.",
+   "O prazo foi prorrogado por decisão conjunta da Receita Federal e do CGIBS, em 24 de dezembro.",
+   "Nanoempreendedores com faturamento abaixo de R$ 55 mil estão isentos até dezembro de 2028.",
+   "Profissionais regulamentados devem se cadastrar conforme suas atividades específicas."
+  ],
+  "explicacao": [
+   "A mudança surgiu para adequar profissionais autônomos às novas obrigações tributárias definidas pela Reforma Tributária.",
+   "Em prática, isso significa que aqueles que exercem determinadas atividades econômicas precisam se cadastrar para não serem penalizados.",
+   "A regularização é feita de forma digital e exige acesso ao Gov.br com uma conta específica."
+  ],
+  "materia": "País – Pessoas físicas que exercem determinadas atividades econômicas terão até 28 de fevereiro de 2027 para regularizar a inscrição no chamado CNPJ técnico. A obrigatoriedade, inicialmente prevista para começar em janeiro, foi adiada para 1º de março, após a prorrogação do período de adaptação à Reforma Tributária. A mudança foi anunciada em comunicado conjunto da Receita Federal e do Comitê Gestor do Imposto sobre Bens e Serviços (CGIBS), divulgado em 24 de dezembro. A partir de março, começa a incidência dos novos tributos sobre o consumo: a Contribuição sobre Bens e Serviços (CBS) e o Imposto sobre Bens e Serviços (IBS). O cadastro é destinado a pessoas físicas que exercem atividades econômicas e se enquadram nas situações previstas na legislação como contribuintes ou responsáveis pelo recolhimento dos novos tributos. A Receita Federal recomenda que os profissionais não deixem a regularização para a última hora. O procedimento pode ser feito pelo serviço Pessoa Física com Atividade Econômica (PFAE) , disponível no portal Gov.br. É necessário ter conta de nível prata ou ouro. Clique aqui para fazer parte da comunidade do Diário do Vale no WhatsApp e receber notícias em primeira mão. E clique aqui para participar também do canal do Diário do Vale no WhatsApp O cadastro não transforma a pessoa física em empresa nem exige a abertura de uma sociedade. A inscrição tem finalidade cadastral e tributária, para identificar os profissionais perante a administração tributária no âmbito do IBS e da CBS. A exigência não vale para todos os trabalhadores autônomos. Ela alcança pessoas físicas que se enquadram nas condições previstas na legislação para recolher os novos tributos ou responder por essas obrigações. Entre as categorias contempladas pelo sistema estão profissionais liberais e autônomos que trabalham por conta própria, pessoas físicas que realizam determinadas operações com imóveis, titulares de cartórios e outros contribuintes enquadrados nas regras. Trabalhadores com carteira assinada, aposentados sem atividade econômica própria e pessoas que apenas investem recursos, em regra, não precisam fazer esse cadastro por essas atividades. Os nanoempreendedores, categoria que abrange trabalhadores por conta própria com faturamento anual de até R$ 55 mil e atividade permitida ao Microempreendedor Individual (MEI), têm regras diferentes. Esse grupo está dispensado da inscrição no CNPJ e da emissão de documentos fiscais eletrônicos relacionados ao IBS e à CBS até 31 de dezembro de 2028. A dispensa não vale para quem optar pelo regime regular dos novos tributos. A situação, porém, pode mudar para quem ultrapassar os limites ou deixar de cumprir as condições previstas na legislação. O adiamento das exigências não encerrou a discussão sobre o tema. Entidades do setor produtivo defendem a dispensa definitiva do CNPJ e da emissão de notas fiscais para esses trabalhadores, sob o argumento de que as obrigações podem aumentar a burocracia para atividades de pequena escala. Quem já está enquadrado como MEI continuará com o cadastro normalmente e não precisará fazer uma nova inscrição como pessoa física por esse motivo. Produtores rurais pessoas físicas que não são contribuintes do IBS e da CBS também tiveram o prazo para a inscrição obrigatória no CNPJ adiado para 1º de janeiro de 2029. No caso dos produtores rurais, a legislação estabelece o limite de receita bruta anual de R$ 3,6 milhões. Quem fica abaixo desse valor e não opta pelo regime regular dos novos tributos não é considerado contribuinte do IBS e da CBS. Já quem ultrapassa o limite pode passar a recolher os tributos e fica sujeito às obrigações correspondentes. Os transportadores autônomos de cargas também estão entre as categorias contempladas pelas regras de transição, com previsão de adiamento da obrigatoriedade para 2029 nos casos previstos na regulamentação. Advogados, médicos, dentistas, psicólogos e outros profissionais liberais que trabalham por conta própria também devem veri",
+  "numeros": [
+   {
+    "valor": "55 mil",
+    "rotulo": "faturamento anual para nanoempreendedores"
+   },
+   {
+    "valor": "3,6 milhões",
+    "rotulo": "receita bruta anual para produtores rurais"
+   }
+  ],
+  "fonte": "Diário do Vale",
+  "categoria": "Impostos",
+  "publico": [
+   "Autônomos",
+   "Profissionais liberais"
+  ],
+  "dor": "temor de complicações e multas por falta de regularização",
+  "angulo": "Aprender a operar no mercado financeiro pode ser uma alternativa valiosa e flexível para enfrentar essas novas exigências.",
+  "gancho": "Seu *CNPJ técnico* está regularizado?",
+  "ideias": [
+   "O que o CNPJ técnico significa para você?",
+   "Entenda a nova exigência e como se preparar",
+   "Regime regular de tributos: o que saber?"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels"
+  ],
+  "cena": "imposto",
+  "potencial": 4,
+  "status": "nova",
+  "coletadoEm": "2026-12-27T17:18:04-03:00",
+  "url": "https://diariodovale.com.br/nacional/autonomos-terao-ate-fevereiro-para-regularizar-cnpj-tecnico/",
+  "publicadoEm": "2026-12-27T17:08:21-03:00",
+  "data": "2026-12-27",
+  "id": "2026-12-27-trader-09"
+ },
+ {
+  "segmento": "trader",
+  "titulo": "Prazo para CNPJ técnico é prorrogado até 2027",
+  "resumo": "A obrigatoriedade de inscrição no CNPJ técnico para autônomos de alta renda foi prorrogada para 1º de março de 2027, beneficiando esses profissionais até a nova data.",
+  "fatos": [
+   "A obrigatoriedade de inscrição no CNPJ técnico foi prorrogada para 1º de março de 2027.",
+   "Anteriormente, o prazo era até 31 de dezembro de 2026.",
+   "A medida beneficia profissionais autônomos de alta renda que exercem atividades econômicas específicas.",
+   "A recomendação é que o cadastro não seja deixado para a última hora.",
+   "Produtores rurais e transportadores autônomos também tiveram suas exigências postergadas até 2029.",
+   "Até 28 de fevereiro de 2027, os sistemas permanecerão abertos para regularização.",
+   "Os honorários dos advogados passarão a estar sujeitos à CBS a partir de março de 2027."
+  ],
+  "explicacao": [
+   "A mudança ocorreu devido ao adiamento da Reforma Tributária, que exige registro de CNPJ para determinadas atividades econômicas.",
+   "O CNPJ técnico não transforma a pessoa física em empresa, mas sim a identifica para novos tributos.",
+   "A prorrogação favorece autônomos que não precisavam lidar com essa burocracia imediatamente.",
+   "Embora o prazo tenha sido estendido, recomenda-se que os contribuintes realizem o cadastro antecipadamente para evitar problemas futuros.",
+   "Toda a mudança visa aumentar a formalização e a tributação correta sobre os serviços prestados."
+  ],
+  "materia": "O adiamento em dois meses da Reforma Tributária postergou, para 1º de março de 2027, a obrigatoriedade de inscrição no Cadastro Nacional da Pessoa Jurídica (CNPJ) técnico para pessoas físicas que exercem determinadas atividades econômicas. A medida beneficia principalmente profissionais autônomos de alta renda, que antes precisavam fazer o cadastro até 31 de dezembro . O adiamento foi anunciado na última quarta-feira (23) pelo Comitê Gestor do Imposto sobre Bens e Serviços (CGIBS), em razão da prorrogação do período de testes da reforma. Mesmo com o adiamento, o CGIBS recomenda que os contribuintes não deixem o cadastro para a última hora. A Receita Federal manterá disponível o serviço Pessoa Física com Atividade Econômica (PFAE) para o cadastro do CNPJ técnico. Lançado no fim de novembro, o PFAE está disponível no portal Gov.br . O cadastro do CNPJ técnico exige conta de nível prata ou ouro e autodeclaração de regularidade profissional. O CNPJ técnico não transforma a pessoa física em empresa nem exige a abertura de uma sociedade. Trata-se de uma identificação cadastral para contribuintes do Imposto sobre Bens e Serviços (IBS) e da Contribuição sobre Bens e Serviços (CBS), tributos criados pela reforma. A exigência não vale para toda a população. A medida alcança pessoas físicas que exercem atividades econômicas e se enquadram nas condições previstas na legislação para recolhimento dos novos tributos e emissão de documentos fiscais. Entre os grupos que devem observar as mudanças estão: Trabalhadores com carteira assinada, aposentados sem atividade econômica própria e investidores pessoas físicas, em regra, não estão sujeitos à obrigação. Categoria criada pela Reforma Tributária para trabalhadores com faturamento anual de até R$ 55 mil, metade do teto do microempreendedor individual (MEI), os nanoempreendedores tiveram a exigência de CNPJ e documentos fiscais prorrogada para 1º de janeiro de 2029 . Esse grupo não será contribuinte do IBS nem da CBS, desde que permaneça dentro dos limites e condições estabelecidos pela legislação. No entanto, a expectativa é que, no caso de fornecedores de bens ou de serviços, haja pressão das empresas contratantes para a inscrição no CNPJ, porque a Reforma Tributária estabelece o abatimento de créditos de impostos ao longo da cadeia produtiva. Dessa forma, fornecedores sem CNPJ e sem nota fiscal tenderão a perder contratos porque os compradores não poderão descontar os créditos no pagamento da CBS e do IBS . O adiamento, porém, não encerrou a discussão. Entidades do setor produtivo defendem a dispensa definitiva do CNPJ e da emissão de notas fiscais para esses trabalhadores. Segundo as organizações, as exigências podem aumentar a burocracia e dificultar a formalização de pessoas que dependem de atividades de pequena escala para complementar a renda. Quem está enquadrado como MEI continuará com o CNPJ normalmente, sem necessidade de nova inscrição. Produtores rurais pessoas físicas e transportadores autônomos de cargas também receberam prazo maior. A exigência da inscrição obrigatória no CNPJ foi estendida também para 1º de janeiro de 2029 para quem não optou pelo regime regular do IBS e da CBS. No caso dos produtores rurais, a regra prevê a exigência de inscrição para aqueles com receita anual superior a R$ 3,6 milhões, conforme o enquadramento tributário . Para os demais, a regulamentação ainda está sendo detalhada. A medida busca evitar entraves na comercialização e no transporte de produtos, especialmente no setor de hortifrúti, cuja cadeia depende de pequenos produtores e transportadores autônomos. A mudança também exige atenção dos profissionais liberais que trabalham em nome próprio, categoria que, na prática, abrange trabalhadores autônomos de alta renda. Esses profissionais, como advogados, médicos, dentistas, psicólogos e terapeutas, deverão ter inscrição no CNPJ a partir de março de 2027 . No caso dos advogados, a Ordem dos Advogados do Brasil (OAB) esclarece que a criação do CNPJ é ",
+  "numeros": [
+   {
+    "valor": "1º de março de 2027",
+    "rotulo": "nova data para CNPJ técnico"
+   },
+   {
+    "valor": "28 de fevereiro de 2027",
+    "rotulo": "prazo final para regularização"
+   },
+   {
+    "valor": "30%",
+    "rotulo": "redução das alíquotas de IBS e CBS para advogados"
+   }
+  ],
+  "fonte": "Agência Brasil Economia",
+  "categoria": "Impostos",
+  "publico": [
+   "Autônomos",
+   "Profissionais liberais"
+  ],
+  "dor": "aumento de burocracia e risco de perder contratos",
+  "angulo": "Aprender sobre o mercado financeiro pode oferecer liberdade e segurança financeira, evitando amarras como a obrigatoriedade do CNPJ.",
+  "gancho": "Contribuintes, *atenção ao CNPJ técnico*",
+  "ideias": [
+   "CNPJ técnico: prazos e impactos",
+   "Como a Reforma Tributária afeta autônomos",
+   "O que esperar até 2027?"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels"
+  ],
+  "cena": "imposto",
+  "potencial": 4,
+  "status": "nova",
+  "coletadoEm": "2026-12-27T17:18:04-03:00",
+  "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/prazo-para-autonomos-de-alta-renda-emitirem-cnpj-tecnico-vai-ate-marco",
+  "publicadoEm": "2026-12-27T15:24:00-03:00",
+  "data": "2026-12-27",
+  "id": "2026-12-27-trader-08"
+ },
+ {
+  "segmento": "trader",
+  "titulo": "Imóvel próprio fica mais distante com juros altos",
+  "resumo": "A intenção de compra de imóveis cresce, mas sem planejamento, pode ficar mais difícil. Juros elevados e mudanças nas regras de financiamento exigirão mais preparo financeiro para os compradores.",
+  "fatos": [
+   "48% dos brasileiros pretendem comprar imóvel, mas apenas 29% concluirão a compra em até 12 meses.",
+   "O custo do crédito imobiliário é sensível à Selic e à captação dos bancos.",
+   "O crédito imobiliário deve atingir R$ 411 bilhões em 2026, com alta de 25% em relação ao ano anterior.",
+   "A tributação de 5% sobre LCIs a partir de 2027 pode elevar os juros do financiamento em até 0,7 ponto percentual.",
+   "Perda estimada de R$ 2 bilhões e 110 mil empregos na cadeia do mercado imobiliário devido ao encarecimento do crédito."
+  ],
+  "explicacao": [
+   "Com a Selic em 13,75% ao ano, a compra de imóveis exigirá pesquisa e planejamento, principalmente para aqueles que precisam de financiamento.",
+   "A cobrança de novos impostos sobre títulos de crédito aumenta o custo final do financiamento, tornando a casa própria um sonho mais distante.",
+   "A concorrência no programa Minha Casa, Minha Vida pode trazer novas oportunidades, mas o crédito bancário seguirá mais seletivo.",
+   "Os compradores devem se preparar para análises de crédito mais rigorosas e custos adicionais no processo de compra.",
+   "Além de verificar condições de financiamento, é importante avaliar o custo total e as despesas extras envolvidas."
+  ],
+  "materia": "SÃ£o Paulo Quase metade dos brasileiros manifesta intenÃ§Ã£o de comprar um imÃ³vel, mas uma parcela menor pretende concluir a aquisiÃ§Ã£o no curto prazo. Com juros ainda elevados, famÃ­lias endividadas e mudanÃ§as nas regras de uso da poupanÃ§a , a compra da casa prÃ³pria exigirÃ¡ mais planejamento e pesquisa, principalmente para quem depende de financiamento bancÃ¡rio para imÃ³veis de mÃ©dio e alto padrÃ£o. Pesquisa da Brain InteligÃªncia EstratÃ©gica mostra que 48% dos entrevistados tÃªm intenÃ§Ã£o de comprar um imÃ³vel âpercentual que se mantÃ©m nesse patamar ou acima dele pelo quinto trimestre consecutivo. Entre os interessados, porÃ©m, de setembro a dezembro deste ano, caiu de 33% para 29% a parcela que pretende concluir o negÃ³cio em atÃ© 12 meses. A busca ativa na internet tambÃ©m recuou de 11% para 8% das 50,7 milhÃµes de famÃ­lias com renda acima de R$ 2.500, sinalizando que o sonho da casa prÃ³pria talvez tenha sido postergado. \"O cliente comeÃ§a a fazer pesquisas pela internet com simuladores de financiamento e percebe que a renda dele nÃ£o dÃ¡ para o imÃ³vel que ele quer comprar. E o imÃ³vel que ele poderia comprar naquele momento acaba nÃ£o sendo exatamente o que ele tÃ¡ disposto a morar ou investir\", afirma FÃ¡bio Tadeu AraÃºjo, CEO da Brain InteligÃªncia EstratÃ©gica. A dificuldade de conciliar o imÃ³vel desejado com a capacidade de pagamento ajuda a explicar por que o mercado deve ter desempenhos diferentes em 2027. Enquanto os compradores atendidos pelo Minha Casa, Minha Vida contam com recursos do FGTS (fundo de garantia) e taxas de juros menores, quem procura imÃ³veis de mÃ©dio e alto padrÃ£o depende principalmente das condiÃ§Ãµes de financiamento oferecidas pelos bancos. Nesse segmento, o custo do crÃ©dito Ã© mais sensÃ­vel Ã Selic e Ã s condiÃ§Ãµes de captaÃ§Ã£o das instituiÃ§Ãµes. O financiamento fora do Minha Casa, Minha Vida se apoia sobretudo no SBPE (Sistema Brasileiro de PoupanÃ§a e EmprÃ©stimo), que reÃºne recursos da caderneta de poupanÃ§a e fontes complementares de mercado, como as LCIs (Letras de CrÃ©dito ImobiliÃ¡rio). PorÃ©m, os depÃ³sitos da poupanÃ§a jÃ¡ nÃ£o acompanham a expansÃ£o da carteira de crÃ©dito imobiliÃ¡rio. Nos Ãºltimos cinco anos, a captaÃ§Ã£o lÃ­quida do SBPE acumulou perdas de R$ 273 bilhÃµes. No primeiro semestre de 2026, a retirada lÃ­quida foi de R$ 31 bilhÃµes. Ao mesmo tempo, a carteira de crÃ©dito imobiliÃ¡rio vinculada ao sistema chegou a R$ 601 bilhÃµes, equivalente a 121% dos recursos da poupanÃ§a que podem ser direcionados Ã modalidade, de acordo com dados da Abecip (AssociaÃ§Ã£o Brasileira das Entidades de CrÃ©dito ImobiliÃ¡rio e PoupanÃ§a). Apesar da saÃ­da de recursos da poupanÃ§a, os financiamentos imobiliÃ¡rios com dinheiro do SBPE cresceram em 2026. Segundo a Abecip, foram R$ 176,9 bilhÃµes entre janeiro e novembro, alta de 27% em relaÃ§Ã£o a igual perÃ­odo de 2025. Apenas em novembro, o volume chegou a R$ 15,69 bilhÃµes, avanÃ§o de 26,9% na comparaÃ§Ã£o anual. No mesmo perÃ­odo, porÃ©m, a poupanÃ§a SBPE registrou saques lÃ­quidos de R$ 71,7 bilhÃµes, e o saldo das cadernetas recuou 1,4% em 12 meses, para R$ 746,7 bilhÃµes. Para reduzir a dependÃªncia da caderneta e ampliar o uso de recursos captados no mercado, o Banco Central criou um novo modelo de direcionamento da poupanÃ§a para o financiamento imobiliÃ¡rio. A transiÃ§Ã£o estÃ¡ prevista para janeiro, mas pode ser adiada depois que instituiÃ§Ãµes financeiras pediram mais um ano para se adaptar Ã s exigÃªncias . O novo sistema permitirÃ¡ que os bancos utilizem outras fontes de recursos, como LCIs e LIGs (Letras ImobiliÃ¡rias Garantidas), para financiar a compra e a construÃ§Ã£o de imÃ³veis. A expectativa do Banco Central Ã© ampliar a disponibilidade de dinheiro para o setor. A diversificaÃ§Ã£o, porÃ©m, nÃ£o significa necessariamente crÃ©dito mais barato para o comprador. O modelo foi desenhado com a perspectiva de uma queda mais acentuada da taxa bÃ¡sica de juros, o que nÃ£o se confirmou. Com a Selic ainda ",
+  "numeros": [
+   {
+    "valor": "48%",
+    "rotulo": "intenção de compra de imóvel"
+   },
+   {
+    "valor": "29%",
+    "rotulo": "compradores que concluirão em até 12 meses"
+   },
+   {
+    "valor": "R$ 2 bilhões",
+    "rotulo": "perda estimada na arrecadação"
+   },
+   {
+    "valor": "110 mil",
+    "rotulo": "empregos cortados na cadeia"
+   }
+  ],
+  "fonte": "Folha Mercado",
+  "categoria": "Negócios",
+  "publico": [
+   "Empresários",
+   "CLT",
+   "Profissionais liberais",
+   "Autônomos",
+   "Aposentados",
+   "Jovens"
+  ],
+  "dor": "perda de oportunidade de compra da casa própria",
+  "angulo": "Aprender sobre o mercado financeiro pode ajudar a lidar com essas mudanças e proporcionar alternativas para alcançar a casa própria sem depender só do crédito bancário.",
+  "gancho": "Como evitar a *perda do sonho da casa própria*?",
+  "ideias": [
+   "Planejamento: o que você precisa saber antes de comprar um imóvel",
+   "Como o crédito imobiliário impacta seu futuro financeiro",
+   "Estratégias para adquirir a casa própria em tempos de juros altos"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels"
+  ],
+  "cena": "loja",
+  "potencial": 5,
+  "status": "nova",
+  "coletadoEm": "2026-12-27T17:18:04-03:00",
+  "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/financas/2026/12/com-credito-imobiliario-mais-caro-compra-da-casa-propria-vai-exigir-mais-planejamento-em-2027.shtml",
+  "publicadoEm": "2026-12-26T23:00:00-03:00",
+  "data": "2026-12-26",
+  "id": "2026-12-27-trader-07"
+ },
+ {
+  "segmento": "trader",
+  "titulo": "Fim da escala 6x1 traz mudanças para 15 milhões",
+  "resumo": "A extinção da 6x1 concede um dia de folga extra a quase 15 milhões de trabalhadores, mas traz desafios de adaptação para empresas, especialmente as pequenas.",
+  "fatos": [
+   "A nova jornada foi autorizada em 16 de dezembro de 2026.",
+   "Quase 15 milhões de trabalhadores serão beneficiados com um dia extra de descanso.",
+   "O teto semanal de trabalho irá de 44 para 42 horas, e 40 horas em 2027.",
+   "A Emenda Constitucional nº 141/2026 foi promulgada em outubro de 2026.",
+   "O Congresso e o STF decidiram pela manutenção da nova escala em votação de 8 a 2."
+  ],
+  "explicacao": [
+   "A mudança na jornada de trabalho visa garantir mais qualidade de vida aos trabalhadores, permitindo uma folga extra por semana.",
+   "Essa transformação, no entanto, exige que as empresas se adaptem rapidamente a novas escalas e contratos, gerando pressão nos custos operacionais.",
+   "Micro e pequenas empresas, em especial, enfrentam maior dificuldade para adequar suas operações, o que pode levar a desafios financeiros."
+  ],
+  "materia": "Dino autorizou dividir a jornada em cinco dias de até 8 horas e 24 minutos, sem hora extra pelos 24 minutos excedentes, na falta de acordo coletivo. Um dia pago a mais de descanso por semana entrou na rotina de quase 15 milhões de trabalhadores brasileiros com a extinção da escala 6×1, em vigor desde 16 de dezembro de 2026. No Paraná são 1,04 milhão, segundo dados do eSocial. O teto semanal de trabalho caiu de 44 para 42 horas e chega a 40 horas em 16 de dezembro de 2027, no fim da transição. O Congresso Nacional promulgou a Emenda Constitucional nº 141/2026 em outubro de 2026, com dois dias de repouso remunerados garantidos por semana e sem queda de salário. O Supremo Tribunal Federal (STF) manteve em 15 de dezembro, por 8 votos a 2, o início da nova escala, contestado em quatro ações diretas de inconstitucionalidade. Prevaleceu o voto do relator, Flávio Dino. André Mendonça e Luiz Fux, que votaram pelo adiamento, ficaram vencidos. O que se discutia era o prazo de adaptação de 60 dias, e não o fim da 6×1. As quatro ações partem de três confederações do setor produtivo, a Confederação Nacional do Comércio (CNC), a Confederação Nacional da Indústria (CNI) e a CACB, que reúne as associações comerciais e empresariais. Para as entidades, a transição é curta demais para reorganizar escalas, contratar substitutos e renegociar contratos de serviços contínuos, e o ajuste pesa nos custos, sobretudo os de micro e pequenas empresas. A Advocacia-Geral da União (AGU) defendeu no processo o calendário tal como promulgado. A Procuradoria-Geral da República (PGR) pediu a dilatação do prazo de adaptação. Para destravar a adaptação, Dino autorizou repartir a carga semanal em cinco jornadas diárias de até 8 horas e 24 minutos, sem que os minutos excedentes contem como hora extra. Na falta de acordo ou convenção coletiva, a regra vale por um ano de transição, desde que o teto semanal seja respeitado. A estoquista Amanda Coutinho, no Paraná, usou a primeira folga extra para ficar com o filho de 12 anos. O trabalhador rural Antônio Monfredini estava na 6×1 desde 1996, sem poder escolher um programa de sábado. A folga recém-garantida virou um jantar com a filha. Os comentários são de responsabilidade exclusiva de seus autores e não representam a opinião do Cafezinho. Os comentários aqui postados são de responsabilidade exclusiva de seus autores e não representam a opinião do site O CAFEZINHO. Todos as mensagens são moderadas. Não serão aceitos comentários com ofensas, com links externos ao site, e em letras maiúsculas. Em casos de ofensas pessoais, preconceituosas, ou que incitem o ódio e a violência, denuncie. Nenhum comentário ainda, seja o primeiro!",
+  "numeros": [
+   {
+    "valor": "15 milhões",
+    "rotulo": "trabalhadores beneficiados"
+   },
+   {
+    "valor": "44 a 42 horas",
+    "rotulo": "teto semanal de trabalho"
+   }
+  ],
+  "fonte": "O Cafezinho",
+  "categoria": "Emprego e renda",
+  "publico": [
+   "CLT",
+   "Empresários",
+   "Autônomos"
+  ],
+  "dor": "Adaptação ao novo cenário pode aumentar custos operacionais",
+  "angulo": "O ambiente de trabalho está evoluindo, tornando a independência financeira através do mercado financeiro mais atrativa, podendo evitar surpresas e restrições de um emprego tradicional.",
+  "gancho": "*Mudança na jornada de trabalho* e seus impactos",
+  "ideias": [
+   "Como se adaptar à nova escala de trabalho",
+   "O que a mudança da 6x1 significa para você",
+   "O futuro do trabalho: mais liberdade ou mais desafios?"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels"
+  ],
+  "cena": "calendario",
+  "potencial": 5,
+  "status": "nova",
+  "coletadoEm": "2026-12-27T17:18:04-03:00",
+  "url": "https://www.ocafezinho.com/2026-12-27/fim-da-6x1-da-dia-extra-de-folga-a-quase-15-milhoes-de-trabalhadores/",
+  "publicadoEm": "2026-12-27T14:40:00-03:00",
+  "data": "2026-12-27",
+  "id": "2026-12-27-trader-06"
  },
  {
   "segmento": "trader",
