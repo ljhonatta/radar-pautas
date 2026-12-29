@@ -1,6 +1,287 @@
 [
  {
   "segmento": "vpr",
+  "titulo": "Vendas de Natal crescem e mostram oportunidades para empresários",
+  "resumo": "Shopping centers alcançaram R$ 6,83 bilhões em vendas no último Natal. Esse faturamento recorde destaca a importância de estratégias de marketing para o comércio.",
+  "fatos": [
+   "Shopping centers faturaram R$ 6,83 bilhões em vendas no Natal.",
+   "Esse valor representa um recorde para o comércio durante as festividades.",
+   "As vendas em shopping refletem a recuperação do varejo após períodos desafiadores."
+  ],
+  "explicacao": [
+   "O crescimento das vendas durante o Natal mostra uma demanda crescente do consumidor.",
+   "A recuperação econômica e o aumento do fluxo de clientes nos shoppings impulsionaram esse resultado.",
+   "Para empresários, essa é uma oportunidade de fortalecer a presença digital e engajar mais clientes."
+  ],
+  "materia": "",
+  "numeros": [],
+  "fonte": "Rádio Itatiaia",
+  "categoria": "Varejo",
+  "publico": [
+   "Empresários",
+   "Comércio local"
+  ],
+  "dor": "perder vendas por falta de estratégia de marketing",
+  "angulo": "Entender como o e-commerce e a gestão de redes podem potencializar vendas é essencial nesse cenário de crescimento do varejo.",
+  "gancho": "Natal registra *faturamento recorde*",
+  "ideias": [
+   "Como seu negócio pode se destacar nesse cenário?",
+   "Aposte em marketing e veja resultados!",
+   "Recuperação do varejo: está pronto para aproveitar?"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "loja",
+  "potencial": 3,
+  "status": "nova",
+  "coletadoEm": "2026-12-29T18:58:52-03:00",
+  "url": "https://www.google.com/search?q=Shopping+centers+batem+recorde+e+faturam+R%24+6%2C83+bilh%C3%B5es+em+vendas+no+Natal%3B+veja+balan%C3%A7o+R%C3%A1dio+Itatiaia",
+  "urlBusca": true,
+  "publicadoEm": "2026-12-29T18:03:03-03:00",
+  "data": "2026-12-29",
+  "id": "2026-12-29-vpr-15"
+ },
+ {
+  "segmento": "vpr",
+  "titulo": "Preparado para as vendas recordes de Natal em 2026?",
+  "resumo": "As vendas de Natal de 2026 alcançaram R$ 51,5 bilhões, e o uso do Pix cresceu significativamente. É essencial que os empresários estejam prontos para essas movimentações do mercado.",
+  "fatos": [
+   "As vendas de Natal de 2026 movimentaram R$ 51,5 bilhões, alta de 6%.",
+   "Foram registradas 453,6 milhões de transações entre 19 e 27 de dezembro de 2026.",
+   "O pico ocorreu no dia 23, com 69,3 milhões de operações e movimentação de R$ 9 bilhões.",
+   "O uso do Pix cresceu 27%, com 98,4 milhões de transações.",
+   "Na véspera de Natal, o débito foi o meio de pagamento mais utilizado, com 197,5 milhões de transações."
+  ],
+  "explicacao": [
+   "A alta nas vendas de Natal reflete uma recuperação econômica e mudanças nas preferências dos consumidores.",
+   "O crescimento no uso do Pix indica uma maior aceitação de pagamentos digitais, essencial para as vendas.",
+   "Empresários precisam adaptar suas estratégias de vendas e oferecer múltiplas opções de pagamento, especialmente em datas de grande movimento.",
+   "E-commerce e gestão eficaz de redes sociais são cruciais para captar esse aumento nas transações.",
+   "A automação com IA pode ajudar na análise de comportamento do consumidor e otimização de vendas."
+  ],
+  "materia": "As vendas no Natal de 2026 movimentaram R$ 51,5 bilhões, alta de 6%, segundo dados da Fiserv Index. Entre 19 e 27 de dezembro, foram registradas 453,6 milhões de transações, 5% a mais que no mesmo período de 2025. Os dados foram colhidos a partir das movimentações registradas em 86% dos Top 100 varejistas do Brasil, onde a empresa atua. O pico ocorreu no dia 23, com 69,3 milhões de operações, 9% acima do registrado na mesma data do ano anterior, e movimentação de R$ 9 bilhões, alta de 11%. Na véspera de Natal, foram 68,2 milhões de operações, crescimento de 8%, com maior movimento às 11h. O Pix foi o destaque, com 98,4 milhões de transações entre os dias 19 e 27 de dezembro, volume 27% superior ao do mesmo período de 2025. Com isso, sua participação no total passou de 16% para 22%. Apenas na véspera de Natal, foram 14,1 milhões de transações, avanço de 39% em relação ao mesmo dia do ano anterior. “Neste Natal, a Fiserv registrou um recorde de mais de 7 mil transações por segundo.”, afirma Rodrigo Climaco, vice-presidente de Desenvolvimento de Negócios da Fiserv. O débito foi o meio de pagamento mais utilizado, com 197,5 milhões de transações, seguido pelo crédito à vista, com 118,6 milhões. Depois do Pix, aparecem os vouchers, com 27,7 milhões, e o crédito parcelado, com 24 milhões. Na comparação com 2025, a participação do débito recuou de 46% para 44%. Na operação de adquirência da Fiserv, que considera apenas cartões de crédito e débito, foram registradas 50,5 milhões de transações entre 19 e 27 de dezembro. O débito respondeu por 62% do total, seguido pelo crédito à vista, com 35%, e pelo parcelado, com 3%. O dia 23 também concentrou o maior movimento, com 7,3 milhões de operações. “O débito segue na liderança, e o parcelado aparece nas compras de maior valor. Para o lojista, esse retrato reforça a importância de oferecer várias opções de pagamento em datas de grande movimento”, disse Climaco. Leia diariamente as notícias mais impactantes sobre varejo, consumo, franquias, shopping center e foodservice, entre outros temas, no Brasil e no mundo.",
+  "numeros": [
+   {
+    "valor": "51,5 bilhões",
+    "rotulo": "vendas totais"
+   },
+   {
+    "valor": "453,6 milhões",
+    "rotulo": "transações registradas"
+   },
+   {
+    "valor": "69,3 milhões",
+    "rotulo": "transações no dia 23"
+   },
+   {
+    "valor": "98,4 milhões",
+    "rotulo": "transações do Pix"
+   },
+   {
+    "valor": "197,5 milhões",
+    "rotulo": "transações no débito"
+   }
+  ],
+  "fonte": "Mercado & Consumo",
+  "categoria": "Varejo",
+  "publico": [
+   "Empresários",
+   "Comércio local",
+   "Prestadores de serviço"
+  ],
+  "dor": "Temor de não aproveitar as vendas recordes e perder receita.",
+  "angulo": "Diante do aumento nas vendas, é imperativo que empresários invistam em marketing digital, gestão de redes e automação para não ficarem para trás.",
+  "gancho": "*Está atento às mudanças de consumo?* Prepare-se para o",
+  "ideias": [
+   "Como se preparar para o Natal de 2027?",
+   "O crescimento do Pix e o futuro do varejo.",
+   "5 dicas para aumentar suas vendas no fim de ano."
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "calendario",
+  "potencial": 4,
+  "status": "nova",
+  "coletadoEm": "2026-12-29T18:58:52-03:00",
+  "url": "https://mercadoeconsumo.com.br/29/12/2026/meios-de-pagamento/transacoes-no-natal-de-2026-avancam-5-e-movimentam-r-515-bilhoes/",
+  "publicadoEm": "2026-12-29T15:58:34-03:00",
+  "data": "2026-12-29",
+  "id": "2026-12-29-vpr-14"
+ },
+ {
+  "segmento": "vpr",
+  "titulo": "A importância da IA no varejo: desafios e oportunidades",
+  "resumo": "O NRF Retail Big Show 2027 questiona o retorno do investimento em IA para varejistas. Aproximadamente 50% dos consumidores usam essa tecnologia nas compras, mas apenas 15% dos varejistas estão prontos.",
+  "fatos": [
+   "O NRF Retail Big Show 2027 acontece de 10 a 12 de janeiro em Nova York.",
+   "49% dos consumidores nos EUA utilizaram IA nas compras do último Natal.",
+   "71% dos pais com filhos menores de 18 anos e 68% da Geração Z usaram IA nas compras.",
+   "No Brasil, 53% dos consumidores online recorreram à IA em sua última compra.",
+   "Apenas 15% dos varejistas brasileiros estão preparados para um ambiente mediado por IA."
+  ],
+  "explicacao": [
+   "O evento NRF é fundamental para discutir como a IA impacta o varejo atual.",
+   "O consumidor está adotando a tecnologia rapidamente, enquanto muitos varejistas ainda não se adaptaram.",
+   "As empresas precisam entender como a IA pode afetar suas vendas, operações e marketing.",
+   "A discussão no NRF incluirá como varejistas podem se adaptar a essas novas dinâmicas."
+  ],
+  "materia": "Expectativas são de que o maior evento do setor varejista no mundo, que começa dia 10 de janeiro, traga respostas sobre investimentos na tecnologia, soluções para descompassos da nova realidade do varejo e discuta o papel das lojas físicas Muito se fala da revolução que a inteligência artificial (IA) pode fazer nas nossas vidas, com a sua infinidade de aplicações. Mas o que, de fato, os varejistas que investiram nessa tecnologia estão tendo de retorno? O que mudou e ainda pode mudar na dinâmica das operações? Estas são algumas das questões que estarão na mesa de debates do maior encontro mundial do varejo, a NRF Retail Big Show 2027, que acontece em Nova York (EUA), a partir de 10 de janeiro. O evento, organizado pela National Retail Federation (a federação norte-americana do setor), é considerado uma das maiores datas do varejo no ano. É lá que as grandes marcas fazem seus lançamentos, são apresentadas as inovações e discutidas as tendências que dominarão os mercados globais nos meses seguintes. E se, em anos anteriores, a discussão era em torno das possibilidades de uso da tecnologia, agora o momento é bem diferente. “Precisamos compreender o quanto ela (IA) efetivamente contribui para a rentabilidade dos negócios, a produtividade das equipes e a competitividade das empresas”, afirma a consultora Lyana Bittencourt, CEO do Grupo Bittencourt. Para a especialista, um dos pontos de maior relevância será entender como o ganho cada vez maior de autonomia das IAs irá alterar as dinâmicas do varejo, desde questões como o abastecimento de lojas até a gestão comercial. Na prática, o avanço da tecnologia precisa ser visto nas duas pontas: na adoção pelo consumidor e na operação do negócio. E é aí que pode estar o primeiro desafio, porque, se uma caminha a passos largos, a outra talvez esteja apenas engatinhando. Pesquisas revelam claramente o apetite cada vez maior do consumidor pelo uso dos agentes de IA. De acordo com dados divulgados pela própria NRF, praticamente a metade (49%) dos ‘Papais Noéis’ dos EUA contaram com pelo menos uma ajudinha da tecnologia nas suas compras do último final de ano. Se considerados recortes de perfis específicos, como pais com filhos menores de 18 anos ou pessoas da Geração Z, os números são ainda maiores. Respectivamente, 71% e 68%. Nesse caso, os números dos EUA refletem uma realidade que se espalha pelo mundo todo. Segundo estatísticas da consultoria McKinsey, de outubro de 2026, cerca de 50% da população ao redor do globo já utilizou, de alguma forma, a IA para fazer compras. No Brasil, a realidade não é diferente, conforme ressalta Bittencourt. Estudo do Global Digital Shopping Index 2026, desenvolvido pela PYMNTS Intelligence em parceria com a Visa, aponta que 53% dos consumidores brasileiros lançaram mão da IA na sua compra online mais recente. Em contrapartida, o mesmo estudo revela que apenas 15% dos varejistas entrevistados disseram estar preparados para operar em um ambiente de compras mediado por agentes de IA. Ou seja, o comportamento do consumidor evolui mais rapidamente que a capacidade das lojas de se adaptarem a ele. “Com o avanço dos agentes de compras, parte das decisões poderá ocorrer antes mesmo de o consumidor entrar em contato com uma marca. Isso muda a lógica de exposição dos produtos, de aquisição de clientes e dos próprios investimentos em marketing”, explica a consultora. Ela destaca que as marcas precisarão ser mais assertivas nas informações de seus produtos, preços, disponibilidade e condições comerciais, de maneira que possam ser consideradas em recomendações feitas pela IA. Vale chamar a atenção ainda, de acordo com a especialista, para a possível perda de autonomia das empresas sobre o relacionamento com os seus consumidores, à medida que a tecnologia ganha relevância na decisão de compra. “Espero que a NRF apresente resultados das primeiras experiências com o agentic commerce , especialmente em relação às taxas de conversão, ao custo de aquisição de clientes e à rentabi",
+  "numeros": [
+   {
+    "valor": "49%",
+    "rotulo": "consumidores dos EUA usando IA nas compras"
+   },
+   {
+    "valor": "53%",
+    "rotulo": "consumidores brasileiros usando IA"
+   },
+   {
+    "valor": "15%",
+    "rotulo": "varejistas prontos para operar com IA"
+   }
+  ],
+  "fonte": "DComercio",
+  "categoria": "Varejo",
+  "publico": [
+   "Empresários",
+   "Comércio local",
+   "Prestadores de serviço",
+   "Profissionais liberais"
+  ],
+  "dor": "perda de vendas e competitividade frente à evolução tecnológica",
+  "angulo": "Entender a integração da IA nas operações é essencial para empresários que desejam se manter competitivos no mercado.",
+  "gancho": "A *revolução da IA* e seu impacto no varejo",
+  "ideias": [
+   "Como a IA pode transformar seu negócio",
+   "Desafios do varejo na era da IA",
+   "Preparação para a revolução das compras com IA"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "congresso",
+  "potencial": 4,
+  "status": "nova",
+  "coletadoEm": "2026-12-29T18:58:52-03:00",
+  "url": "https://agenciadcnews.com.br/publicacao/s/a-hora-da-verdade-nrf-discute-impacto-real-da-ia-no-varejo",
+  "publicadoEm": "2026-12-29T18:02:24-03:00",
+  "data": "2026-12-29",
+  "id": "2026-12-29-vpr-13"
+ },
+ {
+  "segmento": "vpr",
+  "titulo": "Evite erros que podem afastar clientes em janeiro",
+  "resumo": "A falta de organização no atendimento pode causar transtornos aos clientes na virada do ano. Mantenha suas informações atualizadas para evitar problemas.",
+  "fatos": [
+   "Uma loja fechada em 31 de dezembro não é problema, mas o atendimento confuso sim.",
+   "O Sebrae recomenda manter informações atualizadas no WhatsApp Business.",
+   "Cinco falhas importantes incluem horários conflitantes e promessas não cumpridas.",
+   "Negócios devem levantar pedidos em aberto antes do fechamento.",
+   "Uma comunicação clara sobre o recesso ajuda a evitar frustrações.",
+   "Recomenda-se confirmar preços, prazos e condições antes do pagamento."
+  ],
+  "explicacao": [
+   "A virada de ano traz desafios no atendimento ao cliente, principalmente por mudanças nos horários de operação.",
+   "As equipes de entrega e fornecedores podem ter retornos variados, o que afeta a capacidade de atendimento.",
+   "A falta de clareza nas comunicações pode gerar insatisfação e afastar clientes, impactando negativamente as vendas."
+  ],
+  "materia": "Uma loja fechada no dia 31 de dezembro não é necessariamente um problema para o consumidor. O transtorno aparece quando o cliente encontra horários desatualizados, faz um pedido sem saber quando será atendido ou recebe uma promessa de entrega impossível de cumprir no período de recesso. O Sebrae orienta pequenos negócios a manter informações comerciais atualizadas no WhatsApp Business, organizar pedidos e usar mensagens de ausência para informar quando haverá retorno. Esses cuidados ganham importância na virada do ano, quando equipes e serviços de entrega podem operar em horários diferentes. Cinco falhas que merecem atenção antes da virada Divulgar horários conflitantes: loja física, perfil no Google, Instagram e WhatsApp devem informar os mesmos dias de funcionamento. Deixar mensagens sem previsão de resposta: a resposta automática precisa dizer quando o atendimento volta e, se houver, qual canal ficará disponível para urgências reais. Aceitar pedidos sem confirmar prazos: a disponibilidade de estoque não garante, por si só, a possibilidade de retirar ou receber o produto antes do feriado. Esquecer compras já pagas: entregas pendentes e solicitações de troca precisam ficar registradas com responsável e próxima ação. Prometer normalidade imediata em janeiro: fornecedores, transportadoras e funcionários podem retornar em datas diferentes, o que deve ser considerado na previsão anunciada ao cliente. O que organizar antes de baixar as portas O primeiro passo é fazer um levantamento simples de pedidos em aberto, compromissos já assumidos e contatos que precisarão de retorno. Em seguida, vale publicar o calendário de atendimento e atualizar mensagens automáticas e canais de venda. O material do Sebrae também recomenda confirmar preços, prazos, endereço e condições do pedido antes do pagamento, além de registrar o andamento do atendimento. Essas medidas reduzem a chance de informações se perderem durante a passagem de um ano para o outro. Para negócios de alimentação, serviços e comércio, a organização deve considerar as particularidades da operação. Uma mensagem transparente sobre o recesso costuma ser mais útil do que uma promessa genérica de disponibilidade que a empresa não conseguirá cumprir.",
+  "numeros": [],
+  "fonte": "Administradores",
+  "categoria": "Atendimento",
+  "publico": [
+   "Empresários",
+   "Comércio local",
+   "Prestadores de serviço",
+   "Restaurantes"
+  ],
+  "dor": "clientes insatisfeitos e vendas perdidas na virada do ano",
+  "angulo": "Adotar práticas de atendimento eficientes é crucial para evitar perdas. Quer conhecer como podemos ajudar a otimizar sua comunicação?",
+  "gancho": "Evite *perder clientes em janeiro*",
+  "ideias": [
+   "5 dicas para atender bem na virada do ano",
+   "Como manter clientes satisfeitos no recesso?",
+   "A importância da comunicação clara nas vendas"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "funil",
+  "potencial": 4,
+  "status": "nova",
+  "coletadoEm": "2026-12-29T18:58:52-03:00",
+  "url": "https://www.administradores.com.br/noticias/vai-fechar-no-reveillon-5-erros-de-atendimento-que-podem-afastar-clientes-em-janeiro",
+  "publicadoEm": "2026-12-29T17:40:16-03:00",
+  "data": "2026-12-29",
+  "id": "2026-12-29-vpr-12"
+ },
+ {
+  "segmento": "vpr",
+  "titulo": "Impactos das novas leis de exportação para negócios globais",
+  "resumo": "As novas restrições dos EUA à exportação de chips podem afetar vendas e cadeias de suprimento, impactando diretamente o mercado local e a competitividade das empresas.",
+  "fatos": [
+   "As novas medidas dos EUA devem entrar em vigor em 1º de janeiro.",
+   "O pacote inclui três medidas: MATCH Act, AI Overwatch Act e Chip Security Act.",
+   "As restrições ampliam a supervisão sobre a exportação de chips avançados e equipamentos para a China.",
+   "Fabricantes de chips dos EUA e empresas como ASML e fornecedores de IA do Japão e Coreia do Sul serão afetados.",
+   "A China extrai cerca de dois terços das terras raras do mundo e controla 90% do processamento global.",
+   "As restrições podem atrasar o desenvolvimento de Inteligência Artificial na China, tornando-o mais caro.",
+   "A resposta da China pode incluir restrições à exportação de terras raras, essenciais para muitos produtos"
+  ],
+  "explicacao": [
+   "As restrições dos EUA pretendem fortalecer a segurança nacional, acirrando tensões com a China.",
+   "Os empresários devem monitorar suas cadeias de suprimento e possíveis impactos financeiros.",
+   "Essas mudanças podem afetar a competitividade das empresas que dependem de tecnologia e suprimentos chineses.",
+   "O cenário exige que os empresários se adaptem a novo contexto econômico e busquem inovação e tecnologia."
+  ],
+  "materia": "Novos controles dos Estados Unidos sobre a exportação de chips, previstos para entrar em vigor em breve, ameaçam elevar as tensões com a China e afetar as cadeias globais de semicondutores . As medidas devem virar lei em 1º de janeiro, após aprovação nas duas casas do Congresso, embora o presidente dos EUA, Donald Trump, não tenha sancionado o texto. O pacote cria mecanismos para rastrear chips avançados e amplia as restrições à exportação para a China de equipamentos e serviços ligados à fabricação de semicondutores. As regras abrangem fabricantes de chips dos EUA, a holandesa ASML e fornecedoras de hardware para Inteligência Artificial do Japão e da Coreia do Sul. A União Europeia criticou a iniciativa, e Pequim ameaçou retaliar. O pacote reúne três medidas: MATCH Act, AI Overwatch Act e Chip Security Act. Além do rastreamento de semicondutores avançados enviados ao exterior, amplia a supervisão sobre exportações de chips avançados de categoria inferior e restringe o acesso chinês a equipamentos de fabricação. Empresas de terceiros países poderão precisar de autorização americana para prestar serviços relacionados a equipamentos já vendidos à China. As restrições atuais já impediam Pequim de acessar diretamente os chips e as máquinas mais avançados. A nova legislação abrange mais tipos de chips e equipamentos. Em novembro, os EUA também decidiram impedir que empresas chinesas de Inteligência Artificial acessassem remotamente o poder computacional de chips avançados da Nvidia em locais como o Sudeste Asiático, após acusações de venda ilegal à China. Trump afirmou que a legislação “causa sérios danos” às relações entre os dois países. As medidas também podem restringir os negócios da Nvidia na China . A ASML poderá estar entre as empresas mais afetadas. A companhia fabrica máquinas de litografia EUV, de ultravioleta extremo, e DUV de imersão, de ultravioleta profundo, essenciais à produção de chips avançados. A lei exige que aliados dos EUA cumpram as restrições em até 150 dias. A empresa poderá ter de interromper a venda e a manutenção de máquinas DUV de imersão de categoria inferior, inclusive as já instaladas na China. As regras atuais já impedem Pequim de comprar máquinas EUV da ASML. Também podem ser atingidas fornecedoras japonesas e sul-coreanas de hardware para inteligência artificial. A Samsung Electronics opera uma fábrica de chips na China, embora a lei pareça isentar certas unidades de empresas estrangeiras no país. Já a japonesa Tokyo Electron, fabricante de equipamentos que realiza mais de um terço das vendas na China, poderá sofrer impactos. Neil Shah, vice-presidente da Counterpoint Research, disse que a empresa pode enfrentar um dos “maiores e mais rápidos impactos financeiros”. Pequim advertiu que retaliará se os controles entrarem em vigor. Uma opção seria restringir exportações de terras raras, essenciais à fabricação de produtos que vão de celulares a aeronaves. Também está em risco a trégua comercial entre EUA e China, prorrogada por seis meses, até 10 de julho. O Ministério do Comércio chinês afirmou que as medidas “inevitavelmente causarão grandes choques e caos nas indústrias e cadeias de fornecimento internacionais”. A China extrai cerca de dois terços das terras raras do mundo e controla aproximadamente 90% do processamento global. Em abril de 2025, limitou as exportações de sete dos 17 elementos e de ímãs relacionados, em resposta às tarifas de Trump. Depois ampliou as restrições, mas as suspendeu como parte de uma trégua comercial mais ampla. Marina Zhang, da Universidade de Tecnologia de Sydney, espera “uma resposta calibrada, em vez de uma retaliação abrangente”. A fabricação de chips usa relativamente poucas terras raras, mas esses materiais são difíceis de substituir. Criar cadeias alternativas de fornecimento pode levar anos ou décadas. Pequim também poderia ampliar os controles para incluir produtos fabricados no exterior com materiais ou tecnologia chineses, seguindo estratégia adotada por W",
+  "numeros": [
+   {
+    "valor": "90%",
+    "rotulo": "controle global de terras raras pela China"
+   }
+  ],
+  "fonte": "Mercado & Consumo",
+  "categoria": "Leis e economia",
+  "publico": [
+   "Empresários",
+   "Comércio local",
+   "Indústria"
+  ],
+  "dor": "perda de competitividade e aumento de custos operacionais",
+  "angulo": "A situação exige atenção sobre como a transformação digital e a gestão eficiente de recursos são essenciais para permanecer competitivo no mercado.",
+  "gancho": "*Relações tensionadas!* O que isso significa para sua empresa?",
+  "ideias": [
+   "As restrições de chips afetam seu negócio?",
+   "Como as tensões globais impactam suas vendas?",
+   "Prepare-se para o futuro das cadeias de suprimento!"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "calendario",
+  "potencial": 5,
+  "status": "nova",
+  "coletadoEm": "2026-12-29T18:58:52-03:00",
+  "url": "https://mercadoeconsumo.com.br/29/12/2026/economia/novas-restricoes-dos-eua-a-exportacao-de-chips-ameacam-ampliar-tensoes-com-a-china/",
+  "publicadoEm": "2026-12-29T10:26:03-03:00",
+  "data": "2026-12-29",
+  "id": "2026-12-29-vpr-11"
+ },
+ {
+  "segmento": "vpr",
   "titulo": "Mudanças na gasolina e o impacto nos negócios em 2027",
   "resumo": "A partir de 2027, as mudanças nos impostos sobre combustíveis devem elevar o preço da gasolina, impactando o bolso dos motoristas e os custos operacionais das empresas.",
   "fatos": [
@@ -581,6 +862,491 @@
   "publicadoEm": "2026-12-28T17:20:23-03:00",
   "data": "2026-12-28",
   "id": "2026-12-29-vpr-01"
+ },
+ {
+  "segmento": "trader",
+  "titulo": "Prorrogação da isenção de taxa de navegação até 2027",
+  "resumo": "A nova lei prorroga a isenção da taxa de navegação para cargas no Norte e Nordeste até 2027, reduzindo custos logísticos e aumentando a competitividade na região.",
+  "fatos": [
+   "A isenção da taxa de navegação foi prorrogada até 8 de janeiro de 2027.",
+   "A medida beneficia transportes nas Regiões Norte e Nordeste do Brasil.",
+   "A lei foi promulgada pelo presidente do Senado, Davi Alcolumbre.",
+   "O veto total do presidente da República, Luiz Inácio Lula da Silva, foi rejeitado pelo Congresso Nacional.",
+   "A isenção vem sendo prorrogada desde 2007, quando completou dez anos de existência."
+  ],
+  "explicacao": [
+   "A prorrogação da isenção foi uma resposta à necessidade de reduzir os altos custos logísticos que afetam as regiões mais afastadas do país.",
+   "Essa medida permite que o transporte fluvial e de longo curso se torne mais competitivo, especialmente em áreas com infraestrutura limitada.",
+   "Além disso, a mudança elimina a previsão de redução gradual da isenção, garantindo total continuidade do benefício."
+  ],
+  "materia": "Compartilhe este conteúdo no Whatsapp Compartilhe este conteúdo no Facebook Compartilhe este conteúdo no X Compartilhe este conteúdo no Telegram Compartilhe este conteúdo no Linkedin Foi publicada nesta terça-feira (29) a lei que prorroga para até 8 de janeiro de 2027 a isenção da taxa de navegação para cargas transportadas nas Regiões Norte e Nordeste. A isenção reduz os custos logísticos e estimula a competitividade da navegação fluvial e de longo curso, especialmente em áreas com infraestrutura precária e que enfrentam desafios ambientais, como a Amazônia. Criado em 1958, o Adicional ao Frete para Renovação da Marinha Mercante é cobrado sobre o valor do frete no transporte de mercadorias por empresas de navegação que operam em portos brasileiros. Os recursos arrecadados vão para o Fundo da Marinha Mercante, destinado a financiar a expansão e modernização do setor. A Lei 15.599, de 2026, foi promulgada pelo presidente do Senado, Davi Alcolumbre, após o Congresso Nacional rejeitar o veto total do presidente da República, Luiz Inácio Lula da Silva, ao PL 1.765/2019 . O projeto foi aprovado pelo Congresso no final de outubro de 2024 e foi vetado integralmente na época. O VET 27/2025 foi rejeitado pelos parlamentares em 17 de dezembro de 2026. A nova prorrogação da isenção na navegação de cargas com origem ou destino no Norte e Nordeste foi proposta pelo deputado Júnior Ferrari (PSD-PA). A isenção vem sendo prorrogada desde que completou dez anos de existência, em 2007. A mudança também elimina um trecho que previa a redução gradual do benefício em pelo menos 10% ao ano, conforme constava na proposta original aprovada pela Câmara em 2022. Agência Senado (Reprodução autorizada mediante citação da Agência Senado) MAIS NOTÍCIAS SOBRE: Congresso Nacional Comissão de Assuntos Econômicos (CAE) Senador Eduardo Braga Amazônia Empresas Portos Região Nordeste Região Norte Quer receber notificações do portal Senado Notícias?",
+  "numeros": [
+   {
+    "valor": "8 de janeiro de 2027",
+    "rotulo": "Data da prorrogação da isenção"
+   }
+  ],
+  "fonte": "Agência Senado",
+  "categoria": "Negócios",
+  "publico": [
+   "Empresários",
+   "CLT",
+   "Autônomos"
+  ],
+  "dor": "alta carga tributária e custos fixos altos",
+  "angulo": "Aprender a navegar no mercado financeiro pode ser uma forma de compensar custos elevados e depender menos de condições externas.",
+  "gancho": "Isenção que *alivia o bolso* até 2027!",
+  "ideias": [
+   "Como a isenção de taxas pode impactar seu negócio?",
+   "Entenda a isenção e suas oportunidades!",
+   "Navegando com custo menor: saiba mais!"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels"
+  ],
+  "cena": "loja",
+  "potencial": 3,
+  "status": "nova",
+  "coletadoEm": "2026-12-29T18:58:52-03:00",
+  "url": "https://www12.senado.leg.br/noticias/materias/2026/12/29/prorrogada-ate-2031-isencao-de-taxa-de-navegacao-de-carga-no-norte-e-nordeste",
+  "publicadoEm": "2026-12-29T14:56:32-03:00",
+  "data": "2026-12-29",
+  "id": "2026-12-29-trader-19"
+ },
+ {
+  "segmento": "trader",
+  "titulo": "Nova lei pode afetar seu bolso e negócios",
+  "resumo": "Governo brasileiro aciona Lei de Reciprocidade para responder a restrições da União Europeia, impactando exportações do agro, que podem afetar preços e oferta no mercado interno.",
+  "fatos": [
+   "O governo aciona a Lei de Reciprocidade Econômica contra a União Europeia devido a restrições nas exportações brasileiras de carne de aves e mel.",
+   "As restrições impuseram exigências de uso de antimicrobianos na produção animal, prejudicando a competitividade dos produtos brasileiros.",
+   "O pedido foi feito pelo Ministério da Agricultura e o Itamaraty ao Comitê Interministerial de Negociação e Contramedidas Econômicas.",
+   "As novas restrições comerciais entraram em vigor em 3 de setembro de 2026, após meses de negociação.",
+   "A legislação europeia proíbe a importação de produtos de origem animal tratados com antibióticos para acelerar crescimento.",
+   "A partir de 30 de setembro de 2026, empresas devem comprovar que produtos não vêm de áreas desmatadas após dezembro de 2020.",
+   "Essa medida pode encarecer em até 12% a soja brasileira destinada ao mercado europeu."
+  ],
+  "explicacao": [
+   "As restrições europeias criam um ambiente desfavorável para os exportadores brasileiros, gerando incertezas e potencial aumento de preços para os consumidores.",
+   "Com o acionamento da Lei de Reciprocidade, o Brasil busca garantir seus interesses comerciais e evitar maiores prejuízos aos produtores.",
+   "Essas ações podem resultar em medidas de retaliação que afetem a importação de produtos europeus, impactando o mercado interno e os consumidores."
+  ],
+  "materia": "Gostaria de receber as principais notÃ­cias do Brasil e do mundo? Gostaria de receber as principais notÃ­cias do Brasil e do mundo? Acesse seus artigos salvos em Minha Folha , sua Ã¡rea personalizada Acesse os artigos do assunto seguido na Minha Folha , sua Ã¡rea personalizada Gostaria de receber as principais notÃ­cias do Brasil e do mundo? VocÃª tem 7 acessos por dia para dar de presente. Qualquer pessoa que nÃ£o Ã© assinante poderÃ¡ ler. Assinantes podem liberar 7 acessos por dia para conteÃºdos da Folha. O governo Luiz InÃ¡cio Lula da Silva (PT) deu inÃ­cio ao processo de acionamento da Lei de Reciprocidade EconÃ´mica contra a UniÃ£o Europeia , em resposta Ã s restriÃ§Ãµes impostas pelo bloco Ã s exportaÃ§Ãµes brasileiras de carne de aves e mel e Ã s exigÃªncias relacionadas ao uso de antimicrobianos na produÃ§Ã£o animal. Em nota conjunta divulgada nesta terÃ§a-feira (29), o Mapa (MinistÃ©rio da Agricultura e PecuÃ¡ria) e o Itamaraty informaram que apresentaram, na segunda-feira (28), um pedido de adoÃ§Ã£o de contramedidas provisÃ³rias contra o bloco europeu. O pedido foi encaminhado ao ComitÃª Interministerial de NegociaÃ§Ã£o e Contramedidas EconÃ´micas e Comerciais, vinculado ao Mdic (MinistÃ©rio do Desenvolvimento, IndÃºstria, ComÃ©rcio e ServiÃ§os). A opÃ§Ã£o pelo rito de contramedidas provisÃ³rias tem o objetivo de acelerar uma eventual resposta comercial brasileira Ã s restriÃ§Ãµes europeias. O governo nÃ£o informou quais produtos importados da UniÃ£o Europeia poderÃ£o ser alvo das medidas. \"O pleito fundamenta-se na manutenÃ§Ã£o injustificada das restriÃ§Ãµes Ã s exportaÃ§Ãµes brasileiras de carne de aves e mel, apesar dos resultados amplamente favorÃ¡veis da auditoria realizada pela prÃ³pria ComissÃ£o Europeia\", afirmaram os ministÃ©rios. O governo brasileiro tambÃ©m aponta \"falta de transparÃªncia e previsibilidade, bem como o tratamento discriminatÃ³rio dispensado ao Brasil\" na aplicaÃ§Ã£o da legislaÃ§Ã£o europeia que trata do uso de antimicrobianos na produÃ§Ã£o animal, com repercussÃµes tambÃ©m sobre a pecuÃ¡ria. A legislaÃ§Ã£o europeia proÃ­be a importaÃ§Ã£o de produtos de origem animal obtidos com o uso de antibiÃ³ticos para acelerar o crescimento dos animais ou aumentar sua produtividade. TambÃ©m restringe o uso, na produÃ§Ã£o agropecuÃ¡ria, de determinados medicamentos reservados ao tratamento de doenÃ§as em seres humanos. As restriÃ§Ãµes comerciais passaram a ser aplicadas em 3 de setembro deste ano, apÃ³s meses de negociaÃ§Ãµes entre o governo brasileiro e as autoridades europeias. Como mostrou a Folha em maio, uma avaliaÃ§Ã£o interna do MinistÃ©rio da Agricultura jÃ¡ apontava, mais de 40 dias antes da decisÃ£o europeia de barrar produtos brasileiros, que os mecanismos nacionais de fiscalizaÃ§Ã£o do uso de antibiÃ³ticos eram insuficientes para atender Ã s exigÃªncias do bloco. O governo passou a adotar novos procedimentos de fiscalizaÃ§Ã£o e certificaÃ§Ã£o da produÃ§Ã£o nacional para tentar reverter as restriÃ§Ãµes. Em agosto, a Folha mostrou que o MinistÃ©rio da Agricultura chegou a criar um procedimento especÃ­fico para comprovar aos europeus que os produtores brasileiros de mel nÃ£o utilizam antibiÃ³ticos para engordar abelhas, uma prÃ¡tica que, segundo os prÃ³prios tÃ©cnicos do governo, nÃ£o tem fundamento na apicultura. Uma newsletter com informaÃ§Ãµes exclusivas para quem precisa tomar decisÃµes Entre 24 de agosto e 4 de setembro, tÃ©cnicos europeus estiveram no Brasil para avaliar os sistemas de controle sanitÃ¡rio das cadeias produtivas de carne de aves e mel. O resultado da auditoria, divulgado em 28 de setembro, foi favorÃ¡vel ao Brasil. Apesar disso, em votaÃ§Ã£o realizada no Ãºltimo dia 9, os europeus nÃ£o aprovaram a retomada das importaÃ§Ãµes desses produtos brasileiros . Na ocasiÃ£o, o governo Lula acusou paÃ­ses do bloco de agir em defesa de interesses protecionistas. A decisÃ£o tambÃ©m provocou reaÃ§Ã£o no Congresso. No Ãºltimo dia 21, o presidente do Senado , Davi Alcolumbre ( UniÃ£o Bra",
+  "numeros": [
+   {
+    "valor": "12%",
+    "rotulo": "aumento estimado no custo da soja"
+   }
+  ],
+  "fonte": "Folha Mercado",
+  "categoria": "Negócios",
+  "publico": [
+   "Empresários",
+   "Autônomos",
+   "Profissionais liberais"
+  ],
+  "dor": "aumento de custos e incertezas nos negócios",
+  "angulo": "Aprender sobre o mercado financeiro pode ajudar você a mitigar os riscos dessas oscilações e criar novas fontes de renda sem depender de um único caminho.",
+  "gancho": "Como a *Lei de Reciprocidade* pode mudar tudo?",
+  "ideias": [
+   "Impacto das leis de comércio na sua renda",
+   "Como se proteger das incertezas do mercado",
+   "Adapte-se ao novo cenário econômico"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "funil",
+  "potencial": 3,
+  "status": "nova",
+  "coletadoEm": "2026-12-29T18:58:52-03:00",
+  "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/governo-aciona-lei-de-reciprocidade-contra-uniao-europeia-por-restricoes-ao-agro-brasileiro.shtml",
+  "publicadoEm": "2026-12-29T18:07:00-03:00",
+  "data": "2026-12-29",
+  "id": "2026-12-29-trader-18"
+ },
+ {
+  "segmento": "trader",
+  "titulo": "Déficit de R$ 47 bi reflete dificuldades financeiras do governo",
+  "resumo": "Em 2026, as contas do governo central mostram um déficit de R$ 47,04 bilhões até novembro, indicando que o governo gastou mais do que arrecadou, impactando a economia e a população.",
+  "fatos": [
+   "Déficit acumulado do governo central é de R$ 47,04 bilhões até novembro de 2026.",
+   "Em novembro, o déficit foi de R$ 9,06 bilhões.",
+   "A dívida bruta do governo geral subiu de 71,7% do PIB em 2022 para 83,7% em outubro de 2026.",
+   "O orçamento de 2027 prevê um superávit de R$ 43,8 bilhões, mas será necessário um esforço extra de R$ 94 bilhões.",
+   "A despesa total do governo central cresceu 4,7% em termos reais até novembro, totalizando R$ 108,4 bilhões."
+  ],
+  "explicacao": [
+   "O déficit indica que o governo central está gastando mais do que arrecada, o que pode impactar a confiança no planejamento financeiro de muitos brasileiros.",
+   "A elevação da dívida pública e ajustes fiscais podem resultar em aumento de impostos ou mudanças em benefícios, afetando trabalhadores e empresários.",
+   "O aumento das despesas, especialmente com previdência e pessoal, pressiona ainda mais as contas públicas, já que muitas vezes é necessário equilibrar o orçamento com cortes em outras áreas."
+  ],
+  "materia": "Gostaria de receber as principais notÃ­cias do Brasil e do mundo? Gostaria de receber as principais notÃ­cias do Brasil e do mundo? Acesse seus artigos salvos em Minha Folha , sua Ã¡rea personalizada Acesse os artigos do assunto seguido na Minha Folha , sua Ã¡rea personalizada Gostaria de receber as principais notÃ­cias do Brasil e do mundo? VocÃª tem 7 acessos por dia para dar de presente. Qualquer pessoa que nÃ£o Ã© assinante poderÃ¡ ler. Assinantes podem liberar 7 acessos por dia para conteÃºdos da Folha. As contas do governo central acumulam um dÃ©ficit de R$ 47,04 bilhÃµes no ano atÃ© novembro de 2026, informou nesta terÃ§a-feira (29) o Tesouro Nacional. O resultado Ã© o melhor para o perÃ­odo desde 2022, quando houve saldo positivo de R$ 54,1 bilhÃµes, em valores jÃ¡ atualizados pela inflaÃ§Ã£o. Apenas no mÃªs de novembro, o dÃ©ficit foi de R$ 9,06 bilhÃµes. Nesta comparaÃ§Ã£o, Ã© o melhor resultado desde 2024, quando houve um saldo negativo de R$ 4,93 bilhÃµes, tambÃ©m jÃ¡ descontado o efeito da inflaÃ§Ã£o. As contas do governo central incluem Tesouro Nacional , Banco Central e PrevidÃªncia Social . O dÃ©ficit indica que o governo gastou mais do que arrecadou no perÃ­odo analisado, o que contribui para o aumento da dÃ­vida pÃºblica do paÃ­s. O resultado parcial de 2026 Ã© o melhor do atual mandato do presidente Luiz InÃ¡cio Lula da Silva (PT), jÃ¡ que os desequilÃ­brios em anos anteriores foram ainda maiores. Por outro lado, tambÃ©m significa que a gestÃ£o do petista entregou apenas resultados negativos, embora seu governo tenha iniciado sob a promessa de retomada dos superÃ¡vits. \"NÃ£o Ã© uma quebra de promessa feita pelo governo\", afirmou o secretÃ¡rio do Tesouro Nacional, Daniel Leal, em entrevista coletiva para comentar os dados. Segundo ele, o objetivo do governo sempre foi obter melhoras gradativas nas contas, e o esforÃ§o fiscal realizado nos Ãºltimos quatro anos permitiu sair de um dÃ©ficit da ordem de 2% do PIB (Produto Interno Bruto) para um saldo negativo entre 0,4% e 0,5% do PIB neste ano âalgo em torno de R$ 50 bilhÃµes, projeÃ§Ã£o para o consolidado do ano. \"O governo prometeu sim, que entregaria, ou pelo menos era o grande objetivo entregar superÃ¡vit atÃ© o final desse mandato, e fez todos os esforÃ§os necessÃ¡rios para que isso fosse entregue. Agora, vocÃª tem desafios ao longo do caminho, que Ã s vezes precisa readaptar\", disse. \"Houve, sim, um grande avanÃ§o na questÃ£o de solidez e sustentabilidade fiscal\", acrescentou. Sob a gestÃ£o de Lula, a DBGG (dÃ­vida bruta do governo geral), um dos principais indicadores de solvÃªncia do paÃ­s, subiu de 71,7% do PIB no fim de 2022 para 83,7% do PIB em outubro de 2026, dado mais recente disponÃ­vel. Nesta segunda (28), o Tesouro informou que a dÃ­vida bruta do Brasil deve subir em todo o quarto mandato de Lula e alcanÃ§ar o pico de 92,1% do PIB (Produto Interno Bruto) em 2031, mesmo com dois recentes pacotes de medidas de ajuste , aprovados apÃ³s a reeleiÃ§Ã£o do petista, no fim de outubro. O OrÃ§amento de 2027, por sua vez, foi aprovado com uma previsÃ£o de superÃ¡vit efetivo de R$ 43,8 bilhÃµes âou seja, o governo precisarÃ¡ fazer um esforÃ§o da ordem de R$ 94 bilhÃµes em um Ãºnico ano para zerar o dÃ©ficit e alcanÃ§ar este resultado. Como o Executivo ainda poderÃ¡ fazer uma contenÃ§Ã£o extra e acionar novas medidas de receita no inÃ­cio do ano que vem, somando outros R$ 36 bilhÃµes, na prÃ¡tica o esforÃ§o total pode alcanÃ§ar R$ 130 bilhÃµes. \"A histÃ³ria desses Ãºltimos quatro anos mostra que o comprometimento do governo, dessa equipe econÃ´mica, da prÃ³xima e de todos os servidores do MinistÃ©rio da Fazenda Ã© que Ã© possÃ­vel. Eventualmente, se precisa de medidas adicionais, elas vÃ£o sendo executadas ao longo do ano. Sempre que precisa fazer alguma coisa, a Fazenda propÃµe e usa todos os esforÃ§os possÃ­veis para [a medida] ser aprovada e poder entregar a meta. EntÃ£o, sim, Ã© [um esforÃ§o] factÃ­vel\", disse Leal. Segundo os dados divulgados nesta t",
+  "numeros": [
+   {
+    "valor": "47,04",
+    "rotulo": "déficit em bilhões"
+   },
+   {
+    "valor": "9,06",
+    "rotulo": "déficit de novembro em bilhões"
+   },
+   {
+    "valor": "83,7",
+    "rotulo": "dívida bruta do governo em % do PIB"
+   }
+  ],
+  "fonte": "Folha Mercado",
+  "categoria": "Negócios",
+  "publico": [
+   "Empresários",
+   "CLT",
+   "Profissionais liberais",
+   "Autônomos",
+   "Aposentados",
+   "Jovens"
+  ],
+  "dor": "Aumento de impostos e fragilidade nas contas públicas.",
+  "angulo": "Com a incerteza econômica, aprender sobre o mercado financeiro pode ser uma estratégia para aumentar a renda sem depender unicamente do emprego.",
+  "gancho": "Como *o déficit pode impactar seu bolso*?",
+  "ideias": [
+   "O que o déficit do governo significa para você?",
+   "Como garantir sua renda em tempos de crise?",
+   "Segredos do mercado financeiro para gerar renda extra."
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "calendario",
+  "potencial": 3,
+  "status": "nova",
+  "coletadoEm": "2026-12-29T18:58:52-03:00",
+  "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/contas-publicas-tem-deficit-de-r-47-bilhoes-no-ano-ate-novembro-melhor-resultado-de-lula-3.shtml",
+  "publicadoEm": "2026-12-29T14:40:00-03:00",
+  "data": "2026-12-29",
+  "id": "2026-12-29-trader-17"
+ },
+ {
+  "segmento": "trader",
+  "titulo": "Déficit do Governo Central e seu impacto na economia",
+  "resumo": "O déficit primário do Governo Central caiu 55% em novembro de 2026, totalizando R$ 9,1 bilhões. Este cenário reflete uma melhora nas receitas, mas ainda gera preocupações sobre a gestão fiscal.",
+  "fatos": [
+   "O déficit primário do Governo Central foi de R$ 9,1 bilhões em novembro de 2026, queda de 55% em relação ao mesmo mês de 2025.",
+   "No acumulado de janeiro a novembro de 2026, o déficit chegou a R$ 47 bilhões, uma redução de 43,9%.",
+   "A receita líquida do Governo Central em novembro foi de R$ 193,3 bilhões, alta real de 10,5% em relação a novembro de 2025.",
+   "As despesas do Governo Central totalizaram R$ 202,4 bilhões em novembro, com crescimento real de 3,2%.",
+   "Os investimentos públicos federais somaram R$ 8,7 bilhões em novembro, aumento real de 40,6%."
+  ],
+  "explicacao": [
+   "A melhora do déficit primário ocorreu devido ao aumento das receitas, superando as despesas do governo.",
+   "Em prática, esse cenário melhora a situação fiscal, mas ainda representa desafios para a gestão do orçamento público.",
+   "Com déficit previdenciário significativo, a sustentabilidade do sistema de seguridade social ainda é uma preocupação."
+  ],
+  "materia": "O Governo Central, formado pelo Tesouro Nacional, Previdência Social e Banco Central, registrou déficit primário de R$ 9,1 bilhões em novembro de 2026. O resultado representa queda de 55% em relação ao mesmo mês de 2025, quando o déficit foi de R$ 20,1 bilhões. Os números foram divulgados nesta terça-feira (29) pelo Tesouro Nacional. O resultado ficou melhor que a mediana das expectativas reunidas pelo Prisma Fiscal, do Ministério da Fazenda, que apontava déficit de R$ 11,9 bilhões. A melhora ocorreu porque as receitas cresceram mais que as despesas. >> Siga o canal da Agência Brasil no WhatsApp De janeiro a novembro, o Governo Central acumulou déficit de R$ 47 bilhões, contra R$ 83,8 bilhões no mesmo período de 2025. A redução foi de 43,9%, em valores nominais. Em 12 meses, o déficit chegou a R$ 23,8 bilhões, equivalente a 0,18% do Produto Interno Bruto (PIB). O resultado primário representa a diferença entre as receitas e despesas do governo, sem considerar os juros da dívida pública. Apesar do déficit, o resultado acumulado até novembro ficou dentro do limite inferior da meta fiscal de 2026, consideradas as despesas que podem ser excluídas do cálculo. A meta central é de superávit de R$ 34,3 bilhões, com limite inferior de resultado zero. Até novembro, essas despesas somavam R$ 60,9 bilhões, deixando margem de R$ 13,8 bilhões em relação ao limite inferior. Para o encerramento do ano, o Tesouro prevê déficit de R$ 77 bilhões, considerada a limitação de empenho e movimentação financeira de R$ 12,3 bilhões. A receita líquida do Governo Central somou R$ 193,3 bilhões em novembro, crescimento real de 10,5% em relação ao mesmo mês de 2025. O aumento foi impulsionado principalmente pelas receitas de exploração de recursos naturais, que cresceram R$ 9,2 bilhões, descontada a inflação, devido à arrecadação de royalties e à comercialização de petróleo e gás natural da União. Também contribuíram os aumentos reais de R$ 2,9 bilhões na arrecadação do Imposto de Renda das Pessoas Jurídicas (IRPJ) e de R$ 1,8 bilhão na Contribuição Social sobre o Lucro Líquido (CSLL). O imposto sobre a exportação de petróleo bruto arrecadou R$ 3,6 bilhões no mês. Em contrapartida, a Cofins registrou queda real de R$ 5,9 bilhões. De janeiro a novembro, a receita líquida chegou a R$ 2,321 trilhões, crescimento real de 6,7%, impulsionado principalmente pela arrecadação relacionada ao petróleo, ao Imposto de Renda e às contribuições previdenciárias. As despesas do Governo Central somaram R$ 202,4 bilhões em novembro, crescimento real de 3,2%. Os principais aumentos, descontada a inflação, ocorreram nos benefícios previdenciários e nos créditos extraordinários, ambos com alta de R$ 2,2 bilhões, além do abono salarial e seguro-desemprego, com R$ 1,3 bilhão. O crescimento dos gastos previdenciários foi explicado pelo aumento do número de beneficiários e pela política de valorização real do salário mínimo. Já os créditos extraordinários financiaram principalmente medidas para reduzir os efeitos econômicos do conflito no Oriente Médio. No acumulado do ano, as despesas chegaram a R$ 2,368 trilhões, alta real de 4,7%. Os principais aumentos, também descontada a inflação, ocorreram nos benefícios previdenciários (R$ 37 bilhões), créditos extraordinários (R$ 25,3 bilhões), despesas discricionárias (R$ 20,1 bilhões) e gastos com pessoal (R$ 15,8 bilhões). Em novembro, a Previdência Social registrou déficit de R$ 22 bilhões, enquanto o Tesouro Nacional e o Banco Central apresentaram superávit conjunto de R$ 12,95 bilhões. De janeiro a novembro, o déficit previdenciário chegou a R$ 346,7 bilhões, contra superávit de R$ 299,6 bilhões do Tesouro e Banco Central. Os investimentos públicos federais somaram R$ 8,7 bilhões em novembro, crescimento real de 40,6%. No acumulado do ano, chegaram a R$ 86,3 bilhões, alta de 20% acima da inflação.",
+  "numeros": [
+   {
+    "valor": "9,1 bilhões",
+    "rotulo": "déficit em novembro de 2026"
+   },
+   {
+    "valor": "47 bilhões",
+    "rotulo": "déficit acumulado até novembro"
+   },
+   {
+    "valor": "202,4 bilhões",
+    "rotulo": "despesas em novembro"
+   },
+   {
+    "valor": "193,3 bilhões",
+    "rotulo": "receita líquida em novembro"
+   },
+   {
+    "valor": "8,7 bilhões",
+    "rotulo": "investimentos públicos em novembro"
+   }
+  ],
+  "fonte": "Agência Brasil Economia",
+  "categoria": "Negócios",
+  "publico": [
+   "Empresários",
+   "CLT",
+   "Profissionais liberais",
+   "Autônomos",
+   "Aposentados",
+   "Jovens"
+  ],
+  "dor": "preocupação com aumento de impostos e gastos governamentais",
+  "angulo": "Entender as mudanças na gestão pública pode ajudar a planejar diferentes fontes de renda e a se proteger de crises.",
+  "gancho": "O *déficit do Governo Central* e você",
+  "ideias": [
+   "Como o déficit público impacta seu bolso?",
+   "Planejamento financeiro em tempos de déficit",
+   "A importância de múltiplas fontes de renda"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "imposto",
+  "potencial": 3,
+  "status": "nova",
+  "coletadoEm": "2026-12-29T18:58:52-03:00",
+  "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/deficit-do-governo-central-cai-55-em-novembro",
+  "publicadoEm": "2026-12-29T16:00:00-03:00",
+  "data": "2026-12-29",
+  "id": "2026-12-29-trader-16"
+ },
+ {
+  "segmento": "trader",
+  "titulo": "Nova lei favorece jovens sem experiência profissional",
+  "resumo": "A nova legislação, sancionada recentemente, cria oportunidades de emprego para jovens de até 29 anos, garantindo incentivos fiscais para empresas que contratarem em novas modalidades de trabalho.",
+  "fatos": [
+   "A Lei 15.601, de 2026, foi promulgada pelo presidente do Senado em 28 de dezembro.",
+   "Essa lei visa jovens de 18 a 29 anos que ainda não têm experiência profissional formal.",
+   "Incentivos incluem redução da alíquota do FGTS de 8% para 4% para pequenas empresas.",
+   "A contribuição previdenciária patronal também é reduzida de 20% para 10%.",
+   "Os contratos terão duração mínima de seis meses e poderão ser renovados até três vezes, totalizando 24 meses.",
+   "Jovens precisam comprovar matrícula em até dois meses após a contratação.",
+   "As contratações devem gerar novos postos de trabalho e estão limitadas a 10% do total de empregados."
+  ],
+  "explicacao": [
+   "A lei foi criada para facilitar a entrada de jovens no mercado de trabalho, oferecendo incentivos fiscais às empresas.",
+   "Com a redução das alíquotas do FGTS e da contribuição previdenciária, as empresas têm mais motivação para contratar novos funcionários.",
+   "Isso pode acentuar a demanda por mão de obra jovem, beneficiando quem busca uma primeira oportunidade."
+  ],
+  "materia": "Compartilhe este conteúdo no Whatsapp Compartilhe este conteúdo no Facebook Compartilhe este conteúdo no X Compartilhe este conteúdo no Telegram Compartilhe este conteúdo no Linkedin O presidente do Senado, Davi Alcolumbre, promulgou a lei que cria uma modalidade de contrato de trabalho voltada a jovens de 18 a 29 anos sem experiência profissional formal. A medida busca facilitar a entrada desses trabalhadores no mercado de trabalho por meio de incentivos às empresas, como a redução das alíquotas dos depósitos do Fundo de Garantia do Tempo de Serviço (FGTS) e da contribuição previdenciária patronal. A Lei 15.601, de 2026 , é resultado do projeto de lei (PL) 5.228/2019 , de autoria do senador Irajá (PSD-TO). A proposta havia sido vetada integralmente pelo presidente da República em exercício, Geraldo Alckmin, em junho. O Congresso Nacional derrubou o veto ( VET 34/2026 ) em 17 de dezembro, permitindo a promulgação da norma pelo presidente do Senado. A norma foi promulgada na segunda-feira (28) e entrou em vigor nesta terça-feira (29), com a publicação no Diário Oficial da União. De acordo com a Constituição, cabe ao presidente do Senado promulgar a lei quando o presidente da República não o faz no prazo de 48 horas após receber o texto cujo veto foi derrubado. A modalidade poderá ser utilizada na contratação de jovens matriculados em cursos de educação superior, educação profissional e tecnológica ou educação de jovens e adultos. Também poderão ser contratados aqueles que já concluíram o ensino superior ou a educação profissional e tecnológica. Jovens que não concluíram o ensino superior ou a educação profissional e tecnológica e que estejam fora da sala de aula terão até dois meses após a contratação para comprovar a matrícula e retomar as aulas. Experiências profissionais anteriores decorrentes de contratos de experiência, trabalho intermitente ou trabalho avulso não impedem a contratação nessa modalidade. Os contratos terão duração mínima de seis meses e poderão ser renovados até três vezes, respeitado o limite total de 24 meses. A lei também permite a conversão do vínculo em contrato por prazo indeterminado, mediante acordo entre empregador e empregado. A jornada poderá ser de até oito horas diárias e 44 horas semanais, com possibilidade de redução por acordo individual ou coletivo ou por legislação específica. A alíquota do FGTS recolhido pelo empregador, normalmente de 8%, será reduzida conforme o porte e a natureza da empresa: 4% para empresas de pequeno porte, entidades sem fins lucrativos, entidades filantrópicas, associações e sindicatos; A contribuição previdenciária patronal também será reduzida de 20% para 10% da remuneração dos trabalhadores contratados nessa modalidade. O benefício não se aplica aos microempreendedores individuais (MEIs) nem às empresas optantes pelo Simples Nacional. As contratações deverão resultar exclusivamente na criação de novos postos de trabalho e estarão limitadas a 10% do total de empregados da empresa. A lei estabelece regras específicas para estabelecimentos com até 20 empregados. O projeto foi apresentado em 2019. Depois de aprovado pelos senadores e alterado pela Câmara dos Deputados, o texto final foi aprovado pelo Plenário do Senado em maio de 2026 , com relatório do senador Renan Calheiros (MDB-AL). A proposta também ficou conhecida como Lei Bruno Covas, em homenagem ao ex-prefeito de São Paulo, morto em 2021. Na mensagem de veto encaminhada ao Congresso Nacional , o Executivo justificou o veto integral com argumentos de inconstitucionalidade e contrariedade ao interesse público. Segundo o governo, a jornada de trabalho prevista na proposta seria incompatível com os estudos e a redução de encargos representaria diminuição das garantias trabalhistas dos jovens. O Executivo também alegou que a redução da alíquota do FGTS submeteria esses trabalhadores a um “padrão protetivo inferior ao dos demais celetistas”. Além disso, argumentou que a diminuição da contribuição previdenciária pa",
+  "numeros": [
+   {
+    "valor": "4%",
+    "rotulo": "alíquota do FGTS para empresas de pequeno porte"
+   },
+   {
+    "valor": "10%",
+    "rotulo": "contribuição previdenciária patronal reduzida"
+   },
+   {
+    "valor": "24 meses",
+    "rotulo": "duração total dos contratos"
+   }
+  ],
+  "fonte": "Agência Senado",
+  "categoria": "Emprego e renda",
+  "publico": [
+   "Jovens",
+   "CLT",
+   "Autônomos"
+  ],
+  "dor": "falta de oportunidades para jovens no mercado de trabalho",
+  "angulo": "Com a escassez de empregos tradicionais, a lei abre novas portas, provando que o trabalho fixo não é a única saída.",
+  "gancho": "Oportunidades de emprego para *jovens*",
+  "ideias": [
+   "Como a nova lei ajuda jovens a conquistarem seu espaço",
+   "Jovens no mercado de trabalho: entenda as vantagens da nova legislação",
+   "Por que a nova lei é um marco para o primeiro emprego?"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "loja",
+  "potencial": 4,
+  "status": "nova",
+  "coletadoEm": "2026-12-29T18:58:52-03:00",
+  "url": "https://www12.senado.leg.br/noticias/materias/2026/12/29/promulgada-lei-que-institui-contrato-de-primeiro-emprego",
+  "publicadoEm": "2026-12-29T14:12:42-03:00",
+  "data": "2026-12-29",
+  "id": "2026-12-29-trader-15"
+ },
+ {
+  "segmento": "trader",
+  "titulo": "Educação financeira agora é obrigatória nas escolas",
+  "resumo": "A partir de 2026, educação financeira será parte dos currículos do ensino fundamental e médio. A mudança está na nova lei que visa melhorar a formação dos estudantes.",
+  "fatos": [
+   "A Lei 15.607 foi publicada no Diário Oficial da União em 29 de outubro de 2023.",
+   "A mudança torna a educação financeira obrigatória na Lei de Diretrizes e Bases da Educação.",
+   "O tema será incluído de forma transversal, sem carga horária mínima definida.",
+   "O projeto que originou a lei é o PL 2.979/2023, da deputada Any Ortiz.",
+   "A proposta foi aprovada pelo Senado em julho de 2023 e pela Câmara em dezembro."
+  ],
+  "explicacao": [
+   "A intenção é preparar os jovens para o gerenciamento financeiro, melhorando suas habilidades no controle do dinheiro.",
+   "Isso ocorre em um momento em que a educação financeira é crucial para enfrentar os desafios econômicos atuais.",
+   "O ensino ocorrerá em conjunto com outras disciplinas, permitindo uma integração prática e realista."
+  ],
+  "materia": "Compartilhe este conteúdo no Whatsapp Compartilhe este conteúdo no Facebook Compartilhe este conteúdo no X Compartilhe este conteúdo no Telegram Compartilhe este conteúdo no Linkedin Alunos dos ensinos fundamental e médio passarão a ter educação financeira como parte dos currículos escolares. A mudança está na lei publicada nesta terça-feira (29) no Diário Oficial da União . A Base Nacional Comum Curricular já reconhecia a importância da educação financeira e da educação para o consumo, orientando as escolas a abordar esses temas como parte do currículo. Com a Lei 15.607, de 2026 , o tema será incluído na Lei de Diretrizes e Bases da Educação (LDB) , o que torna o ensino obrigatório. A educação financeira será tema transversal e integrador. Isso significa que será abordada dentro das matérias já existentes, sem a criação de uma nova disciplina e sem uma carga horária mínima definida. É o que já ocorre, por exemplo, com a educação alimentar e nutricional, incluída na LDB em 2018. O projeto que deu origem à lei é o PL 2.979/2023 , da deputada Any Ortiz (PP-RS). O texto foi aprovado pelo Senado em julho de 2026 , com mudanças sugeridas pela relatora, senadora Teresa Leitão (PT-PE). No início de dezembro, a Câmara aprovou o texto sem as mudanças feitas pelo Senado. Agência Senado (Reprodução autorizada mediante citação da Agência Senado) MAIS NOTÍCIAS SOBRE: Senadora Teresa Leitão Educação Lei de Diretrizes e Bases da Educação Quer receber notificações do portal Senado Notícias?",
+  "numeros": [
+   {
+    "valor": "2026",
+    "rotulo": "ano em que a lei entra em vigor"
+   }
+  ],
+  "fonte": "Agência Senado",
+  "categoria": "Negócios",
+  "publico": [
+   "Jovens",
+   "CLT",
+   "Profissionais liberais",
+   "Autônomos"
+  ],
+  "dor": "falta de educação financeira pode gerar dívidas",
+  "angulo": "A educação financeira é essencial para não depender apenas de um salário fixo e alcançar maior liberdade financeira.",
+  "gancho": "*Fique preparado para o futuro financeiro*!",
+  "ideias": [
+   "Educação financeira: o que mudou na lei?",
+   "Novidade nas escolas: educação financeira obrigatória",
+   "Como a nova lei impacta seu futuro financeiro?"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "funil",
+  "potencial": 4,
+  "status": "nova",
+  "coletadoEm": "2026-12-29T18:58:52-03:00",
+  "url": "https://www12.senado.leg.br/noticias/materias/2026/12/29/educacao-financeira-passa-a-ser-tema-obrigatorio-nas-escolas",
+  "publicadoEm": "2026-12-29T14:18:07-03:00",
+  "data": "2026-12-29",
+  "id": "2026-12-29-trader-14"
+ },
+ {
+  "segmento": "trader",
+  "titulo": "Mudança no Estatuto do Aprendiz pode afetar jovens",
+  "resumo": "A sanção da emenda 16 ao Estatuto do Aprendiz pode intensificar a informalidade e dificultar a contratação de jovens, segundo o CIEE. Medida pode levar muitos a infrações e condições precárias.",
+  "fatos": [
+   "A emenda 16 ao Estatuto do Aprendiz foi sancionada pelo presidente Luiz Inácio Lula da Silva.",
+   "Corte nas cotas de vagas pode afetar 351.182 jovens aprendizes já contratados no Brasil.",
+   "A mudança libera funções incompatíveis com horário de trabalho para menores, aumentando a informalidade.",
+   "CIEE estima que quase 100 mil jovens em São Paulo poderão ser demitidos devido a essas mudanças.",
+   "Quatro milhões de jovens estão inscritos à espera de uma vaga no programa Jovem Aprendiz."
+  ],
+  "explicacao": [
+   "A recente sanção é resultado de pressão de setores da economia, como transporte e agronegócio, que alegam dificuldades em contratar jovens aprendizes.",
+   "Vai além da simples redução de cotas, pois exclui funções que poderiam proporcionar entrada formal ao mercado de trabalho.",
+   "Os jovens aprendizes costumam colaborar nas despesas familiares, e a retirada desse programa pode empurrá-los para trabalhos informais e sem garantias."
+  ],
+  "materia": "Gostaria de receber as principais notÃ­cias do Brasil e do mundo? Gostaria de receber as principais notÃ­cias do Brasil e do mundo? Acesse seus artigos salvos em Minha Folha , sua Ã¡rea personalizada Acesse os artigos do assunto seguido na Minha Folha , sua Ã¡rea personalizada Gostaria de receber as principais notÃ­cias do Brasil e do mundo? VocÃª tem 7 acessos por dia para dar de presente. Qualquer pessoa que nÃ£o Ã© assinante poderÃ¡ ler. Assinantes podem liberar 7 acessos por dia para conteÃºdos da Folha. A sanÃ§Ã£o da emenda 16 ao Estatuto do Aprendiz pode provocar um apagÃ£o de mÃ£o de obra, alÃ©m de empurrar jovens para a informalidade e o crime, segundo Humberto Casagrande, presidente do CIEE (Centro de IntegraÃ§Ã£o Empresa-Escola). Em coletiva de imprensa nesta terÃ§a-feira (29), o dirigente falou sobre os impactos do projeto de lei que prevÃª exceÃ§Ãµes Ã s regras do Estatuto do Aprendiz e altera, entre outras coisas, as cotas de vagas para jovens aprendizes. O texto seguiu para sanÃ§Ã£o do presidente Luiz InÃ¡cio Lula da Silva (PT) apÃ³s a CÃ¢mara dos Deputados manter as modificaÃ§Ãµes feitas pelo Senado. Segundo Casagrande, o corte nas cotas atinge a reposiÃ§Ã£o de trabalhadores e amplia a exposiÃ§Ã£o a atividades irregulares, num cenÃ¡rio que tambÃ©m pode afetar 351.182 aprendizes com contrato ativo no paÃ­s , segundo levantamento do Sinait (Sindicato Nacional dos Auditores Fiscais do Trabalho) com dados do MinistÃ©rio do Trabalho e Emprego. A inclusÃ£o da emenda ocorreu sob pressÃ£o dos setores de transporte, seguranÃ§a, conservaÃ§Ã£o e agronegÃ³cio. Na prÃ¡tica, o texto retira da base de cÃ¡lculo da cota de aprendizagem (que segue de 5% a 15% da forÃ§a de trabalho) funÃ§Ãµes consideradas incompatÃ­veis com menores de 18 anos, como atividades insalubres, perigosas ou noturnas, alÃ©m de trabalhos externos (como entregas e transporte de cargas), trabalho rural e contratos de safra, e cargos que exijam formaÃ§Ã£o profissional especÃ­fica. Na justificativa da proposta, a senadora Tereza Cristina (PP-MS) afirmou que manter essas funÃ§Ãµes na base de cÃ¡lculo da cota cria uma distorÃ§Ã£o, pois parte das atividades tem restriÃ§Ãµes legais para menores de 18 anos. \"A dificuldade de implementaÃ§Ã£o nÃ£o decorre necessariamente de resistÃªncia do empregador Ã polÃ­tica de aprendizagem, mas pode resultar das caracterÃ­sticas objetivas da atividade\", declarou a parlamentar. Segundo o presidente do CIEE, o risco imediato da sanÃ§Ã£o passa pela migraÃ§Ã£o dos jovens para serviÃ§os sem vÃ­nculo de trabalho formal, como em aplicativos de entrega e transporte de passageiros. No entanto, esse pÃºblico pode enfrentar barreiras para conseguir esse tipo de trabalho. Segundo Casagrande, jovens de 18 e 19 anos muitas vezes nÃ£o conseguem atender Ã s exigÃªncias de cadastro ou comprovar renda para alugar um carro e trabalhar como motorista, por exemplo. \"O pior nÃ£o sÃ£o nem os aplicativos, sÃ£o as drogas. Em SÃ£o Paulo, vÃ£o ser [quase] 100 mil jovens demitidos [segundo a projeÃ§Ã£o do Sinait]. Para onde vÃ£o esses jovens? A maioria jÃ¡ terminou o ensino mÃ©dio. VÃ£o para a rua, vÃ£o trabalhar nos farÃ³is, vÃ£o trabalhar na droga, onde der\", declarou. Uma newsletter com informaÃ§Ãµes exclusivas para quem precisa tomar decisÃµes Ainda conforme Casagrande, o programa Jovem Aprendiz atende pessoas em situaÃ§Ã£o de vulnerabilidade econÃ´mica. A maioria, diz, estÃ¡ na faixa de 18 a 24 anos, apÃ³s concluir o ensino mÃ©dio sem conseguir ingressar na faculdade. Ele classificou esse pÃºblico como \"sem-sem\", por estar sem formaÃ§Ã£o e sem oportunidade, mas em busca ativa de emprego. O CIEE, afirma, registra 4 milhÃµes de jovens inscritos Ã espera de uma vaga e atende quase 200 mil. O dirigente tambÃ©m destacou o peso da renda desses trabalhadores no orÃ§amento domÃ©stico. Segundo pesquisa citada por ele, o salÃ¡rio do aprendiz raramente fica restrito a gastos pessoais. Os jovens costumam usar o dinheiro para ajudar nas contas de luz, nas compras ",
+  "numeros": [
+   {
+    "valor": "351182",
+    "rotulo": "jovens aprendizes afetados"
+   },
+   {
+    "valor": "100000",
+    "rotulo": "jovens demitidos em SP"
+   },
+   {
+    "valor": "4000000",
+    "rotulo": "jovens inscritos no CIEE"
+   }
+  ],
+  "fonte": "Folha Mercado",
+  "categoria": "Emprego e renda",
+  "publico": [
+   "Jovens",
+   "Profissionais liberais",
+   "Autônomos"
+  ],
+  "dor": "perda de oportunidades de emprego e crescimento",
+  "angulo": "Aprender sobre o mercado financeiro pode abrir portas para jovens, oferecendo uma alternativa à precariedade no trabalho.",
+  "gancho": "*Mudanças no Estatuto* e o futuro dos jovens",
+  "ideias": [
+   "O que muda com a nova emenda do aprendiz?",
+   "Informalidade crescente: impacto nas futuras gerações!",
+   "Como os jovens podem se proteger da crise de emprego?"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "calendario",
+  "potencial": 4,
+  "status": "nova",
+  "coletadoEm": "2026-12-29T18:58:52-03:00",
+  "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/mudanca-no-estatuto-do-aprendiz-pode-ampliar-informalidade-e-dificultar-contratacoes-diz-ciee.shtml",
+  "publicadoEm": "2026-12-29T15:00:00-03:00",
+  "data": "2026-12-29",
+  "id": "2026-12-29-trader-13"
+ },
+ {
+  "segmento": "trader",
+  "titulo": "Fim da escala 6x1: nova chance de emprego",
+  "resumo": "A mudança na jornada de trabalho pode gerar até 7,9 mil novos empregos nos Campos Gerais. O crescimento econômico local será impulsionado pela adaptação das empresas.",
+  "fatos": [
+   "A nova jornada de 40 horas semanais será implementada até dezembro de 2027.",
+   "Estimativas indicam que a reposição das horas de trabalho pode exigir 7,9 mil novos empregos.",
+   "Somente na primeira fase da mudança, 3,8 mil postos são necessários.",
+   "Em Ponta Grossa, a demanda teórica pode chegar a 3,9 mil novos empregos.",
+   "Apenas 35,82% dos trabalhadores paranaenses eram submetidos à escala 6x1 antes da mudança.",
+   "O comércio local, que possui 25.817 empregos, deverá se adaptar e poderá demandar 1,1 mil novas contratações.",
+   "Empresas podem optar por reorganizar turnos ao invés de contratar novos funcionários."
+  ],
+  "explicacao": [
+   "O fim da escala 6x1 representa uma mudança significativa na jornada de trabalho. A redução da carga horária exigirá a reposição das horas perdidas, demandando novos postos de trabalho, especialmente em setores como comércio e serviços.",
+   "Com 220 mil vínculos formais na região, a mudança é esperada para impactar consideravelmente o mercado de trabalho. As empresas devem adaptar suas equipes para atender às novas exigências.",
+   "Nesse cenário, profissionais que desejam garantir uma renda estável podem se beneficiar ao aprender sobre o mercado financeiro, criando assim novas oportunidades de geração de renda sem depender exclusivamente de um emprego convencional."
+  ],
+  "materia": "O fim da escala de trabalho 6x1 poderá impulsionar a geração de milhares de empregos nos Campos Gerais. Uma simulação elaborada a partir de dados do Novo Cadastro Geral de Empregados e Desempregados (Novo Caged) e do Ministério do Trabalho e Emprego (MTE) juntamento com a Confederalçao Nacional dos Municipios (CNM) aponta que a reposição integral das horas de trabalho reduzidas entre os profissionais que cumpriam a antiga escala poderia demandar aproximadamente 7,9 mil novos postos de trabalho em tempo integral na região, considerando a implementação definitiva da jornada de 40 horas semanais, em dezembro de 2027. Somente na primeira etapa da mudança, que entrou em vigor no dia 16 de dezembro deste ano e reduziu a jornada máxima de 44 para 42 horas semanais, a necessidade teórica de reposição corresponde a cerca de 3,8 mil empregos. O levantamento considera os aproximadamente 220 mil vínculos formais ativos nos 19 municípios que integram a Associação dos Municípios dos Campos Gerais (AMCG), conforme os dados do Novo Caged referentes a outubro de 2026. Segundo o Ministério do Trabalho e Emprego, 35,82% dos trabalhadores paranaenses estavam submetidos ao regime 6x1 antes da mudança, representando mais de um milhão de profissionais em todo o Estado. Aplicando essa proporção ao mercado de trabalho dos Campos Gerais, estima-se que aproximadamente 79 mil vínculos da região estariam enquadrados na antiga escala. A geração efetiva de empregos dependerá das estratégias adotadas pelos empregadores, do desempenho da economia e da necessidade de manter os atuais níveis de produção e atendimento. Com 107.626 empregos formais, Ponta Grossa concentra quase metade do mercado de trabalho dos Campos Gerais e apresenta o maior potencial de contratações dentro dos dados. Caso as empresas precisem repor integralmente as horas reduzidas dos trabalhadores estimados na antiga escala 6x1, o município poderá demandar aproximadamente 3,9 mil novos postos de trabalho equivalentes à jornada integral. Telêmaco Borba aparece na sequência, com potencial teórico de 773 postos, seguido por Castro, com 752, Carambeí, com 418, Jaguariaíva, com 352, e Palmeira, com 299. O levantamento considera as dimensões dos mercados de trabalho municipais. Entretanto, as diferenças entre as atividades econômicas de cada cidade poderão alterar significativamente a necessidade de contratações. O comércio deverá estar entre os segmentos com maior demanda por reorganização de equipes. Dados do Departamento Intersindical de Estatística e Estudos Socioeconômicos (Dieese) mostram que 42,2% dos trabalhadores do comércio brasileiro estavam submetidos à escala 6x1. A proporção chegava a 47,1% nos serviços de alimentação e a 52% no setor de hospedagem. Somente em Ponta Grossa, o comércio reúne 25.817 empregos formais. Aplicando a incidência nacional da escala 6x1 no segmento, aproximadamente 10,9 mil vínculos estariam enquadrados no antigo regime, o que corresponderia a uma necessidade teórica de até 1,1 mil postos adicionais de 40 horas semanais. O setor de serviços, que concentra outros 50.062 empregos formais no município, também deverá passar por mudanças, especialmente em atividades que funcionam durante os finais de semana e feriados. O Sindilojas Ponta Grossa e Região já firmou acordos coletivos para regulamentar a distribuição das jornadas e das folgas no comércio de rua e nos shoppings, permitindo que os estabelecimentos mantenham seus horários de funcionamento. Os primeiros reflexos da nova legislação já podem ser observados nos Campos Gerais. Em Ponta Grossa, a Ponta Grossa Ambiental (PGA) abriu 30 vagas para coletores de resíduos, justamente para atender à nova escala de trabalho das equipes de limpeza urbana. No agronegócio, produtores de Teixeira Soares e Tibagi também relataram contratações para garantir a continuidade das atividades em propriedades leiteiras e granjas de suínos. A presidente do Sindicato Rural de Teixeira Soares, Liziane Rocha Czech, contratou um funcion",
+  "numeros": [
+   {
+    "valor": "7,9 mil",
+    "rotulo": "novos empregos potenciais"
+   },
+   {
+    "valor": "3,8 mil",
+    "rotulo": "empregos necessários na primeira fase"
+   },
+   {
+    "valor": "3,9 mil",
+    "rotulo": "empregos estimados em Ponta Grossa"
+   },
+   {
+    "valor": "1,1 mil",
+    "rotulo": "novas contratações no comércio"
+   },
+   {
+    "valor": "35,82%",
+    "rotulo": "trabalhadores paranaenses no regime 6x1"
+   }
+  ],
+  "fonte": "aRede",
+  "categoria": "Emprego e renda",
+  "publico": [
+   "Empresários",
+   "CLT",
+   "Profissionais liberais",
+   "Autônomos"
+  ],
+  "dor": "receio de desemprego e instabilidade financeira",
+  "angulo": "Com a mudança nas jornadas, conhecer o mercado financeiro pode ser um diferencial para garantir sua renda sem vínculos tradicionais.",
+  "gancho": "A nova legislação pode gerar *muitos novos empregos*!",
+  "ideias": [
+   "Nova era no trabalho: saiba mais!",
+   "Fim do 6x1: o que isso muda?",
+   "Oportunidades crescentes no mercado financeiro"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "calendario",
+  "potencial": 5,
+  "status": "nova",
+  "coletadoEm": "2026-12-29T18:58:52-03:00",
+  "url": "https://arede.info/campos-gerais/701965/fim-da-escala-6x1-pode-demandar-ate-79-mil-novos-empregos-nos-campos-gerais",
+  "publicadoEm": "2026-12-29T16:00:39-03:00",
+  "data": "2026-12-29",
+  "id": "2026-12-29-trader-12"
  },
  {
   "segmento": "trader",
