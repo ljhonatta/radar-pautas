@@ -1,6 +1,297 @@
 [
  {
   "segmento": "vpr",
+  "titulo": "Mudanças na gasolina e o impacto nos negócios em 2027",
+  "resumo": "A partir de 2027, as mudanças nos impostos sobre combustíveis devem elevar o preço da gasolina, impactando o bolso dos motoristas e os custos operacionais das empresas.",
+  "fatos": [
+   "A desoneração da gasolina pura deve cair de R$ 0,89 para R$ 0,79 por litro em janeiro de 2027.",
+   "Essa redução pode levar a um aumento de cerca de R$ 0,07 por litro no preço final.",
+   "Um tanque de 50 litros pode custar R$ 3,40 a mais devido a essa mudança.",
+   "As novas alíquotas do ICMS elevam o preço da gasolina de R$ 1,57 para R$ 1,64 por litro em fevereiro.",
+   "As alterações na composição dos combustíveis também estão previstas para 2027, com a possível redução do etanol na gasolina."
+  ],
+  "explicacao": [
+   "As mudanças são uma resposta à alta dos preços internacionais do petróleo, que impactam diretamente os custos no Brasil.",
+   "O aumento nos impostos e mudanças na composição da gasolina e diesel poderão elevar ainda mais os preços dos combustíveis.",
+   "Isso afeta diretamente motoristas e empresas que dependem do transporte, encarecendo operações e, potencialmente, repassando esses custos aos consumidores."
+  ],
+  "materia": "Entenda as mudanças que devem deixar a gasolina mais cara em 2027 Encher o tanque nos postos brasileiros deve pesar mais no bolso nos primeiros meses de 2027 . O Governo Federal planeja reduzir a desoneração da gasolina pura de R$ 0,89 para R$ 0,79 por litro a partir de 1º de janeiro, medida que deve ser oficializada por decreto até o fim de dezembro. A medida vem em resposta à alta internacional do petróleo. Como a gasolina comum vendida nas bombas leva 32% de etanol anidro , o corte tende a elevar o preço em cerca de R$ 0,07 por litro . Na prática, o aumento seria de R$ 3,40 a mais em um tanque de 50 litros , caso haja repasse integral. A mudança também deve afetar o diesel futuramente. O Ministério da Fazenda prorrogou até 25 de janeiro a subvenção de R$ 2,12 por litro de combustível puro , que equivale a cerca de R$ 1,80 na mistura com 15% de biodiesel. Ainda assim, a manutenção dos incentivos tanto para o diesel como para o etanol permanece indefinida. Aumento na gasolina Em 1º de fevereiro , entram em vigor as novas alíquotas fixas do ICMS , definidas pelo Confaz: assim, a gasolina vai ter aumento de 4,5%, subindo de R$ 1,57 para R$ 1,64 por litro ; o diesel, por sua vez, salta de R$ 1,17 para R$ 1,30 , um aumento de 11,1%. Somada à mudança federal de janeiro, a pressão sobre a gasolina chega a cerca de R$ 0,14 por litro no primeiro bimestre . Um mês depois, em 1º de março , a Contribuição sobre Bens e Serviços ( CBS ) substituirá o PIS e a Cofins sob um regime específico para combustíveis. Se comparada às alíquotas regulares anteriores, a troca deve adicionar aproximadamente quatro centavos por litro de gasolina e dois centavos por litro de diesel . Além dos impostos, 2027 vai trazer definições sobre a composição dos combustíveis. A mistura de 32% de etanol na gasolina chega ao fim em 27 de janeiro, mas pode ser prorrogada por 180 dias ou voltar à proporção de 30%, enquanto o governo estuda avançar para o E35 (35%) e para o diesel B20 (20% de biodiesel) . Impactos para os motoristas Por um lado, a maior proporção de etanol pode reduzir a demanda por combustíveis fósseis, além de ajudar a proteger o país frente às oscilações do preço do petróleo. Por outro, os motoristas podem sentir os efeitos da mudança na autonomia dos carros , já que o rendimento energético do etanol por litro é menor que aquele da gasolina. Para saber mais, confira nossa matéria sobre como a gasolina com 32% de etanol pode afetar seu carro !",
+  "numeros": [
+   {
+    "valor": "4,5%",
+    "rotulo": "aumento no ICMS da gasolina em fevereiro"
+   },
+   {
+    "valor": "R$ 3,40",
+    "rotulo": "aumento em um tanque de 50 litros"
+   }
+  ],
+  "fonte": "Canaltech",
+  "categoria": "Leis e economia",
+  "publico": [
+   "Empresários",
+   "Comércio local",
+   "Prestadores de serviço",
+   "Indústria"
+  ],
+  "dor": "Custos crescentes com combustível impactando lucro e operação.",
+  "angulo": "Essas mudanças ressaltam a importância de um planejamento estratégico de marketing e eficiência nos canais de venda para os negócios diante de custos crescentes.",
+  "gancho": "Prepare-se: *gasolina mais cara em 2027*!",
+  "ideias": [
+   "Como o aumento da gasolina impacta seu negócio",
+   "Planejamento estratégico para reduzir custos em 2027",
+   "A importância do marketing digital em tempos de crise"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "calendario",
+  "potencial": 3,
+  "status": "nova",
+  "coletadoEm": "2026-12-29T14:36:37-03:00",
+  "url": "https://canaltech.com.br/carros/entenda-as-mudancas-que-devem-deixar-a-gasolina-mais-cara-em-2027/",
+  "publicadoEm": "2026-12-29T13:30:08-03:00",
+  "data": "2026-12-29",
+  "id": "2026-12-29-vpr-10"
+ },
+ {
+  "segmento": "vpr",
+  "titulo": "Mudanças para MEI em 2027: o que esperar?",
+  "resumo": "Em 2027, microempreendedores individuais (MEI) terão importantes mudanças, como aumento de faturamento e contratação de novos funcionários. Conheça os detalhes e como se preparar.",
+  "fatos": [
+   "Em 2026, o limite de faturamento era de R$ 81 mil por ano.",
+   "Em 2027, o limite será ampliado para R$ 110 mil, representando um crescimento de 35,8%.",
+   "Microempreendedores poderão contratar até dois empregados, aumentando a capacidade de atendimento.",
+   "Quem desenquadrar por faturamento poderá retornar ao MEI em 2027 segundo regras específicas.",
+   "Haverá perdão das dívidas previdenciárias vencidas até 13 de outubro de 2026."
+  ],
+  "explicacao": [
+   "As mudanças são parte do programa Prospera MEI e da reforma tributária.",
+   "Elas visam fortalecer a categoria MEI, que já conta com quase 18 milhões de empreendedores.",
+   "A alteração no limite de faturamento permitirá maior geração de emprego e renda.",
+   "A possibilidade de retorno ao MEI e a contratação de dois funcionários são estratégias para impulsionar o crescimento dos pequenos negócios.",
+   "Os microempreendedores precisarão se preparar para as novas obrigações e oportunidades que surgirão em 2027."
+  ],
+  "materia": "O ano de 2027 será marcado por importantes mudanças para os microempreendedores individuais (MEI), categoria que já soma quase 18 milhões de empreendedores no Brasil, segundo dados da Receita Federal de novembro de 2026. Entre as principais novidades estão a ampliação do limite de faturamento anual, a possibilidade de contratação de um segundo funcionário, o perdão de dívidas previdenciárias e a simplificação de obrigações fiscais. As medidas fazem parte do programa Prospera MEI, do governo federal, e do processo de implementação da reforma tributária. Para o presidente do Sebrae, Décio Lima, o fortalecimento da categoria é fundamental para ampliar as oportunidades de crescimento dos pequenos negócios, na formalização e para reforçar a geração de emprego e renda. “O MEI é, sem dúvida, a maior política de inclusão e formalização da economia brasileira. Apoiar o MEI é fortalecer a nossa economia”, destaca. Conheça as principais mudanças: 1. Aumento do limite de faturamento • Em 2026: limite de R$ 81 mil por ano. • Em 2027: limite de R$ 110 mil por ano. • Em 2028: previsão de ampliação para R$ 140 mil por ano. O novo teto representa um aumento de 35,8% em relação ao valor vigente em 2026. A ampliação foi estabelecida pela Lei Complementar nº 238/2026, sancionada em outubro, e está condicionada às previsões orçamentárias estabelecidas na legislação. Na prática, o novo valor corresponde a uma média mensal de faturamento de R$ 9.166,67, embora o limite seja anual. Para quem iniciar as atividades ao longo de 2027, o teto será proporcional ao número de meses de funcionamento. É importante lembrar que o faturamento considera a receita bruta do negócio, sem descontar custos e despesas. O MEI Caminhoneiro mantém o limite específico de R$ 251,6 mil por ano. 2. Possibilidade de retorno ao MEI • Em 2026: desenquadramento da categoria por ultrapassar o limite legal de faturamento. • Em 2027: possibilidade de retorno ao regime para parte dos empreendedores desenquadrados por excesso de receita. De acordo com a Receita Federal, os procedimentos para o reenquadramento variam conforme o faturamento registrado em 2026: • Acima de R$ 81 mil e até R$ 97,2 mil: reenquadramento automático a partir de 1º de janeiro. • Acima de R$ 97,2 mil e até R$ 110 mil: solicitação de reenquadramento entre 4 e 29 de janeiro de 2027, pelo Portal do Simples Nacional. A medida contempla os empreendedores que comunicaram obrigatoriamente o desenquadramento por excesso de receita e atendem aos demais requisitos legais. Para os negócios abertos durante 2026, devem ser observados os limites proporcionais ao período de atividade. O reenquadramento não elimina eventuais obrigações tributárias decorrentes do excesso de faturamento em 2026. A partir de 2027 o MEI poderá contratar até dois empregados 3. Contratação de funcionários • Em 2026: contratação de, no máximo, um empregado. • Em 2027: contratação de até dois empregados, remunerados com um salário-mínimo ou o piso salarial da categoria profissional. A mudança permite ampliar a capacidade produtiva e de atendimento dos pequenos negócios. Antes de contratar, é importante que o empreendedor avalie se o faturamento comporta os custos com salários, férias, 13º salário, Fundo de Garantia do Tempo de Serviço (FGTS) e demais encargos trabalhistas. O Sebrae oferece orientações e ferramentas para auxiliar nesse planejamento. 4. Perdão de dívidas • Em 2026: cobrança de débitos previdenciários em atraso, acrescidos de juros, multas e encargos. • Em 2027: perdão das dívidas referentes à contribuição previdenciária do MEI vencidas até 13 de outubro de 2026, incluindo juros, multas e encargos relacionados. O benefício não abrange débitos de ICMS e ISS, nem prevê a devolução de valores já pagos. O cancelamento será, em regra, automático e gratuito, inclusive para as dívidas abrangidas pelo benefício que estejam parceladas. Quem estiver discutindo judicialmente esses débitos deverá desistir da ação e apresentar requerimento para obter o",
+  "numeros": [
+   {
+    "valor": "35,8",
+    "rotulo": "aumento percentual no limite de faturamento"
+   },
+   {
+    "valor": "18 milhões",
+    "rotulo": "número de microempreendedores individuais no Brasil"
+   }
+  ],
+  "fonte": "Agência Sebrae",
+  "categoria": "Varejo",
+  "publico": [
+   "Empresários",
+   "Prestadores de serviço",
+   "Profissionais liberais"
+  ],
+  "dor": "perder oportunidades de crescimento e formalização.",
+  "angulo": "Essas mudanças evidenciam a necessidade de uma presença online forte, planejamento eficiente e assessoria para se adaptar às novas exigências do mercado.",
+  "gancho": "*MEI em 2027*: mudanças que você precisa saber!",
+  "ideias": [
+   "Mudanças que impactam o MEI em 2027",
+   "Prepare-se para as novas regras do MEI",
+   "Oportunidades para microempreendedores em 2027"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels"
+  ],
+  "cena": "funil",
+  "potencial": 3,
+  "status": "nova",
+  "coletadoEm": "2026-12-29T14:36:37-03:00",
+  "url": "https://agenciasebrae.com.br/economia-e-politica/mei-confira-o-que-muda-em-2027-e-conheca-os-principais-prazos/",
+  "publicadoEm": "2026-12-29T08:44:25-03:00",
+  "data": "2026-12-29",
+  "id": "2026-12-29-vpr-09"
+ },
+ {
+  "segmento": "vpr",
+  "titulo": "Varejo se prepara para desafios em 2027 e precisa agir agora",
+  "resumo": "O cenário econômico para 2027 aponta dificuldades para o varejo, como juros altos e consumo cauteloso. Empresários precisam rever suas estratégias para sobreviver e prosperar.",
+  "fatos": [
+   "O PIB deve crescer apenas 0,6% em 2027, segundo projeções de mercado.",
+   "Inflação persistente e juros altos devem prejudicar o acesso ao crédito para vendas.",
+   "O endividamento das famílias e a renda comprometida resultam em consumidores mais seletivos.",
+   "A nova escala de trabalho será implementada até o final de 2027, trazendo desafios operacionais.",
+   "Empresas que adotam inteligência artificial apresentam melhor desempenho no mercado."
+  ],
+  "explicacao": [
+   "O cenário de alta de juros e inflação impacta diretamente as vendas e o financiamento no varejo.",
+   "Com a renda das famílias comprometida, os consumidores estão mais cautelosos e priorizando compras essenciais.",
+   "As expectativas de uma economia desacelerada exigem planejamento estratégico e inovação dos empresários."
+  ],
+  "materia": "AGORA: Brasil defende Cuba em reunião extraordinária do Conselho de Segurança da ONU Trump afirma que os EUA têm ‘controle total’ de Ormuz, enquanto o Irã questiona o compromisso de Washington com as negociações Guerra no Irã colocou criptomoedas à prova; veja como Dubai e o bitcoin se saíram Anthropic encerra teste de coleta de dados no Claude após reação negativa em relação à privacidade American Airlines suspende voos para Cuba até pelo menos 2 de janeiro após ataque e proibição da FAA Contratos futuros do petróleo se estabilizam após disparada provocada por ataque dos EUA a Cuba Publicado 29/12/2026 • 11:57 | Atualizado há 3 horas Os últimos três meses tiveram baixo desempenho no comércio varejista, com dois meses de queda e novembro como mês de estabilidade, mesmo com a Black Friday, segundo análise do economista da Omie, Felipe Beraldi, em entrevista exclusiva ao Times Brasil – Licenciado Exclusivo CNBC. Segundo o economista, o cenário econômico está desafiador, com desaceleração da economia, taxa de juros em nível alto e uma inflação persistente pesando efetivamente no consumo das famílias e afetando o faturamento dos lojistas. E para 2027, o cenário também é desafiador. Beraldi disse que a economia tende a desacelerar mais no próximo ano, “as projeções de mercado indicam o PIB crescendo só 0,6%. Nós vamos ter que lidar com uma inflação persistente, ainda acima do teto da meta, e consequentemente com uma taxa de juros ainda alta, que dificulta o acesso a crédito, ao financiamento e a venda sobretudo daqueles lojistas que trabalham com tickets mais altos”, relatou o economista. Ao ser questionado sobre as possíveis mudanças de comportamento que deveriam ajudar o varejo, como a suspensão das bets, Beraldi informa que “tiveram momentaneamente alguns segmentos com efeitos positivos da retirada das bets no setor econômico. Mas dentro do contexto macroeconômico, a renda das famílias está bastante comprometida, o endividamento segue alto e consequentemente o consumidor se encontra mais seletivo e cauteloso. “ Já sobre os efeitos da escala 5×2, o economista relata que “é mais polêmico por trazer desafios pro empresário. É um desafio para diversos segmentos, desafio de estrutura, operacional. Isso vai pesar significativamente em 2027 também no resultado efetivo das empresas do varejo brasileiro.” Leia também: Varejo deve abrir 2027 com vendas em queda e crédito caro; lojista precisa rever planos, avalia economista da Stone O economista disse acreditar que a nova escala de trabalho vai movimentar pouco o mercado de trabalho em termos de novas contratações. A transição da jornada de trabalho será gradual e com implementação total até o final do próximo ano. “Essa adaptação é um desafio adicional porque a gente está falando de uma adaptação de escala de trabalho. Escala de funcionamento propriamente dos negócios. Estamos falando de uma economia que está desacelerando e estamos falando de uma reforma tributária que está entrando no game a partir de março de 2027. Então são várias adaptações e um contexto bastante desafiador para o empresário navegar no próximo ano”, disse o economista. Beraldi também afirma que, dentro do contexto macroeconômico, as projeções para 2027 são desafiadoras devido a entrada de uma inflação acima da meta, “isso ocorre tanto por questões domésticas, sobretudo pelo aspecto fiscal da nossa economia, os debates em torno dos gastos públicos, mas também por conta do efeito do cenário internacional que continua incerto e permeado por tensões geopolíticas”. Em termos práticos e direcionados ao varejo brasileiro, lidar com uma inflação acima da meta significa, de acordo com a análise do economista, que o espaço para queda de juros é pequeno no curto prazo, ou seja, uma taxa de juros persistentemente em patamares elevados até o final de 2027. E, além disso, há uma inflação persistente que afeta o consumidor, porque o consumidor acaba direcionando os gastos para aquilo que é mais essencial e fica mais cauteloso para",
+  "numeros": [
+   {
+    "valor": "0,6%",
+    "rotulo": "crescimento do PIB em 2027"
+   }
+  ],
+  "fonte": "Times Brasil | CNBC",
+  "categoria": "Varejo",
+  "publico": [
+   "Comércio local",
+   "Prestadores de serviço",
+   "Profissionais liberais"
+  ],
+  "dor": "Vendas em queda e aumento de custos",
+  "angulo": "Com o cenário desafiador, empresários precisam de estratégias eficazes, como gestão financeira, automação e conhecimento do consumidor, para se destacar no mercado.",
+  "gancho": "Prepare-se para os *desafios de 2027* no varejo!",
+  "ideias": [
+   "Como se adaptar ao novo cenário do varejo?",
+   "Desafios e oportunidades para o comércio em 2027",
+   "A importância da inteligência artificial no varejo"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "loja",
+  "potencial": 4,
+  "status": "nova",
+  "coletadoEm": "2026-12-29T14:36:37-03:00",
+  "url": "https://timesbrasil.com.br/brasil/varejo-deve-enfrentar-2027-com-juros-altos-consumo-pressionado-e-novos-desafios-trabalhistas-avalia-economista/",
+  "publicadoEm": "2026-12-29T11:57:00-03:00",
+  "data": "2026-12-29",
+  "id": "2026-12-29-vpr-08"
+ },
+ {
+  "segmento": "vpr",
+  "titulo": "Juan Valdez aposta em e-commerce para impulsionar vendas no Brasil",
+  "resumo": "A Juan Valdez, cafeteria colombiana, lançou seu e-commerce no Brasil um ano após sua operação, visando expandir suas vendas com opções de produtos e entregas nacionais.",
+  "fatos": [
+   "A Juan Valdez estreou seu e-commerce no Brasil após um ano de operação.",
+   "Agora, disponibiliza cafés especiais, acessórios e kits de presente com entrega nacional.",
+   "A empresa lançou sua loja online para complementar sua estratégia multicanal, incluindo o TikTok Shop.",
+   "Esperam abrir 300 cafeterias no Brasil nos próximos cinco anos, começando pela megaloja em São Paulo em 2027.",
+   "O investimento médio para abrir uma cafeteria é de R$ 800 mil, com faturamento anual estimado em R$ 2,3 milhões."
+  ],
+  "explicacao": [
+   "A Juan Valdez se estabeleceu no Brasil em 2025 e após um ano, decidiu expandir para o ambiente digital com um e-commerce.",
+   "A estratégia é oferecer uma opção de conveniência para clientes, além de atrair um público jovem por meio do TikTok.",
+   "A operação busca validar a aceitação do seu mix de produtos e se preparar para uma rápida expansão pelo Brasil."
+  ],
+  "materia": "Um ano após iniciar sua operação no Brasil, a Juan Valdez, rede e cafeteria colombiana, lançou seu e-commerce próprio, que passa a comercializar cafés especiais, acessórios e kits para presente com entrega nacional. A loja reúne diferentes produtos do portfólio, dos blends tradicionais Cumbre, Colina e Volcán a cafés de origem específica, como os das linhas Mulheres Cafeicultoras e Huila. Há opções em grãos e cafés solúveis liofilizados, disponíveis nas versões clássica e descafeinada, além de sabores como chocolate, avelã, doce de leite e baunilha com canela. A marca também colocou à venda produtos associados ao consumo de café, como copos e garrafas térmicas, sua tradicional caneca vermelha e kits de degustação. “Nossa estratégia no Brasil é verdadeiramente multicanal. A cafeteria física segue sendo o grande “templo” da marca, o espaço de vivência, atendimento especializado e imersão sensorial, mas entendemos que os canais digitais e o varejo físico caminham de forma complementar”, afirma Bruno Oliveira, CEO da Juan Valdez Brasil. O canal próprio chega pouco depois da entrada da companhia no TikTok Shop, no fim de novembro, com vendas concentradas em embalagens de 50 gramas, voltadas à experimentação. “O TikTok Shop representa uma frente relevante de social commerce para nos conectar com novas audiências e com o público jovem por meio de criadores e conteúdo, enquanto o e-commerce próprio oferece conveniência para o cliente abastecer sua rotina com nosso portfólio de grãos, cafés moídos, liofilizados, cápsulas e acessórios”, destaca. Caminho para expansão A rede colombiana iniciou sua operação no País em 2025, com uma unidade própria em Ribeirão Preto, no interior paulista, e tem como meta chegar a 300 cafeterias em cinco anos. No mundo, a marca conta com quase 670 cafeterias e mais de 18 mil pontos de venda no varejo. “Avaliamos o primeiro ano como um período de validação extremamente positivo e consistente. Nossa loja de estreia em Ribeirão Preto funcionou como um laboratório valioso para calibrar o mix de produtos e entender as preferências locais”, afirma. Oiveira destaca algumas supresas no primeiro ano da rede no País. Embora o consumidor brasileiro esteja historicamente acostumado a cafés de torras mais escuras e sabor amargo, a torra média da marca lidera as vendas no mercado nacional, sinalizando a receptividade a cafés com acidez equilibrada e notas aromáticas. “Essa validação nos deu a segurança necessária para avançar para a fase de aceleração da expansão, com novas lojas inauguradas em Foz do Iguaçu, no Paraná, e no Aeroporto de Guarulhos, em São Paulo”, afirma. Rede prepara megaloja em São Paulo Para o primeiro trimestre de 2027, a companhia prepara a abertura de uma megaloja em São Paulo, no bairro do Itaim Bibi . Com 300 metros quadrados, a unidade terá salão amplo, opções de brunch e pastelaria, além de uma variedade maior de cafés. A expansão no Brasil será feita por meio de franquias . O investimento médio para abrir uma cafeteria tradicional de rua ou shopping é de R$ 800 mil e a estimativa da empresa é de faturamento anual de R$ 2,3 milhões por unidade, cerca de R$ 190 mil por mês, e margem de lucro entre 15% e 21%. Quiosques podem exigir aproximadamente metade do investimento de uma loja tradicional. A operação brasileira da marca é formada por sócios nacionais, que detêm 70% do negócio, e pela matriz colombiana, com os outros 30%. O grupo de investidores brasileiros também é majoritário na rede de gelaterias Borelli. Imagens: Divulgação O post Juan Valdez estreia e-commerce no Brasil após entrada no TikTok Shop apareceu primeiro em Mercado&Consumo .",
+  "numeros": [
+   {
+    "valor": "300",
+    "rotulo": "novas cafeterias planejadas em cinco anos"
+   },
+   {
+    "valor": "R$ 800 mil",
+    "rotulo": "investimento médio para abrir uma cafeteria"
+   },
+   {
+    "valor": "R$ 2,3 milhões",
+    "rotulo": "faturamento anual estimado por unidade"
+   },
+   {
+    "valor": "15% a 21%",
+    "rotulo": "margem de lucro por unidade"
+   }
+  ],
+  "fonte": "Mercado & Consumo",
+  "categoria": "Varejo",
+  "publico": [
+   "Empresários",
+   "Comércio local",
+   "Prestadores de serviço"
+  ],
+  "dor": "perda de oportunidades ao ignorar canais digitais de vendas",
+  "angulo": "Com a crescente presença online de marcas como Juan Valdez, torna-se essencial para os empresários avaliarmos como os canais digitais podem alavancar suas vendas.",
+  "gancho": "*E-commerce* é a nova tendência no varejo!",
+  "ideias": [
+   "Por que seu negócio precisa de e-commerce?",
+   "E-commerce: o futuro das vendas está aqui",
+   "Maximize suas vendas com estratégias digitais"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "loja",
+  "potencial": 4,
+  "status": "nova",
+  "coletadoEm": "2026-12-29T14:36:37-03:00",
+  "url": "https://mercadoeconsumo.com.br/29/12/2026/foodservice/juan-valdez-estreia-e-commerce-no-brasil-apos-entrada-no-tiktok-shop/",
+  "publicadoEm": "2026-12-29T03:04:27-03:00",
+  "data": "2026-12-29",
+  "id": "2026-12-29-vpr-07"
+ },
+ {
+  "segmento": "vpr",
+  "titulo": "JD.com no Magazine Luiza: a nova era do e-commerce?",
+  "resumo": "A possível entrada da JD.com no Magazine Luiza pode transformar a concorrência no e-commerce brasileiro. É hora de observar como isso impacta seu negócio e estratégias digitais.",
+  "fatos": [
+   "A JD.com, gigante chinesa, pode entrar no capital do Magazine Luiza, potencializando a concorrência no comércio eletrônico.",
+   "Atualmente, Mercado Livre, Shopee e Amazon concentram cerca de 70% do GMV do e-commerce brasileiro.",
+   "O Magazine Luiza, com sua vasta rede de lojas e operações digitais, poderia se beneficiar de uma associação com a JD.com.",
+   "Mudanças no estatuto social do Magalu abriram espaço para investidores estratégicos, como a JD.com.",
+   "As estimativas financeiras do BTG apontam para um crescimento de 16% na receita do Magalu em 2027."
+  ],
+  "explicacao": [
+   "A entrada da JD.com poderia intensificar a competição e acelerar as inovações no e-commerce, fazendo com que empresas locais agilizem suas estratégias de marketing.",
+   "Com a estrutura de distribuição robusta do Magazine Luiza, a JD.com poderia entrar no Brasil com uma base sólida, minimizando riscos financeiros.",
+   "Essa mudança no cenário pode exigir que empresários locais repensem suas estratégias de marketing digital para se manterem competitivos."
+  ],
+  "materia": "A eventual entrada da gigante chinesa JD.com no capital do Magazine Luiza (MGLU3) pode intensificar a concorrência no comércio eletrônico brasileiro e prolongar o ciclo de investimentos no setor. A avaliação é do BTG Pactual, que estima que Mercado Livre, Shopee e Amazon concentrem atualmente cerca de 70% do volume bruto de mercadorias comercializadas (GMV, na sigla em inglês) no e-commerce nacional. Em relatório divulgado nesta segunda-feira, 28, os analistas Luiz Guanais, Yan Cesquim e Beatriz Cendon avaliam que uma eventual associação entre as duas varejistas poderia trazer ganhos operacionais ao Magalu, ao mesmo tempo que permitiria ao grupo chinês avançar no mercado brasileiro por meio de uma estrutura de distribuição física e digital já estabelecida. As negociações para a aquisição de uma participação minoritária no Magazine Luiza foram reveladas com exclusividade pelo jornal Valor Econômico. A Mercado&Consumo procurou a empresa, que disse, por sua vez, que não se manifestaria sobre o tema. Segundo a publicação, a família Trajano não pretende abrir mão do controle da companhia. Em setembro, o grupo controlador detinha 54,9% do capital da varejista. O BTG destaca que as alterações no estatuto social do Magalu, aprovadas pelos acionistas em 2 de dezembro, abriram espaço para a entrada de um investidor estratégico. Entre as mudanças estão a ampliação do capital autorizado e a retirada da chamada poison pill, cláusula que obrigava investidores que atingissem participação de 20% ou mais a realizar uma oferta pública de aquisição das ações remanescentes. JD.com movimenta US$ 187 bilhões e avança na internacionalização Maior varejista da China em receita, segundo o BTG, a JD.com possui uma base de aproximadamente 700 milhões de clientes. Em 2025, o grupo registrou receita líquida consolidada de US$ 187,2 bilhões, crescimento de 13% na comparação anual em moeda local, e lucro líquido de US$ 2,8 bilhões. Diferentemente de outras plataformas chinesas de comércio eletrônico, a JD.com construiu parte importante de sua operação sobre o modelo de venda direta, com estoque próprio (1P), apoiado por uma ampla infraestrutura logística. A estratégia de internacionalização da companhia tem avançado por meio de aquisições. Em novembro deste ano, o grupo concluiu a compra de uma participação de 59,8% na alemã Ceconomy por 1,335 bilhão de euros. A varejista europeia opera mais de mil lojas de eletroeletrônicos sob as bandeiras MediaMarkt e Saturn. Para os analistas do BTG, as semelhanças entre a Ceconomy e o Magazine Luiza, especialmente pela atuação no segmento de eletroeletrônicos e pela integração entre os canais físico e digital, ajudam a contextualizar o interesse da companhia chinesa pelo mercado brasileiro. O valor estratégico da operação do Magalu Com mais de 1,2 mil lojas físicas e uma ampla rede logística no Brasil, o Magazine Luiza tem no comércio eletrônico aproximadamente dois terços de seu GMV. O ecossistema da companhia também reúne operações especializadas, como KaBuM!, Netshoes e Época Cosméticos, além de uma loja física conceito na Avenida Paulista. Na avaliação do BTG, a entrada de um investidor estratégico poderia trazer benefícios que vão além de um eventual fortalecimento da estrutura financeira da varejista. Entre as oportunidades identificadas pelo banco estão a ampliação da capacidade de abastecimento, a diversificação do sortimento de produtos, a otimização dos custos logísticos e a aceleração da adoção de tecnologias. O ganho de participação seria especialmente nas categorias de eletrônicos e eletrodomésticos. Para a JD.com, a eventual operação representaria o acesso a uma marca consolidada no mercado brasileiro, a uma infraestrutura nacional de distribuição, a uma rede de fornecedores locais e a uma base relevante de consumidores. Esses ativos poderiam reduzir o tempo e os investimentos necessários para estabelecer uma operação de escala no País. Parcerias comerciais entram no radar Outro ponto destacado pelos anal",
+  "numeros": [
+   {
+    "valor": "70%",
+    "rotulo": "mercado concentrado em três players"
+   },
+   {
+    "valor": "R$ 40,46 bilhões",
+    "rotulo": "receita do Magalu em 2026"
+   },
+   {
+    "valor": "R$ 46,99 bilhões",
+    "rotulo": "receita do Magalu em 2027"
+   }
+  ],
+  "fonte": "Mercado & Consumo",
+  "categoria": "Concorrência",
+  "publico": [
+   "Empresários",
+   "Comércio local",
+   "Prestadores de serviço",
+   "Profissionais liberais"
+  ],
+  "dor": "perda de competitividade no e-commerce",
+  "angulo": "Com mudanças no cenário, é fundamental ter um site eficaz e gestão de redes sociais para se destacar. Sua empresa está pronta para se adaptar?",
+  "gancho": "*Mudança na competição* no e-commerce brasileiro!",
+  "ideias": [
+   "Como a JD.com pode impactar seu negócio?",
+   "Prepare-se para a nova era do e-commerce!",
+   "O que a entrada da JD.com significa para você?"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "loja",
+  "potencial": 5,
+  "status": "nova",
+  "coletadoEm": "2026-12-29T14:36:37-03:00",
+  "url": "https://mercadoeconsumo.com.br/29/12/2026/mc-capital/entrada-da-jd-com-no-magalu-pode-mudar-o-jogo-do-e-commerce-brasileiro-avalia-btg/",
+  "publicadoEm": "2026-12-29T10:20:11-03:00",
+  "data": "2026-12-29",
+  "id": "2026-12-29-vpr-06"
+ },
+ {
+  "segmento": "vpr",
   "titulo": "Cuidado com golpes financeiros: proteja seu negócio!",
   "resumo": "Com a digitalização, pequenos negócios enfrentam riscos de fraudes. Sebrae alerta MEIs e microempresários para ficarem atentos às armadilhas, como golpes do 'Pix MEI' falso.",
   "fatos": [
@@ -290,6 +581,503 @@
   "publicadoEm": "2026-12-28T17:20:23-03:00",
   "data": "2026-12-28",
   "id": "2026-12-29-vpr-01"
+ },
+ {
+  "segmento": "trader",
+  "titulo": "Aperto no frete: tributação e jornada impactam preços",
+  "resumo": "Mudanças fiscais e na jornada dos motoristas podem encarecer o frete a partir de 2027, pressionando custos de transporte e afetando empresários e autônomos. Este cenário exige adaptação urgente.",
+  "fatos": [
+   "Em 1º de janeiro de 2027, a CBS substituirá PIS e Cofins com uma alíquota de 10,5%.",
+   "A jornada de trabalho dos motoristas reduzirá para 40 horas semanais, com impactos de até 18% nas contratações.",
+   "A CNT estima um impacto de R$ 11,88 bilhões no setor de transporte devido às novas leis.",
+   "Os caminhoneiros autônomos não terão acesso ao regime regular até 2028.",
+   "A defasagem entre o custo do transporte e o frete cobrado está em 10,5%."
+  ],
+  "explicacao": [
+   "A reforma tributária e a mudança na jornada dos motoristas visam modernizar o setor, mas trazem custos adicionais significativos.",
+   "Com a nova jornada de trabalho, as empresas terão que recontratar e treinar novos motoristas, aumentando despesas.",
+   "Essas mudanças, aliadas ao tratamento do diesel e custos operacionais, resulta no aumento do frete, afetando preços e lucros de negócios."
+  ],
+  "materia": "As transportadoras começam 2027 com quatro mudanças ao mesmo tempo nos custos: a troca do PIS e da Cofins pela Contribuição sobre Bens e Serviços (CBS), a jornada de trabalho menor, mais uma etapa da reoneração da folha de pagamento e a pressão dos combustíveis e do capital de giro. O resultado deve chegar ao preço do frete. Leia também Setor de transportes quer acabar com pagamento irregular de fretes que movimenta bilhões Juros altos e caminhões caros fazem aluguel de veículos pesados crescer no Brasil Setor de transportes quer acabar com pagamento irregular de fretes que movimenta bilhões Juros altos e caminhões caros fazem aluguel de veículos pesados crescer no Brasil A Associação Brasileira de Logística (Abralog) reuniu os números de cada mudança em uma nota técnica divulgada em 16 de dezembro, para orientar as empresas na revisão de preços e contratos. A entidade ressalta que os percentuais são estimativas médias do setor e que o impacto real depende da estrutura de custos, do regime tributário e dos contratos de cada empresa. O cenário chega num momento de pessimismo. Pesquisa da Confederação Nacional do Transporte (CNT) com 752 empresas, feita entre 16 de novembro e 9 de dezembro, mostrou falta de confiança dos empresários nos cinco Estados analisados. Em São Paulo, o índice chegou a 38,9 pontos, o menor da série histórica, iniciada em 2023. Em 1º de janeiro, o PIS e a Cofins deixam de existir e a CBS passa a valer. Segundo a nota da Abralog, o Senado aprovou alíquota de referência de 10,5% para o novo tributo. Em 2027 e 2028, a CBS terá redução de 0,1 ponto percentual, e o Imposto sobre Bens e Serviços (IBS) ficará em 0,1%. O principal ponto de atenção para o transporte é o diesel. A CNT estima que o crédito tributário por litro pode cair de R$ 0,67 para R$ 0,32, redução de cerca de 52%. A entidade também simulou o efeito do novo tributo sobre as transportadoras. Com alíquota de 11,3%, a carga federal líquida do setor subiria de 27% a 36%. Pelo cálculo da CNT, só uma alíquota entre 9,3% e 9,5% manteria a carga atual. A entidade não refez a conta para os 10,5% aprovados. Os salários de motoristas e operadores não geram crédito, o que tende a pesar mais em operações com muita mão de obra, como armazenagem e distribuição urbana. Outra mudança afeta o caixa. Pela Lei Complementar 214/2025, quem contrata o frete só aproveita o crédito de CBS depois que a transportadora quita o tributo. Os caminhoneiros autônomos ficam fora do regime regular até 2028, e quem os contrata tem direito a crédito presumido de CBS e IBS. A Emenda Constitucional nº 141/2026 acabou com a escala 6x1. A jornada máxima caiu para 42 horas semanais em 16 de dezembro de 2026 e cai para 40 horas em 16 de dezembro de 2027, com dois dias de descanso remunerado e sem corte de salário. A Associação Nacional do Transporte de Cargas e Logística (NTC&Logística) estima que os gastos das transportadoras com mão de obra podem subir até 18%, com novas contratações e treinamento. A CNT calcula impacto de longo prazo de R$ 11,88 bilhões no setor de transporte. A falta de profissionais agrava o problema. Segundo os dados reunidos pela Abralog, 88% das empresas relatam dificuldade para contratar motoristas e agregados. A Abralog recomenda que as empresas validem com o jurídico e com a convenção coletiva como a nova jornada se aplica às regras da Lei 13.103/2015, a Lei dos Caminhoneiros, que trata do tempo de espera e do fracionamento do descanso. O transporte rodoviário de cargas está entre os 17 setores que voltam a pagar gradualmente a contribuição previdenciária patronal sobre a folha, conforme a Lei nº 14.973/2024. Em 2027, a alíquota sobre a folha passa de 10% para 15%, e a contribuição sobre a receita bruta cai de 0,9% para 0,6%. A partir de 2028, a cobrança será de 20% sobre a folha. O 13º salário fica fora da transição e recolhe os 20% integrais. Simulações da NTC&Logística indicam que a mudança deve elevar os custos do transporte rodoviário de cargas em cerca d",
+  "numeros": [
+   {
+    "valor": "10,5%",
+    "rotulo": "alíquota da CBS"
+   },
+   {
+    "valor": "18%",
+    "rotulo": "aumento estimado nos gastos com mão de obra"
+   },
+   {
+    "valor": "R$ 11,88 bilhões",
+    "rotulo": "impacto no setor de transporte"
+   },
+   {
+    "valor": "10,5%",
+    "rotulo": "defasagem entre custo e frete"
+   }
+  ],
+  "fonte": "Estadão",
+  "categoria": "Impostos",
+  "publico": [
+   "Empresários",
+   "Autônomos"
+  ],
+  "dor": "o custo elevado do frete reduz os lucros",
+  "angulo": "Diante de tantas incertezas no setor, a busca por diversificação e aprendizado em investimentos financeiros se torna mais urgente e vantajosa.",
+  "gancho": "Como *se proteger* dos custos crescentes?",
+  "ideias": [
+   "Como a nova lei impactará seus negócios?",
+   "Entenda a nova jornada de trabalho!",
+   "O que esperar da reforma tributária em 2027?"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels"
+  ],
+  "cena": "imposto",
+  "potencial": 3,
+  "status": "nova",
+  "coletadoEm": "2026-12-29T14:36:37-03:00",
+  "url": "https://www.estadao.com.br/jornal-do-carro/estradao/reforma-tributaria-e-fim-da-escala-6x1-devem-encarecer-o-frete-em-2027-veja-o-que-muda/",
+  "publicadoEm": "2026-12-29T11:00:00-03:00",
+  "data": "2026-12-29",
+  "id": "2026-12-29-trader-11"
+ },
+ {
+  "segmento": "trader",
+  "titulo": "Desemprego cai a 5%: mudanças no mercado de trabalho",
+  "resumo": "O Brasil alcançou a menor taxa de desemprego da série histórica, 5%. Essa queda impacta a forma como você vê sua renda e oportunidades no mercado.",
+  "fatos": [
+   "A taxa de desemprego ficou em 5,0% no trimestre até novembro.",
+   "Em agosto, essa taxa estava em 5,3%.",
+   "Nos três meses até novembro de 2025, a taxa foi de 5,2%.",
+   "Foram 316 mil novos ocupados no período, atingindo 103,8 milhões no total.",
+   "O rendimento real habitual dos trabalhadores cresceu 2,8% em relação ao ano anterior."
+  ],
+  "explicacao": [
+   "A queda no desemprego reflete um aumento na demanda por trabalho típica do segundo semestre.",
+   "Com mais pessoas empregadas, há pressão sobre salários, visto que o rendimento real aumentou.",
+   "Essa mudança aponta que depender apenas de salários convencionais pode ser arriscado frente a um mercado aquecido."
+  ],
+  "materia": "A taxa de desemprego no Brasil ficou em 5,0% no trimestre encerrado em novembro, informou o Instituto Brasileiro de Geografia e Estatística nesta terça-feira (29). O resultado ficou em linha com a expectativa em pesquisa da Reuters, que projetava 5% para o período. No trimestre encerrado em agosto, o desemprego havia ficado em 5,3%. Nos três meses até novembro de 2025, a taxa foi de 5,2%. “Esse movimento reflete a sazonalidade típica do segundo semestre, que aquece a demanda por trabalho até novembro”, disse o analista da pesquisa, William Kratochwill, em nota. “Com a força de trabalho estável, a entrada de 316 mil ocupados absorveu diretamente quem buscava emprego e quem estava na força de trabalho potencial, levando o desemprego e sua taxa às mínimas históricas.” A população ocupada chegou a 103,8 milhões no período, recorde histórico, com alta de 0,3% no trimestre, quando ganhos de emprego nas atividades de serviços e comércio compensaram perdas na agricultura e na indústria. Nos três meses até novembro, o rendimento real habitual dos trabalhadores cresceu 2,8% na comparação anual, para R$3.843, com alta de 0,9% frente ao trimestre até agosto. A taxa de informalidade oscilou para 37,4% da população ocupada, ante 37,5% no trimestre anterior. *Com informações da Reuters.",
+  "numeros": [
+   {
+    "valor": "5,0%",
+    "rotulo": "taxa de desemprego"
+   },
+   {
+    "valor": "316 mil",
+    "rotulo": "novos ocupados"
+   },
+   {
+    "valor": "R$3.843",
+    "rotulo": "rendimento real habitual"
+   }
+  ],
+  "fonte": "CNN Brasil",
+  "categoria": "Emprego e renda",
+  "publico": [
+   "CLT",
+   "Profissionais liberais",
+   "Autônomos",
+   "Aposentados",
+   "Jovens"
+  ],
+  "dor": "temor de ficar sem renda estável e segura",
+  "angulo": "Com o desemprego em queda, é crucial diversificar suas fontes de renda, explorando novos caminhos no mercado financeiro.",
+  "gancho": "Como a *queda no desemprego* afeta sua renda?",
+  "ideias": [
+   "Desemprego em queda: uma nova realidade",
+   "Como o emprego influencia sua liberdade financeira",
+   "Maior renda estável: aprenda a conquistar!"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "calendario",
+  "potencial": 3,
+  "status": "nova",
+  "coletadoEm": "2026-12-29T14:36:37-03:00",
+  "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/desemprego-brasil-pnad-ibge-29-dezembro-2026/",
+  "publicadoEm": "2026-12-29T12:18:51-03:00",
+  "data": "2026-12-29",
+  "id": "2026-12-29-trader-10"
+ },
+ {
+  "segmento": "trader",
+  "titulo": "Fim da escala 6x1: impacto na vida e nos negócios",
+  "resumo": "Mais de 70% dos brasileiros veem benefícios no fim da escala 6x1, mas 46% temem impactos negativos para as empresas. A mudança promete dois dias de descanso por semana.",
+  "fatos": [
+   "71% dos brasileiros acreditam que o fim da escala 6x1 será ótimo ou bom para trabalhadores.",
+   "46% esperam consequências negativas para as empresas com a nova jornada de trabalho.",
+   "A pesquisa foi realizada com 2.002 pessoas em 117 municípios nos dias 16 e 17 de dezembro.",
+   "A nova jornada começou a valer em 16 de dezembro, garantindo dois dias de descanso remunerado.",
+   "55% dos entrevistados que trabalham 6 ou 7 dias afirmaram que suas empresas já estavam fazendo mudanças para a nova jornada."
+  ],
+  "explicacao": [
+   "A mudança no regime de trabalho para cinco dias, com dois de descanso, visa melhorar a qualidade de vida dos trabalhadores.",
+   "Embora a maioria perceba benefícios, há receios sobre os impactos negativos nas empresas e na economia em geral.",
+   "Esse cenário revela a importância de diversificar a renda por meio de habilidades, como o conhecimento em investimentos no mercado financeiro."
+  ],
+  "materia": "Datafolha aponta expectativa de melhora na qualidade de vida, mas 46% temem impactos negativos para as empresas Sete em cada dez brasileiros acreditam que o fim da escala 6x1 terá efeitos positivos para a qualidade de vida dos trabalhadores. É o que mostra uma pesquisa Datafolha divulgada no domingo (27). Segundo o levantamento, 71% avaliam que a mudança será ótima ou boa nesse aspecto. Ao mesmo tempo, 46% esperam consequências negativas para as empresas e 30% para a economia em geral. O instituto ouviu 2.002 pessoas em 117 municípios, nos dias 16 e 17 de dezembro. A margem de erro máxima é de dois pontos percentuais, para mais ou para menos, com nível de confiança de 95%. Na avaliação dos efeitos para os trabalhadores, outros 12% consideram que o resultado será regular, enquanto 15% esperam impactos ruins ou péssimos. Outros 2% não souberam responder. Em outubro, a percepção positiva era maior: 75% avaliavam a mudança como ótima ou boa, contra 11% que esperavam efeitos negativos. A pesquisa foi realizada a partir de 16 de dezembro, data em que, segundo o levantamento, a nova jornada começou a valer. A mudança prevê dois dias de descanso remunerado por semana, sem redução salarial. Além da qualidade de vida dos trabalhadores, o Datafolha perguntou sobre os possíveis efeitos da mudança para a economia, as empresas e a vida pessoal dos entrevistados. No caso da economia brasileira, 44% esperam resultados positivos, enquanto 30% acreditam que os efeitos serão ruins ou péssimos. Outros 22% avaliam que o impacto será regular e 4% não opinaram. Em outubro, a expectativa positiva era de 47%, e a negativa, de 26%. Para as empresas, a percepção é mais desfavorável. Quase metade dos entrevistados, 46%, acredita que o fim da escala 6x1 terá consequências negativas. Outros 30% esperam efeitos positivos e 20% consideram que o impacto será regular. Na pesquisa anterior, a avaliação negativa era de 41%. Quando questionados sobre os efeitos da mudança na própria vida, 60% dos brasileiros esperam resultados positivos. Para 17%, o impacto será regular, enquanto 14% acreditam que será negativo. Outros 9% não souberam responder. Parte das empresas já se prepara para a mudança Entre os entrevistados que trabalham seis ou sete dias por semana, 55% afirmaram que as empresas onde atuam já estavam fazendo mudanças para adotar a jornada de cinco dias de trabalho e dois de descanso em meados de dezembro. Outros 39% disseram que não havia alterações. Esse grupo representa 37% dos brasileiros ouvidos pela pesquisa. O levantamento também identificou diferenças nas expectativas conforme o perfil dos entrevistados. A previsão de impacto positivo na própria vida chega a 64% entre as mulheres e 56% entre os homens. Entre jovens de 16 a 24 anos, o índice é de 68%. Na faixa de 60 anos ou mais, cai para 54%. Por região, o Nordeste registra o maior percentual de avaliação positiva, com 67%, seguido pelo Sudeste, com 62%. No Sul, o índice é de 42%. A renda também influencia as respostas. Entre pessoas que recebem até dois salários mínimos, 65% esperam efeitos positivos para a própria vida. Entre aquelas com renda superior a cinco salários mínimos, o percentual é de 50%. O Sul concentra ainda os maiores índices de preocupação com os impactos econômicos. Na região, 56% avaliam que o fim da escala 6x1 será negativo para as empresas, contra 39% no Nordeste. Em relação à economia, a avaliação negativa chega a 39% no Sul e a 22% no Nordeste. Pesquisa aponta diferença entre eleitores O Datafolha também comparou as respostas de quem votou em Luiz Inácio Lula da Silva (PT) e em Flávio Bolsonaro (PL) no segundo turno da eleição presidencial. Entre os eleitores de Lula, 87% acreditam que o fim da escala 6x1 terá efeitos positivos para a qualidade de vida dos trabalhadores. Entre os que votaram em Flávio Bolsonaro, o índice é de 55%. Nesse grupo, 23% esperam consequências negativas e 19% avaliam que o impacto será regular. A maior diferença aparece na avaliação sobre a economi",
+  "numeros": [
+   {
+    "valor": "71%",
+    "rotulo": "apoio ao fim da escala 6x1"
+   },
+   {
+    "valor": "46%",
+    "rotulo": "temores sobre impactos negativos para empresas"
+   }
+  ],
+  "fonte": "Gazeta do Paraná",
+  "categoria": "Emprego e renda",
+  "publico": [
+   "Empresários",
+   "CLT",
+   "Profissionais liberais",
+   "Autônomos",
+   "Aposentados",
+   "Jovens"
+  ],
+  "dor": "perda de estabilidade e medo de quedas de receita",
+  "angulo": "O fim da escala 6x1 é um reflexo da busca por melhor qualidade de vida, mas pode gerar instabilidade nas empresas. Conhecer o mercado financeiro pode ajudar a mitigar esses impactos.",
+  "gancho": "O fim da escala 6x1: *benefícios e riscos*",
+  "ideias": [
+   "Como diversificar sua renda além do emprego tradicional?",
+   "A mudança da escala 6x1 impacta seu trabalho e negócios?",
+   "O que aprender sobre o mercado financeiro pode significar para você?"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "calendario",
+  "potencial": 4,
+  "status": "nova",
+  "coletadoEm": "2026-12-29T14:36:37-03:00",
+  "url": "https://gazetadoparana.com.br/publico/mais-de-70-dos-brasileiros-veem-beneficios-no-fim-da-escala-6x1",
+  "publicadoEm": "2026-12-29T13:30:00-03:00",
+  "data": "2026-12-29",
+  "id": "2026-12-29-trader-09"
+ },
+ {
+  "segmento": "trader",
+  "titulo": "Nova inscrição no CNPJ técnico adiada até 2027",
+  "resumo": "O prazo para que autônomos se inscrevam no CNPJ técnico foi prorrogado para março de 2027. Nanoempreendedores terão prazo até 2029, impactando como devem atuar fiscalmente.",
+  "fatos": [
+   "Profissionais autônomos têm até 1º de março de 2027 para se inscrever no CNPJ técnico.",
+   "A prorrogação foi decidida pelo Comitê Gestor do Imposto sobre Bens e Serviços (CGIBS).",
+   "Nanoempreendedores com faturamento anual de até R$ 55 mil têm prazo até 1º de janeiro de 2029.",
+   "A inscrição no CNPJ técnico é obrigatória para quem precisa emitir documentos fiscais no novo modelo.",
+   "Produzidores rurais e transportadores autônomos também tiveram a exigência prorrogada para 2029."
+  ],
+  "explicacao": [
+   "A mudança ocorreu devido à necessidade de mais tempo para testes no novo sistema tributário.",
+   "O CNPJ técnico serve como uma identificação para pessoas físicas que exercem atividades econômicas, sem abrir empresa.",
+   "A inscrição é gratuita e pode ser feita pela plataforma Gov.br, mas exige conta e autodeclaração.",
+   "Embora a inscrição não se aplique a todos, os autônomos e liberais precisam se atentar às novas regras fiscais."
+  ],
+  "materia": "Nanoempreendedores: categoria contempla pessoas com faturamento anual de até R$ 55 mil, equivalente à metade do limite de receita do MEI (Adalberto Rodriguez/Getty Images) Publicado em 29 de dezembro de 2026 às 13h39 . Profissionais autônomos têm até março de 2027 para se inscrever no CNPJ técnico, novo requisito da Reforma Tributária. A prorrogação ocorreu por conta da extensão do período de testes do sistema. A medida afeta principalmente quem precisa recolher os novos tributos IBS e CBS e emitir documentos fiscais no novo modelo. Pessoas físicas que exercem atividades econômicas e se enquadram nas regras da Reforma Tributária terão até 1º de março de 2027 para fazer a inscrição no CNPJ técnico . A obrigatoriedade, que começaria em 31 de dezembro de 2026, foi prorrogada pelo Comitê Gestor do Imposto sobre Bens e Serviços (CGIBS), devido à extensão do período de testes do novo sistema tributário em mais dois meses. A mudança afeta principalmente profissionais autônomos e liberais que trabalham em nome próprio e se enquadram nas condições previstas para recolhimento dos novos tributos, o Imposto sobre Bens e Serviços (IBS) e a Contribuição sobre Bens e Serviços (CBS) . Entre os grupos que devem ficar atentos estão prestadores de serviços com faturamento superior a R$ 55 mil por ano e pessoas físicas que precisam emitir documentos fiscais no novo modelo. O cadastro pode ser feito gratuitamente pelo serviço Pessoa Física com Atividade Econômica (PFAE), disponível no portal Gov.br desde novembro de 2026. Para acessar a plataforma, é necessário ter uma conta Gov de nível prata ou ouro e realizar uma autodeclaração de regularidade profissional. Em comunicado, o Comitê Gestor recomenda que os contribuintes não esperem até o último dia para concluir o procedimento, embora o prazo tenha sido ampliado. A inscrição no CNPJ técnico não significa a abertura de uma empresa nem transforma automaticamente o profissional em pessoa jurídica. O cadastro funciona como uma identificação da pessoa física que exerce atividade econômica e precisa ser reconhecida no sistema de tributação do IBS e da CBS. A exigência não se aplica indistintamente a todos os trabalhadores. Em regra, empregados com carteira assinada, aposentados que não exercem atividade econômica própria e investidores pessoas físicas não precisam fazer a inscrição. Entre os profissionais que devem observar a nova regra estão advogados, médicos, dentistas, psicólogos e terapeutas que prestam serviços em nome próprio, desde que se enquadrem nas condições previstas na legislação. Os profissionais liberais também deverão observar as regras de emissão de documentos fiscais e recolhimento dos novos tributos. No caso dos serviços advocatícios, por exemplo, a Reforma Tributária prevê redução de 30% nas alíquotas do IBS e da CBS. Os trabalhadores classificados como nanoempreendedores tiveram um prazo mais longo para se adaptar. A categoria, criada pela Reforma Tributária, contempla pessoas com faturamento anual de até R$ 55 mil, equivalente à metade do limite de receita do Microempreendedor Individual ( MEI ). Para esse grupo, a previsão de exigência de inscrição no CNPJ e de documentos fiscais foi adiada para 1.º de janeiro de 2029. Desde que estejam dentro dos limites e das condições estabelecidos na legislação, esses trabalhadores não serão contribuintes do IBS e da CBS. Apesar da dispensa de recolhimento dos novos tributos, a ausência de CNPJ e de emissão de notas fiscais pode representar uma dificuldade comercial. Isso porque empresas contratantes poderão ter interesse em fornecedores formalizados para aproveitar os créditos tributários gerados ao longo da cadeia produtiva. Quem já está enquadrado como MEI, por sua vez, continuará utilizando o CNPJ atual, sem necessidade de uma nova inscrição. Produtores rurais, pessoas físicas e transportadores autônomos de cargas que não optarem pelo regime regular do IBS e da CBS também tiveram a obrigatoriedade de inscrição no CNPJ prorrogada para 1.º",
+  "numeros": [
+   {
+    "valor": "55 mil",
+    "rotulo": "faturamento máximo para nanoempreendedores"
+   },
+   {
+    "valor": "1º de março de 2027",
+    "rotulo": "prazo para autônomos se inscreverem"
+   }
+  ],
+  "fonte": "Exame",
+  "categoria": "Impostos",
+  "publico": [
+   "Autônomos",
+   "Profissionais liberais"
+  ],
+  "dor": "Atraso nos processos de formalização e emissão de documentos fiscais.",
+  "angulo": "Entender essas mudanças no sistema tributário pode oferecer a chance de trabalhar com mais liberdade e menos amarras do que dependências de salários ou CNPJ comum.",
+  "gancho": "Adiamento no *CNPJ técnico* impacta autônomos",
+  "ideias": [
+   "CNPJ técnico: o que muda para você?",
+   "Como se preparar para a nova regra tributária?",
+   "Nanoempreendedores: prazos e obrigações a partir de 2029"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "imposto",
+  "potencial": 4,
+  "status": "nova",
+  "coletadoEm": "2026-12-29T14:36:37-03:00",
+  "url": "https://exame.com/brasil/reforma-tributaria-prazo-para-inscricao-no-cnpj-tecnico-e-adiado-veja-quem-precisa-se-cadastrar/",
+  "publicadoEm": "2026-12-29T10:39:19-03:00",
+  "data": "2026-12-29",
+  "id": "2026-12-29-trader-08"
+ },
+ {
+  "segmento": "trader",
+  "titulo": "Aumento do salário mínimo: impactos diretos no seu bolso",
+  "resumo": "Em 2027, o salário mínimo sobe para R$ 1.743, afetando benefícios como BPC e INSS. Descubra como isso impacta sua renda e o custo de vida.",
+  "fatos": [
+   "O salário mínimo será de R$ 1.743 a partir de 1º de janeiro de 2027.",
+   "O aumento é de R$ 122 ou 7,53% em relação aos R$ 1.621 atuais.",
+   "O BPC e o INSS terão seus valores ajustados ao novo salário mínimo.",
+   "A renda per capita para o BPC sobe de R$ 405,25 para R$ 435,75.",
+   "O valor da hora trabalhada será de R$ 8,30 em janeiro e R$ 8,72 em dezembro de 2027."
+  ],
+  "explicacao": [
+   "O aumento do salário mínimo foi oficializado pelo governo através do Decreto nº 13.219.",
+   "Esse reajuste é importante para aqueles que recebem INSS ou BPC, pois aumenta diretamente seus rendimentos.",
+   "Enquanto isso, o Bolsa Família não será impactado, pois segue com suas regras atuais.",
+   "Essa mudança possibilita que mais famílias se qualifiquem para o BPC com a nova faixa de renda.",
+   "Para profissionais que trabalham por conta própria, o novo valor da hora também reflete a atualização do piso."
+  ],
+  "materia": "Governo publica o decreto com novo valor do salário mínimo a partir de 1º de janeiro de 2027. Veja o que muda nos valores do BPC, INSS e do Bolsa Família. O governo federal oficializou o salário mínimo de 2027 em R$ 1.743,00 , via Decreto nº 13.219 que saiu em edição extra do Diário Oficial da União da quarta-feira (23). O valor entra em vigor em 1º de janeiro de 2027, um aumento de R$ 122 ou 7,53% em relação aos R$ 1.621 desse ano. Esse reajuste mexe diretamente no valor pago pelo BPC/LOAS e pelo INSS , além de ampliar a faixa de renda para quem busca receber o Gás do Povo . Já no Bolsa Família , nada muda, as regras de entrada e os valores mensais seguem iguais, pois ele não é atrelado ao mínimo. Como a constituição proíbe que benefícios que substituem a renda do trabalhador sejam menores que o piso nacional, quem recebe um salário mínimo do INSS ou o BPC/LOAS passa automaticamente a ganhar R$ 1.743. O valor novo cai só em fevereiro . O benefício pago agora no fim de dezembro e nos primeiros dias de janeiro ainda se refere à folha de dezembro de 2026 (valor antigo de R$ 1.621). O primeiro pagamento já reajustado para R$ 1.743 será o da competência janeiro, liberado entre 25 de janeiro e 5 de fevereiro de 2027. BPC pode ter mais pedidos . Como o critério de renda para ter acesso é ter renda de até 1/4 do salário mínimo por pessoa, o limite sobe de R$ 405,25 para R$ 435,75 per capita em 2027. Quem ganha acima do salário mínimo terá reajuste menor . Os aposentados e pensionistas do INSS que recebem mais de R$ 1.621 terão correção baseada no índice oficial de inflação (INPC), ainda sem percentual fechado, mas que deve ficar abaixo de 5%. O Gás do Povo que garante vale-recarga gratuito do botijão de 13 kg usa o salário mínimo como régua para definir quem tem direito. Com o mínimo em R$ 1.743, o limite de renda familiar de até meio salário mínimo por integrante sobe de R$ 810,50 para R$ 871,50 por pessoa desde que estejam inscritas e com dados atualizados no CadÚnico . Diferente do BPC e do INSS, o Bolsa Família não é atrelado ao salário mínimo. Por isso, o Decreto nº 13.219 não altera nem o limite de entrada nem o valor das parcelas: O limite de entrada continua em até R$ 218 por pessoa da família. O valor do Bolsa Família para 2027 teve reajuste de 15,04% em outubro e novo piso de R$ 691 por família, mais R$ 164 por integrante (Renda de Cidadania), R$ 173 por criança de 0 a 6 anos (Primeira Infância) e R$ 58 por gestante, nutriz ou jovem de 7 a 17 anos (Variável Familiar). O que muda de fato em janeiro é o calendário de pagamentos . Agora passa de dez para quatro dias úteis . Em janeiro vai de 18 a 21/01, com os finais de NIS 4 a 0 recebendo juntos. Quem trabalha por conta própria e recolhe para o INSS também sente o reajuste do salário mínimo já nas guias referentes a janeiro (com vencimento em fevereiro): Um detalhe previsto no Decreto nº 13.219 chamou atenção: o valor da hora trabalhada será de R$ 8,30 a partir de 1º de janeiro (usando o divisor 210, referente à jornada de 42 horas semanais), mas sobe para R$ 8,72 em 16 de dezembro de 2027, quando o divisor cai para 200 (nova jornada de 40 horas semanais aprovada com o fim da escala 6x1). Editor do Ache Concursos e sócio do Grupo Desenvolveweb com experiência em produção de conteúdo digital. Empresário e jornalista registrado sob nº 20306/RS.",
+  "numeros": [
+   {
+    "valor": "1,743",
+    "rotulo": "salário mínimo em 2027"
+   },
+   {
+    "valor": "122",
+    "rotulo": "aumento em reais"
+   },
+   {
+    "valor": "7,53",
+    "rotulo": "percentual de aumento"
+   },
+   {
+    "valor": "8,30",
+    "rotulo": "valor da hora trabalhada em janeiro"
+   },
+   {
+    "valor": "8,72",
+    "rotulo": "valor da hora trabalhada em dezembro"
+   }
+  ],
+  "fonte": "Ache Concursos",
+  "categoria": "Custo de vida",
+  "publico": [
+   "CLT",
+   "Profissionais liberais",
+   "Autônomos",
+   "Aposentados"
+  ],
+  "dor": "perda da estabilidade financeira diante dos altos custos",
+  "angulo": "Aprender a operar no mercado financeiro te coloca a frente das amarras do salário fixo, possibilitando novas formas de renda.",
+  "gancho": "*Salário mínimo sobe*, mas você depende só dele?",
+  "ideias": [
+   "Como o novo mínimo afeta o seu bolso?",
+   "O que muda no INSS com o aumento do salário?",
+   "Prepare-se para o reajuste: como se adaptar?"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels"
+  ],
+  "cena": "calendario",
+  "potencial": 5,
+  "status": "nova",
+  "coletadoEm": "2026-12-29T14:36:37-03:00",
+  "url": "https://www.acheconcursos.com.br/beneficios-sociais/salario-minimo-sera-de-r-1-743-em-2027-o-que-muda-no-bolsa-familia-e-o-bpc-95686",
+  "publicadoEm": "2026-12-29T11:34:12-03:00",
+  "data": "2026-12-29",
+  "id": "2026-12-29-trader-07"
+ },
+ {
+  "segmento": "trader",
+  "titulo": "Desemprego a 5%: impacto no mercado de trabalho",
+  "resumo": "A taxa de desemprego no Brasil caiu para 5%, a menor desde 2012, mas a informalidade continua alta. Entenda como isso afeta seus negócios e oportunidades.",
+  "fatos": [
+   "Taxa de desemprego chegou a 5% no trimestre encerrado em novembro, menor desde 2012.",
+   "Houve uma queda de 0,3 ponto percentual em relação ao trimestre de agosto, que era de 5,3%.",
+   "O Brasil tem 5,5 milhões de desocupados, número estável em comparação ao ano anterior.",
+   "A população ocupada atingiu 103,8 milhões, maior da série histórica.",
+   "O rendimento médio real subiu para R$ 3.843, um recorde também.",
+   "A taxa de informalidade está em 37,4%, correspondente a 38,8 milhões de trabalhadores.",
+   "O nível de ocupação é de 59%, estável nas comparações trimestrais."
+  ],
+  "explicacao": [
+   "A queda na taxa de desemprego reflete um aquecimento no mercado de trabalho, principalmente no segundo semestre.",
+   "Embora o número de desempregados tenha diminuído, a alta taxa de informalidade indica que muitos estão em empregos sem segurança.",
+   "O aumento no rendimento médio sugere uma melhora nas condições de trabalho para alguns setores, mas não elimina os riscos da informalidade."
+  ],
+  "materia": "A taxa de desemprego caiu para 5% no trimestre encerrado em novembro, a menor da série histórica, iniciada em 2012. O recuo foi de 0,3 ponto percentual (p.p.) em relação ao trimestre encerrado em agosto (5,3%). Na comparação com o mesmo trimestre de 2025 (5,2%), a taxa ficou estável. As informações são da Pesquisa Nacional por Amostra de Domicílios (Pnad) Contínua, divulgada nesta terça-feira (29) pelo Instituto Brasileiro de Geografia e Estatística (IBGE) . O Brasil tinha 5,5 milhões de pessoas desocupadas, contingente estável em relação ao mesmo trimestre do ano anterior. Frente ao trimestre encerrado em agosto, houve queda de 4,8% (menos 279 mil pessoas), enquanto a ocupação cresceu. Segundo o analista da pesquisa, William Kratochwill, esse movimento reflete a sazonalidade típica do segundo semestre, que aquece a demanda por trabalho até novembro. “Com a força de trabalho estável, a entrada de 316 mil ocupados absorveu diretamente quem buscava emprego e quem estava na força de trabalho potencial, levando o desemprego e sua taxa às mínimas históricas.” De acordo com o IBGE, o rendimento médio real habitual de todos os trabalhos foi de R$ 3.843, o maior da série histórica . O valor ficou estável no trimestre e cresceu 2,8% no ano (mais R$ 103). >> Siga o canal da Agência Brasil no WhatsApp A massa de rendimento real habitual, de R$ 394 bilhões, também foi recorde. Cresceu 1,3% no trimestre (mais R$ 5,2 bilhões) e 3,5% no ano (mais R$ 13,5 bilhões). Segundo William, no trimestre, o recorde de R$ 394 bilhões na massa de rendimentos veio do aumento de ocupados somado ao viés positivo da renda média, com destaque para empregados e conta própria sem Cadastro Nacional de Pessoa Jurídica (CNPJ). “Já no ano, a alta de 3,5% se apoia em mais 775 mil trabalhadores e no ganho real de 2,8% no rendimento, puxado por Comércio, Indústria, Serviços domésticos e Setor público.” A população ocupada chegou a 103,8 milhões, a maior da série histórica. Houve alta de 0,3% no trimestre (mais 316 mil pessoas) e de 0,8% no ano (mais 775 mil pessoas). O nível da ocupação, percentual de pessoas ocupadas na população em idade de trabalhar, foi de 59% e ficou estável nas duas comparações. A taxa de informalidade foi de 37,4% da população ocupada, o equivalente a 38,8 milhões de trabalhadores informais, contra 37,5% no trimestre anterior e 37,7% um ano antes.",
+  "numeros": [
+   {
+    "valor": "5%",
+    "rotulo": "taxa de desemprego"
+   },
+   {
+    "valor": "5,5 milhões",
+    "rotulo": "desocupados"
+   },
+   {
+    "valor": "R$ 3.843",
+    "rotulo": "rendimento médio real"
+   },
+   {
+    "valor": "103,8 milhões",
+    "rotulo": "população ocupada"
+   },
+   {
+    "valor": "37,4%",
+    "rotulo": "taxa de informalidade"
+   }
+  ],
+  "fonte": "Agência Brasil Economia",
+  "categoria": "Emprego e renda",
+  "publico": [
+   "Empresários",
+   "CLT",
+   "Profissionais liberais",
+   "Autônomos",
+   "Aposentados"
+  ],
+  "dor": "risco da informalidade e flutuação na renda",
+  "angulo": "Com o cenário atual, buscar conhecimento no mercado financeiro se torna vital para criar oportunidades além do emprego tradicional.",
+  "gancho": "Desemprego a *5%*: O que muda?",
+  "ideias": [
+   "Empreender ou ser CLT: qual a melhor escolha?",
+   "Desemprego baixo, mas informalidade alta: desafios!",
+   "Profissionalização: a chave para a segurança financeira."
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "calendario",
+  "potencial": 5,
+  "status": "nova",
+  "coletadoEm": "2026-12-29T14:36:37-03:00",
+  "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/desemprego-cai-para-5-menor-taxa-desde-2012",
+  "publicadoEm": "2026-12-29T10:17:00-03:00",
+  "data": "2026-12-29",
+  "id": "2026-12-29-trader-06"
+ },
+ {
+  "segmento": "trader",
+  "titulo": "Aumento no custo da gasolina pode impactar seu bolso",
+  "resumo": "O governo planeja retirar o subsídio à gasolina, reduzindo a desoneração tributária a partir de janeiro. Esse ajuste pode aumentar os preços e afetar diretamente o consumidor.",
+  "fatos": [
+   "A partir de janeiro, o subsídio à gasolina será reduzido de R$ 0,89 para R$ 0,79 por litro.",
+   "As alíquotas federais sobre a gasolina estão atualmente zeradas, com uma redução de R$ 0,79 no PIS/Pasep e Cofins.",
+   "O ministro da Fazenda, Dario Durigan, declarou que a redução de subsídios a combustíveis é necessária.",
+   "O incentivo ao etanol será prorrogado integralmente para janeiro, mantendo sua competitividade.",
+   "O subsídio ao diesel permanece em vigor, mas não foram divulgadas mudanças."
+  ],
+  "explicacao": [
+   "A retirada gradual do subsídio à gasolina visa ajustar os gastos do governo com combustíveis.",
+   "Esse ajuste pode refletir no aumento dos preços ao consumidor nos postos de gasolina.",
+   "Com a redução do suporte financeiro da desoneração, o impacto pode ser sentido rapidamente no dia a dia."
+  ],
+  "materia": ">> Dólar à vista recua 0,10%, a R$ 5,6740 Bolsas da Europa fecham de lado, de olho em conflitos geopolíticos e com liquidez reduzida Governo planeja retirar gradualmente subsídio à gasolina a partir de janeiro O governo do presidente Luiz Inácio Lula da Silva planeja iniciar um processo de retirada do subsídio à gasolina, reduzindo a desoneração tributária de R$ 0,89 para R$ 0,79 por litro do combustível a partir de janeiro, disse uma fonte da área econômica. Já o incentivo concedido ao etanol deverá ser prorrogado integralmente para o mês de janeiro, acrescentou a fonte, ponderando que uma decisão definitiva ainda será tomada. Atualmente estão zeradas integralmente as alíquotas federais incidentes sobre a gasolina, com redução de R$ 0,79 relativos ao PIS/Pasep e Cofins e R$ 0,10 à Cide. A informação sobre a redução do benefício à gasolina foi inicialmente publicada pelo portal UOL. Em relação ao etanol hidratado combustível, estão reduzidas a zero as alíquotas de PIS/Pasep e Cofins, o equivalente a R$ 0,19 por litro, além de haver uma subvenção econômica no valor de R$ 0,428 por litro. A desoneração foi implementada pelo governo neste ano como forma de minimizar a pressão de preços nas bombas diante da disparada da cotação do petróleo no mercado internacional por conta da guerra no Irã. O incentivo ao etanol teve o objetivo de manter a competitividade do biocombustível em relação à gasolina. Os contratos futuros do Brent operavam na manhã desta terça-feira ao redor de US$ 90. Também segue em vigor no país o subsídio ao diesel. Em entrevista à imprensa neste mês, o ministro da Fazenda, Dario Durigan , afirmou que era necessário reduzir os subsídios a combustíveis em “algum momento”. Receba gratuitamente as newsletters do Money Times Cuidado! 3 ações que os analistas recomendam ficar longe em 2027 Usamos cookies para guardar estatísticas de visitas, personalizar anúncios e melhorar sua experiência de navegação. Ao continuar, você concorda com nossas políticas de cookies .",
+  "numeros": [
+   {
+    "valor": "R$ 0,79",
+    "rotulo": "nova desoneração da gasolina"
+   },
+   {
+    "valor": "R$ 0,19",
+    "rotulo": "desoneração do etanol"
+   }
+  ],
+  "fonte": "Money Times",
+  "categoria": "Custo de vida",
+  "publico": [
+   "CLT",
+   "Autônomos",
+   "Aposentados"
+  ],
+  "dor": "aumento dos gastos com combustível na rotina",
+  "angulo": "Aprender sobre investimentos no mercado financeiro pode ajudar a lidar melhor com as altas nos preços.",
+  "gancho": "Prepare seu bolso para *aumento no preço da gasolina!*",
+  "ideias": [
+   "Como a retirada do subsídio impacta seu dia a dia?",
+   "A gasolina mais cara: você está preparado?",
+   "Aprenda a investir e proteja-se da inflação!"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "funil",
+  "potencial": 5,
+  "status": "nova",
+  "coletadoEm": "2026-12-29T14:36:37-03:00",
+  "url": "https://www.moneytimes.com.br/governo-planeja-retirar-gradualmente-subsidio-a-gasolina-a-partir-de-janeiro-jcav/",
+  "publicadoEm": "2026-12-29T14:08:16-03:00",
+  "data": "2026-12-29",
+  "id": "2026-12-29-trader-05"
+ },
+ {
+  "segmento": "trader",
+  "titulo": "Salário-mínimo sobe; o impacto no seu bolso",
+  "resumo": "O novo salário-mínimo de R$ 1.743,00 entra em vigor em 1º de janeiro de 2027, afetando diversas áreas como aposentadorias e contribuições, amplificando o impacto no custo de vida.",
+  "fatos": [
+   "O salário-mínimo nacional passará para R$ 1.743,00 a partir de 1º de janeiro de 2027.",
+   "Esse aumento representa R$ 122,00, equivalente a 7,53% em relação ao valor atual de R$ 1.621,00.",
+   "A mudança também repercutirá no valor de aposentadorias, pensões e benefícios do INSS.",
+   "O novo valor diário será de R$ 58,10 e a remuneração por hora de R$ 8,30.",
+   "Com o ajustar, o limite de renda familiar para o Benefício de Prestação Continuada será de R$ 435,75."
+  ],
+  "explicacao": [
+   "O aumento do salário-mínimo foi definido com base na inflação e um ganho real, impactando diretamente na vida financeira de diversas pessoas.",
+   "A elevação dos valores também resultará em um reajuste nas contribuições e benefícios sociais, aumentando a renda mínima recebida por aposentados e trabalhadores.",
+   "Microempreendedores, por exemplo, vão ver a contribuição previdenciária variar, o que pode afetar seu planejamento financeiro."
+  ],
+  "materia": "Home Notícias Economia Salário-mínimo nacional sobe para R$ 1.743 em 2027; reajuste será de 7,53% Publicado em 29/12/2026 às 13:15 Novo valor começa a valer em 1º de janeiro (Foto: Agência Brasil) O salário-mínimo nacional passará a ser de R$ 1.743,00 a partir de 1º de janeiro de 2027. O reajuste representa um aumento de R$ 122,00, equivalente a 7,53% sobre os atuais R$ 1.621,00, em vigor durante 2026. A atualização não se limita aos trabalhadores com carteira assinada e também repercute nos valores de aposentadorias, pensões e benefícios pagos pelo Instituto Nacional do Seguro Social (INSS). Com a mudança, o valor diário do salário-mínimo será de R$ 58,10, enquanto a remuneração por hora ficará em R$ 8,30 a partir do primeiro dia de janeiro. Em 16 de dezembro de 2027, o valor por hora passará a R$ 8,72, em razão da alteração do divisor de horas. A definição do novo salário-mínimo considerou a inflação medida pelo Índice Nacional de Preços ao Consumidor (INPC), acumulada em 4,89% nos 12 meses encerrados em novembro, somada a um ganho real de 2,5%, correspondente ao limite previsto na legislação. Reajuste terá reflexos em benefícios e contribuições A atualização do salário-mínimo também modifica diferentes pagamentos e obrigações financeiras. No caso do INSS, aposentadorias, pensões e auxílios que têm como referência o piso nacional passarão a ter valor mínimo de R$ 1.743,00. O mesmo montante será aplicado ao Benefício de Prestação Continuada (BPC). Com o novo salário, o limite de renda familiar por pessoa utilizado como referência no critério de um quarto do mínimo para o BPC passa a ser de R$ 435,75. Os microempreendedores individuais (MEIs) também terão alteração na contribuição previdenciária. O recolhimento mensal, calculado em 5% do salário-mínimo, aumentará de R$ 81,05 para R$ 87,15, sem considerar os eventuais tributos relacionados à atividade, como ICMS e ISS. Outro benefício afetado é o seguro-desemprego, cuja parcela mínima será elevada para R$ 1.743,00. Já os trabalhadores que recebem o piso nacional terão aumento no depósito mensal do Fundo de Garantia do Tempo de Serviço (FGTS). Considerando a alíquota de 8%, o recolhimento passará de R$ 129,68 para R$ 139,44. Participe do grupo do Portal da Cidade no WhatsApp Participe do canal do Portal da Cidade no Telegram Consumidores concentram compras de Natal nos últimos dias antes da data Brumadinho paga segunda parcela do 13º salário aos servidores municipais nesta sexta-feira Confira as vagas de emprego disponíveis no Sine de Brumadinho nesta quinta-feira Sine de Brumadinho tem dezenas vagas de emprego disponíveis nesta quarta IPVA 2027: Minas Gerais inicia calendário de pagamento em fevereiro; veja valores e prazos Sine de Brumadinho tem diversas vagas de trabalho abertas nesta terça-feira envie sugestões de notícias pelo Whatsapp do portal. Participe do grupo do Portal da Cidade no WhatsApp",
+  "numeros": [
+   {
+    "valor": "1.743",
+    "rotulo": "novo salário-mínimo"
+   },
+   {
+    "valor": "87,15",
+    "rotulo": "nova contribuição MEI"
+   },
+   {
+    "valor": "139,44",
+    "rotulo": "novo FGTS mensal"
+   }
+  ],
+  "fonte": "Portal da Cidade - Brumadinho / MG",
+  "categoria": "Custo de vida",
+  "publico": [
+   "CLT",
+   "Aposentados",
+   "Autônomos"
+  ],
+  "dor": "Aumento do custo de vida sem aumento real de renda",
+  "angulo": "Aprender sobre o mercado financeiro pode ser uma saída para aumentar sua renda sem depender só do salário mínimo.",
+  "gancho": "Você sabia que *salário-mínimo não é suficiente*?",
+  "ideias": [
+   "Como o novo salário-mínimo impacta seu bolso?",
+   "O que muda com o reajuste do salário-mínimo?",
+   "Prepare-se: o aumento do salário-mínimo vem aí!"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "calendario",
+  "potencial": 5,
+  "status": "nova",
+  "coletadoEm": "2026-12-29T14:36:37-03:00",
+  "url": "https://brumadinho.portaldacidade.com/noticias/economia/salario-minimo-nacional-sobe-para-r-1743-em-2027-reajuste-sera-de-753-2600",
+  "publicadoEm": "2026-12-29T13:15:00-03:00",
+  "data": "2026-12-29",
+  "id": "2026-12-29-trader-04"
  },
  {
   "segmento": "trader",

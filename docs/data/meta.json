@@ -1,38 +1,14 @@
 {
  "trader": {
-  "ultimaColeta": "2026-12-29T01:03:06-03:00",
-  "novas": 3,
+  "ultimaColeta": "2026-12-29T14:36:37-03:00",
+  "novas": 8,
   "atualizadas": 0,
   "status": "ok",
-  "mensagem": "3 pauta(s) nova(s): Fim da escala 6x1 gera mudanças na contratação; Impacto do novo salário mínimo no seu bolso; Inadimplência eleva custos e risca bolso de muitos brasileiros.",
-  "falhas": [
-   "Google Notícias 'inflação IPCA' (HTTPError)"
-  ],
-  "manual": false,
-  "historico": [
-   "2026-12-29T01:03:06-03:00",
-   "2026-12-28T21:23:45-03:00",
-   "2026-12-28T17:25:13-03:00",
-   "2026-12-27T22:46:17-03:00",
-   "2026-12-27T17:18:04-03:00",
-   "2026-12-27T13:42:11-03:00",
-   "2026-12-26T22:04:34-03:00",
-   "2026-12-26T16:51:44-03:00",
-   "2026-12-26T12:57:00-03:00",
-   "2026-12-25T22:53:23-03:00",
-   "2026-12-25T18:01:41-03:00",
-   "2026-12-25T13:54:45-03:00"
-  ]
- },
- "vpr": {
-  "ultimaColeta": "2026-12-29T01:03:06-03:00",
-  "novas": 5,
-  "atualizadas": 0,
-  "status": "ok",
-  "mensagem": "5 pauta(s) nova(s): Inteligência Artificial e o futuro das vendas de beleza; Como as novas leis tributárias afetarão seu negócio?; EUA impõem novas regras para chips que afetam negócios globais.",
+  "mensagem": "8 pauta(s) nova(s): Salário-mínimo sobe; o impacto no seu bolso; Aumento no custo da gasolina pode impactar seu bolso; Desemprego a 5%: impacto no mercado de trabalho.",
   "falhas": [],
   "manual": false,
   "historico": [
+   "2026-12-29T14:36:37-03:00",
    "2026-12-29T01:03:06-03:00",
    "2026-12-28T21:23:45-03:00",
    "2026-12-28T17:25:13-03:00",
@@ -43,8 +19,30 @@
    "2026-12-26T16:51:44-03:00",
    "2026-12-26T12:57:00-03:00",
    "2026-12-25T22:53:23-03:00",
-   "2026-12-25T18:01:41-03:00",
-   "2026-12-25T13:54:45-03:00"
+   "2026-12-25T18:01:41-03:00"
+  ]
+ },
+ "vpr": {
+  "ultimaColeta": "2026-12-29T14:36:37-03:00",
+  "novas": 5,
+  "atualizadas": 0,
+  "status": "ok",
+  "mensagem": "5 pauta(s) nova(s): JD.com no Magazine Luiza: a nova era do e-commerce?; Juan Valdez aposta em e-commerce para impulsionar vendas no Brasil; Varejo se prepara para desafios em 2027 e precisa agir agora.",
+  "falhas": [],
+  "manual": false,
+  "historico": [
+   "2026-12-29T14:36:37-03:00",
+   "2026-12-29T01:03:06-03:00",
+   "2026-12-28T21:23:45-03:00",
+   "2026-12-28T17:25:13-03:00",
+   "2026-12-27T22:46:17-03:00",
+   "2026-12-27T17:18:04-03:00",
+   "2026-12-27T13:42:11-03:00",
+   "2026-12-26T22:04:34-03:00",
+   "2026-12-26T16:51:44-03:00",
+   "2026-12-26T12:57:00-03:00",
+   "2026-12-25T22:53:23-03:00",
+   "2026-12-25T18:01:41-03:00"
   ]
  }
 }
