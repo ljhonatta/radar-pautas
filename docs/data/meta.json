@@ -1,13 +1,16 @@
 {
  "trader": {
-  "ultimaColeta": "2026-12-28T21:23:45-03:00",
-  "novas": 7,
+  "ultimaColeta": "2026-12-29T01:03:06-03:00",
+  "novas": 3,
   "atualizadas": 0,
   "status": "ok",
-  "mensagem": "7 pauta(s) nova(s): Fim da escala 6x1: benefício ou risco?; Mudanças na escala de trabalho nos supermercados; Fim da escala 6x1: impacto no trabalhador e nas empresas.",
-  "falhas": [],
+  "mensagem": "3 pauta(s) nova(s): Fim da escala 6x1 gera mudanças na contratação; Impacto do novo salário mínimo no seu bolso; Inadimplência eleva custos e risca bolso de muitos brasileiros.",
+  "falhas": [
+   "Google Notícias 'inflação IPCA' (HTTPError)"
+  ],
   "manual": false,
   "historico": [
+   "2026-12-29T01:03:06-03:00",
    "2026-12-28T21:23:45-03:00",
    "2026-12-28T17:25:13-03:00",
    "2026-12-27T22:46:17-03:00",
@@ -18,19 +21,19 @@
    "2026-12-26T12:57:00-03:00",
    "2026-12-25T22:53:23-03:00",
    "2026-12-25T18:01:41-03:00",
-   "2026-12-25T13:54:45-03:00",
-   "2026-12-24T22:57:52-03:00"
+   "2026-12-25T13:54:45-03:00"
   ]
  },
  "vpr": {
-  "ultimaColeta": "2026-12-28T21:23:45-03:00",
-  "novas": 7,
+  "ultimaColeta": "2026-12-29T01:03:06-03:00",
+  "novas": 5,
   "atualizadas": 0,
   "status": "ok",
-  "mensagem": "7 pauta(s) nova(s): Novas regras do Pix: o que mudarão em 2027?; O consumidor perdeu a paciência, não o interesse; Preocupações do empresariado para 2027: juros e IA.",
+  "mensagem": "5 pauta(s) nova(s): Inteligência Artificial e o futuro das vendas de beleza; Como as novas leis tributárias afetarão seu negócio?; EUA impõem novas regras para chips que afetam negócios globais.",
   "falhas": [],
   "manual": false,
   "historico": [
+   "2026-12-29T01:03:06-03:00",
    "2026-12-28T21:23:45-03:00",
    "2026-12-28T17:25:13-03:00",
    "2026-12-27T22:46:17-03:00",
@@ -41,8 +44,7 @@
    "2026-12-26T12:57:00-03:00",
    "2026-12-25T22:53:23-03:00",
    "2026-12-25T18:01:41-03:00",
-   "2026-12-25T13:54:45-03:00",
-   "2026-12-24T22:57:52-03:00"
+   "2026-12-25T13:54:45-03:00"
   ]
  }
 }
