@@ -1,13 +1,16 @@
 {
  "trader": {
-  "ultimaColeta": "2026-12-29T18:58:52-03:00",
+  "ultimaColeta": "2026-12-29T23:18:24-03:00",
   "novas": 8,
   "atualizadas": 0,
   "status": "ok",
-  "mensagem": "8 pauta(s) nova(s): Fim da escala 6x1: nova chance de emprego; Mudança no Estatuto do Aprendiz pode afetar jovens; Educação financeira agora é obrigatória nas escolas.",
-  "falhas": [],
+  "mensagem": "8 pauta(s) nova(s): Salário mínimo em alta: R$ 1.743 em 2027; Salário mínimo programado para R$ 1.743 até 2027; Aposentadoria em 2027: mudanças que afetam seu bolso.",
+  "falhas": [
+   "Google Notícias 'inflação IPCA' (HTTPError)"
+  ],
   "manual": false,
   "historico": [
+   "2026-12-29T23:18:24-03:00",
    "2026-12-29T18:58:52-03:00",
    "2026-12-29T14:36:37-03:00",
    "2026-12-29T01:03:06-03:00",
@@ -18,19 +21,19 @@
    "2026-12-27T13:42:11-03:00",
    "2026-12-26T22:04:34-03:00",
    "2026-12-26T16:51:44-03:00",
-   "2026-12-26T12:57:00-03:00",
-   "2026-12-25T22:53:23-03:00"
+   "2026-12-26T12:57:00-03:00"
   ]
  },
  "vpr": {
-  "ultimaColeta": "2026-12-29T18:58:52-03:00",
-  "novas": 5,
+  "ultimaColeta": "2026-12-29T23:18:24-03:00",
+  "novas": 6,
   "atualizadas": 0,
   "status": "ok",
-  "mensagem": "5 pauta(s) nova(s): Impactos das novas leis de exportação para negócios globais; Evite erros que podem afastar clientes em janeiro; A importância da IA no varejo: desafios e oportunidades.",
+  "mensagem": "6 pauta(s) nova(s): Novos desafios das startups no uso de IA; Subsídio do diesel e seus efeitos à marketagem; Crise nos EUA impacta franqueados de grandes redes.",
   "falhas": [],
   "manual": false,
   "historico": [
+   "2026-12-29T23:18:24-03:00",
    "2026-12-29T18:58:52-03:00",
    "2026-12-29T14:36:37-03:00",
    "2026-12-29T01:03:06-03:00",
@@ -41,8 +44,7 @@
    "2026-12-27T13:42:11-03:00",
    "2026-12-26T22:04:34-03:00",
    "2026-12-26T16:51:44-03:00",
-   "2026-12-26T12:57:00-03:00",
-   "2026-12-25T22:53:23-03:00"
+   "2026-12-26T12:57:00-03:00"
   ]
  }
 }

@@ -1,6 +1,347 @@
 [
  {
   "segmento": "vpr",
+  "titulo": "Pequenos negócios e a queda do desemprego em 2023",
+  "resumo": "Os pequenos negócios impulsionaram a redução da taxa de desemprego no Brasil para 5%, a menor desde que se começou a registrar. A análise mostra a relevância desse setor para a economia.",
+  "fatos": [
+   "A taxa de desemprego caiu para 5% no trimestre encerrado em novembro.",
+   "Houve um recuo de 0,3 p.p. em relação ao trimestre anterior.",
+   "Existem 5,5 milhões de pessoas desocupadas, com uma queda de 4,8% (menos 279 mil pessoas).",
+   "A população ocupada chegou a 103,8 milhões de pessoas.",
+   "As micro e pequenas empresas foram responsáveis por mais da metade dos 591 mil empregos formais gerados entre janeiro e julho."
+  ],
+  "explicacao": [
+   "A queda na taxa de desemprego é resultado direto da atuação dos pequenos negócios, que representam 96% das empresas ativas no Brasil.",
+   "Com o aumento do teto de faturamento do MEI e a possibilidade de contratação, espera-se que essa tendência continue nos próximos anos.",
+   "Esse cenário melhora a dignidade e qualidade de vida de muitos trabalhadores que agora possuem emprego formal."
+  ],
+  "materia": "Os pequenos negócios, que representam mais de 96% das empresas ativas no país, contribuíram para que o Brasil atingisse a menor taxa de desemprego da história. É o que mostra a Pesquisa Nacional por Amostra de Domicílios (PNAD) Contínua, publicada pelo Instituto Brasileiro de Geografia e Estatística (IBGE) nesta terça-feira (29). O levantamento mostra que a taxa de desocupação caiu para 5% no trimestre encerrado em novembro. O recuo foi de 0,3 ponto percentual (p.p.) em relação ao trimestre encerrado em agosto (5,3%). A pesquisa aponta que, em todo o país, existem 5,5 milhões de pessoas desocupadas. Frente ao trimestre encerrado em agosto, houve queda de 4,8% (menos 279 mil pessoas). Com isso, a população ocupada chegou a 103,8 milhões. Para se medir a importância da participação das micro e pequenas empresas (MPE) no mercado de trabalho, os dados do Cadastro Geral de Empregados e Desempregados (Caged) indica que, entre janeiro e julho, o setor foi responsável por mais da metade dos empregos formais gerados no país (591 mil). “Não são somente números, mas homens e mulheres impactadas com mais dignidade e qualidade de vida geradas pela força das micro e pequenas empresas que seguem firme na geração de empregos no país. É a pequena economia ajudando o Brasil a crescer”, avalia o presidente do Sebrae, Décio Lima. Com o aumento do teto do faturamento do MEI e a possibilidade de contratar mais um funcionário, o Sebrae acredita que em 2027 essa taxa continuará em queda Décio Lima, presidente do Sebrae O número de empregadores (4,5 milhões) também foi o maior da série histórica: ficou estável no trimestre e cresceu 9,1% no ano (mais 379 mil pessoas). O contingente de trabalhadores no setor privado, sem considerar trabalhadores domésticos, era de 39,4 milhões de empregados com carteira assinada e 13,9 milhões sem carteira. Os trabalhadores por conta própria somaram 26,1 milhões e os domésticos, 5,5 milhões. Por fim, a informalidade também caiu: de 37,7% (no ano anterior) para 37,4%. No trimestre encerrado em novembro, o rendimento médio real habitual de todos os trabalhos foi de R$ 3.843, o maior da série histórica. Sobre a pesquisa A PNAD Contínua é o principal instrumento para monitorar a força de trabalho do país. Sua amostra corresponde a 211 mil domicílios, distribuídos pelos 26 estados e o Distrito Federal, que são visitados a cada trimestre. A pesquisa aponta que, em todo o país, existem 5,5 milhões de pessoas desocupadas. Frente ao trimestre encerrado em agosto, houve queda de 4,8% (menos 279 mil pessoas). Com isso, a população ocupada chegou a 103,8 milhões. Para se medir a importância da participação das micro e pequenas empresas (MPE) no mercado de trabalho, os dados do Cadastro Geral de Empregados e Desempregados (Caged) indica que, entre janeiro e julho, o setor foi responsável por mais da metade dos empregos formais gerados no país (591 mil). “Não são somente números, mas homens e mulheres impactadas com mais dignidade e qualidade de vida geradas pela força das micro e pequenas empresas que seguem firme na geração de empregos no país. É a pequena economia ajudando o Brasil a crescer”, avalia o presidente do Sebrae, Décio Lima. Com o aumento do teto do faturamento do MEI e a possibilidade de contratar mais um funcionário, o Sebrae acredita que em 2027 essa taxa continuará em queda O número de empregadores (4,5 milhões) também foi o maior da série histórica: ficou estável no trimestre e cresceu 9,1% no ano (mais 379 mil pessoas). O contingente de trabalhadores no setor privado, sem considerar trabalhadores domésticos, era de 39,4 milhões de empregados com carteira assinada e 13,9 milhões sem carteira. Os trabalhadores por conta própria somaram 26,1 milhões e os domésticos, 5,5 milhões. Por fim, a informalidade também caiu: de 37,7% (no ano anterior) para 37,4%. No trimestre encerrado em novembro, o rendimento médio real habitual de todos os trabalhos foi de R$ 3.843, o maior da série histórica. A PNAD Contínua é o principa",
+  "numeros": [
+   {
+    "valor": "5%",
+    "rotulo": "taxa de desemprego"
+   },
+   {
+    "valor": "103,8 milhões",
+    "rotulo": "população ocupada"
+   }
+  ],
+  "fonte": "Agência Sebrae",
+  "categoria": "Leis e economia",
+  "publico": [
+   "Empresários",
+   "Comércio local",
+   "Prestadores de serviço",
+   "Profissionais liberais"
+  ],
+  "dor": "perda de vendas e clientes insatisfeitos",
+  "angulo": "O cenário econômico exige que empresários invistam em marketing digital para se destacar em um mercado competitivo e aproveitar as novas oportunidades de crescimento.",
+  "gancho": "O impacto dos *pequenos negócios* na economia",
+  "ideias": [
+   "Como pequenos negócios geram empregos",
+   "A importância do marketing para sua empresa",
+   "Preparando seu negócio para o futuro"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "calendario",
+  "potencial": 3,
+  "status": "nova",
+  "coletadoEm": "2026-12-29T23:18:24-03:00",
+  "url": "https://agenciasebrae.com.br/economia-e-politica/contratacao-pelos-pequenos-negocios-contribui-para-desemprego-cair-a-5-menor-taxa-da-serie-historica/",
+  "publicadoEm": "2026-12-29T13:18:55-03:00",
+  "data": "2026-12-29",
+  "id": "2026-12-29-vpr-21"
+ },
+ {
+  "segmento": "vpr",
+  "titulo": "Queda no crédito novo impacta empresários e vendas",
+  "resumo": "O crédito novo caiu em R$ 150 bilhões até outubro, afetando a capacidade de investimento e consumo no mercado. Isso pode gerar dificuldades financeiras para empresas e consumidores.",
+  "fatos": [
+   "O crédito novo caiu em R$ 150 bilhões até outubro.",
+   "Essa redução afeta a capacidade de investimento das empresas.",
+   "O impacto se reflete em vendas e no comportamento do consumidor."
+  ],
+  "explicacao": [
+   "A queda no crédito se dá em um cenário de restrições financeiras e incertezas econômicas.",
+   "Com menos crédito disponível, as empresas enfrentam dificuldades em financiar operações e expandir negócios.",
+   "Essa situação pode levar a uma queda nas vendas, deixando empreendedores preocupados com o futuro financeiro."
+  ],
+  "materia": "",
+  "numeros": [],
+  "fonte": "SpaceMoney",
+  "categoria": "Leis e economia",
+  "publico": [
+   "Empresários",
+   "Comércio local",
+   "Prestadores de serviço"
+  ],
+  "dor": "Dificuldade em investir e manter vendas",
+  "angulo": "As empresas que não se adaptam à redução do crédito podem enfrentar desafios ainda maiores. A gestão de marketing e o planejamento estratégico se tornam fundamentais nesse cenário.",
+  "gancho": "Impactos da *queda no crédito* na sua empresa",
+  "ideias": [
+   "Como a falta de crédito pode afetar seu negócio",
+   "Estratégias para enfrentar a queda no consumo",
+   "Importância do marketing na crise do crédito"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "queda",
+  "potencial": 3,
+  "status": "nova",
+  "coletadoEm": "2026-12-29T23:18:24-03:00",
+  "url": "https://www.spacemoney.com.br/credito/credito-novo-recua-150-bilhoes-bc-corta-projecao/",
+  "publicadoEm": "2026-12-29T19:34:52-03:00",
+  "data": "2026-12-29",
+  "id": "2026-12-29-vpr-20"
+ },
+ {
+  "segmento": "vpr",
+  "titulo": "Desemprego atinge menor taxa histórica de 5%",
+  "resumo": "A taxa de desemprego no Brasil caiu para 5%, menor nível desde 2012. Isso indica um aumento na ocupação e na renda média dos trabalhadores.",
+  "fatos": [
+   "A taxa de desemprego caiu para 5% no trimestre encerrado em novembro, o menor desde 2012.",
+   "Houve uma redução de 0,3 ponto percentual em comparação ao trimestre anterior, que era de 5,3%.",
+   "A população ocupada chegou a 103,8 milhões, a maior da série histórica.",
+   "O rendimento médio real habitual atingiu R$ 3.843, o maior em toda a série histórica.",
+   "A taxa de informalidade é de 37,4%, representando 38,8 milhões de trabalhadores informais."
+  ],
+  "explicacao": [
+   "A queda na taxa de desemprego reflete um aquecimento da demanda por trabalho no segundo semestre.",
+   "O aumento de 316 mil novos ocupados contribuiu diretamente para essa redução no desemprego.",
+   "A alta no rendimento médio foi impulsionada pelo crescimento do número de trabalhadores, especialmente no Comércio e Indústria."
+  ],
+  "materia": "A taxa de desemprego caiu para 5% no trimestre encerrado em novembro, a menor da série histórica, iniciada em 2012. O recuo foi de 0,3 ponto percentual (p.p.) em relação ao trimestre encerrado em agosto (5,3%). Na comparação com o mesmo trimestre de 2025 (5,2%), a taxa ficou estável. As informações são da Pesquisa Nacional por Amostra de Domicílios (Pnad) Contínua, divulgada nesta terça-feira, 29, pelo Instituto Brasileiro de Geografia e Estatística ( IBGE ). O Brasil tinha 5,5 milhões de pessoas desocupadas, contingente estável em relação ao mesmo trimestre do ano anterior. Frente ao trimestre encerrado em agosto, houve queda de 4,8% (menos 279 mil pessoas), enquanto a ocupação cresceu. Segundo o analista da pesquisa, William Kratochwill, esse movimento reflete a sazonalidade típica do segundo semestre, que aquece a demanda por trabalho até novembro. “Com a força de trabalho estável, a entrada de 316 mil ocupados absorveu diretamente quem buscava emprego e quem estava na força de trabalho potencial, levando o desemprego e sua taxa às mínimas históricas.” De acordo com o IBGE, o rendimento médio real habitual de todos os trabalhos foi de R$ 3.843, o maior da série histórica. O valor ficou estável no trimestre e cresceu 2,8% no ano (mais R$ 103). A massa de rendimento real habitual, de R$ 394 bilhões, também foi recorde. Cresceu 1,3% no trimestre (mais R$ 5,2 bilhões) e 3,5% no ano (mais R$ 13,5 bilhões). Segundo William, no trimestre, o recorde de R$ 394 bilhões na massa de rendimentos veio do aumento de ocupados somado ao viés positivo da renda média, com destaque para empregados e conta própria sem Cadastro Nacional de Pessoa Jurídica (CNPJ). “Já no ano, a alta de 3,5% se apoia em mais 775 mil trabalhadores e no ganho real de 2,8% no rendimento, puxado por Comércio, Indústria, Serviços domésticos e Setor público.” A população ocupada chegou a 103,8 milhões, a maior da série histórica. Houve alta de 0,3% no trimestre (mais 316 mil pessoas) e de 0,8% no ano (mais 775 mil pessoas). O nível da ocupação, percentual de pessoas ocupadas na população em idade de trabalhar, foi de 59% e ficou estável nas duas comparações. A taxa de informalidade foi de 37,4% da população ocupada, o equivalente a 38,8 milhões de trabalhadores informais, contra 37,5% no trimestre anterior e 37,7% um ano antes. Com informações de Agência Brasil. Imagem: Shutterstock Leia diariamente as notícias mais impactantes sobre varejo, consumo, franquias, shopping center e foodservice, entre outros temas, no Brasil e no mundo.",
+  "numeros": [
+   {
+    "valor": "5",
+    "rotulo": "taxa de desemprego"
+   },
+   {
+    "valor": "103,8 milhões",
+    "rotulo": "população ocupada"
+   },
+   {
+    "valor": "2,8%",
+    "rotulo": "crescimento no rendimento médio real"
+   }
+  ],
+  "fonte": "Mercado & Consumo",
+  "categoria": "Leis e economia",
+  "publico": [
+   "Empresários",
+   "Comércio local",
+   "Indústria"
+  ],
+  "dor": "perda de vendas devido à alta concorrência",
+  "angulo": "Com um cenário de desemprego em baixa, entender o comportamento do consumidor e investir em marketing digital é essencial para o sucesso dos negócios.",
+  "gancho": "Desemprego *cai para 5%*: o que isso significa?",
+  "ideias": [
+   "Como a redução do desemprego afeta seu negócio?",
+   "A importância de se adaptar ao novo comportamento do consumidor.",
+   "5 razões para investir em marketing digital agora."
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "calendario",
+  "potencial": 4,
+  "status": "nova",
+  "coletadoEm": "2026-12-29T23:18:24-03:00",
+  "url": "https://mercadoeconsumo.com.br/29/12/2026/economia/taxa-de-desemprego-cai-para-5-e-atinge-o-menor-nivel-desde-2012-aponta-ibge/",
+  "publicadoEm": "2026-12-29T11:03:10-03:00",
+  "data": "2026-12-29",
+  "id": "2026-12-29-vpr-19"
+ },
+ {
+  "segmento": "vpr",
+  "titulo": "Crise nos EUA impacta franqueados de grandes redes",
+  "resumo": "Os franqueados de Outback, Subway e Wendy’s enfrentam dificuldades financeiras em razão de altos custos e queda na clientela. Isso reflete a necessidade de uma estratégia de marketing eficiente.",
+  "fatos": [
+   "Mais de 60 franqueados nos EUA solicitaram proteção judicial em 2026, superando os números da pandemia.",
+   "Os custos operacionais, como alimentos e aluguéis, estão pressurizando as margens de lucro dos restaurantes.",
+   "A Wendy’s apresenta vendas globais com recuo de 5,9% em relação ao ano anterior.",
+   "A Cherry Butte Company, que opera Subway, reportou uma redução de 8% nas margens de lucro devido a promoções.",
+   "Especialistas indicam que de 20% a 30% dos restaurantes franqueados estão em situação de prejuízo, o dobro da média histórica."
+  ],
+  "explicacao": [
+   "O aumento dos custos e a diminuição do fluxo de clientes geraram um cenário econômico difícil para os franqueados.",
+   "As marcas estão tentando reverter a situação, adquirindo diretamente operações franqueadas para diminuir riscos financeiros.",
+   "As promoções de vendas, embora atrativas, têm afetado a rentabilidade dos operadores, criando uma tensão entre franqueadoras e franqueados.",
+   "As dificuldades financeiras devem continuar em 2027, com um ambiente de crédito mais restrito.",
+   "Essa situação exige que os empresários reevaluem suas estratégias de marketing e presença digital."
+  ],
+  "materia": "A combinação de custos operacionais elevados, endividamento e redução do fluxo de consumidores tem comprometido a sustentabilidade financeira de operadores de grandes redes de alimentação nos Estados Unidos. Pelo menos 60 franqueados recorreram a mecanismos de “proteção judicial” em 2026, número superior ao registrado durante o período de restrições da pandemia de covid-19. A proteção judicial nos EUA é um mecanismo semelhante à recuperação judicial brasileira. O levantamento, realizado pela Bloomberg News com base em documentos judiciais e informações da empresa de pesquisa BankruptcyData, foi publicado nesta terça-feira (29) pela Bloomberg Línea e inclui operadores de marcas como Outback Steakhouse, Subway e Wendy’s. A alta dos custos com alimentos, mão de obra e aluguéis, associada ao encarecimento do crédito, tem pressionado as margens dos restaurantes. Ao mesmo tempo, o repasse desses custos aos cardápios contribuiu para reduzir a frequência dos consumidores nos estabelecimentos. As dificuldades financeiras também estão levando algumas franqueadoras a rever suas estratégias e a assumir diretamente operações anteriormente administradas por parceiros. Dona do Outback propõe aquisição de 61 restaurantes Em 2 de novembro, a Out West Restaurant Group, franqueada independente responsável pela operação de 61 restaurantes Outback Steakhouse no oeste dos Estados Unidos, entrou com pedido de proteção judicial, nos termos do Chapter 11 da legislação americana. Em comunicado ao mercado , a Bloomin’ Brands, detentora da marca Outback, informou ter firmado um acordo para adquirir substancialmente todos os ativos da franqueada, com preço-base de US$ 26,3 milhões, sujeito a ajustes, propostas concorrentes e à aprovação judicial. A companhia também se comprometeu a disponibilizar até US$ 5,5 milhões em financiamento, condicionado à aprovação judicial, para sustentar as atividades da operadora durante o processo de reestruturação. A iniciativa busca preservar o funcionamento dos restaurantes, reduzir os impactos sobre funcionários e consumidores e permitir que a companhia tenha maior controle sobre a operação das unidades. O processo envolve uma franqueada americana e não corresponde a um pedido de recuperação judicial da Bloomin’ Brands ou do Outback no Brasil. Wendy’s deve incorporar 163 unidades à operação própria Um movimento semelhante está em curso na Wendy’s. Em setembro, a Meritage Hospitality Group, uma das maiores operadoras de restaurantes da rede nos Estados Unidos, entrou com pedido de proteção judicial. Em comunicado divulgado em 22 de dezembro , a Wendy’s anunciou ter apresentado a proposta vencedora para adquirir 163 restaurantes administrados pela Meritage. As demais unidades contempladas no processo de venda deverão ser transferidas para outros dois grupos franqueados. A conclusão da aquisição está prevista para janeiro de 2027, condicionada à aprovação judicial. A operação integra a estratégia de recuperação de desempenho da Wendy’s, que busca ampliar o fluxo de clientes, recuperar participação de mercado e melhorar a rentabilidade dos restaurantes. De acordo com o balanço financeiro do terceiro trimestre de 2026 , as vendas globais de toda a rede recuaram 5,9% na comparação anual. Nos Estados Unidos, a retração foi de 7,6%, enquanto os mercados internacionais registraram crescimento de 3,5%. Política de descontos pressiona rentabilidade dos franqueados Além da conjuntura econômica, a crise evidencia um desafio estrutural do franchising: o equilíbrio entre as estratégias comerciais das franqueadoras e a rentabilidade individual das operações. Segundo a reportagem da Bloomberg, a Cherry Butte Company, responsável por três unidades do Subway em Dakota do Norte, relatou em documentos judiciais que promoções realizadas pela rede em canais digitais contribuíram para uma redução de 8% em suas margens de lucro. O pagamento de royalties calculados sobre o faturamento, e não sobre o lucro das unidades, também representa um desafi",
+  "numeros": [
+   {
+    "valor": "5.711",
+    "rotulo": "unidades da Wendy's nos EUA"
+   },
+   {
+    "valor": "18.773",
+    "rotulo": "unidades do Subway nos EUA"
+   },
+   {
+    "valor": "5,9%",
+    "rotulo": "recuo das vendas globais da Wendy's"
+   }
+  ],
+  "fonte": "Mercado & Consumo",
+  "categoria": "Consumo",
+  "publico": [
+   "Empresários",
+   "Comércio local",
+   "Prestadores de serviço"
+  ],
+  "dor": "temor de queda nas vendas e aumento de custos",
+  "angulo": "A crise enfrentada na indústria alimentícia destaca a importância de uma gestão de marketing robusta e digital para garantir visibilidade e competitividade.",
+  "gancho": "Como *sair da crise* diante de dificuldades?",
+  "ideias": [
+   "A crise nos restaurantes e suas lições",
+   "Franqueados em dificuldades: o que fazer?",
+   "Por que seu negócio precisa de marketing agora?"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels"
+  ],
+  "cena": "funil",
+  "potencial": 4,
+  "status": "nova",
+  "coletadoEm": "2026-12-29T23:18:24-03:00",
+  "url": "https://mercadoeconsumo.com.br/29/12/2026/foodservice/franqueados-de-outback-subway-e-wendys-enfrentam-crise-nos-eua/",
+  "publicadoEm": "2026-12-29T19:00:06-03:00",
+  "data": "2026-12-29",
+  "id": "2026-12-29-vpr-18"
+ },
+ {
+  "segmento": "vpr",
+  "titulo": "Subsídio do diesel e seus efeitos à marketagem",
+  "resumo": "O governo prorrogou por 30 dias o subsídio ao diesel, mas a retirada gradual poderá impactar as margens e a competição no setor. Empresários do setor de combustíveis precisam se adaptar.",
+  "fatos": [
+   "O subsídio ao diesel foi prorrogado até 25 de janeiro de 2027, mantendo R$ 2,12 por litro.",
+   "As margens de Ebitda das distribuidoras podem ficar acima de R$ 300 por metro cúbico no primeiro trimestre de 2027.",
+   "A Petrobras encerra 2026 com defasagens acumuladas de R$ 0,10 no diesel e R$ 0,16 na gasolina.",
+   "Aumento da competitividade do diesel importado representa um desafio importante para distribuidoras como Ultrapar e Vibra.",
+   "O preço do diesel da Petrobras está 3% acima da paridade de importação ajustada pelo subsídio."
+  ],
+  "explicacao": [
+   "A prolongação do subsídio favorece a rentabilidade da Petrobras e das distribuidoras de combustíveis, mas a retirada gradual do benefício muda a dinâmica de preços e competitividade.",
+   "A redução do subsídio deverá ocorrer levando em conta o cenário internacional e as estratégias de preço da Petrobras, que precisa proteger sua participação de mercado.",
+   "Empresas precisam estar atentas a essas possíveis mudanças, que podem impactar diretamente suas margens e estratégias de marketing."
+  ],
+  "materia": "Extensão do subsídio ao diesel pode sustentar margens elevadas de Petrobras, Vibra e Ultrapar, mas a perspectiva de retirada gradual do benefício altera a dinâmica competitiva do setor Prorrogação do subsídio ao diesel pode favorecer a rentabilidade das operações de refino da Petrobras no início de 2027 A prorrogação do subsídio ao diesel pelo governo federal pode manter as margens elevadas das distribuidoras de combustíveis e beneficiar a rentabilidade da Petrobras no início de 2027. No entanto, a expectativa de retirada gradual do subsídio apresenta novos desafios, como o aumento da competitividade do diesel importado. As margens de Ebitda das distribuidoras devem permanecer acima de R$ 300 por metro cúbico no primeiro trimestre de 2027, mas a dinâmica do mercado internacional e a defasagem nos preços da Petrobras podem impactar negativamente as operações. A estatal, que encerra 2026 com defasagens no diesel e gasolina, poderá ajustar seus preços se os preços internacionais caírem. A retirada dos subsídios dependerá de fatores como os preços do petróleo e a política de repasses da Petrobras, que também precisa considerar sua participação de mercado diante da concorrência crescente. * Resumo gerado por inteligência artificial e revisado pelos jornalistas do NeoFeed A prorrogação do subsídio ao diesel pelo governo federal pode prolongar o ciclo de margens elevadas das distribuidoras de combustíveis e favorecer a rentabilidade das operações de refino da Petrobras no início de 2027. A perspectiva de retirada gradual do benefício, contudo, traz novos desafios para o setor, segundo análises do BTG Pactual, da XP Investimentos, do Itaú BBA e da Nord Investimentos. Nas estimativas do BTG, as margens de Ebitda das distribuidoras podem permanecer acima de R$ 300 por metro cúbico no primeiro trimestre de 2027, abrindo espaço para revisões positivas nas projeções de resultados de Ultrapar e Vibra. A XP, por sua vez, alerta para o aumento da competitividade do diesel importado, enquanto o Itaú BBA identifica condições para a retirada gradual do subsídio diante do recuo dos preços internacionais. As perspectivas são particularmente relevantes após um ano de forte valorização das ações do setor de petróleo e combustíveis. Das dez maiores altas do Ibovespa em 2026, cinco eram de papéis do segmento, segundo levantamento da Elos Ayta Consultoria para o NeoFeed , com dados até 11 de dezembro. À frente do ranking estava a Ultrapar , dona da rede de postos Ipiranga, com ganhos de 57,26%, seguida pelas ações ordinárias da Petrobras , com alta de 49,81%. Na véspera de Natal, o governo federal prorrogou por mais 30 dias, até 25 de janeiro, a subvenção de R$ 2,12 por litro de diesel concedida a produtores e importadores do combustível. O benefício integra um conjunto de medidas adotadas para conter os efeitos inflacionários da alta dos preços internacionais do petróleo e de seus derivados, provocada pela guerra no Oriente Médio. Mais de 25% do consumo doméstico de diesel é atendido por importações. A manutenção integral do subsídio contrariou as expectativas de parte do mercado, segundo o BTG. Nas contas do banco, o custo do programa já supera as receitas extraordinárias obtidas pelo governo com a valorização do petróleo. A dinâmica do mercado internacional também favorece a redução do benefício. Na semana que antecedeu sua prorrogação, as margens internacionais de refino do diesel e da gasolina recuaram 12% e 15%, respectivamente, apesar da alta de 2% do petróleo Brent, segundo o Itaú BBA. “Consideramos razoável esperar que o governo comece a reduzir gradualmente o subsídio ao diesel em fevereiro”, afirmam Rodrigo Almeida e Gustavo Cunha, analistas do BTG Pactual. As distribuidoras devem encerrar o quarto trimestre de 2026 com margens de Ebitda entre R$ 350 e R$ 400 por metro cúbico, apesar de um desempenho mais fraco em dezembro, segundo o BTG. Para efeito de comparação, o banco utiliza uma premissa de Ebitda de R$ 225 por metro cúbico na avaliaçã",
+  "numeros": [
+   {
+    "valor": "300",
+    "rotulo": "margem Ebitda das distribuidoras"
+   },
+   {
+    "valor": "2,12",
+    "rotulo": "subsídio ao diesel (R$ por litro)"
+   }
+  ],
+  "fonte": "NeoFeed",
+  "categoria": "Leis e economia",
+  "publico": [
+   "Comércio local",
+   "Prestadores de serviço",
+   "Profissionais liberais"
+  ],
+  "dor": "Temor de margens reduzidas e aumento na concorrência",
+  "angulo": "A necessidade de adaptação e estratégias de marketing se torna urgente em um cenário de mudanças econômicas, incentivando a busca por assessoria especializada.",
+  "gancho": "O *futuro incerto* do subsídio ao diesel!",
+  "ideias": [
+   "Como o subsídio do diesel pode afetar seus negócios?",
+   "Entenda o impacto do diesel sobre o mercado!",
+   "Prepare sua empresa para o futuro do diesel!"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "calendario",
+  "potencial": 4,
+  "status": "nova",
+  "coletadoEm": "2026-12-29T23:18:24-03:00",
+  "url": "https://neofeed.com.br/negocios/diesel-subsidiado-estica-por-enquanto-o-ganho-de-petrobras-e-distribuidoras/",
+  "publicadoEm": "2026-12-29T17:13:10-03:00",
+  "data": "2026-12-29",
+  "id": "2026-12-29-vpr-17"
+ },
+ {
+  "segmento": "vpr",
+  "titulo": "Novos desafios das startups no uso de IA",
+  "resumo": "Estudo revela que 85% das startups brasileiras usam IA, mas apenas 10% atuam no setor público, evidenciando oportunidades e desafios nesse segmento.",
+  "fatos": [
+   "85% das startups brasileiras utilizam inteligência artificial.",
+   "Apenas 10% prestam serviços a órgãos públicos.",
+   "76% das startups interessadas em atuar no setor público citam burocracia como um obstáculo.",
+   "O levantamento foi feito com 3.136 startups de diversos estados.",
+   "65,8% das startups já estão em operação, tração ou escala."
+  ],
+  "explicacao": [
+   "O uso de IA se tornou essencial no ecossistema de startups brasileiras, mas o acesso ao setor público é dificultado por burocracia e inseguranças financeiras.",
+   "Esse cenário cria uma demanda reprimida por inovação no governo, o que representa uma oportunidade significativa para startups que conseguem superar esses desafios.",
+   "Gerenciar a presença digital e desenvolver estratégias de marketing eficazes será crucial para que essas empresas aproveitem as oportunidades no setor público."
+  ],
+  "materia": "Veja nossas notícias com mais destaque nas suas buscas. Veja nossas notícias com mais destaque nas suas buscas. A inteligência artificial já virou rotina no ecossistema brasileiro de startups, e o próximo alvo de muitas delas é o governo. Segundo a nona edição do Mapeamento do Ecossistema Brasileiro de Startups, da ABStartups , 85% das startups do país já usam IA. Ao mesmo tempo, só 10% prestam serviços a órgãos públicos, mas 76% das que ainda não atuam nesse mercado dizem ter interesse em entrar nele. “A inteligência artificial deixou de ser diferencial e passou a ser infraestrutura. Quando 85% das startups brasileiras já usam IA, o desafio muda: não se trata mais de adotar a tecnologia, e sim de usá-la para gerar valor real e competir no cenário global”, diz Cláudia Schulz, CEO da ABStartups . O caminho até o setor público, porém, ainda é difícil. Entre as startups que não têm interesse em vender para o governo, o principal motivo é o excesso de burocracia (39,4%), seguido pela insegurança financeira (15,9%) e pela insegurança jurídica (14,4%). “Existe uma demanda reprimida de inovação dentro do governo e uma vontade enorme das startups de atendê-la. Simplificar o caminho entre uma coisa e outra é uma das maiores oportunidades do ecossistema hoje”, afirma Lindomar Góes, presidente da ABStartups . O levantamento reúne dados de 3.136 startups de todos os estados. Nesta edição, a coleta passou a ser feita dentro do Startup Base, plataforma lançada pela associação em setembro, em que as próprias empresas informam seus dados. Os números divulgados se referem ao período de setembro a novembro, e a base segue sendo atualizada. O retrato é de um ecossistema mais maduro. Do total, 65,8% das startups já estão em operação, tração ou escala, e 37,7% têm mais de cinco anos de vida. Quase metade (43%) já pivotou, 32% atuam com deep tech e 21% têm patente. Do seed ao bilhão: o que mudou no primeiro cheque dos unicórnios brasileiros Análise de 27 unicórnios mostra quais fundos entraram mais cedo e como o intervalo até o bilhão mudou ao longo dos anos Endeavor: IA tornou fácil construir produto, difícil é provar que ele dá dinheiro Metade das 124 scale-ups ouvidas em pesquisa já tem a IA no centro do produto, mas 51% não medem o impacto da tecnologia no negócio Entre os setores, houve troca na liderança. As healthtechs e life sciences (9,7%) passaram as edtechs (9,4%), que estavam no topo na edição anterior. Fintechs e techs de software vêm logo atrás, com 8,8% cada. O SaaS segue como o modelo dominante, adotado por 51,5% das startups, e 83,1% das soluções são voltadas a empresas, nos modelos B2B ou B2B2C. O mapa também começa a ficar menos concentrado. O Sudeste reúne 58,6% das startups, ante 60,2% na edição anterior, e São Paulo responde por 43,7%, contra 45%. O Norte avançou de 5,4% para 6,2%. Entre as cidades, a capital paulista lidera com 23,9%, seguida por Rio de Janeiro (4,3%), Curitiba (3,6%), Belo Horizonte (3,4%) e Florianópolis (3%). Fora das capitais, já estão 41,9% das startups mapeadas. Na rotina, o trabalho remoto virou regra: 59,3% das startups operam de forma remota, 30,4% adotam o modelo híbrido e apenas 10,3% são totalmente presenciais. Nos investimentos, um quarto das startups já recebeu algum aporte, e 44% delas têm uma nova rodada aberta. O fomento público passou a ser o principal tipo de recurso (26,8%), à frente dos investidores-anjo (25,2%), que lideravam na edição anterior, com 36,8%. O capital também ficou mais local: 75,6% dos investimentos vieram da própria cidade ou do mesmo estado da startup, contra 68,5% em 2025. Os cheques, porém, ainda são pequenos. Quase 70% das startups que captaram receberam até R$ 500 mil no total. No faturamento, 37,9% ainda não faturaram nos últimos 12 meses, e cerca de 7,5% passam de R$ 1 milhão por ano. O estudo mostra ainda avanço na diversidade. As mulheres chegaram a 24,4% das pessoas fundadoras, ante 19,9% na edição anterior, e as pessoas pretas e pardas somam 31,1%, contra 24,3%",
+  "numeros": [
+   {
+    "valor": "10%",
+    "rotulo": "startups que atuam no setor público"
+   },
+   {
+    "valor": "76%",
+    "rotulo": "startups interessadas em atuar no setor público"
+   },
+   {
+    "valor": "3.136",
+    "rotulo": "startups mapeadas"
+   }
+  ],
+  "fonte": "Startups",
+  "categoria": "Inteligência artificial",
+  "publico": [
+   "Empresários",
+   "Comércio local",
+   "Prestadores de serviço",
+   "Profissionais liberais",
+   "Indústria"
+  ],
+  "dor": "perda de oportunidades no aumento de vendas",
+  "angulo": "A nova realidade exige que empresários estejam preparados para utilizar IA e estratégias de marketing eficientes para se destacarem no competitivo cenário atual.",
+  "gancho": "Desafios e *oportunidades* para startups",
+  "ideias": [
+   "Como a IA muda o jogo para startups",
+   "Desmistificando a burocracia no setor público",
+   "A importância do marketing digital para startups"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "funil",
+  "potencial": 5,
+  "status": "nova",
+  "coletadoEm": "2026-12-29T23:18:24-03:00",
+  "url": "https://startups.com.br/pesquisas/85-das-startups-brasileiras-usam-ia-e-76-querem-vender-para-setor-publico/",
+  "publicadoEm": "2026-12-29T15:15:00-03:00",
+  "data": "2026-12-29",
+  "id": "2026-12-29-vpr-16"
+ },
+ {
+  "segmento": "vpr",
   "titulo": "Vendas de Natal crescem e mostram oportunidades para empresários",
   "resumo": "Shopping centers alcançaram R$ 6,83 bilhões em vendas no último Natal. Esse faturamento recorde destaca a importância de estratégias de marketing para o comércio.",
   "fatos": [
@@ -862,6 +1203,435 @@
   "publicadoEm": "2026-12-28T17:20:23-03:00",
   "data": "2026-12-28",
   "id": "2026-12-29-vpr-01"
+ },
+ {
+  "segmento": "trader",
+  "titulo": "Senado libera até R$ 9,8 mil mensais em IA",
+  "resumo": "O Senado aprovou a liberação de até R$ 9,8 mil por mês para o uso de ferramentas de inteligência artificial, como o ChatGPT, pelos órgãos públicos. Isso pode afetar empresas privadas.",
+  "fatos": [
+   "O Senado autorizou a destinação de até R$ 9,8 mil por mês para contratar ferramentas de IA.",
+   "A decisão possibilita a utilização de tecnologias como o ChatGPT em órgãos públicos.",
+   "Empresas e prestadores de serviço devem se adaptar a essa nova realidade tecnológica."
+  ],
+  "explicacao": [
+   "A decisão do Senado busca impulsionar a modernização das práticas de trabalho nos setores públicos.",
+   "Com a liberação de recursos, espera-se um aumento da eficiência nos serviços prestados.",
+   "Empresas que não adotarem essas tecnologias podem ficar em desvantagem competitiva."
+  ],
+  "materia": "",
+  "numeros": [],
+  "fonte": "TudoCelular.com",
+  "categoria": "Negócios",
+  "publico": [
+   "Empresários",
+   "Profissionais liberais",
+   "Autônomos"
+  ],
+  "dor": "perda de competitividade no mercado",
+  "angulo": "O avanço da IA no setor público alerta profissionais a evoluírem, criando uma oportunidade para aprender sobre investimentos em tecnologia.",
+  "gancho": "Aprovado *uso de IA* com até R$ 9,8 mil!",
+  "ideias": [
+   "Entenda o impacto da IA no seu negócio!",
+   "Como a IA pode transformar sua carreira?",
+   "Fique à frente: Modernize seu trabalho com IA!"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "funil",
+  "potencial": 3,
+  "status": "nova",
+  "coletadoEm": "2026-12-29T23:18:24-03:00",
+  "url": "https://www.tudocelular.com/mercado/noticias/n270551/cotao-de-ia-senado-libera-ate-r-98-mil-mensais.html",
+  "publicadoEm": "2026-12-29T18:07:11-03:00",
+  "data": "2026-12-29",
+  "id": "2026-12-29-trader-27"
+ },
+ {
+  "segmento": "trader",
+  "titulo": "Reforma Tributária adiada: impactos para as empresas",
+  "resumo": "A Reforma Tributária, prevista inicialmente para 2025, agora está marcada para março de 2027. As mudanças impactarão a carga tributária das empresas, exigindo adaptação.",
+  "fatos": [
+   "A proposta da Reforma Tributária foi adiada para março de 2027.",
+   "As empresas terão que se adaptar às novas regras tributárias.",
+   "O adiamento gera incerteza no planejamento financeiro das empresas."
+  ],
+  "explicacao": [
+   "O adiamento da reforma acontece em meio a desafios econômicos e políticos.",
+   "A nova reforma busca simplificar o sistema tributário, mas o atraso provoca insegurança.",
+   "As empresas precisam se preparar para possíveis alterações na carga tributária que afetarão seus custos."
+  ],
+  "materia": "",
+  "numeros": [],
+  "fonte": "Folha do ABC",
+  "categoria": "Impostos",
+  "publico": [
+   "Empresários",
+   "Autônomos"
+  ],
+  "dor": "aumentos inesperados nos custos e impostos",
+  "angulo": "Entender as mudanças tributárias e se adaptar pode ser crucial para a sobrevivência e crescimento de negócios.",
+  "gancho": "*Entenda como se preparar para o adiamento*",
+  "ideias": [
+   "O que muda com a Reforma Tributária?",
+   "Preparação para o novo sistema tributário.",
+   "Como a carga tributária impacta seu negócio."
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "funil",
+  "potencial": 3,
+  "status": "nova",
+  "coletadoEm": "2026-12-29T23:18:24-03:00",
+  "url": "https://folhadoabc.com.br/reforma-tributaria-fica-para-marco-de-2027-saiba-o-que-muda-para-as-empresas/",
+  "publicadoEm": "2026-12-29T20:52:43-03:00",
+  "data": "2026-12-29",
+  "id": "2026-12-29-trader-26"
+ },
+ {
+  "segmento": "trader",
+  "titulo": "Governo cubano reafirma socialismo em reunião da ONU",
+  "resumo": "Cuba defende seu modelo socialista e critica EUA por agressões. Embaixador nega possuir armas ofensivas e condena bloqueio econômico imposto pelo país norte-americano.",
+  "fatos": [
+   "O governo cubano se manifestou na ONU contra agressões dos EUA em reunião de emergência.",
+   "O embaixador Ernesto Soberón afirmou que o país se manterá fiel ao socialismo e à Revolução de 1959.",
+   "Cuba tem enfrentado um endurecimento do bloqueio econômico dos EUA desde janeiro deste ano.",
+   "O bloqueio, que já dura 66 anos, afeta cerca de 9 milhões de cubanos.",
+   "Os EUA têm ameaçado sanções a países que forneçam petróleo a Cuba."
+  ],
+  "explicacao": [
+   "Os ataques dos EUA a Cuba provocaram um forte discurso do governo cubano na ONU defendendo sua soberania.",
+   "A reunião destacou as tensões entre Cuba e EUA, com o embaixador ressaltando as consequências humanitárias do bloqueio.",
+   "Com o fortalecimento do bloqueio, as limitações enfrentadas pela população cubana têm se intensificado, afetando até as condições de vida."
+  ],
+  "materia": "O governo de Cuba reforçou, nesta terça-feira (29), em reunião do Conselho de Segurança das Nações Unidas (ONU), que continuará defendendo o país, o socialismo e a Revolução de 1959 frente às ameaças e à agressão militar dos Estados Unidos (EUA). O embaixador Ernesto Soberón Guzmán negou que o país tenha armas ofensivas e acusa o governo dos EUA de ameaçar a paz e a estabilidade na América Latina. Durante a reunião de emergência do Conselho de Segurança da ONU, órgão responsável por manter a paz mundial, potências como França, Reino Unido, China e Rússia questionaram a agressão dos EUA contra a ilha caribenha . >> Siga o canal da Agência Brasil no WhatsApp O encontro foi convocado a pedido de Cuba, com apoio da China e da Rússia, para discutir o ataque de Washington contra Havana nessa segunda-feira (28). O diplomata de Havana acrescentou que os líderes do país são fiéis ao legado de Fidel Castro e que estariam preparados para lutar “até a morte”, se necessário. “O povo cubano não renunciará ao seu direito soberano de defender sua pátria, a Revolução e o socialismo. Quaisquer que sejam os sacrifícios necessários, as Forças Armadas Revolucionárias encontram-se em estado de prontidão total para o combate”, disse o embaixador. Sobre o sistema político cubano, alvo de críticas dos EUA e de outras potências ocidentais, Guzmán explicou que ele foi estabelecido pela Constituição e pelo povo do país. “É e continuará sendo socialista, democrático e participativo, gostem ou não os EUA. Jamais pediremos permissão para conduzir o nosso próprio destino. Isso acabou para sempre em 1959 [ano da Revolução Cubana]”, completou. O representante de Havana ainda refutou as acusações do representante dos EUA de que o governo cubano apoiaria “terroristas” e violaria direitos humanos. “Foram os governos dos EUA que forneceram apoio financeiro e sustentaram as ditaduras militares na América Latina”, disse, lembrando das invasões ou intervenções dos EUA na Guatemala (1954), República Dominicana (1916-1924; 1965), Haiti (1915-1924;1994), Panamá (1989), Granada (1983) e México (1846-1848). “Essa é a história sórdida dos EUA na América Latina e no Caribe. Os EUA não têm autoridade moral para falar sobre direitos humanos”, concluiu Ernesto Soberón Guzmán. Presente na reunião, o representante dos EUA, embaixador Mike Waltz, voltou a justificar a agressão contra Cuba com o argumento de “proteger o território americano de uma crescente ameaça militar ofensiva a apenas 145 quilômetros do meu estado natal, a Flórida”. O diplomata estadunidense mostrou imagens de supostos drones navais que teriam sido destruídos pelos ataques contra Havana, argumentando que o governo Trump não vai esperar que “um inimigo dos EUA” desenvolva capacidade militar ofensiva. “O regime cubano foi alertado repetidamente, pessoalmente, por altos funcionários americanos, e persistiu em expandir seu alcance e escala”, disse. O diplomata Mike Waltz ainda acusou Cuba de não cumprir diversas resoluções do Conselho de Segurança da ONU sobre a situação dos direitos humanos na ilha caribenha. “Como embaixador dos EUA, não aceitarei lições de um regime que viola sistematicamente os direitos humanos e desrespeita o direito internacional”, concluiu. Ainda na reunião do Conselho, o embaixador cubano Ernesto Guzmán disse que as acusações do governo de Donald Trump de que Cuba seria uma ameaça aos norte-americanos são “falsas e caluniosas”. “Cuba não adquiriu nem desenvolveu armas ofensivas com as quais atacar o território dos EUA, nem o fará no futuro. Contudo, não renunciará ao seu direito soberano de se defender”, explicou. Ernesto Guzmán lembrou de quando Fidel disse ao então presidente Richard Nixon, na década de 1980, que não temia as ameaças de Washington. “Portanto, reitero: não aceitamos as ameaças e não sentimos absolutamente nenhum medo delas”, concluiu. O representante de Cuba no Conselho de Segurança da ONU, Ernesto Soberón Guzmán, pediu que os países evitem novas agressões contra Cuba, o",
+  "numeros": [
+   {
+    "valor": "66 anos",
+    "rotulo": "dura o bloqueio econômico dos EUA contra Cuba"
+   },
+   {
+    "valor": "9 milhões",
+    "rotulo": "habitantes de Cuba que sofrem com o bloqueio"
+   }
+  ],
+  "fonte": "Agência Brasil Últimas",
+  "categoria": "Negócios",
+  "publico": [
+   "Empresários",
+   "CLT",
+   "Profissionais liberais",
+   "Autônomos",
+   "Aposentados"
+  ],
+  "dor": "perda de oportunidades de negócio por conta de bloqueios econômicos",
+  "angulo": "Entender como a situação política e econômica de outros países pode impactar oportunidades para investidores e empresários em busca de diversificação.",
+  "gancho": "*Cuba defende seu socialismo* frente a agressões",
+  "ideias": [
+   "O impacto do bloqueio econômico em Cuba",
+   "O papel da ONU nas crises regionais",
+   "Como a política externa afeta empresários locais"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "calendario",
+  "potencial": 3,
+  "status": "nova",
+  "coletadoEm": "2026-12-29T23:18:24-03:00",
+  "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/onu-cuba-defende-socialismo-e-acusa-eua-de-ameacarem-america-latina",
+  "publicadoEm": "2026-12-29T17:29:00-03:00",
+  "data": "2026-12-29",
+  "id": "2026-12-29-trader-25"
+ },
+ {
+  "segmento": "trader",
+  "titulo": "Novas regras para associações de assistência à saúde",
+  "resumo": "A Câmara aprovou um projeto que modifica a Lei dos Planos de Saúde, retirando associações sem fins lucrativos de sua fiscalização. Essas mudanças podem impactar associados e dependentes de diversos programas de assistência mútua.",
+  "fatos": [
+   "Projeto PL 5086/26 aprovado pela Câmara dos Deputados.",
+   "Assistências mútua são agora reguladas separadamente das empresas de planos de saúde.",
+   "Associações devem ser privadas, sem fins lucrativos e reconhecidas de utilidade pública.",
+   "As regras se aplicam apenas para associações que existiam antes de junho de 1998.",
+   "O autor da proposta é o deputado Doutor Luizinho (PP-RJ)."
+  ],
+  "explicacao": [
+   "A mudança visa proteger associações que oferecem assistência mútua de serem tratadas como planos de saúde convencionais.",
+   "Agora, essas associações terão regras próprias que podem facilitar o acesso a benefícios sem as mesmas burocracias enfrentadas por planos de saúde.",
+   "A proposta é uma resposta a preocupações sobre a regulamentação excessiva que poderia prejudicar a operação dessas associações."
+  ],
+  "materia": "A Câmara aprovou um projeto que tira da lei dos planos de saúde associações sem fins lucrativos que oferecem assistência à saúde. Quem explica a mudança é Antonio Vital. O Plenário da Câmara aprovou projeto (PL 5086/26) que tira do alcance da Lei dos Planos de Saúde (Lei 9.656/1998) aquelas associações civis sem fins lucrativos que oferecem benefícios de assistência mútua aos associados e seus dependentes. Assistência mútua é aquele sistema em que um grupo de pessoas se reúne para contribuir coletivamente com recursos destinados a ajudar os próprios integrantes quando algum deles enfrenta alguma necessidade. O projeto aprovado estabelece regras específicas para esse tipo de associação, que dessa forma deixará de ser fiscalizada pela Agência Nacional de Saúde Suplementar, a ANS. O objetivo é diferenciar essas associações das empresas de planos de saúde. A proposta estabelece condições para isso. A associação deverá ser privada, não ter finalidade lucrativa e ser reconhecida como de utilidade pública. Também precisará oferecer benefícios exclusivamente aos associados e dependentes, sem comercializá-los para o público em geral. O ingresso na entidade deverá ocorrer por vínculo classista, sem ficar restrito aos empregados de uma única empresa, grupo empresarial ou patrocinador. Além disso, o custeio deverá ser coletivo, por meio de contribuições associativas, com compartilhamento de riscos, despesas e benefícios. O projeto admite que a assistência à saúde seja um dos benefícios oferecidos, mas deverá ser apenas uma das atividades, além das sociais, educacionais, culturais ou assistenciais da entidade. A associação também não poderá vender planos de saúde. As regras só vão valer para associações que funcionavam antes de 3 de junho de 1998, data de entrada em vigor da Lei dos Planos de Saúde. O autor da proposta, deputado Doutor Luizinho (PP-RJ) deu um exemplo para explicar a necessidade de diferenciar essas associações das empresas de planos de saúde. Doutor Luizinho: “Nós temos no Rio de Janeiro a Associação de Professores Aposentados. Essa associação oferece condições de acesso a um enterro, a consulta médica. A Agência Nacional de Saúde Suplementar decidiu enquadrar essa associação como um plano de saúde. Uma senhora de 70 anos paga R$ 100, R$ 150 a associação para ter um conjunto de benefícios. Não tem direito a internação, não tem direito a cirurgia. A Agência Nacional de Saúde Suplementar resolveu, ao pegar o CPF dessa pessoa e ela fazer um tratamento pelo SUS, cobrar ressarcimento de uma associação criada antes da lei dos planos de saúde.” O projeto que tira do alcance da Lei dos Planos de Saúde (Lei 9.656/1998) aquelas associações que oferecem benefícios de assistência mútua aos associados e seus dependentes seguiu para análise do Senado. Da Rádio Câmara, de Brasília, Antonio Vital. Max Lemos (União-RJ) denuncia o atraso de quase quatro meses nos pagamentos às clínicas de hemodiálise de Queimados, na Baixada Fluminense. Segundo ele, os recursos já foram repassados pelo governo federal, mas a prefeitura não efetuou os pagamentos. Max Lemos alerta para o risco de fechamento das clínicas devido à falta de recursos para a compra de insumos e o pagamento de funcionários. Ele cobra a regularização dos repasses para garantir a continuidade do tratamento dos pacientes no próprio município. A Câmara dos Deputados entregou uma medalha a prefeitos que se destacaram na alfabetização de crianças. Quem acompanhou foi Agnes Sena. A Câmara dos Deputados entregou a Medalha Prefeitos pela Alfabetização das Crianças a 78 prefeituras que se destacaram no combate ao analfabetismo. A premiação é concedida pela Presidência e pela Segunda Secretaria da Casa e contempla até três municípios de cada uma das unidades da Federação. A seleção dos homenageados considera o Indicador Criança Alfabetizada (ICA), produzido pelo Inep, o instituto de pesquisa educacional do Ministério da Educação. No Nordeste, receberam a homenagem, entre outros, os prefeitos ",
+  "numeros": [],
+  "fonte": "Portal da Câmara dos Deputados",
+  "categoria": "Negócios",
+  "publico": [
+   "Autônomos",
+   "Profissionais liberais",
+   "Aposentados"
+  ],
+  "dor": "mudanças podem impactar o acesso a assistência e benefícios",
+  "angulo": "Com a nova legislação, entender o funcionamento dessas associações é essencial para garantir serviços sem as amarras dos planos tradicionais.",
+  "gancho": "Mudanças que *podem impactar seu acesso à saúde*",
+  "ideias": [
+   "Entenda as mudanças nas associações de saúde",
+   "O que a nova lei significa para você?",
+   "Saiba como essa aprovação pode afetar seus cuidados de saúde"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels"
+  ],
+  "cena": "calendario",
+  "potencial": 3,
+  "status": "nova",
+  "coletadoEm": "2026-12-29T23:18:24-03:00",
+  "url": "https://www.camara.leg.br/radio/programas/a-voz-do-brasil/1333238-prefeituras-recebem-medalha-pelo-trabalho-na-alfabetizacao-de-criancas",
+  "publicadoEm": "2026-12-29T17:23:45-03:00",
+  "data": "2026-12-29",
+  "id": "2026-12-29-trader-24"
+ },
+ {
+  "segmento": "trader",
+  "titulo": "Novas regras de aposentadoria afetam seu bolso",
+  "resumo": "Mudanças nas regras de aposentadoria do INSS a partir de 2027 impactam todos os contribuintes. Saiba o que muda e como se planejar.",
+  "fatos": [
+   "A partir de 1º de janeiro de 2027, novas exigências de aposentadoria serão aplicadas pelo INSS.",
+   "A idade mínima progressiva aumentará para 60 anos para mulheres e 65 anos para homens.",
+   "A pontuação necessária será de 94 pontos para mulheres e 104 pontos para homens.",
+   "As regras de transição da Reforma da Previdência continuam a avançar nos anos seguintes.",
+   "Quem cumprir os requisitos até 31 de dezembro de 2026 mantém o direito adquirido, mesmo se solicitar depois."
+  ],
+  "explicacao": [
+   "Essas mudanças visam ajustar as exigências de aposentadoria para garantir a sustentabilidade do sistema previdenciário.",
+   "Com a nova idade mínima e pontuação, os trabalhadores precisam se preparar financeiramente, já que a aposentadoria será mais difícil de alcançar.",
+   "Nas regras de pontos, a soma da idade e do tempo de contribuição será mais rigorosa, exigindo planejamento prévio.",
+   "Ainda existem modalidades de transição que não mudarão, o que pode ser uma opção para algumas pessoas.",
+   "O acompanhamento na plataforma Meu INSS é essencial para compreender quando será possível se aposentar."
+  ],
+  "materia": "As regras de aposentadoria do Instituto Nacional do Seguro Social (INSS) terão novas exigências a partir de 1º de janeiro de 2027 . As mudanças atingem principalmente os trabalhadores que já contribuíam antes de 13 de novembro de 2019 e ainda precisam cumprir os critérios das regras de transição estabelecidas pela Reforma da Previdência. Entre as principais alterações estão o aumento da idade mínima progressiva para 60 anos para mulheres e 65 anos para homens , além da elevação da pontuação exigida na modalidade que soma idade e tempo de contribuição, que passará para 94 pontos para mulheres e 104 para homens . As mudanças seguem o calendário previsto na Emenda Constitucional nº 103/2019. Já os segurados que completarem todos os requisitos de uma modalidade de aposentadoria até 31 de dezembro de 2026 mantêm o direito adquirido, mesmo que solicitem o benefício posteriormente. O que muda na aposentadoria a partir de 2027 Na regra da idade mínima progressiva, a exigência aumenta seis meses a cada ano. O tempo mínimo de contribuição permanece em 30 anos para mulheres e 35 anos para homens . Com a atualização, os critérios para 2027 serão: Mulheres: 60 anos de idade e pelo menos 30 anos de contribuição. Homens: 65 anos de idade e pelo menos 35 anos de contribuição. Na regra de pontos, que considera a soma da idade com o tempo de contribuição, a pontuação mínima também aumenta. Em 2027, serão exigidos 94 pontos para mulheres e 104 pontos para homens , respeitado o tempo mínimo de contribuição de cada categoria. O cálculo considera a idade e o período de contribuição, inclusive em dias. Por isso, não basta considerar apenas os anos completos para saber se o segurado atingiu a pontuação necessária. O cronograma de transição continuará avançando nos próximos anos. Na modalidade de idade mínima progressiva, as mulheres chegarão aos 62 anos em 2031 . Para os homens, a exigência permanecerá em 65 anos. Já na regra de pontos, os homens alcançarão o limite de 105 pontos em 2028 , enquanto as mulheres chegarão a 100 pontos em 2033 . Outras modalidades de transição previstas na Reforma da Previdência não terão alterações em 2027. Pedágio de 50%: destinado a mulheres que tinham mais de 28 anos de contribuição e homens com mais de 33 anos em 13 de novembro de 2019. Não exige idade mínima, mas aplica o fator previdenciário. Pedágio de 100%: exige idade mínima de 57 anos para mulheres e 60 anos para homens, além do cumprimento de um período adicional equivalente ao dobro do tempo que faltava para atingir o tempo mínimo de contribuição na data da reforma. Aposentadoria por idade: mantém a exigência de 62 anos e 15 anos de contribuição para mulheres. Para homens, são exigidos 65 anos de idade e 15 anos de contribuição para quem já era filiado ao INSS antes da reforma. Para novos segurados, filiados a partir de 14 de novembro de 2019, o tempo mínimo é de 20 anos. Como consultar quando será possível se aposentar Os trabalhadores podem verificar quanto tempo falta para solicitar o benefício pelo site ou aplicativo Meu INSS , utilizando a conta Gov.br. Após acessar a plataforma, basta selecionar a opção “Simular Aposentadoria” para consultar as modalidades disponíveis e as estimativas de quando os requisitos poderão ser alcançados. Também é importante conferir os vínculos empregatícios e as contribuições registrados no Cadastro Nacional de Informações Sociais (CNIS) . Caso existam períodos ausentes ou informações incorretas, o segurado poderá solicitar a atualização cadastral mediante apresentação dos documentos comprobatórios. A simulação não garante a concessão da aposentadoria , pois o benefício depende da análise definitiva do INSS após o requerimento. Informações adicionais podem ser obtidas pelo portal oficial do instituto ou pela Central 135.",
+  "numeros": [
+   {
+    "valor": "60 anos",
+    "rotulo": "idade mínima para mulheres até 2027"
+   },
+   {
+    "valor": "65 anos",
+    "rotulo": "idade mínima para homens até 2027"
+   },
+   {
+    "valor": "94 pontos",
+    "rotulo": "pontuação mínima para mulheres"
+   },
+   {
+    "valor": "104 pontos",
+    "rotulo": "pontuação mínima para homens"
+   }
+  ],
+  "fonte": "Jornal Opinião",
+  "categoria": "Previdência",
+  "publico": [
+   "Aposentados",
+   "Profissionais liberais",
+   "Autônomos",
+   "CLT"
+  ],
+  "dor": "receio de uma aposentadoria mais difícil e escassa",
+  "angulo": "Entender essas mudanças é crucial para garantir uma aposentadoria segura e sem surpresas, podendo até gerar estratégias de renda alternativa.",
+  "gancho": "*Novas regras de aposentadoria* afetam seu futuro financeiro",
+  "ideias": [
+   "O que muda nas regras de aposentadoria?",
+   "Prepare-se para a nova aposentadoria do INSS",
+   "Como as mudanças previdenciárias impactam seu bolso"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "calendario",
+  "potencial": 4,
+  "status": "nova",
+  "coletadoEm": "2026-12-29T23:18:24-03:00",
+  "url": "https://jornalopiniao.net/aposentadoria-do-inss-tera-novas-idades-minimas-e-pontuacao-a-partir-de-1o-de-janeiro-de-2027-veja-o-que-muda/",
+  "publicadoEm": "2026-12-29T20:28:53-03:00",
+  "data": "2026-12-29",
+  "id": "2026-12-29-trader-23"
+ },
+ {
+  "segmento": "trader",
+  "titulo": "Aposentadoria em 2027: mudanças que afetam seu bolso",
+  "resumo": "Em 2027, a idade mínima para aposentadoria pelo INSS será de 65 anos para homens, impactando o planejamento financeiro de muitos brasileiros. Esteja atento às novas exigências.",
+  "fatos": [
+   "A partir de 1º de janeiro de 2027, a idade mínima para homens será de 65 anos.",
+   "Para mulheres, a idade mínima aumentará progressivamente até chegar a 62 anos em 2031.",
+   "As novas exigências fazem parte do calendário da Reforma da Previdência de 2019.",
+   "Os trabalhadores que cumprirem todos os requisitos até 31 de dezembro de 2026 terão direito adquirido.",
+   "A simulação de aposentadoria pode ser feita gratuitamente pelo site ou aplicativo Meu INSS."
+  ],
+  "explicacao": [
+   "As mudanças na aposentadoria são consequência da Reforma da Previdência, que vem alterando os critérios de concessão de benefícios.",
+   "A nova regra de idade mínima impacta diretamente quem planeja se aposentar nos próximos anos, exigindo mais tempo de contribuição.",
+   "Para se preparar, é essencial que os trabalhadores verifiquem seus vínculos de contribuição e façam simulações no Meu INSS."
+  ],
+  "materia": "Veja nossas notícias com mais destaque nas suas buscas Veja nossas notícias com mais destaque nas suas buscas Quem pretende se aposentar pelo Instituto Nacional do Seguro Social (INSS) em 2027 deve ficar atento às mudanças nos critérios de concessão do benefício. A partir de 1º de janeiro, aumentam as exigências de idade mínima progressiva e de pontuação. As alterações fazem parte do calendário estabelecido pela Reforma da Previdência de 2019 e não representam uma nova reforma. Nesta modalidade de transição, os requisitos para 2027 serão: Para os homens, a idade mínima dessa modalidade atingirá seu limite definitivo. Para as mulheres, continuará aumentando seis meses por ano até chegar aos 62 anos, em 2031. Nova lei garante Bolsa Família a trabalhadores contratados para safras; entenda Medida permite que trabalhadores rurais temporários mantenham benefícios sociais mesmo com o aumento da renda durante o período da safra Cooperativismo paranaense cresce 12,6% em faturamento em 2026 O número de cooperativas passou de 255 para 263 nos sete ramos representados pelo Sistema Ocepar, com crescimento de 11,1% no número de cooperados e de 3,2% nos empregos diretos. Nesta modalidade, são somados a idade e o tempo de contribuição do trabalhador. Em 2027, serão exigidos: Não. Outras modalidades de aposentadoria, como as regras de pedágio, permanecem disponíveis para os segurados que se enquadram nos respectivos critérios. Além disso, quem completar todos os requisitos até 31 de dezembro de 2026 terá o direito adquirido preservado, mesmo que solicite o benefício posteriormente. Os trabalhadores podem consultar gratuitamente o site ou aplicativo Meu INSS , utilizando a ferramenta “Simular Aposentadoria”. O sistema apresenta uma estimativa com base no histórico de contribuições do segurado, mas não garante automaticamente a concessão do benefício. Saiba como se proteger de golpes com falso ‘Pix MEI’ e cobranças indevidas Sebrae reforça orientações contra tentativas de fraudes que usam falsos benefícios de até R$ 5 mil e boletos adulterados Mega da Virada 2026: saiba identificar sites falsos, bolões suspeitos e outros golpes digitais As práticas criminosas podem começar antes da aposta e chegar até a falsa comunicação de um prêmio Banco Central abre concurso com 150 vagas e salários de até R$ 20 mil Oportunidades são para cargos de níveis médio e superior. Inscrições começam em janeiro de 2027 e seguem até fevereiro. Teleatendimento da Copel gera 175 novos postos de trabalho Novas contratações são uma iniciativa da companhia com foco na atenção direta ao cliente, com a redução progressiva de atendimentos pelos sistemas eletrônicos Governo divulga datas de pagamento do Bolsa Família 2027; confira Governo vai concluir pagamentos mensais em quatro dias úteis Governo oficializa novo salário mínimo de R$ 1.743 para 2027 Novo valor representa um aumento de R$ 122 em comparação ao salário mínimo atual, uma alta de cerca de 7,5% Nós usamos cookies e outras tecnologias semelhantes para melhorar a sua experiência em nossos serviços, personalizar publicidade e recomendar conteúdo de seu interesse. Ao utilizar nossos serviços, você está ciente dessa funcionalidade. Termos de Uso e Política de Privacidade",
+  "numeros": [
+   {
+    "valor": "65",
+    "rotulo": "idade mínima homens em 2027"
+   },
+   {
+    "valor": "62",
+    "rotulo": "idade mínima mulheres em 2031"
+   },
+   {
+    "valor": "7.5",
+    "rotulo": "aumento percentual do salário mínimo em 2027"
+   }
+  ],
+  "fonte": "D'Ponta News",
+  "categoria": "Previdência",
+  "publico": [
+   "Aposentados",
+   "Autônomos",
+   "Profissionais liberais"
+  ],
+  "dor": "medo de não conseguir se aposentar no futuro",
+  "angulo": "Conhecer o mercado financeiro pode ajudar a diversificar a renda, tornando a aposentadoria mais segura e menos dependente de regras governamentais.",
+  "gancho": "*Mudanças na aposentadoria que afetam seu futuro*",
+  "ideias": [
+   "Está preparado para as novas regras de aposentadoria?",
+   "Aposentadoria: o que esperar em 2027?",
+   "Seu planejamento para a aposentadoria está seguro?"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "calendario",
+  "potencial": 4,
+  "status": "nova",
+  "coletadoEm": "2026-12-29T23:18:24-03:00",
+  "url": "https://dpontanews.com.br/economia/aposentadoria-pelo-inss-em-2027-idade-minima-chega-aos-65-anos-para-homens-veja-o-que-muda/",
+  "publicadoEm": "2026-12-29T21:54:09-03:00",
+  "data": "2026-12-29",
+  "id": "2026-12-29-trader-22"
+ },
+ {
+  "segmento": "trader",
+  "titulo": "Salário mínimo programado para R$ 1.743 até 2027",
+  "resumo": "O salário mínimo será aumentado para R$ 1.743 em 1º de janeiro de 2027, impactando a renda de trabalhadores. A mudança gera reflexão sobre fontes alternativas de renda.",
+  "fatos": [
+   "O salário mínimo atualmente é de R$ 1.302.",
+   "Aumento para R$ 1.743 ocorrerá em 1º de janeiro de 2027.",
+   "Essa mudança pode afetar milhões de brasileiros.",
+   "O aumento é parte de uma política governamental.",
+   "A ideia é garantir maior poder de compra aos trabalhadores."
+  ],
+  "explicacao": [
+   "O aumento do salário mínimo é uma resposta à inflação e à necessidade de aumentar o poder de compra dos trabalhadores.",
+   "Na prática, isso significa que trabalhadores CLT e autônomos podem ver um impacto em seus rendimentos.",
+   "Porém, depender somente de um salário mensal pode se tornar arriscado em tempos de incertezas na economia."
+  ],
+  "materia": "TecMundo Jornal do Carro E-Investidor Pulsa Paladar Descubra Assine Entrar",
+  "numeros": [
+   {
+    "valor": "R$ 1.743",
+    "rotulo": "novo salário mínimo"
+   }
+  ],
+  "fonte": "Estadão",
+  "categoria": "Custo de vida",
+  "publico": [
+   "CLT",
+   "Autônomos",
+   "Aposentados"
+  ],
+  "dor": "dependência total do salário pode ser arriscada",
+  "angulo": "Com o aumento do salário, é hora de diversificar seus ganhos e aprender sobre o mercado financeiro.",
+  "gancho": "Prepare-se para a mudança: *R$ 1.743* em 2027",
+  "ideias": [
+   "Diversifique sua renda além do salário",
+   "Aumente seu conhecimento financeiro agora",
+   "Como o novo mínimo impacta seu bolso?"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "calendario",
+  "potencial": 5,
+  "status": "nova",
+  "coletadoEm": "2026-12-29T23:18:24-03:00",
+  "url": "https://www.estadao.com.br/em-alta/economia/salario-minimo-vai-subir-para-r-1743-a-partir-de-1-de-janeiro-de-2027/",
+  "publicadoEm": "2026-12-29T21:41:43-03:00",
+  "data": "2026-12-29",
+  "id": "2026-12-29-trader-21"
+ },
+ {
+  "segmento": "trader",
+  "titulo": "Salário mínimo em alta: R$ 1.743 em 2027",
+  "resumo": "O salário mínimo será reajustado para R$ 1.743 a partir de janeiro de 2027, impactando claramente a vida de trabalhadores e empresários.",
+  "fatos": [
+   "O salário mínimo atual é de R$ 1.320.",
+   "Aumento para R$ 1.743 começa em janeiro de 2027.",
+   "Essa decisão afeta milhões de trabalhadores que dependem do salário mínimo.",
+   "Os empresários precisarão se adaptar a esse novo valor.",
+   "Esse aumento representará uma pressão maior sobre a folha de pagamento."
+  ],
+  "explicacao": [
+   "O reajuste do salário mínimo é uma estratégia do governo para acompanhar a inflação e proporcionar melhor qualidade de vida para os trabalhadores.",
+   "Na prática, com o aumento do salário mínimo, muitos empreendedores podem ver seus custos operacionais aumentarem, impactando os preços dos produtos e serviços.",
+   "Trabalhadores e empresários devem se preparar para negociações salariais e ajustes nos seus orçamentos."
+  ],
+  "materia": "Salário mínimo sobe para R$ 1.743 a partir de janeiro de 2027",
+  "numeros": [
+   {
+    "valor": "1.743",
+    "rotulo": "novo salário mínimo"
+   },
+   {
+    "valor": "1.320",
+    "rotulo": "salário mínimo atual"
+   }
+  ],
+  "fonte": "G1",
+  "categoria": "Emprego e renda",
+  "publico": [
+   "Empresários",
+   "CLT",
+   "Profissionais liberais",
+   "Autônomos"
+  ],
+  "dor": "Aumento nos custos e pressão sobre orçamentos",
+  "angulo": "Aprender sobre o mercado financeiro pode ajudar a criar novas fontes de renda e minimizar os impactos das mudanças no salário mínimo.",
+  "gancho": "*Salário mínimo mais alto* em 2027: como se preparar?",
+  "ideias": [
+   "Como o novo salário afeta seu negócio?",
+   "Aumente sua renda além do salário mínimo!",
+   "Prepare-se: o que muda com o aumento do salário mínimo?"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "calendario",
+  "potencial": 5,
+  "status": "nova",
+  "coletadoEm": "2026-12-29T23:18:24-03:00",
+  "url": "https://g1.globo.com/am/amazonas/videos-jam-2-edicao/video/salario-minimo-sobe-para-r-1743-a-partir-de-janeiro-de-2027-15371447.ghtml",
+  "publicadoEm": "2026-12-29T22:10:32-03:00",
+  "data": "2026-12-29",
+  "id": "2026-12-29-trader-20"
  },
  {
   "segmento": "trader",
