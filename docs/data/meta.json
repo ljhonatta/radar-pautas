@@ -1,38 +1,18 @@
 {
  "trader": {
-  "ultimaColeta": "2026-12-29T23:18:24-03:00",
-  "novas": 8,
-  "atualizadas": 0,
-  "status": "ok",
-  "mensagem": "8 pauta(s) nova(s): Salário mínimo em alta: R$ 1.743 em 2027; Salário mínimo programado para R$ 1.743 até 2027; Aposentadoria em 2027: mudanças que afetam seu bolso.",
-  "falhas": [
-   "Google Notícias 'inflação IPCA' (HTTPError)"
-  ],
-  "manual": false,
-  "historico": [
-   "2026-12-29T23:18:24-03:00",
-   "2026-12-29T18:58:52-03:00",
-   "2026-12-29T14:36:37-03:00",
-   "2026-12-29T01:03:06-03:00",
-   "2026-12-28T21:23:45-03:00",
-   "2026-12-28T17:25:13-03:00",
-   "2026-12-27T22:46:17-03:00",
-   "2026-12-27T17:18:04-03:00",
-   "2026-12-27T13:42:11-03:00",
-   "2026-12-26T22:04:34-03:00",
-   "2026-12-26T16:51:44-03:00",
-   "2026-12-26T12:57:00-03:00"
-  ]
- },
- "vpr": {
-  "ultimaColeta": "2026-12-29T23:18:24-03:00",
+  "ultimaColeta": "2026-12-30T14:21:20-03:00",
   "novas": 6,
   "atualizadas": 0,
   "status": "ok",
-  "mensagem": "6 pauta(s) nova(s): Novos desafios das startups no uso de IA; Subsídio do diesel e seus efeitos à marketagem; Crise nos EUA impacta franqueados de grandes redes.",
-  "falhas": [],
+  "mensagem": "6 pauta(s) nova(s): Nova lei de primeiro emprego traz alívio para empresas; Emprego no Brasil: 12,75 mil postos perdidos em novembro; Emprego formal no Brasil apresenta queda em novembro.",
+  "falhas": [
+   "Google Notícias 'imposto de renda' (HTTPError)",
+   "Google Notícias 'salário mínimo' (HTTPError)",
+   "Google Notícias 'MEI Simples Nacional' (HTTPError)"
+  ],
   "manual": false,
   "historico": [
+   "2026-12-30T14:21:20-03:00",
    "2026-12-29T23:18:24-03:00",
    "2026-12-29T18:58:52-03:00",
    "2026-12-29T14:36:37-03:00",
@@ -43,8 +23,32 @@
    "2026-12-27T17:18:04-03:00",
    "2026-12-27T13:42:11-03:00",
    "2026-12-26T22:04:34-03:00",
-   "2026-12-26T16:51:44-03:00",
-   "2026-12-26T12:57:00-03:00"
+   "2026-12-26T16:51:44-03:00"
+  ]
+ },
+ "vpr": {
+  "ultimaColeta": "2026-12-30T14:21:20-03:00",
+  "novas": 5,
+  "atualizadas": 0,
+  "status": "ok",
+  "mensagem": "5 pauta(s) nova(s): Reforma Tributária e o Varejo Alimentar em 2027; Novos limites de faturamento para MEI impactam empresários; A necessidade de marketing para enfrentar restrições econômicas.",
+  "falhas": [
+   "Google Notícias 'WhatsApp Business' (HTTPError)"
+  ],
+  "manual": false,
+  "historico": [
+   "2026-12-30T14:21:20-03:00",
+   "2026-12-29T23:18:24-03:00",
+   "2026-12-29T18:58:52-03:00",
+   "2026-12-29T14:36:37-03:00",
+   "2026-12-29T01:03:06-03:00",
+   "2026-12-28T21:23:45-03:00",
+   "2026-12-28T17:25:13-03:00",
+   "2026-12-27T22:46:17-03:00",
+   "2026-12-27T17:18:04-03:00",
+   "2026-12-27T13:42:11-03:00",
+   "2026-12-26T22:04:34-03:00",
+   "2026-12-26T16:51:44-03:00"
   ]
  }
 }
