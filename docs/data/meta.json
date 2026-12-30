@@ -1,17 +1,14 @@
 {
  "trader": {
-  "ultimaColeta": "2026-12-30T14:21:20-03:00",
-  "novas": 6,
+  "ultimaColeta": "2026-12-30T18:45:32-03:00",
+  "novas": 7,
   "atualizadas": 0,
   "status": "ok",
-  "mensagem": "6 pauta(s) nova(s): Nova lei de primeiro emprego traz alívio para empresas; Emprego no Brasil: 12,75 mil postos perdidos em novembro; Emprego formal no Brasil apresenta queda em novembro.",
-  "falhas": [
-   "Google Notícias 'imposto de renda' (HTTPError)",
-   "Google Notícias 'salário mínimo' (HTTPError)",
-   "Google Notícias 'MEI Simples Nacional' (HTTPError)"
-  ],
+  "mensagem": "7 pauta(s) nova(s): Gastos sobem com cortes de vagas em bares e restaurantes; Bares aumentam preços e cortam vagas de empregos; Fim da escala 6x1: mudanças impactantes já valem.",
+  "falhas": [],
   "manual": false,
   "historico": [
+   "2026-12-30T18:45:32-03:00",
    "2026-12-30T14:21:20-03:00",
    "2026-12-29T23:18:24-03:00",
    "2026-12-29T18:58:52-03:00",
@@ -22,21 +19,19 @@
    "2026-12-27T22:46:17-03:00",
    "2026-12-27T17:18:04-03:00",
    "2026-12-27T13:42:11-03:00",
-   "2026-12-26T22:04:34-03:00",
-   "2026-12-26T16:51:44-03:00"
+   "2026-12-26T22:04:34-03:00"
   ]
  },
  "vpr": {
-  "ultimaColeta": "2026-12-30T14:21:20-03:00",
-  "novas": 5,
+  "ultimaColeta": "2026-12-30T18:45:32-03:00",
+  "novas": 4,
   "atualizadas": 0,
   "status": "ok",
-  "mensagem": "5 pauta(s) nova(s): Reforma Tributária e o Varejo Alimentar em 2027; Novos limites de faturamento para MEI impactam empresários; A necessidade de marketing para enfrentar restrições econômicas.",
-  "falhas": [
-   "Google Notícias 'WhatsApp Business' (HTTPError)"
-  ],
+  "mensagem": "4 pauta(s) nova(s): Queda no varejo físico deixa empresários preocupados; Fila virtual: desafios nas vendas de ingressos online; Retail media pode transformar seu negócio em 2027.",
+  "falhas": [],
   "manual": false,
   "historico": [
+   "2026-12-30T18:45:32-03:00",
    "2026-12-30T14:21:20-03:00",
    "2026-12-29T23:18:24-03:00",
    "2026-12-29T18:58:52-03:00",
@@ -47,8 +42,7 @@
    "2026-12-27T22:46:17-03:00",
    "2026-12-27T17:18:04-03:00",
    "2026-12-27T13:42:11-03:00",
-   "2026-12-26T22:04:34-03:00",
-   "2026-12-26T16:51:44-03:00"
+   "2026-12-26T22:04:34-03:00"
   ]
  }
 }
