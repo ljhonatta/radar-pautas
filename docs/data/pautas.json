@@ -1,6 +1,236 @@
 [
  {
   "segmento": "vpr",
+  "titulo": "Vendas de jogos no Steam e suas lições de marketing",
+  "resumo": "Os jogos mais vendidos no Steam em 2026 mostram tendências que podem impactar marketers. Entender o que funciona pode fazer a diferença nas estratégias de vendas dos empresários.",
+  "fatos": [
+   "A Valve divulgou os jogos mais vendidos em 2026, com Resident Evil e Forza entre os destaques.",
+   "Os jogos estão categorizados em Platina, Ouro, Prata e Bronze, sem ordem de vendas.",
+   "Forza Horizon 6, Crimson Desert e Resident Evil Requiem estão no topo das categorias Platina e Ouro.",
+   "12 dos 24 jogos mais vendidos são multiplayer ou como serviço, mostrando o apelo desses modelos.",
+   "GTA 6, apesar de ser o maior lançamento do ano, não aparece no ranking dessa lista de vendas."
+  ],
+  "explicacao": [
+   "A divulgação dos jogos mais vendidos evidencia como o público consome e quais títulos chamam atenção.",
+   "A predominância de jogos como serviço e multiplayer pode refletir mudanças no comportamento do consumidor.",
+   "Empresários e marketers podem aprender com essas tendências para adaptar suas estratégias, seja no varejo físico ou e-commerce."
+  ],
+  "materia": "Steam revela os jogos mais vendidos de 2026 com Resident Evil e Forza; veja o ranking A Valve divulgou os jogos mais rentáveis no Steam durante 2026. Apesar de não ser a lista final, visto que a plataforma atualizará os números definitivos nesta sexta-feira (1º) , já dá para ter uma base de quais títulos foram mais comercializados ao longo do ano. Como em todos os outros anos, a Valve divide os 100 títulos mais vendidos da plataforma entre as seções Platina, Ouro, Prata e Bronze. A empresa também não organiza os games em ordem do mais vendido para o menos vendido. Na seção Platina, estão jogos como Subnautica 2, Resident Evil Requiem , Forza Horizon 6 e Crimson Desert. Na categoria Ouro, os destaques vão para Cyberpunk 2077, GTA 5 e Meccha Chameleon. Embora tenha registrado um número expressivo de jogadores simultâneos no lançamento, Phantom Blade 0 não entrou na categoria Platina. Esses são os 24 jogos mais vendidos do Steam em 2026 (Platina e Ouro): Aion 2 Apex Legends* Arc Raiders Call of Duty* Counter Strike 2* Crimson Desert* Cyberpunk 2077 Dead By Daylight Dota 2* EA Sports FC 26 EA Sports FC 27 Forza Horizon 6* Grand Theft Auto 5 Helldivers II Marvel Rivals* Meccha Chameleon Path of Exile Phantom Blade 0 PUBG Battlegrounds* Resident Evil Requiem* Slay the Spire Subnautica* Wardogs* Warframe* Jogos com asterisco (*) são títulos Platina Outro destaque são os jogos como serviço e multiplayer, figurando de maneira majoritária na seção Platina. Dos 12 jogos mais vendidos do Steam em 2026, apenas 5 foram lançados neste ano (com exceção do launcher de Call of Duty). Embora a Valve não revele uma lista em ordem de mais vendidos, a empresa de dados GamesDiscoverCo divulgou o ranking de jogos lançados em 2026 que mais arrecadaram receita na plataforma neste ano. Forza Horizon 6 ocupa o topo, seguido de Crimson Desert e Resident Evil Requiem . Assassin's Creed Black Flag Resynced, que não deu as caras nem na seção Platina nem na Ouro da dona do Steam, aparece em 10º lugar. Steam não contou com o maior lançamento do ano A lista de jogos mais vendidos da plataforma da Valve em 2026 não inclui o maior lançamento do ano. Duas semanas após sua estreia, GTA 6 derrubou a receita do Steam e fez a loja ter a 1ª queda em novembro na história . A produção, quando chegar ao PC, deve bater recordes, assim como foi no PlayStation 5 e XBOX Series.",
+  "numeros": [
+   {
+    "valor": "24 jogos",
+    "rotulo": "total de títulos mais vendidos"
+   },
+   {
+    "valor": "5 jogos",
+    "rotulo": "lançados em 2026 na Platina"
+   }
+  ],
+  "fonte": "Canaltech",
+  "categoria": "Consumo",
+  "publico": [
+   "Empresários",
+   "Comércio local",
+   "Prestadores de serviço"
+  ],
+  "dor": "perder vendas e não atingir o público certo",
+  "angulo": "A análise das vendas revela como certas categorias de produtos atraem compradores; compreender isso é essencial para otimizar suas estratégias de marketing.",
+  "gancho": "descubra o que os *jogadores mais compram*",
+  "ideias": [
+   "As lições de marketing da lista de jogos mais vendidos",
+   "O que os jogos mais vendidos têm a ensinar sobre marketing",
+   "Como os hábitos de consumo nos jogos impactam o varejo"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "calendario",
+  "potencial": 3,
+  "status": "nova",
+  "coletadoEm": "2026-12-30T23:00:12-03:00",
+  "url": "https://canaltech.com.br/games/steam-revela-os-jogos-mais-vendidos-de-2026-com-resident-evil-e-forza-veja-o-ranking/",
+  "publicadoEm": "2026-12-30T11:11:00-03:00",
+  "data": "2026-12-30",
+  "id": "2026-12-30-vpr-13"
+ },
+ {
+  "segmento": "vpr",
+  "titulo": "Feriado altera funcionamento comercial em São Luís",
+  "resumo": "O feriado de Ano Novo impactará horários de funcionamento de setores em São Luís. Estabelecimentos comerciais e serviços públicos terão expediente reduzido.",
+  "fatos": [
+   "O feriado de Ano Novo ocorre nesta sexta-feira, 1º.",
+   "Estabelecimentos comerciais terão horários alterados durante o feriado.",
+   "Repartições públicas e serviços bancários também reduzirão expediente."
+  ],
+  "explicacao": [
+   "Essas alterações no funcionamento geram uma necessidade de planejamento por parte dos empresários.",
+   "Com o horário reduzido, as vendas podem sofrer impacto negativo, afetando a receita.",
+   "É fundamental que os negócios tenham presença online para maximizar oportunidades durante períodos como esse."
+  ],
+  "materia": "",
+  "numeros": [],
+  "fonte": "Instagram",
+  "categoria": "Varejo",
+  "publico": [
+   "Comércio local",
+   "Empresários",
+   "Prestadores de serviço"
+  ],
+  "dor": "Perda de venda devido ao fechamento temporário",
+  "angulo": "Com a redução do tempo de atendimento, é essencial fortalecer a presença digital dos negócios para não perder vendas.",
+  "gancho": "*Feriado impacta vendas* e o seu negócio?",
+  "ideias": [
+   "Prepare seu negócio para feriados",
+   "Vendas online: seu salvador em feriados",
+   "Como o feriado pode afetar seus lucros"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "calendario",
+  "potencial": 3,
+  "status": "nova",
+  "coletadoEm": "2026-12-30T23:00:12-03:00",
+  "url": "https://www.instagram.com/p/Dhl1kwUhCqO/",
+  "publicadoEm": "2026-12-30T20:30:49-03:00",
+  "data": "2026-12-30",
+  "id": "2026-12-30-vpr-12"
+ },
+ {
+  "segmento": "vpr",
+  "titulo": "Queda de 4,4% na frequência de compras exige atenção do varejo",
+  "resumo": "A frequência de compras no Brasil caiu em 2026, indicando a necessidade de reestruturação no varejo. Este cenário pode impactar diretamente o faturamento e a abordagem com os consumidores.",
+  "fatos": [
+   "A frequência de compras caiu 4,4%, de 2,20 para 2,10 transações anuais por cliente em 2026.",
+   "O ticket médio aumentou 5%, passando de R$ 470,33 para R$ 494,04.",
+   "Houve uma oscilação negativa de 0,5% no faturamento consolidado e uma redução de 2,4% no total de pedidos.",
+   "Os consumidores com 60 anos ou mais mostraram crescimento de 1,5% em compras.",
+   "O grupo de clientes frequentes teve uma queda de até 16,9% nas transações.",
+   "O volume de pedidos pelas duas semanas antes do Dia das Mães diminuiu 8,9%.",
+   "As vendas na Black Friday despencaram 21%, mas o ticket médio subiu 3,5%."
+  ],
+  "explicacao": [
+   "A queda na frequência de compras está ligada a mudanças no comportamento do consumidor e ao aumento da seletividade orçamentária.",
+   "Os clientes estão fazendo menos compras, mas gastando mais quando compram, o que mantém o faturamento estável.",
+   "Com as tradicionais datas de vendas sendo impactadas, o varejo precisa adaptar sua estratégia para enfrentar a concorrência.",
+   "As disparidades demográficas mostram que alguns grupos estão se afastando, enquanto outros estão aumentando o consumo.",
+   "A inteligência de dados e a personalização das estratégias de marketing são cruciais para reverter essa situação."
+  ],
+  "materia": "A frequência de compra dos consumidores brasileiros encerrou o acumulado de 2026 com recuo de 4,4%, passando de uma média de 2,20 para 2,10 transações anuais por cliente identificado, segundo levantamento da CRMBonus realizado entre janeiro e dezembro de 2026 em âmbito nacional. O estudo, que compilou métricas de 4.045 pontos de venda de 308 marcas, indica que a retração no volume de visitas foi acompanhada por avanço de 5% no ticket médio, que subiu de R$ 470,33 para R$ 494,04, movimento que manteve o faturamento consolidado praticamente estável, com leve oscilação negativa de 0,5% e redução de 2,4% no total de pedidos. De acordo com a CRMBonus, a retração na frequência foi proporcionalmente mais severa entre as faixas de clientes mais frequentes. O segmento de compradores esporádicos, com apenas uma transação no ano, teve recuo de 1,5%, passando a responder por 61% de toda a base ativa. Por outro lado, a base de consumidores que efetuaram duas compras recuou 4,4%, a faixa de três a quatro compras encolheu 8,9%, o grupo de cinco a nove caiu 14,3% e o contingente mais assíduo, composto por clientes com dez ou mais pedidos no ano, encolheu 16,9%. As datas tradicionais do calendário varejista também sentiram a mudança na dinâmica de consumo ao longo de 2026. Nas duas semanas que antecederam o Dia das Mães, o volume de pedidos realizados por clientes cadastrados diminuiu 8,9%, compensado parcialmente por um acréscimo de 2,3% no valor médio despendido. Na semana da Black Friday, a discrepância foi ainda mais expressiva, registrando queda de 21% nas transações e elevação de 3,5% no ticket médio. A entidade destaca que os dados reforçam a necessidade de reestruturação dos modelos convencionais de concessão de descontos e geração de tráfego. Luciana Teles, diretora de Customer Success e Customer Experience da CRMBonus, afirma que o cenário exige maior critério na alocação de verbas promocionais, pontuando que o varejista precisará compreender o momento e a real propensão de compra de cada perfil antes de sacrificar margens com incentivos lineares. O levantamento setorial aponta disparidades demográficas acentuadas na composição dos gastos em 2026. A faixa etária entre 18 e 24 anos liderou as retrações, registrando encolhimento de 24,5% na base de clientes ativos e recuo de 24,8% no volume financeiro gasto nas lojas monitoradas. Em contrapartida, os consumidores com 60 anos ou mais representaram o único estrato populacional com expansão de consumo frente a 2025, apresentando crescimento de 1,5% nas compras. Entre os 18 segmentos econômicos monitorados no estudo, os ramos de artigos esportivos e de perfumaria lideraram o crescimento de faturamento entre clientes cadastrados, com altas respectivas de 13,1% e 8,2%. No sentido oposto, as maiores quedas de receita ocorreram nos segmentos de joalherias (-10,8%), óticas (-9,8%), eletrônicos (-7,8%) e moda íntima (-7,8%). A trajetória do comércio de produtos esportivos em 2026 reflete a complexidade em converter picos sazonais em receita perene. Impulsionado pela Copa do Mundo de 2026, o segmento registrou expansão de compras de 29,6% em maio e de 31,7% em junho, mês em que o faturamento aumentou 37%. Contudo, no intervalo posterior entre agosto e meados de dezembro, o volume transacionado recuou 4,9% em comparação ao mesmo intervalo do ano anterior, evidenciando a volatilidade do engajamento. Para o ciclo de 2027, as projeções analíticas indicam que a sustentabilidade operacional do varejo dependerá da transição de campanhas massivas para estratégias orientadas por inteligência de dados e hiperpersonalização. O consumidor demonstra maior seletividade orçamentária, reduzindo visitas físicas e digitais, o que exige das redes comerciais sistemas preditivos capazes de antecipar o ciclo de reposição e blindar o fluxo de caixa sem erosão desnecessária de rentabilidade. A aplicação de ferramentas de inteligência artificial na segmentação de bases e automação de incentivos de fidelização surge como ",
+  "numeros": [
+   {
+    "valor": "4,4",
+    "rotulo": "queda na frequência de compras"
+   },
+   {
+    "valor": "5",
+    "rotulo": "aumento do ticket médio em porcentagem"
+   },
+   {
+    "valor": "21",
+    "rotulo": "queda nas transações na Black Friday em porcentagem"
+   }
+  ],
+  "fonte": "Brasil Inovador",
+  "categoria": "Varejo",
+  "publico": [
+   "Empresários",
+   "Comércio local",
+   "Prestadores de serviço"
+  ],
+  "dor": "perda de clientes e faturamento em um mercado competitivo",
+  "angulo": "Compreender como a frequência de compras está mudando pode levar empresários a buscar soluções de marketing eficazes para reter clientes e aumentar vendas.",
+  "gancho": "*Frequentemente* menos compras no varejo!",
+  "ideias": [
+   "Queda na frequência de compras: o que fazer?",
+   "Aumente seu faturamento mesmo com menos clientes!",
+   "Inteligência de dados: a chave para o varejo em 2027"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "loja",
+  "potencial": 4,
+  "status": "nova",
+  "coletadoEm": "2026-12-30T23:00:12-03:00",
+  "url": "https://brasilinovador.com.br/crmbonus-aponta-queda-de-44-na-frequencia-de-compras-e-desafios-para-o-varejo-em-2027/",
+  "publicadoEm": "2026-12-30T22:45:05-03:00",
+  "data": "2026-12-30",
+  "id": "2026-12-30-vpr-11"
+ },
+ {
+  "segmento": "vpr",
+  "titulo": "A dívida pública federal e seus impactos nos negócios",
+  "resumo": "A dívida pública federal subiu 1,82% em novembro, alcançando R$ 9,67 trilhões. Entenda como isso afeta a economia e o mercado.",
+  "fatos": [
+   "A dívida pública federal aumentou 1,82% em novembro, totalizando R$ 9,67 trilhões.",
+   "Esse valor representa um acréscimo de R$ 173,20 bilhões em relação a outubro.",
+   "Desde o início do ano, a alta é de 12,03%, equivalente a R$ 1,04 trilhão.",
+   "95% do aumento foi devido à incorporação de juros na dívida.",
+   "Os títulos prefixados passaram de 20,8% para 21,4% do total da dívida.",
+   "O custo médio da Dívida Pública Mobiliária interna (DPMFi) é de 13,01%.",
+   "A dívida externa totaliza R$ 369,26 bilhões, representando apenas 3,82% da dívida pública federal."
+  ],
+  "explicacao": [
+   "A dívida pública é o valor que o governo toma emprestado para cobrir suas despesas, afetando a economia.",
+   "Com a alta da dívida, a taxa de juros pode aumentar, impactando diretamente o custo de crédito para empresas e consumidor.",
+   "Títulos públicos são comprados por investidores e instituições, e a elevação da dívida pode gerar incerteza no mercado."
+  ],
+  "materia": "Novas emissões de títulos públicos e a incorporação de juros ao valor principal elevaram a dívida pública federal (DPF) em 1,82% em novembro, para R$ 9,67 trilhões, mostra o Relatório Mensal da Dívida, divulgado pelo Tesouro Nacional nesta quarta-feira (30). O valor representa um acréscimo de R$ 173,20 bilhões em relação aos R$ 9,5 trilhões registrados em outubro. Desde o início do ano, a alta é de 12,03%, o equivalente a R$ 1,04 trilhão em 11 meses. Desse montante, 95% são relativos aos juros incorporados na dívida, isto é, ao valor que os papéis renderam, elevando seu valor nominal. A dívida pública federal corresponde ao dinheiro que o governo pega emprestado no mercado para pagar suas despesas. A maior parte desse dinheiro é trocada por títulos a serem pagos no futuro com juros, que são comprados por pessoas físicas e instituições financeiras, além de fundos de investimento e previdência. Apesar da alta, a dívida pública está abaixo do previsto. De acordo com o Plano Anual de Financiamento (PAF), apresentado em janeiro e revisado em setembro, o estoque da DPF deve encerrar 2026 entre R$ 9,7 trilhões e R$ 10,3 trilhões. O grosso da dívida é composto, por exemplo, pela Dívida Pública Mobiliária interna (DPMFi), que são os famosos títulos do Tesouro, vendidos no mercado nacional. Eles equivalem a R$ 9,3 trilhões do total da dívida pública federal. A maior emissão, em novembro, foi de títulos prefixados, que tem uma taxa de juro fixa até o vencimento. No mês passado foi emitido um saldo líquido de R$ 73,41 bilhões desse tipo de papel, já descontados os resgates. Com isso, os prefixados elevaram sua participação no total da dívida de 20,8% para 21,4%. A maior fatia, contudo, continua a ser de títulos com taxa flutuante, ligados à variação da Selic, que correspondem a 51,7% do total. E 23,1% são títulos atrelados à inflação. Uma parte menor, de 3,8%, são papéis relacionados ao câmbio. No momento, esses papéis foram emitidos com um prazo médio de vencimento 3,57 anos. O custo médio da DPMFi é de 13,01%. Isso é o que o governo paga a mais pelo dinheiro que pega emprestado. Além dos títulos nacionais, o governo também emite papéis no exterior, acumulando a chamada Dívida Pública Mobiliária Externa (DPFe). Contudo, nesse caso o montante é menor, com o estaque somando R$ 369,26 bilhões em novembro, 3,82% da dívida pública federal. O prazo médio de vencimento é de 6,72 anos. No caso de toda a dívida pública federal, o custo médio passou de 12,72% em outubro para 12,87% em novembro. Com informações de Agência Brasil Imagem: Agência Brasil Leia diariamente as notícias mais impactantes sobre varejo, consumo, franquias, shopping center e foodservice, entre outros temas, no Brasil e no mundo.",
+  "numeros": [
+   {
+    "valor": "9,67 trilhões",
+    "rotulo": "dívida pública federal"
+   },
+   {
+    "valor": "1,04 trilhão",
+    "rotulo": "aumento desde o início do ano"
+   },
+   {
+    "valor": "13,01%",
+    "rotulo": "custo médio da DPMFi"
+   },
+   {
+    "valor": "369,26 bilhões",
+    "rotulo": "dívida pública externa"
+   }
+  ],
+  "fonte": "Mercado & Consumo",
+  "categoria": "Leis e economia",
+  "publico": [
+   "Empresários",
+   "Indústria",
+   "Comércio local"
+  ],
+  "dor": "Medo de perder oportunidades de negócios e investimentos",
+  "angulo": "Compreender a dinâmica da dívida pública ajuda empresários a se prepararem para os desafios financeiros e a importância de investir em marketing para se destacarem no mercado em tempos difíceis.",
+  "gancho": "Dívida pública: como impacta seus negócios?",
+  "ideias": [
+   "Dívida pública: o que isso significa para você?",
+   "Impactos da dívida pública no comércio local",
+   "Como se preparar para um cenário de alta dívida"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels"
+  ],
+  "cena": "calendario",
+  "potencial": 5,
+  "status": "nova",
+  "coletadoEm": "2026-12-30T23:00:12-03:00",
+  "url": "https://mercadoeconsumo.com.br/30/12/2026/economia/divida-publica-federal-sobre-182-em-novembro-e-vai-a-r-967-tri/",
+  "publicadoEm": "2026-12-30T18:28:32-03:00",
+  "data": "2026-12-30",
+  "id": "2026-12-30-vpr-10"
+ },
+ {
+  "segmento": "vpr",
   "titulo": "Alta do e-commerce reduz empregos no varejo e na indústria",
   "resumo": "O crescimento das vendas digitais impacta negativamente o emprego, conforme Paula Montagner. O Brasil registrou saldo negativo de 12.751 postos em novembro, afetando o comércio e a indústria.",
   "fatos": [
@@ -509,6 +739,176 @@
  },
  {
   "segmento": "trader",
+  "titulo": "Custo de vida e desemprego preocupam brasileiros em 2027",
+  "resumo": "A alta dos preços é a maior preocupação dos brasileiros para 2027, com 31% dos entrevistados citando isso. Em contrapartida, guardar dinheiro e investir é prioridade para 29%.",
+  "fatos": [
+   "31% dos brasileiros se preocupam com o aumento dos preços e do custo de vida para 2027.",
+   "20% estão preocupados com a violência e 18% com problemas de saúde.",
+   "29% dos entrevistados priorizam guardar dinheiro ou investir no próximo ano.",
+   "73% pretendem mudar a vida financeira em 2027.",
+   "O Caged registrou o fechamento de 12.751 empregos formais em novembro de 2023."
+  ],
+  "explicacao": [
+   "A preocupação com o custo de vida se intensifica em um cenário econômico desafiador, onde muitas pessoas buscam formas de otimizar suas finanças.",
+   "A prioridade em guardar e investir dinheiro aponta para uma mudança de mentalidade, visando maior segurança financeira.",
+   "Com o fechamento de vagas de emprego, a busca por alternativas de renda se torna ainda mais urgente."
+  ],
+  "materia": "O aumento dos preços e do custo de vida é a principal preocupação dos brasileiros para 2027, segundo pesquisa Nexus divulgada nesta quarta-feira (30). O tema foi citado por 31% dos entrevistados, seguido pela violência (20%) e por problemas de saúde (18%). Apesar das preocupações financeiras, guardar dinheiro ou investir aparece como a principal prioridade para o próximo ano, mencionada por 29% dos participantes. Organizar as finanças e quitar dívidas vêm em seguida, com 24%. O levantamento também aponta que 73% dos brasileiros pretendem realizar mudanças na vida financeira em 2027. A pesquisa ouviu 2.006 pessoas entre 20 e 23 de dezembro, com margem de erro de 2,2 pontos percentuais. Dados do Estadão. Os gastos socioambientais da Itaipu Binacional no Brasil aumentaram 151% no primeiro semestre de 2026, alcançando US$ 234,1 milhões, cerca de R$ 1,2 bilhão. Os recursos financiaram projetos de habitação, educação e infraestrutura. O maior desembolso foi destinado ao programa Minha Casa, Minha Vida, com US$ 134 milhões. As despesas levantaram questionamentos sobre o financiamento de políticas públicas fora do Orçamento da União e seus possíveis efeitos sobre as tarifas de energia. As bolsas americanas encerraram esta quarta-feira (30) em queda, pressionadas por dúvidas sobre a sustentabilidade dos investimentos em inteligência artificial. O S&P 500 recuou 0,84%, o Nasdaq caiu 0,83% e o Dow Jones perdeu 0,98%. O mercado reagiu a uma reportagem sobre o suposto uso não autorizado de modelos da Anthropic por engenheiros da SpaceX no desenvolvimento do chatbot Grok. Investidores também demonstraram preocupação com os custos elevados de infraestrutura e possíveis restrições ao setor de tecnologia. A maioria dos integrantes do Federal Reserve (Fed) considera necessário continuar elevando os juros em 2027 para conter a inflação nos Estados Unidos. A avaliação consta da ata da reunião de dezembro, divulgada nesta quarta-feira (30). Na última reunião, o banco central americano elevou os juros em 0,25 ponto percentual, para a faixa de 4% a 4,25%. Os dirigentes estão divididos entre realizar mais dois ou três aumentos semelhantes nos próximos meses. A associação de hospitais Anahp prevê um cenário de maior pressão nas negociações com operadoras de planos de saúde em 2027. Segundo a coluna Painel S.A., da Folha de S.Paulo, os resultados operacionais das empresas perderam força e o crescimento no número de beneficiários desacelerou. A entidade afirma que ainda não há uma crise no setor, mas o mercado apresenta menos margem financeira do que no ano anterior. Esse cenário pode dificultar os acordos entre hospitais e operadoras. O ministro do Trabalho e Emprego, Luiz Marinho, afirmou nesta quarta-feira (30) que a proposta de acabar com a escala 6x1 não tem relação com o fechamento de vagas formais em novembro. Segundo ele, uma eventual mudança na jornada poderia estimular contratações, e não demissões. Dados do Caged apontaram o fechamento de 12.751 postos de trabalho no mês, contrariando a expectativa do mercado de criação de 27.500 vagas. Foi o primeiro resultado negativo para novembro desde o início da série do Novo Caged, em 2020.",
+  "numeros": [
+   {
+    "valor": "12.751",
+    "rotulo": "empregos fechados em novembro"
+   },
+   {
+    "valor": "31%",
+    "rotulo": "brasileiros preocupados com custos"
+   }
+  ],
+  "fonte": "Vero Notícias",
+  "categoria": "Custo de vida",
+  "publico": [
+   "Empresários",
+   "CLT",
+   "Profissionais liberais",
+   "Autônomos",
+   "Aposentados",
+   "Jovens"
+  ],
+  "dor": "Medo de perder mais poder de compra",
+  "angulo": "Aprender a investir e diversificar fontes de renda pode ser a chave para enfrentar o custo de vida crescente.",
+  "gancho": "*Aumenta a preocupação financeira* em 2027",
+  "ideias": [
+   "Como se preparar para o aumento do custo de vida",
+   "Dicas para investir e proteger seu patrimônio",
+   "Alternativas para aumentar sua renda em tempos difíceis"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "calendario",
+  "potencial": 3,
+  "status": "nova",
+  "coletadoEm": "2026-12-30T23:00:12-03:00",
+  "url": "https://veronoticias.com/economia/alta-dos-precos-e-custo-de-vida-lideram-preocupacoes-dos-brasileiros-para-2027/",
+  "publicadoEm": "2026-12-30T22:20:00-03:00",
+  "data": "2026-12-30",
+  "id": "2026-12-30-trader-16"
+ },
+ {
+  "segmento": "trader",
+  "titulo": "Réveillon: Ferreira ou ponto facultativo?",
+  "resumo": "No dia 31 de dezembro de 2026, não é feriado nacional e empresas privadas podem exigir expediente normal. O serviço público terá ponto facultativo após 13h.",
+  "fatos": [
+   "31 de dezembro de 2026 não é feriado nacional e empresas privadas não são obrigadas a liberar funcionários.",
+   "No serviço público federal, será ponto facultativo após as 13h.",
+   "A folga na véspera de Ano-Novo depende da decisão do empregador ou acordos coletivos.",
+   "Trabalhadores que cumprirem expediente no feriado de 1º de janeiro devem receber pagamento em dobro.",
+   "O trabalhador que faltar sem justificativa pode ter desconto salarial."
+  ],
+  "explicacao": [
+   "A não concessão de feriado em 31 de dezembro é devido à falta de previsão legal para a data.",
+   "Na prática, isso significa que o trabalhador deve confirmar seu horário de trabalho antes da data.",
+   "O trabalhador que não for dispensado deverá cumprir sua jornada normalmente, sob risco de desconto."
+  ],
+  "materia": "O dia 31 de dezembro de 2026, véspera de Ano-Novo, não é feriado nacional. Apesar das comemorações do Réveillon, os trabalhadores da iniciativa privada poderão ter expediente normal nesta quinta-feira (31), dependendo das regras adotadas pelo empregador. No serviço público federal, a data será ponto facultativo após as 13h, conforme o calendário estabelecido pelo Ministério da Gestão e da Inovação em Serviços Públicos. Já a sexta-feira, 1º de janeiro de 2027, é feriado nacional da Confraternização Universal, previsto na legislação brasileira. Vai trabalhar no Ano-Novo? Veja quando o funcionário tem direito a pagamento em dobro Como a véspera de Ano-Novo não é feriado nacional, as empresas privadas não são obrigadas a liberar seus funcionários. A concessão de folga ou a redução do expediente poderá ocorrer por decisão do empregador ou conforme acordos e convenções coletivas de trabalho. Estados e municípios também podem estabelecer calendários próprios de funcionamento das repartições públicas. Não automaticamente. Como a data não é feriado nacional, o trabalho realizado durante o expediente regular segue as regras habituais de remuneração, ressalvadas condições específicas previstas em normas coletivas. Caso o funcionário trabalhe além da jornada contratual, poderão ser aplicadas as regras de pagamento de horas extras ou de compensação. Diferentemente da véspera, o primeiro dia do ano é feriado nacional. De maneira geral, o trabalhador que cumprir expediente no feriado deverá receber remuneração em dobro ou uma folga compensatória, observadas as particularidades da jornada e das normas aplicáveis à categoria. O trabalhador que não tiver sido dispensado pela empresa deverá cumprir normalmente sua jornada. A ausência sem justificativa poderá resultar em desconto salarial. Por isso, é importante confirmar antecipadamente o horário de expediente com o empregador. Como o dia 1º de janeiro de 2027 cairá em uma sexta-feira, os trabalhadores que não possuem expediente aos sábados e domingos poderão aproveitar três dias consecutivos de descanso, entre 1º e 3 de janeiro. A folga no último dia de 2026, entretanto, dependerá das regras aplicáveis a cada trabalhador.",
+  "numeros": [
+   {
+    "valor": "13h",
+    "rotulo": "horário de ponto facultativo no serviço público"
+   }
+  ],
+  "fonte": "NCNews",
+  "categoria": "Emprego e renda",
+  "publico": [
+   "CLT",
+   "Autônomos",
+   "Aposentados"
+  ],
+  "dor": "não saber se terá folga ou desconto no salário",
+  "angulo": "Entender bem as regras de trabalho na véspera de feriados pode ajudar a evitar surpresas financeiras. Aprender sobre o mercado pode ser uma saída para gerar renda sem amarras.",
+  "gancho": "*Entenda como funciona o Réveillon*",
+  "ideias": [
+   "Réveillon: Trabalho ou Folga?",
+   "31 de dezembro é dia de descanso?",
+   "O que esperar do Ano Novo no trabalho"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "calendario",
+  "potencial": 4,
+  "status": "nova",
+  "coletadoEm": "2026-12-30T23:00:12-03:00",
+  "url": "https://ncnews.com.br/2026/12/30/dia-31-de-dezembro-feriado-ponto/",
+  "publicadoEm": "2026-12-30T22:30:27-03:00",
+  "data": "2026-12-30",
+  "id": "2026-12-30-trader-15"
+ },
+ {
+  "segmento": "trader",
+  "titulo": "Demissões e preços altos: impactos da nova jornada de trabalho",
+  "resumo": "Bares e restaurantes relatam demissões e aumento de preços no cardápio devido à nova escala 5x2, vigente desde dezembro. Consequências já são visíveis e preocupantes para o setor.",
+  "fatos": [
+   "A nova jornada de trabalho passou a valer em 16 de dezembro de 2026.",
+   "8% dos estabelecimentos reduziram suas equipes na primeira semana após a mudança.",
+   "15% dos donos de bares e restaurantes ainda não decidiram sobre a equipe.",
+   "70% dos empresários já reajustaram os preços ou planejam fazê-lo.",
+   "Em novembro, houve uma queda de 5,5% nas vendas em comparação a outubro."
+  ],
+  "explicacao": [
+   "A mudança na jornada 5x2 trouxe imprevistos para o setor de bares e restaurantes em um período que normalmente é de alta demanda.",
+   "As demissões são um sinal da incerteza econômica e do impacto direto nas finanças dos empresários.",
+   "Com a elevação dos preços, o consumidor também sente a pressão no bolso, tornando necessário buscar fontes alternativas de renda."
+  ],
+  "materia": "Gostaria de receber as principais notÃ­cias do Brasil e do mundo? Gostaria de receber as principais notÃ­cias do Brasil e do mundo? Acesse seus artigos salvos em Minha Folha , sua Ã¡rea personalizada Acesse os artigos do assunto seguido na Minha Folha , sua Ã¡rea personalizada Gostaria de receber as principais notÃ­cias do Brasil e do mundo? Editado por Joana Cunha (interina), espaÃ§o cobre os bastidores da economia e de negÃ³cios. Com Luana FranzÃ£o. VocÃª tem 7 acessos por dia para dar de presente. Qualquer pessoa que nÃ£o Ã© assinante poderÃ¡ ler. Assinantes podem liberar 7 acessos por dia para conteÃºdos da Folha. Receba no seu email as informaÃ§Ãµes exclusivas da coluna Painel S.A. Donos de bares e restaurantes comeÃ§am a divulgar os primeiros efeitos da nova jornada de trabalho , que passou a valer no dia 16 de dezembro. Segundo a Abrasel, associaÃ§Ã£o do setor, hÃ¡ relatos de demissÃµes, repasse de preÃ§os ao consumidor e empresas fechadas. Levantamento feito pela entidade com mais de 1.700 empresÃ¡rios do ramo na primeira semana da escala 5x2 aponta que 8% dos estabelecimentos decidiram reduzir suas equipes desde a largada das novas regras e 15% ainda nÃ£o decidiram. Os outros 52% mantiveram o nÃºmero de empregados e 25% contrataram. Paulo Solmucci, presidente da Abrasel, afirma que esse nÃ­vel de demissÃµes nÃ£o Ã© normal no mÃªs de dezembro porque a demanda das festas de fim de ano costuma exigir mais contrataÃ§Ãµes. \"Falar em corte de pessoal em dezembro Ã© estranho. E, se olharmos a lÃ³gica da 5x2, tambÃ©m deveria haver mais contrataÃ§Ã£o para preencher os horÃ¡rios da reduÃ§Ã£o de jornada\", diz. A consulta da Abrasel aos empresÃ¡rios do setor tambÃ©m questionou sobre as mudanÃ§as no cardÃ¡pio. Cerca de 70% jÃ¡ reajustaram os preÃ§os ou decidiram reajustar. Outros 26% avaliam fazer isso ou ainda nÃ£o discutiram o assunto. E 4% deles vÃ£o manter os valores. \"Nesse perÃ­odo tÃ£o curto da entrada em vigor da 5x2, ainda Ã© difÃ­cil mensurar o tamanho no desarranjo da economia. Mas o que mais me impressiona Ã© o nÃºmero de pessoas que estÃ£o querendo descontinuar seus negÃ³cios. Isso jÃ¡ comeÃ§ou a acontecer\", diz Solmucci. A Abrasel afirma que a mudanÃ§a da jornada de trabalho chegou em um momento em que os bares e restaurantes atravessam vendas mais fracas. Ãndice calculado em parceria entre a Abrasel e a Stone aponta que em novembro houve queda de 5,5% ante outubro e de 4,8% na comparaÃ§Ã£o com novembro de 2025. No mesmo mÃªs, 39% dos estabelecimentos afirmam que tiveram lucro, 38% ficaram em equilÃ­brio e 22% registraram prejuÃ­zo. LINK PRESENTE: Gostou deste texto? Assinante pode liberar sete acessos gratuitos de qualquer link por dia. Basta clicar no F azul abaixo. VocÃª tem 7 acessos por dia para dar de presente. Qualquer pessoa que nÃ£o Ã© assinante poderÃ¡ ler. Assinantes podem liberar 7 acessos por dia para conteÃºdos da Folha. VocÃª jÃ¡ conhece as vantagens de ser assinante da Folha? AlÃ©m de ter acesso a reportagens e colunas, vocÃª conta com newsletters exclusivas ( conheÃ§a aqui ). TambÃ©m pode baixar nosso aplicativo gratuito na Apple Store ou na Google Play para receber alertas das principais notÃ­cias do dia. A sua assinatura nos ajuda a fazer um jornalismo independente e de qualidade. Obrigado! Mais de 180 reportagens e anÃ¡lises publicadas a cada dia. Um time com mais de 200 colunistas e blogueiros. Um jornalismo profissional que fiscaliza o poder pÃºblico, veicula notÃ­cias proveitosas e inspiradoras, faz contraponto Ã intolerÃ¢ncia das redes sociais e traÃ§a uma linha clara entre verdade e mentira. Quanto custa ajudar a produzir esse conteÃºdo? Presidente confirmou Marco AurÃ©lio de Carvalho na JustiÃ§a e Rafael Fonteles na EducaÃ§Ã£o Apesar de nÃ£o ter cobrado cargos, federaÃ§Ã£o esperava ocupar espaÃ§os depois de ter tido trÃªs ministros no governo Defesa de ex-presidente diz que vai recorrer; ministro do STF afirma que crimes foram cometidos em contextos diferentes Copyright Folha de S.Paulo. To",
+  "numeros": [
+   {
+    "valor": "70%",
+    "rotulo": "estabelecimentos que ajustaram preços"
+   },
+   {
+    "valor": "8%",
+    "rotulo": "demissões relatadas"
+   },
+   {
+    "valor": "5,5%",
+    "rotulo": "queda nas vendas em novembro"
+   }
+  ],
+  "fonte": "Folha Mercado",
+  "categoria": "Negócios",
+  "publico": [
+   "Empresários",
+   "CLT",
+   "Autônomos"
+  ],
+  "dor": "perda de empregos e aumento no custo do setor",
+  "angulo": "A nova jornada reitera a importância de aprender sobre o mercado financeiro para gerar renda adicional, reduzindo as amarras do emprego tradicional.",
+  "gancho": "*Altos preços e demissões*: o impacto da nova jornada",
+  "ideias": [
+   "Demissões crescem com nova jornada de trabalho",
+   "Bares: preços altos e menos empregos",
+   "Como o 5x2 afeta seu bolso"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Stories"
+  ],
+  "cena": "loja",
+  "potencial": 5,
+  "status": "nova",
+  "coletadoEm": "2026-12-30T23:00:12-03:00",
+  "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/colunas/painelsa/2026/12/bares-e-restaurantes-relatam-demissoes-e-alta-de-precos-no-cardapio-apos-5x2.shtml",
+  "publicadoEm": "2026-12-30T15:15:00-03:00",
+  "data": "2026-12-30",
+  "id": "2026-12-30-trader-14"
+ },
+ {
+  "segmento": "trader",
   "titulo": "Custo de vida: a preocupação que cresce em 2027",
   "resumo": "A alta de preços e o custo de vida estão entre as principais preocupações dos brasileiros para 2027, afetando o planejamento financeiro. Pesquisas indicam que organizar finanças e investir são prioridades.",
   "fatos": [
@@ -765,14 +1165,14 @@
  {
   "segmento": "trader",
   "titulo": "Fim da escala 6x1: mudanças impactantes já valem",
-  "resumo": "A nova jornada de trabalho reduz a carga para 42 horas semanais e garante dois dias de descanso. O impacto econômico é grande, especialmente para trabalhadores e empresas.",
+  "resumo": "O fim da escala 6x1 é criticado por não estar ligado ao fechamento de empregos em novembro, que teve 12.751 postos a menos, segundo o ministro do Trabalho.",
   "fatos": [
    "A escala 6x1 foi abolida em todo o país desde 16 de dezembro.",
    "A jornada máxima de trabalho caiu de 44 para 42 horas semanais.",
    "Os trabalhadores têm direito a dois dias de descanso remunerado por semana.",
    "A nova regra foi instituída pela Emenda Constitucional 141, promulgada em 16 de outubro.",
    "Em 16 de dezembro de 2027, a jornada máxima será reduzida novamente para 40 horas semanais.",
-   "A negociação coletiva pode permitir horários flexíveis dentro das novas diretrizes."
+   "O ministro do Trabalho, Luiz Marinho, afirmou que o fechamento de 12.751 postos de trabalho em novembro não tem relação com o fim da escala 6x1, atribuindo a perda a fatores econômicos."
   ],
   "explicacao": [
    "A mudança na jornada ocorre devido a um esforço para melhorar a qualidade de vida dos trabalhadores.",
@@ -814,12 +1214,13 @@
   ],
   "cena": "calendario",
   "potencial": 5,
-  "status": "nova",
+  "status": "atualizada",
   "coletadoEm": "2026-12-30T18:45:32-03:00",
   "url": "https://empgeassim.com.br/fim-escala-6x1-o-que-muda-ponta-grossa/",
   "publicadoEm": "2026-12-30T15:55:14-03:00",
   "data": "2026-12-30",
-  "id": "2026-12-30-trader-09"
+  "id": "2026-12-30-trader-09",
+  "atualizadoEm": "2026-12-30T23:00:12-03:00"
  },
  {
   "segmento": "trader",
