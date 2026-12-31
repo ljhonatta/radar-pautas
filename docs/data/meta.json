@@ -1,13 +1,14 @@
 {
  "trader": {
-  "ultimaColeta": "2026-12-30T23:00:12-03:00",
-  "novas": 3,
-  "atualizadas": 1,
+  "ultimaColeta": "2026-12-31T14:34:23-03:00",
+  "novas": 6,
+  "atualizadas": 0,
   "status": "ok",
-  "mensagem": "3 pauta(s) nova(s) e 1 atualizada(s): Demissões e preços altos: impactos da nova jornada de trabalho; Réveillon: Ferreira ou ponto facultativo?; Custo de vida e desemprego preocupam brasileiros em 2027.",
+  "mensagem": "6 pauta(s) nova(s): Perdão de dívidas do MEI será automático; Mudanças no MEI: novos limites e perdão de dívidas; Novo salário mínimo: o que isso significa para você?.",
   "falhas": [],
   "manual": false,
   "historico": [
+   "2026-12-31T14:34:23-03:00",
    "2026-12-30T23:00:12-03:00",
    "2026-12-30T18:45:32-03:00",
    "2026-12-30T14:21:20-03:00",
@@ -18,25 +19,21 @@
    "2026-12-28T21:23:45-03:00",
    "2026-12-28T17:25:13-03:00",
    "2026-12-27T22:46:17-03:00",
-   "2026-12-27T17:18:04-03:00",
-   "2026-12-27T13:42:11-03:00"
+   "2026-12-27T17:18:04-03:00"
   ]
  },
  "vpr": {
-  "ultimaColeta": "2026-12-30T23:00:12-03:00",
-  "novas": 4,
+  "ultimaColeta": "2026-12-31T14:34:23-03:00",
+  "novas": 8,
   "atualizadas": 0,
   "status": "ok",
-  "mensagem": "4 pauta(s) nova(s): A dívida pública federal e seus impactos nos negócios; Queda de 4,4% na frequência de compras exige atenção do varejo; Feriado altera funcionamento comercial em São Luís.",
+  "mensagem": "8 pauta(s) nova(s): Perdão de dívidas afeta MEIs em todo Brasil; Cenário desafiador: endividamento e queda nas vendas em Passo Fundo; Varejo: como lucrar com tantas variáveis em jogo?.",
   "falhas": [
-   "Google Notícias 'WhatsApp Business' (HTTPError)",
-   "Google Notícias 'Meta anúncios' (HTTPError)",
-   "Google Notícias 'Google anúncios pequenas empresas' (HTTPError)",
-   "Google Notícias 'e-commerce Brasil' (HTTPError)",
-   "Google Notícias 'PEGN empreendedor' (HTTPError)"
+   "Google Notícias 'Sebrae pequenos negócios' (HTTPError)"
   ],
   "manual": false,
   "historico": [
+   "2026-12-31T14:34:23-03:00",
    "2026-12-30T23:00:12-03:00",
    "2026-12-30T18:45:32-03:00",
    "2026-12-30T14:21:20-03:00",
@@ -47,8 +44,7 @@
    "2026-12-28T21:23:45-03:00",
    "2026-12-28T17:25:13-03:00",
    "2026-12-27T22:46:17-03:00",
-   "2026-12-27T17:18:04-03:00",
-   "2026-12-27T13:42:11-03:00"
+   "2026-12-27T17:18:04-03:00"
   ]
  }
 }
