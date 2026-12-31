@@ -1,13 +1,14 @@
 {
  "trader": {
-  "ultimaColeta": "2026-12-31T14:34:23-03:00",
-  "novas": 6,
+  "ultimaColeta": "2026-12-31T18:40:23-03:00",
+  "novas": 7,
   "atualizadas": 0,
   "status": "ok",
-  "mensagem": "6 pauta(s) nova(s): Perdão de dívidas do MEI será automático; Mudanças no MEI: novos limites e perdão de dívidas; Novo salário mínimo: o que isso significa para você?.",
+  "mensagem": "7 pauta(s) nova(s): O que o fim da escala 6x1 significa para você; Fim da escala 6x1 e ajuste fiscal impactam empregos; ICMS-ST em SP: o que muda a partir de 2027?.",
   "falhas": [],
   "manual": false,
   "historico": [
+   "2026-12-31T18:40:23-03:00",
    "2026-12-31T14:34:23-03:00",
    "2026-12-30T23:00:12-03:00",
    "2026-12-30T18:45:32-03:00",
@@ -18,21 +19,19 @@
    "2026-12-29T01:03:06-03:00",
    "2026-12-28T21:23:45-03:00",
    "2026-12-28T17:25:13-03:00",
-   "2026-12-27T22:46:17-03:00",
-   "2026-12-27T17:18:04-03:00"
+   "2026-12-27T22:46:17-03:00"
   ]
  },
  "vpr": {
-  "ultimaColeta": "2026-12-31T14:34:23-03:00",
-  "novas": 8,
+  "ultimaColeta": "2026-12-31T18:40:23-03:00",
+  "novas": 7,
   "atualizadas": 0,
   "status": "ok",
-  "mensagem": "8 pauta(s) nova(s): Perdão de dívidas afeta MEIs em todo Brasil; Cenário desafiador: endividamento e queda nas vendas em Passo Fundo; Varejo: como lucrar com tantas variáveis em jogo?.",
-  "falhas": [
-   "Google Notícias 'Sebrae pequenos negócios' (HTTPError)"
-  ],
+  "mensagem": "7 pauta(s) nova(s): Impacto da desoneração da gasolina no seu bolso; E-commerce cresce enquanto varejo físico enfrenta queda no Natal; Nova lei do streaming impacta futuros lucros no Brasil.",
+  "falhas": [],
   "manual": false,
   "historico": [
+   "2026-12-31T18:40:23-03:00",
    "2026-12-31T14:34:23-03:00",
    "2026-12-30T23:00:12-03:00",
    "2026-12-30T18:45:32-03:00",
@@ -43,8 +42,7 @@
    "2026-12-29T01:03:06-03:00",
    "2026-12-28T21:23:45-03:00",
    "2026-12-28T17:25:13-03:00",
-   "2026-12-27T22:46:17-03:00",
-   "2026-12-27T17:18:04-03:00"
+   "2026-12-27T22:46:17-03:00"
   ]
  }
 }

@@ -1,6 +1,433 @@
 [
  {
   "segmento": "vpr",
+  "titulo": "Mega da Virada: R$ 1 bilhão e sua importância",
+  "resumo": "O sorteio da Mega-Sena da Virada acontece no dia 1º de janeiro, prometendo o maior prêmio da história. Entenda como essa quantia pode impactar financeiramente um vencedor e o mercado.",
+  "fatos": [
+   "O sorteio da Mega-Sena da Virada será realizado em 1º de janeiro às 11h.",
+   "O maior prêmio já registrado é de R$ 1 bilhão.",
+   "Se um único apostador acertar, o rendimento na poupança (Caixa) seria de cerca de R$ 6,6 milhões no primeiro mês.",
+   "Com um gasto mensal de R$ 1 milhão, o prêmio duraria aproximadamente 83 anos.",
+   "Se gastar R$ 100 mil por dia, o dinheiro duraria pouco mais de 27 anos.",
+   "Em 2026, o sorteio foi adiado devido a 120 mil transações por segundo."
+  ],
+  "explicacao": [
+   "O cenário da Mega da Virada mobiliza milhões de apostadores, refletindo no comportamento de consumo do público.",
+   "Os recordes de apostas mostram a urgência das empresas em se adaptar ao movimento do mercado.",
+   "A situação evidencia a importância de estratégias de marketing digital para captar e atender essa demanda crescente."
+  ],
+  "materia": "O sorteio da Mega-Sena da Virada acontece nesta sexta-feira (1º) e promete entregar o maior prêmio da história: R$ 1 bilhão. Lembrando que a premiação não acumula. Se ninguém acertar as seis dezenas, o valor da premiação será dividido entre quem acertar cinco números, e assim por diante. Mas quanto rende e o que se pode fazer com esse prêmio? É dinheiro que não acaba mais! Agora vamos fazer um exercício de imaginação que eu tenho certeza que você adoraria que se tornasse realidade. Se um único apostador acertar as seis dezenas e aplicar todo o valor na poupança da Caixa, o rendimento no primeiro mês será de cerca de R$ 6,6 milhões, segundo estimativa divulgada pelo banco. A instituição também calculou quanto tempo levaria para gastar todo o prêmio de R$ 1 bilhão sem contar juros. Mesmo imaginando um gasto mensal de R$ 1 milhão (algo surreal, convenhamos), demoraria aproximadamente 83 anos e quatro meses para usar todo o dinheiro. Já com um gasto de R$ 100 mil por dia (um cenário ainda mais improvável), o dinheiro duraria pouco mais de 27 anos. Por fim, gastando R$ 1 por segundo, sem parar, o prêmio total da Mega-Sena da Virada levaria cerca de 31 anos e oito meses para acabar. Mega da Virada vai sortear maior prêmio da história (Imagem: rafaelnlins/Shutterstock) Quando acontece o sorteio da Mega da Virada? O sorteio da 18ª Mega-Sena da Virada será realizado no dia 1º de janeiro, às 11h, pelo horário de Brasília, no Espaço da Sorte, em São Paulo. Em 2025, o sorteio estava marcado para as 22h de 31 de dezembro, mas precisou ser adiado para a manhã seguinte. Isso ocorreu em razão do volume recorde de apostas de última hora, que atingiu picos de 120 mil transações por segundo nos canais digitais e 4.745 operações por segundo na rede física. O excesso de acessos gerou filas virtuais superiores a 30 minutos e atrasou a validação dos bilhetes, forçando o adiamento do sorteio em mais de 12 horas, em 1º de janeiro de 2026. O post Mega da Virada: quanto rende o prêmio de R$ 1 bilhão? apareceu primeiro em Olhar Digital .",
+  "numeros": [
+   {
+    "valor": "1 bilhão",
+    "rotulo": "prêmio da Mega-Sena"
+   },
+   {
+    "valor": "6,6 milhões",
+    "rotulo": "rendimento mensal na poupança"
+   },
+   {
+    "valor": "83 anos",
+    "rotulo": "tempo para gastar R$ 1 milhão/mês"
+   },
+   {
+    "valor": "27 anos",
+    "rotulo": "tempo para gastar R$ 100 mil/dia"
+   },
+   {
+    "valor": "120 mil",
+    "rotulo": "transações por segundo em 2026"
+   }
+  ],
+  "fonte": "Olhar Digital",
+  "categoria": "Consumo",
+  "publico": [
+   "Empresários",
+   "Comércio local",
+   "Prestadores de serviço",
+   "Profissionais liberais"
+  ],
+  "dor": "Perda de vendas e clientes por falta de visibilidade.",
+  "angulo": "O cenário da Mega da Virada aponta para uma necessidade crescente de estratégias de marketing que garantam visibilidade e captação de clientes.",
+  "gancho": "Mega da Virada: *um prêmio que pode mudar tudo*!",
+  "ideias": [
+   "O que você faria com R$ 1 bilhão?",
+   "Como se preparar para a alta demanda da Mega?",
+   "Importância do marketing no cenário de grandes prêmios."
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "calendario",
+  "potencial": 3,
+  "status": "nova",
+  "coletadoEm": "2026-12-31T18:40:23-03:00",
+  "url": "https://olhardigital.com.br/2026/12/31/internet-e-redes-sociais/mega-da-virada-quanto-renderia-o-premio-de-r-1-bilhao/",
+  "publicadoEm": "2026-12-31T15:45:00-03:00",
+  "data": "2026-12-31",
+  "id": "2026-12-31-vpr-15"
+ },
+ {
+  "segmento": "vpr",
+  "titulo": "Renovações da Fiat impactam o mercado automobilístico",
+  "resumo": "Fiat planeja lançamentos significativos para 2027, incluindo o Argo X e novos SUVs. Essas novidades podem agitar o setor automotivo e influenciar a concorrência.",
+  "fatos": [
+   "Fiat lançará o Argo X em 2027, com novos design e tecnologia.",
+   "A produção e apresentação do Argo X começaram em 2026, com entregas ao público no início de 2027.",
+   "Modelos Grizzly e Grizzly Fastback substituirão Pulse e Fastback, adaptados ao mercado brasileiro.",
+   "A nova geração da Strada está em desenvolvimento, com previsão de eletrificação leve.",
+   "Os novos modelos têm como objetivo oferecer mais espaço e enfrentar a concorrência do mercado."
+  ],
+  "explicacao": [
+   "A Fiat está se preparando para uma nova fase com lançamentos que prometem modernização e eletrificação.",
+   "O foco em design e tecnologias híbridas visa atender às novas demandas do consumidor.",
+   "Essas inovações também refletem a crescente competitividade no mercado automobilístico e a necessidade de adaptação das empresas."
+  ],
+  "materia": "Quais carros a Fiat vai lançar no Brasil em 2027? A Fiat terá uma sequência importante de novidades no Brasil em 2027 . O primeiro lançamento será o Argo X , hatch que inaugura uma nova fase de design e tecnologia da marca no país. Embora a produção e a apresentação tenham começado em 2026, as entregas e a chegada efetiva às concessionárias estão previstas para o início do próximo ano. A renovação não deve parar no compacto. A fabricante prepara novos projetos para substituir Pulse e Fastback, com modelos apresentados na Europa sob os nomes Grizzly e Grizzly Fastback . A dupla deve ser adaptada ao mercado brasileiro e assumir o lugar dos SUVs atuais . Outra novidade que pode aparecer no calendário é a próxima geração da Strada . A picape está em desenvolvimento sobre uma plataforma mais moderna, com possibilidade de eletrificação leve, mas as previsões de estreia variam entre 2027 e os anos seguintes. Por isso, ainda não é possível tratá-la como lançamento confirmado para o próximo ano. O que esperar da renovação da Fiat? O Argo X será vendido com motores 1.0 aspirado e 1.0 turbo flex com sistema híbrido leve de 12 volts. Já os novos SUVs da linha Grizzly devem crescer em relação aos atuais Pulse e Fastback e compartilhar a arquitetura Smart Car, derivada da plataforma CMP. A proposta é oferecer mais espaço interno e uma linha atualizada para disputar um mercado cada vez mais concorrido. A nova Strada , por sua vez, deverá ser derivada do Argo X , com possibilidade de receber o conjunto 1.0 turbo flex com sistema híbrido leve . A Fiat ainda não confirmou quando a picape será apresentada. Vale lembrar que a Toro já estreou a tecnologia MHEV de 48 volts na linha 2027, ainda em 2026, portanto não entra como lançamento inédito do próximo ano. Novidades da Fiat para 2027 Fiat Argo X Fiat Grizzly Fiat Grizzly Fastback Nova Fiat Strada Como o assunto é a Fiat, que tal conferir também um pouco mais sobre a Toro MHEV e descobrir as diferenças da picape híbrida para as versões flex?",
+  "numeros": [
+   {
+    "valor": "1.0",
+    "rotulo": "motores do Argo X"
+   }
+  ],
+  "fonte": "Canaltech",
+  "categoria": "Varejo",
+  "publico": [
+   "Indústria",
+   "Profissionais liberais",
+   "Comércio local"
+  ],
+  "dor": "temor de ficar para trás na concorrência do setor",
+  "angulo": "Entender as mudanças do setor pode ajudar a alinhar sua estratégia de marketing e visibilidade no mercado.",
+  "gancho": "*Novo Argo X* e outros lançamentos da Fiat",
+  "ideias": [
+   "Preparado para as novidades da Fiat?",
+   "A eletrificação está mudando o mercado!",
+   "Como manter-se relevante com os novos lançamentos?"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "calendario",
+  "potencial": 3,
+  "status": "nova",
+  "coletadoEm": "2026-12-31T18:40:23-03:00",
+  "url": "https://canaltech.com.br/carros/quais-carros-a-fiat-vai-lancar-no-brasil-em-2027/",
+  "publicadoEm": "2026-12-31T17:02:00-03:00",
+  "data": "2026-12-31",
+  "id": "2026-12-31-vpr-14"
+ },
+ {
+  "segmento": "vpr",
+  "titulo": "Crescimento de 7,5% nas vendas de Natal no Nordeste",
+  "resumo": "Os shoppings do Nordeste mostraram um aumento significativo de vendas no Natal. O ticket médio foi de R$ 211,53, refletindo a disposição do consumidor para compras.",
+  "fatos": [
+   "Entre 18 e 24 de dezembro de 2026, os shoppings do Nordeste registraram crescimento de 7,5% nas vendas em comparação a 2025.",
+   "O ticket médio na região Nordeste foi de R$ 211,53 durante este período.",
+   "No cenário nacional, o setor de shoppings registrou alta de 14,6%, movimentando R$ 6,83 bilhões.",
+   "O Sudeste teve a maior alta de vendas com 18,8%, seguido pelo Sul (+11,2%) e Centro-Oeste (+9,6%).",
+   "O aumento do ticket médio nacional foi de 0,5% em relação ao ano anterior, alcançando R$ 222,02."
+  ],
+  "explicacao": [
+   "O crescimento do varejo durante o período natalino demonstra a disposição dos consumidores para gastar mais, especialmente em shopping centers.",
+   "As vendas de roupas, artigos esportivos e produtos alimentícios mostraram um desempenho notável, indicando as preferências dos consumidores.",
+   "As empresas devem se adaptar a esse cenário otimista, aprimorando sua presença online e suas estratégias de marketing para aproveitar as maiores vendas."
+  ],
+  "materia": "Os shopping centers da região Nordeste registraram crescimento de 7,5% nas vendas durante o período de Natal, entre 18 e 24 de dezembro de 2026, na comparação com o mesmo período de 2025, alcançando ticket médio de R$ 211,53. No cenário nacional, o setor registrou vendas recordes, com alta de 14,6% e movimentação de R$ 6,83 bilhões, superando o melhor resultado anterior, registrado em 2021, quando a alta havia sido de 10,7%. Entre as demais regiões brasileiras, o Sudeste apresentou o maior avanço nas vendas (+18,8%), seguido pelo Sul (+11,2%), Centro-Oeste (+9,6%) e Norte (+3,3%). No recorte regional do ticket médio, a região Sul registrou o maior valor, com R$ 246,47, seguida de perto pelo Centro-Oeste (R$ 246,37), Sudeste (R$ 218,72), Nordeste (R$ 211,53) e Norte (R$ 205,43). A tendência apontada pela pesquisa de expectativas da Associação Brasileira de Shopping Centers (Abrasce) para o período de compras se confirmou e o consumidor gastou mais neste ano. Na média nacional, o ticket médio alcançou R$ 222,02, o maior valor da série histórica, representando um crescimento de 0,5% em relação ao ano anterior. Na análise por segmentos, Vestuário e Artigos Esportivos liderou o crescimento das vendas, com alta de 19,0%, seguido por Varejo Alimentício Especializado, com avanço de 18,9%, e Recreação & Lazer, que registrou crescimento de 17,6%. O resultado reforça a importância do Natal para o varejo brasileiro e a capacidade dos shopping centers de reunir, em um mesmo espaço, opções de compras, alimentação, serviços e lazer. A movimentação registrada durante o período também evidencia a relevância dos empreendimentos para as celebrações e as compras de fim de ano. “O Natal é um dos períodos mais importantes para o varejo e para os shopping centers. Os resultados mostram a disposição dos consumidores para as compras de fim de ano e reforçam a importância e a força do varejo físico em um setor que permanece relevante, resiliente e competitivo com espaços que integram consumo, lazer e convivência. O recorde no ticket médio demonstra também a importância dos shopping centers na jornada de compras dos brasileiros”, afirma Glauco Humai, Presidente da Abrasce. Os dados de vendas e ticket médio são da Cielo para a Abrasce.",
+  "numeros": [
+   {
+    "valor": "7,5%",
+    "rotulo": "crescimento nas vendas do Nordeste"
+   },
+   {
+    "valor": "R$ 211,53",
+    "rotulo": "ticket médio no Nordeste"
+   },
+   {
+    "valor": "14,6%",
+    "rotulo": "crescimento nacional das vendas"
+   },
+   {
+    "valor": "R$ 6,83 bilhões",
+    "rotulo": "movimentação total no setor"
+   }
+  ],
+  "fonte": "Hora News",
+  "categoria": "Varejo",
+  "publico": [
+   "Empresários",
+   "Comércio local",
+   "Prestadores de serviço"
+  ],
+  "dor": "perda de clientes em um mercado competitivo",
+  "angulo": "O crescimento no varejo evidencia a necessidade de um bom planejamento de marketing para atrair e reter clientes.",
+  "gancho": "Como vendas crescem e *seus negócios ficam para trás*?",
+  "ideias": [
+   "Oportunidades para o varejo em alta no Nordeste",
+   "Entenda o comportamento do consumidor neste Natal",
+   "Como se preparar para o aumento nas vendas"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "loja",
+  "potencial": 4,
+  "status": "nova",
+  "coletadoEm": "2026-12-31T18:40:23-03:00",
+  "url": "https://horanews.net/shoppings-do-nordeste-registram-crescimento-de-75-nas-vendas-de-natal-aponta-pesquisa/",
+  "publicadoEm": "2026-12-31T18:09:20-03:00",
+  "data": "2026-12-31",
+  "id": "2026-12-31-vpr-13"
+ },
+ {
+  "segmento": "vpr",
+  "titulo": "O teto de crédito de R$ 2,875 bi para 2027",
+  "resumo": "O CMN fixou o teto para créditos do setor público em R$ 2,875 bilhões em 2027, impactando diretamente as operações de crédito e as condições financeiras do país.",
+  "fatos": [
+   "O Conselho Monetário Nacional definiu hoje, em R$ 2,875 bilhões, o teto para a contratação de operações de crédito por órgãos e entidades do setor público em 2027.",
+   "Dos R$ 2,875 bilhões, R$ 1 bilhão é destinado a operações com garantia da União.",
+   "Outro R$ 1 bilhão é para órgãos e entidades estaduais e municipais, sem garantia da União.",
+   "Para municípios com até 50 mil habitantes, foi destinada uma parcela de até R$ 250 milhões.",
+   "O teto de 2027 é significativamente menor que os R$ 32,625 bilhões estabelecidos para 2026."
+  ],
+  "explicacao": [
+   "As novas regras visam prevenir o endividamento excessivo no Brasil, estabelecendo critérios mais rigorosos para a concessão de empréstimos.",
+   "As instituições financeiras precisarão observar os novos limites, afetando a disponibilidade de crédito para empresas e consumidores.",
+   "As medidas de proteção ao consumidor terão impacto nas operações diárias de crédito, afetando a capacidade de compra e endividamento do público."
+  ],
+  "materia": "O Conselho Monetário Nacional (CMN) definiu hoje, em R$ 2,875 bilhões, o teto para a contratação de operações de crédito por órgãos e entidades do setor público em 2027. Desse total, R$ 1 bilhão é destinado a operações com garantia da União. Outra parcela, também de R$ 1 bilhão, é destinada a órgãos e entidades dos Estados, do Distrito Federal e dos municípios, sem garantia da União. Para os municípios com até 50 mil habitantes, foi destinada uma parcela de até R$ 250 milhões. Outros R$ 625 milhões foram destinados a órgãos e entidades da União. Em ambos os casos, as operações não terão garantia da União. O total chega a R$ 2,875 bilhões para o ano que vem, valor bem abaixo do teto de R$ 32,625 bilhões estabelecido para 2026. Os limites devem ser observados pelas instituições financeiras e pelas demais instituições autorizadas a funcionar pelo Banco Central do Brasil. Endividamento das famílias entra no radar O Conselho Monetário Nacional (CMN) e o Banco Central (BC) aprovaram um conjunto de medidas para prevenir o endividamento excessivo no Brasil . As novas regras estabelecem critérios mais rigorosos para a concessão de empréstimos, ampliam a proteção de consumidores com dificuldades financeiras e aumentam as exigências de controle e transparência para instituições financeiras. A maior parte das medidas entrará em vigor em 1º de julho de 2027. A exceção são as regras sobre negociação de direitos creditórios, previstas para 1º de novembro de 2027. As consultas públicas e a tomada de subsídios ficarão abertas por 90 dias. Entre as medidas previstas estão: Empréstimos e financiamentos deverão ser contratados por canais seguros, como aplicativos oficiais, internet banking e atendimento presencial autorizado. Consumidores com dívidas em atraso há 90 dias ou mais, ou com sinais de incapacidade de pagamento, terão proteção reforçada. Bancos deverão reduzir gradualmente o limite do cartão de clientes que recorrerem ao crédito rotativo em três ou mais faturas, em meses diferentes, nos últimos seis meses. A proteção ao consumidor também será aplicada a empréstimos e financiamentos vendidos a fundos de investimento, securitizadoras e outros compradores fora do Sistema Financeiro Nacional (SFN). Instituições financeiras deverão considerar o nível de endividamento e a capacidade de pagamento de pessoas físicas e jurídicas na avaliação de risco ao longo de todo o ciclo do crédito. Com informação do Estadão de Conteúdo (Renan Monteiro). Imagem: Shutterstock O post CMN define em R$ 2,875 bi teto para operações de crédito a órgãos do setor público em 2027 apareceu primeiro em Mercado&Consumo .",
+  "numeros": [
+   {
+    "valor": "2,875 bilhões",
+    "rotulo": "teto de crédito em 2027"
+   },
+   {
+    "valor": "1 bilhão",
+    "rotulo": "destinado a operações com garantia da União"
+   },
+   {
+    "valor": "250 milhões",
+    "rotulo": "destinado a municípios pequenos"
+   }
+  ],
+  "fonte": "Mercado & Consumo",
+  "categoria": "Leis e economia",
+  "publico": [
+   "Empresários",
+   "Comércio local",
+   "Prestadores de serviço",
+   "Profissionais liberais"
+  ],
+  "dor": "Menor acesso ao crédito pode afetar vendas e investimentos.",
+  "angulo": "Com as novas regras de crédito, seu negócio precisa se adaptar e se destacar online e nas redes sociais para sobreviver em um mercado restrito.",
+  "gancho": "O que muda com o novo *teto de crédito?*",
+  "ideias": [
+   "Saiba como o teto de crédito impacta seu negócio",
+   "Prepare-se para as novas regras de crédito!",
+   "Como melhorar suas vendas em um cenário de crédito restrito"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "calendario",
+  "potencial": 4,
+  "status": "nova",
+  "coletadoEm": "2026-12-31T18:40:23-03:00",
+  "url": "https://mercadoeconsumo.com.br/31/12/2026/economia/cmn-define-em-r-2875-bi-teto-para-operacoes-de-credito-a-orgaos-do-setor-publico-em-2027/",
+  "publicadoEm": "2026-12-31T09:53:30-03:00",
+  "data": "2026-12-31",
+  "id": "2026-12-31-vpr-12"
+ },
+ {
+  "segmento": "vpr",
+  "titulo": "Nova lei do streaming impacta futuros lucros no Brasil",
+  "resumo": "Com a sanção da Lei do Streaming, plataformas agora têm novas obrigações. Isso pode afetar substancialmente suas operações financeiras e marketing até 2032.",
+  "fatos": [
+   "A Lei do Streaming foi sancionada pelo presidente Lula e começa a valer em dezembro de 2027.",
+   "Plataformas devem reservar 10% de seu catálogo para obras nacionais até 2032.",
+   "A legislação impõe uma cobrança de até 3% sobre o faturamento das empresas no Brasil.",
+   "As plataformas poderão abater até 60% desse tributo com investimentos em produções brasileiras.",
+   "Descumprimento das regras pode resultar em multas de R$ 10 mil a R$ 50 milhões."
+  ],
+  "explicacao": [
+   "A nova lei visa fortalecer a indústria cultural nacional e aumentar a diversidade de conteúdos disponíveis nas plataformas.",
+   "As empresas precisarão adaptar suas estratégias de operação e marketing para se adequarem às novas exigências.",
+   "Essas obrigações podem resultar em mudanças significativas na forma como os conteúdos são gerenciados e promovidos."
+  ],
+  "materia": "Streamings precisarão ter 10% do catálogo de produções nacionais até 2032 (ilustração via IA: Thássius Veloso/Tecnoblog) Resumo IA O presidente Lula sancionou a Lei do Streaming, que obriga plataformas como a Netflix e a Apple a reservar 10% do catálogo para obras nacionais. A lei institui uma cota progressiva de conteúdo nacional e uma cobrança anual de até 3% sobre o faturamento das empresas no país. A regulamentação começa a valer em dezembro de 2027 e tem o objetivo de fortalecer a diversidade cultural no ambiente digital. Gerado com IA e revisado pela redação Agora é oficial: os serviços de streaming de vídeo terão de reservar parte do catálogo para produções brasileiras e contribuir para o desenvolvimento da indústria nacional. O presidente Luiz Inácio Lula da Silva (PT) sancionou, com vetos, a lei que regulamenta a atuação dessas plataformas no Brasil. Publicada em edição extra do Diário Oficial da União (DOU) nesta terça-feira (29/12), a Lei 15.616/2026 estabelece uma cota progressiva de conteúdo nacional de serviços como Netflix, Prime Video e HBO Max. A legislação parte de um projeto publicado pelo senador Nelsinho Trad (PSD-MS) e institui, também, uma cobrança anual de até 3% sobre o faturamento das empresas no país. Plataformas como YouTube e TikTok terão alíquotas menores. As novas exigências serão implementadas gradualmente: Cota nacional: começa em dezembro de 2027 com 2% e sobe 1,6 ponto percentual por ano, chegando a 10% em 2032 Pelo menos metade da cota é preenchida por produções independentes Destaque para obras nacionais na página inicial, nas buscas e nas recomendações Quanto as plataformas terão de pagar? Lei ingressa streamings em alíquota que já incide sobre a TV por assinatura (Imagem: Vitor Pádua / Tecnoblog) A lei cria uma nova modalidade da Contribuição para o Desenvolvimento da Indústria Cinematográfica Nacional (Condecine), tributo que já incide sobre outros segmentos do mercado audiovisual brasileiro, como a TV por assinatura. As alíquotas serão progressivas e calculadas sobre a receita bruta anual dos serviços no Brasil, incluindo o faturamento com publicidade. Os percentuais variam conforme o tipo de plataforma: Vídeo sob demanda (Netflix, Disney+, Prime Video e similares) : até 3% Serviços de TV pela internet : até 3% Plataformas de compartilhamento de vídeos (YouTube, TikTok e similares) : até 0,8% Os serviços de vídeo sob demanda e de TV pela internet poderão abater até 60% do valor devido mediante investimentos na aquisição de direitos ou no licenciamento de produções brasileiras independentes. A arrecadação será destinada ao Fundo Setorial do Audiovisual (FSA), que financia a produção e a distribuição de obras nacionais. A regulamentação inclui restrições às fabricantes de smart TVs que oferecem serviços próprios, proibindo que elas privilegiem as plataformas na interface. O descumprimento poderá resultar em multas de R$ 10 mil a R$ 50 milhões por infração, além da suspensão ou do cancelamento do credenciamento das plataformas junto à Ancine. Quais foram os vetos? Parte dos vetos presidenciais atinge justamente os mecanismos que permitiriam às plataformas escapar das exigências relacionadas ao conteúdo brasileiro. Entre os dispositivos vetados estão: Dispensa automática da cota para serviços com menos de 200 mil usuários cadastrados no Brasil Dispensa para plataformas com mais de 700 obras brasileiras elegíveis no catálogo Contabilização individual de episódios e capítulos de séries para o cumprimento da cota Possibilidade de cumprir a cota sem produções independentes para empresas sujeitas a alíquotas menores da Condecine Dedução de gastos com capacitação profissional no pagamento da contribuição A sanção desagradou à associação Strima, que representa Netflix, Prime Video, Disney+, HBO Max, Globoplay e Bandplay no Brasil. Em nota divulgada nesta quarta-feira (30/12), a entidade afirmou que “os vetos tornam inviáveis os catálogos” e mencionou uma possível redução na oferta de títulos inter",
+  "numeros": [
+   {
+    "valor": "10%",
+    "rotulo": "cota obrigatória de obras nacionais"
+   },
+   {
+    "valor": "R$ 10 mil a R$ 50 milhões",
+    "rotulo": "multas por descumprimento"
+   }
+  ],
+  "fonte": "Tecnoblog",
+  "categoria": "Leis e economia",
+  "publico": [
+   "Empresários",
+   "Prestadores de serviço",
+   "Indústria"
+  ],
+  "dor": "perda de clientes devido aos novos tributos e regulamentações",
+  "angulo": "A mudança na legislação demanda atenção dos empresários, que devem repensar sua presença digital e estratégias de marketing para se manterem competitivos.",
+  "gancho": "A *nova lei do streaming* pode afetar seu negócio!",
+  "ideias": [
+   "O que a nova lei do streaming muda para seu negócio?",
+   "3% do seu faturamento: como se preparar?",
+   "Streaming e conteúdo nacional: o que vem por aí?"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "calendario",
+  "potencial": 4,
+  "status": "nova",
+  "coletadoEm": "2026-12-31T18:40:23-03:00",
+  "url": "https://tecnoblog.net/noticias/lei-do-streaming-e-sancionada-com-novo-tributo-e-cota-de-10-para-obras-nacionais/",
+  "publicadoEm": "2026-12-31T02:54:38-03:00",
+  "data": "2026-12-31",
+  "id": "2026-12-31-vpr-11"
+ },
+ {
+  "segmento": "vpr",
+  "titulo": "E-commerce cresce enquanto varejo físico enfrenta queda no Natal",
+  "resumo": "O varejo físico recuou no Natal de 2026, enquanto o e-commerce teve um crescimento de 15,9%. Essa mudança traz impactos diretos nos negócios tradicionais.",
+  "fatos": [
+   "O varejo físico teve a primeira queda desde a pandemia no Natal de 2026.",
+   "O comércio eletrônico cresceu 15,9% no mesmo período, evidenciando a mudança de comportamento do consumidor.",
+   "A diferença de desempenho entre os canais atingiu 16,4 pontos percentuais, a maior desde 2021.",
+   "O faturamento do varejo cresceu apenas 2%, o menor crescimento desde 2023.",
+   "Turismo e transporte registraram o maior crescimento, com alta de 16,2%."
+  ],
+  "explicacao": [
+   "A desaceleração no varejo físico, após três anos de crescimento, indica uma mudança no comportamento do consumidor, que agora prefere as compras online.",
+   "O crescimento do e-commerce representa uma oportunidade para os empresários se adaptarem ao novo cenário, focando em estratégias digitais.",
+   "O varejo físico deve repensar suas estratégias de venda e presença online, já que a maioria dos consumidores está se voltando para os canais digitais."
+  ],
+  "materia": "ACIA ARAÇATUBA - Todos os Direitos Reservados Rights Reserved. O varejo físico brasileiro teve, no Natal de 2026, a primeira queda desde a pandemia, enquanto o comércio eletrônico cresceu 15,9% no mesmo período. Com os resultados, a diferença de desempenho entre os dois canais chegou a 16,4 pontos percentuais, a maior desde 2021. O levantamento também mostra comportamentos distintos entre setores, regiões e unidades da Federação. O Natal de 2026 registrou o menor crescimento do faturamento do varejo brasileiro desde 2023. Após altas de 3,4% em 2024 e de 2,6% em 2025, as vendas avançaram 2% neste ano. A desaceleração, portanto, aparece em sequência ao longo dos três últimos períodos natalinos. O resultado foi acompanhado por desempenhos distintos entre os macrossetores que compõem o ICVA. Enquanto alguns segmentos superaram a média nacional, outros ficaram abaixo dela, o que explica a taxa agregada mais modesta. O e-commerce cresceu 15,9% no Natal, ao passo que o comércio físico apresentou retração, algo que não ocorria nesta data desde a pandemia. A distância entre os canais, de 16,4 pontos percentuais, é a maior registrada desde 2021. O dado é relevante para comerciantes que atuam com loja física, pois indica que a expansão das vendas natalinas se concentrou fora do balcão. Os recortes regionais e estaduais do levantamento, vale ressaltar, consideram exclusivamente as vendas realizadas no varejo físico, o que permite observar com mais precisão o comportamento das lojas. Entre os setores, turismo e transporte registrou o maior crescimento no período, de 16,2%. Em seguida vieram drogarias e farmácias, com alta de 5,1%. Os dois segmentos apresentaram taxas de expansão superiores à média do varejo nacional, de 2%. O comércio de alimentos teve crescimento mais moderado. O Varejo Alimentício Especializado avançou 0,9%, enquanto supermercados e hipermercados registraram alta de 0,7%. Já o segmento de móveis, eletro e lojas de departamento cresceu 0,8%. Os três grupos, portanto, ficaram abaixo da média geral do varejo. A retração do comércio físico no Natal atingiu três das cinco regiões brasileiras. O Centro-Oeste apresentou a maior queda no faturamento, de 2,1%. O Nordeste vem na sequência, com recuo de 1,7%, e o Sul registrou retração de 1,2%. Norte e Sudeste foram as únicas regiões com crescimento nas vendas das lojas físicas, ambas com alta de 0,2%. Trata-se de uma expansão discreta, que não foi suficiente para evitar o resultado negativo do canal na comparação com os anos anteriores. Entre as unidades da Federação destacadas no levantamento, Santa Catarina registrou o melhor desempenho do comércio físico no Natal, com crescimento de 2,3%. Minas Gerais aparece em segundo lugar, com alta de 2%, seguida pelo Rio de Janeiro, com 1,5%. O Distrito Federal também apresentou resultado positivo, com avanço de 0,8%. Os números mostram que, mesmo em um cenário de retração do canal físico em âmbito nacional, houve estados com expansão das vendas nas lojas. Os dados do Natal de 2026 combinam três movimentos: desaceleração do faturamento total, avanço expressivo do comércio eletrônico e desempenho desigual entre setores e regiões. O varejo cresceu 2%, mas o ganho esteve concentrado em segmentos específicos, como turismo e transporte e drogarias e farmácias, além do canal digital. Para os lojistas, o quadro indica que o resultado natalino variou conforme o segmento de atuação e a localização do negócio. A diferença de 16,4 pontos percentuais entre os canais, a maior desde 2021, é um dos principais indicadores do levantamento sobre o período. A Associação Comercial e Industrial de Araçatuba (ACIA), fundada em 1929 e reconhecida de utilidade pública em 1949, é uma entidade civil sem fins lucrativos e de duração ilimitada. Com sede em Araçatuba/SP, tem como missão apoiar, unir, defender, educar e representar comerciantes, industriais, empresários, profissionais liberais, prestadores de serviços e demais setores empresariais da região.",
+  "numeros": [
+   {
+    "valor": "16,4",
+    "rotulo": "pontos percentuais de diferença entre canais"
+   },
+   {
+    "valor": "15,9%",
+    "rotulo": "crescimento do e-commerce"
+   },
+   {
+    "valor": "2%",
+    "rotulo": "crescimento do varejo no Natal de 2026"
+   },
+   {
+    "valor": "16,2%",
+    "rotulo": "crescimento no turismo e transporte"
+   }
+  ],
+  "fonte": "Acia Araçatuba",
+  "categoria": "Varejo",
+  "publico": [
+   "Comércio local",
+   "Profissionais liberais",
+   "Prestadores de serviço"
+  ],
+  "dor": "Varejo físico perdendo espaço para o digital",
+  "angulo": "Esses dados ressaltam a urgência em investir em marketing digital, gestão de redes e estratégias de e-commerce para não perder oportunidades de venda.",
+  "gancho": "O *futuro do varejo* é digital",
+  "ideias": [
+   "Como o e-commerce pode salvar seu negócio?",
+   "Varejo físico: hora de se adaptar!",
+   "Migre suas vendas para o digital hoje!"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "funil",
+  "potencial": 5,
+  "status": "nova",
+  "coletadoEm": "2026-12-31T18:40:23-03:00",
+  "url": "https://aciara.com.br/vendas-do-varejo-fisico-recuam-no-natal-commerce-cresce-15-9/",
+  "publicadoEm": "2026-12-31T15:00:49-03:00",
+  "data": "2026-12-31",
+  "id": "2026-12-31-vpr-10"
+ },
+ {
+  "segmento": "vpr",
+  "titulo": "Impacto da desoneração da gasolina no seu bolso",
+  "resumo": "A desoneração dos tributos sobre a gasolina foi prorrogada, mas com um desconto menor. Entenda como isso pode afetar seus custos operacionais e de vendas.",
+  "fatos": [
+   "O governo prorrogou a desoneração dos tributos federais sobre a gasolina até 31 de janeiro.",
+   "O valor do desconto foi reduzido de R$ 0,89 para R$ 0,79 por litro.",
+   "O impacto fiscal dessa mudança é estimado em R$ 1,78 bilhão.",
+   "As alíquotas de PIS/Cofins e da Cide-Combustíveis estão zeradas até 31 de dezembro de 2026.",
+   "A desoneração do etanol hidratado permanece sem alteração, mantendo o PIS/Cofins zerado.",
+   "A subvenção ao óleo diesel foi renovada por mais 30 dias a partir de 27 de dezembro."
+  ],
+  "explicacao": [
+   "A redução no desconto sobre a gasolina pode aumentar os preços para o consumidor final.",
+   "A decisão visa acomodar o mercado interno às variações externas, evitando pressão excessiva sobre os preços.",
+   "Empresas que dependem de transporte precisarão repensar seus custos e estratégias de precificação.",
+   "Com a concorrência acirrada, a gestão eficiente de custos e o marketing digital se tornam cruciais.",
+   "Essa situação evidencia a importância de um planejamento estratégico para se adaptar às condições de mercado."
+  ],
+  "materia": "O governo prorrogou até 31 de janeiro a desoneração dos tributos federais sobre a gasolina. De acordo com decreto publicado no Diário Oficial da União, o desconto teve redução de R$ 0,10 por litro. O abatimento, que antes era de R$ 0,89 por litro de gasolina A (combustível comercializado pelas refinarias e utilizado na composição da gasolina vendida nos postos), passa a ser agora de R$ 0,79 por litro. “É esperado que o impacto fiscal desta mudança seja de R$ 1,78 bi, ante os R$ 2 bilhões anteriores”, informou a pasta em nota. No comunicado, o ministério reforçou que as alíquotas de PIS/Cofins e da Cide-Combustíveis sobre a gasolina estão zeradas até 31 de dezembro em razão do Decreto nº 13.200, de 9 de dezembro de 2026. “O etanol hidratado também terá a desoneração prorrogada, sem mudança: o PIS/Cofins continua zerado. Gasolina e etanol são tratados juntos para manter a vantagem competitiva do etanol”, completou a pasta. Já a subvenção ao óleo diesel, de R$ 2,12 por litro, foi renovada por mais 30 dias a partir de 27 de dezembro pela Portaria nº 3.832, publicada no Diário Oficial da União em 24 de dezembro. Entenda Em decisões anteriores, o governo federal detalhou que “a prorrogação se justifica pela persistência de riscos de oferta e pela exposição do mercado brasileiro às oscilações externas”. “Embora o choque internacional de energia tenha perdido intensidade, o encerramento imediato da desoneração poderia pressionar os preços ao consumidor.” Com Agência Brasil Imagem: Tomaz Silva/Agência Brasil O post Governo prorroga desoneração da gasolina até 31 de janeiro, com novo valor apareceu primeiro em Mercado&Consumo .",
+  "numeros": [
+   {
+    "valor": "R$ 0,79",
+    "rotulo": "desconto por litro de gasolina"
+   },
+   {
+    "valor": "R$ 1,78 bi",
+    "rotulo": "impacto fiscal da mudança"
+   }
+  ],
+  "fonte": "Mercado & Consumo",
+  "categoria": "Leis e economia",
+  "publico": [
+   "Empresários",
+   "Comércio local",
+   "Prestadores de serviço",
+   "Indústria"
+  ],
+  "dor": "como preços altos impactam seus negócios e vendas",
+  "angulo": "Com um cenário de custos em mudança, entender a gestão de preços e a presença digital é essencial. Explore como os serviços da VPR Vision Prime podem ajudar você a se adaptar.",
+  "gancho": "*Desoneração da gasolina* e o impacto no seu negócio",
+  "ideias": [
+   "Como a desoneração da gasolina afeta seus custos?",
+   "A importância do marketing em tempos de crise",
+   "Prepare sua empresa para mudanças econômicas!"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "calendario",
+  "potencial": 5,
+  "status": "nova",
+  "coletadoEm": "2026-12-31T18:40:23-03:00",
+  "url": "https://mercadoeconsumo.com.br/31/12/2026/noticias/governo-prorroga-desoneracao-da-gasolina-ate-31-de-janeiro-com-novo-valor/",
+  "publicadoEm": "2026-12-31T13:48:57-03:00",
+  "data": "2026-12-31",
+  "id": "2026-12-31-vpr-09"
+ },
+ {
+  "segmento": "vpr",
   "titulo": "Como a publicidade enganosa pode impactar seu negócio?",
   "resumo": "Multas por publicidade enganosa afetam diretamente o mercado. Empresas como a TIM enfrentam penalidades, e isso mostra a importância de uma comunicação clara com os consumidores.",
   "fatos": [
@@ -437,6 +864,386 @@
   "publicadoEm": "2026-12-31T12:55:02-03:00",
   "data": "2026-12-31",
   "id": "2026-12-31-vpr-01"
+ },
+ {
+  "segmento": "trader",
+  "titulo": "Novo limite de R$ 110 mil para MEI em 2027",
+  "resumo": "O limite de faturamento do MEI será elevado para R$ 110 mil em 2027, beneficiando empreendedores excluídos. A mudança traz novas oportunidades, mas exige atenção às obrigações fiscais.",
+  "fatos": [
+   "O limite de faturamento do MEI passará de R$ 81 mil para R$ 110 mil em 2027.",
+   "Isso representa um aumento de 35,8% no teto de receita bruta.",
+   "A mudança é baseada na Lei Complementar nº 238/2026.",
+   "Empreendedores que superaram o limite anterior poderão retornar ao MEI, se atenderem aos requisitos.",
+   "O prazo para solicitar adesão termina em 29 de janeiro.",
+   "Ainda será necessário cumprir obrigações tributárias mensais, mesmo sem receita."
+  ],
+  "explicacao": [
+   "A ampliação do limite de faturamento visa facilitar a inclusão de empreendedores no regime MEI, permitindo que retornem ao mercado formal.",
+   "É importante que os microempreendedores estejam cientes das regras de transição e do processo de adesão.",
+   "Apesar do aumento do teto, a regularização das obrigações tributárias continua essencial para evitar complicações futuras."
+  ],
+  "materia": "Teto anual passará dos atuais R$ 81 mil para R$ 110 mil; mudança permitirá o retorno de empreendedores excluídos da categoria Microempreendedor Individual (MEI) | Patrícia Cruz/Sebrae O limite de faturamento anual do microempreendedor individual (MEI) será ampliado de R$ 81 mil para R$ 110 mil em 2027. A mudança representa um aumento de 35,8% no teto de receita bruta da categoria. A ampliação, prevista na Lei Complementar nº 238/2026, permitirá que empreendedores desenquadrados por exceder o limite anterior retornem ao regime tributário simplificado, desde que atendam aos demais requisitos legais. O prazo para solicitar a adesão termina em 29 de janeiro. Com a mudança no limite de faturamento, os microempreendedores devem ficar atentos às regras de transição: O pedido deve ser realizado pelo Portal do Simples Nacional. Mesmo com a ampliação do teto de faturamento, os microempreendedores individuais devem continuar cumprindo suas obrigações tributárias. Entre elas estão o pagamento mensal do Documento de Arrecadação do Simples Nacional (DAS), obrigatório mesmo nos meses sem receita, e o envio da declaração anual de faturamento. Aéreas dos EUA pedem a Trump para descartar tarifa a aviões do Brasil Regularização fundiária na Amazônia: um prêmio a quem devasta? Lula reduz desoneração da gasolina a partir de 1º de janeiro Lula deve ligar para Díaz-Canel após ataque dos EUA a Cuba Brasil disponibiliza ajuda humanitária a Cuba, mas teme reação dos EUA As principais notícias do SBT News no seu WhatsApp Novo balanço da Defesa Civil aponta danos em 177 municípios gaúchos; mais de 317 mil imóveis estavam sem energia elétrica na tarde desta quinta (31) Preso em Benfica, Elialdo Paes da Silva pode responder por homicídio doloso ou omissão de socorro após naufrágio que deixou quatro mortos no RJ Ex-dono do Banco Master estava internado desde segunda-feira (28); exames apontaram aumento dos gânglios abdominais Pequim ameaça intervir militarmente para retomar o controle sobre a ilha, que teme perder o apoio bélico dos Estados Unidos Medida pode ser prorrogada sem prazo definido e também veta caminhões e ônibus da China até 2032; Pequim critica a decisão Português ocupou o cargo por dois mandatos e enfrentou crises humanitárias como a pandemia de covid-19 e a guerra entre Rússia e Ucrânia Ator morreu em 12 de dezembro, em Connecticut, nos Estados Unidos; causa da morte não foi divulgada Abbas Araqchi afirma que o país está “mais pronto do que em qualquer momento anterior”; presidente dos EUA discutiu opções militares com assessores Em vídeo nas redes sociais, petista disse que retirou o tumor em cirurgia de emergência e concluiu quatro sessões de quimioterapia em dezembro Oito das 60 dezenas disponíveis para apostas nunca saíram no concurso especial, criado em 2009; prêmio deste ano é estimado em R$ 1 bilhão",
+  "numeros": [
+   {
+    "valor": "35,8%",
+    "rotulo": "aumento no limite de faturamento"
+   },
+   {
+    "valor": "R$ 110 mil",
+    "rotulo": "novo limite de faturamento em 2027"
+   },
+   {
+    "valor": "29 de janeiro",
+    "rotulo": "prazo para solicitação de adesão"
+   }
+  ],
+  "fonte": "SBT News",
+  "categoria": "Negócios",
+  "publico": [
+   "Autônomos",
+   "Empresários",
+   "Profissionais liberais"
+  ],
+  "dor": "temor de ficar fora do mercado formal",
+  "angulo": "Com as novas regras do MEI, empreendedores podem se reintegrar ao mercado, aprendendo a lidar com finanças e aumentando sua renda sem depender apenas de salário.",
+  "gancho": "Aproveite o *novo limite do MEI*!",
+  "ideias": [
+   "Como o novo limite do MEI pode ajudar você?",
+   "Descubra os benefícios da nova lei para empreendedores!",
+   "MEI em 2027: tudo o que você precisa saber!"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels"
+  ],
+  "cena": "calendario",
+  "potencial": 3,
+  "status": "nova",
+  "coletadoEm": "2026-12-31T18:40:23-03:00",
+  "url": "https://sbtnews.sbt.com.br/noticia/economia/mei-tera-novo-limite-de-faturamento-de-r-110-mil-em-2027",
+  "publicadoEm": "2026-12-31T15:20:03-03:00",
+  "data": "2026-12-31",
+  "id": "2026-12-31-trader-13"
+ },
+ {
+  "segmento": "trader",
+  "titulo": "Mudanças nas regras do INSS: prepare-se para 2027",
+  "resumo": "As novas exigências para aposentadoria do INSS começam em 2027, afetando muitos trabalhadores brasileiros. É hora de se preparar para essas mudanças e repensar a renda.",
+  "fatos": [
+   "A partir de 1º de janeiro de 2027, aumentam a idade mínima e a pontuação para aposentadoria do INSS.",
+   "As novas exigências são 94 pontos e 30 anos de contribuição para mulheres, e 104 pontos e 35 anos para homens.",
+   "Em 2028, as exigências chegarão a 105 pontos para homens e, em 2033, 100 pontos para mulheres.",
+   "A idade mínima para homens na regra de idade mínima atingirá seu limite em 2027, enquanto para mulheres continuará aumentando até 62 anos em 2031.",
+   "A reforma foi aprovada em 2019 e continua a afetar aposentadorias com exigências mais rigorosas para quem tem trajetória marcada pela informalidade."
+  ],
+  "explicacao": [
+   "Essas mudanças são resultado da aplicação do calendário da reforma previdenciária de 2019, que estabeleceu exigências mais rígidas para a aposentadoria.",
+   "Trabalhadores informais e aqueles que enfrentaram desemprego serão os mais penalizados pelas novas regras.",
+   "É essencial que os trabalhadores revisem seus registros de contribuição para garantir que não percam o direito à aposentadoria."
+  ],
+  "materia": "Reforma da Previdência de Jair Bolsonaro amplia novamente as exigências para os trabalhadores brasileiros Os trabalhadores brasileiros enfrentarão novas exigências para se aposentar pelo Instituto Nacional do Seguro Social (INSS) a partir desta sexta-feira (1º). Com a chegada de 2027, aumentam a idade mínima e a pontuação necessárias em duas das regras de transição da Previdência Social. As mudanças são consequência da reforma previdenciária aprovada durante o governo Jair Bolsonaro (PL), em 2019, que deu continuidade à agenda de ajuste fiscal e restrição de direitos previdenciários iniciada pelo governo Michel Temer (MDB), em 2016. Sob a justificativa de equilibrar as contas públicas, a reforma estabeleceu exigências progressivamente mais rigorosas para a aposentadoria, penalizando sobretudo trabalhadores com trajetórias profissionais marcadas pela informalidade e por períodos de desemprego. Na regra de transição por pontos, que considera a soma da idade do trabalhador com seu tempo de contribuição à Previdência Social, as exigências passam a ser: Mulheres: 94 pontos e, no mínimo, 30 anos de contribuição; Homens: 104 pontos e, no mínimo, 35 anos de contribuição. Uma mulher de 59 anos com 35 anos de contribuição, por exemplo, poderá solicitar a aposentadoria por essa modalidade. Já um homem de 64 anos precisará ter contribuído durante 40 anos para alcançar a pontuação necessária. As exigências continuarão aumentando até atingir 105 pontos para os homens, em 2028, e 100 pontos para as mulheres, em 2033. Outra modalidade afetada pela reforma é a aposentadoria pela regra de idade mínima progressiva. Para os homens, a idade mínima dessa modalidade atinge seu limite em 2027. Para as mulheres, a exigência continuará aumentando até alcançar 62 anos, em 2031. As demais regras de transição, como as modalidades de pedágio de 50% e de 100%, não sofrerão alterações com a virada do ano. Na modalidade de pedágio de 100%, o trabalhador deve cumprir um período adicional equivalente ao tempo de contribuição que faltava para se aposentar quando a reforma entrou em vigor, além de respeitar a idade mínima de 57 anos para mulheres e de 60 anos para homens. Os trabalhadores que cumpriram todos os requisitos para a aposentadoria até 31 de dezembro de 2026 terão seu direito adquirido preservado, mesmo que solicitem o benefício posteriormente. Os segurados podem consultar sua situação previdenciária por meio da ferramenta de simulação disponível no aplicativo ou no site Meu INSS . É importante verificar se todos os períodos de trabalho e contribuição estão devidamente registrados no Cadastro Nacional de Informações Sociais (CNIS). Vínculos empregatícios ausentes, contribuições não contabilizadas e períodos de atividade especial não reconhecidos podem comprometer o resultado da simulação. As mudanças de 2027 não decorrem de uma nova reforma previdenciária, mas da aplicação automática do calendário estabelecido em 2019, cujas consequências continuarão sendo sentidas pelos trabalhadores brasileiros nos próximos anos. Fórum tem 25 anos, é o veículo mais antigo da mídia progressista. Sempre do mesmo lado. Nos momentos mais difíceis você e o campo popular sempre puderam contar com a Fórum. Agora precisamos de você. Neste período eleitoral as publicidades diminuem e os custos aumentam. Inclusive com processos judiciais. Se você doar ou assinar a Fórum você nos ajuda a passar esse momento turbulento e lutar pela democracia nesta hora decisiva de nossa história. Contamos muito com você. Pode contar com a gente! Deixe um comentário para nossos editores.",
+  "numeros": [
+   {
+    "valor": "94 e 104",
+    "rotulo": "pontos exigidos para aposentadoria"
+   },
+   {
+    "valor": "30 e 35",
+    "rotulo": "anos de contribuição mínimos"
+   }
+  ],
+  "fonte": "Revista Fórum",
+  "categoria": "Previdência",
+  "publico": [
+   "Aposentados",
+   "Autônomos",
+   "CLT"
+  ],
+  "dor": "não conseguir se aposentar no futuro",
+  "angulo": "Com as novas regras, depender apenas de um emprego fica arriscado; aprender sobre o mercado financeiro pode oferecer alternativas para garantir sua renda.",
+  "gancho": "*Prepare-se* para as novas regras do INSS!",
+  "ideias": [
+   "Entenda as novas regras do INSS",
+   "Como se planejar para aposentadoria em 2027",
+   "Mercado financeiro: a saída para garantir sua renda"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Stories"
+  ],
+  "cena": "calendario",
+  "potencial": 3,
+  "status": "nova",
+  "coletadoEm": "2026-12-31T18:40:23-03:00",
+  "url": "https://revistaforum.com.br/economia/novas-regras-do-inss/",
+  "publicadoEm": "2026-12-31T15:21:07-03:00",
+  "data": "2026-12-31",
+  "id": "2026-12-31-trader-12"
+ },
+ {
+  "segmento": "trader",
+  "titulo": "Aumentos de salário não garantem poder de compra hoje",
+  "resumo": "Embora o rendimento médio tenha crescido, o aumento do custo de vida limita a melhora no orçamento das famílias brasileiras, comprometendo o poder de compra real.",
+  "fatos": [
+   "O rendimento médio do trabalho subiu 2,8% em 2026, alcançando R$ 3.843 por mês.",
+   "Isso representa um ganho real de R$ 104 mensais para os trabalhadores.",
+   "Enquanto isso, a cesta básica em Curitiba aumentou de R$ 745,60 para R$ 921,49 (23,59%).",
+   "A parcela do salário mínimo necessária para adquirir alimentos subiu de 53,10% para 61,46%.",
+   "O endividamento das famílias atingiu 50,1% da renda, com 28,9% comprometido com dívidas."
+  ],
+  "explicacao": [
+   "O aumento no rendimento médio não é suficiente para acompanhar a alta dos preços dos alimentos e moradia.",
+   "Em Curitiba, a cesta básica subiu mais que o aumento do salário mínimo, consumindo todo o reajuste.",
+   "Familiares com dívidas enfrentam dificuldades adicionais, reduzindo a capacidade de consumir.",
+   "Por mais que as taxas de desemprego estejam baixas, a pressão do custo de vida pesa no bolso."
+  ],
+  "materia": "Rendimento médio do trabalho cresceu 2,8% em termos reais em 2026, mas encarecimento dos alimentos, dos novos aluguéis e do crédito limitou a melhora do orçamento doméstico O brasileiro chega ao fim de 2026 ganhando mais, mas não necessariamente com mais dinheiro sobrando no fim do mês. Embora o rendimento médio dos trabalhadores tenha alcançado o maior patamar da série histórica do Instituto Brasileiro de Geografia e Estatística (IBGE), o encarecimento de despesas essenciais e o peso das dívidas limitaram os efeitos da melhora do mercado de trabalho sobre o orçamento doméstico. Levantamento da Gazeta do Paraná, com base em dados do IBGE, do Banco Central, do Instituto de Pesquisa Econômica Aplicada (Ipea) e da Companhia Nacional de Abastecimento (Conab), mostra que o aumento do poder aquisitivo ocorreu de maneira desigual, dependendo da renda, do local de residência, do perfil de consumo e do nível de endividamento das famílias. A análise é um desdobramento do balanço macroeconômico já publicado pela Gazeta , que mostrou um país com desemprego em mínima histórica, renda recorde, endividamento crescente e perspectivas de desaceleração econômica. O rendimento médio mensal real do trabalho passou de R$ 3.739 no trimestre encerrado em novembro de 2025 para R$ 3.843 no mesmo período de 2026, considerando valores corrigidos pela inflação. Na prática, houve um ganho médio de R$ 104 mensais em poder aquisitivo, equivalente a um crescimento real de 2,8%. A massa mensal de rendimentos do trabalho também avançou, chegando a R$ 394 bilhões, um acréscimo real de R$ 13,5 bilhões em relação ao mesmo período do ano anterior. A melhora, entretanto, não foi generalizada. Entre os setores que apresentaram crescimento estatisticamente significativo dos rendimentos estão o comércio (6,7%), a indústria (4,6%) e os serviços domésticos (3,9%). O salário mínimo nacional, por sua vez, passou de R$ 1.518 para R$ 1.621, um aumento nominal de R$ 103, ou 6,79%. Descontada a inflação de 4,89% medida pelo Índice Nacional de Preços ao Consumidor (INPC) nos 12 meses encerrados em novembro, o ganho real no período foi de aproximadamente 1,8%. Cesta básica consumiu todo o reajuste do salário mínimo A alimentação foi um dos principais obstáculos à transformação do aumento da renda em melhoria das condições de vida. Pesquisa realizada pela Conab em parceria com o Departamento Intersindical de Estatística e Estudos Socioeconômicos (DIEESE) mostra que a cesta básica ficou mais cara nas 27 capitais brasileiras entre novembro de 2025 e novembro de 2026. Os aumentos variaram de 17,99%, em Boa Vista, a 31,15%, em Fortaleza. Em todas as capitais, a alta superou o reajuste do salário mínimo. Em São Paulo, a cesta mais cara do país chegou a R$ 1.018,49. Em Curitiba, o custo passou de aproximadamente R$ 745,60 para R$ 921,49, uma elevação de 23,59%. Enquanto o salário mínimo aumentou R$ 103, a cesta básica curitibana encareceu cerca de R$ 176, consumindo todo o reajuste salarial e mais R$ 73 do orçamento. A parcela do salário mínimo líquido necessária para adquirir os alimentos passou de 53,10% para 61,46%. O trabalhador curitibano remunerado pelo piso nacional também passou a precisar de 125 horas e quatro minutos de trabalho para comprar uma cesta básica, ante 108 horas e quatro minutos em novembro de 2025. São 17 horas a mais de trabalho para adquirir a mesma quantidade de alimentos. Considerando especificamente a cesta básica, o poder de compra do salário mínimo caiu 13,6% na capital paranaense. A diferença entre os ganhos salariais e o custo da cesta básica ajuda a explicar por que a percepção das famílias sobre a economia nem sempre acompanha os indicadores nacionais. Embora a inflação oficial acumulada em 12 meses até novembro tenha sido de 4,82%, o grupo alimentação e bebidas registrou aumento de 7,54%. Diante dessa alta, o poder de compra do salário mínimo em relação ao conjunto de alimentos e bebidas pesquisados pelo IPCA caiu aproximadamente 0,7%. Levantamento d",
+  "numeros": [
+   {
+    "valor": "2,8%",
+    "rotulo": "crescimento real do rendimento médio"
+   },
+   {
+    "valor": "61,46%",
+    "rotulo": "salário mínimo para compra de alimentos"
+   },
+   {
+    "valor": "50,1%",
+    "rotulo": "endividamento das famílias"
+   }
+  ],
+  "fonte": "Gazeta do Paraná",
+  "categoria": "Custo de vida",
+  "publico": [
+   "CLT",
+   "Profissionais liberais",
+   "Autônomos",
+   "Aposentados"
+  ],
+  "dor": "salário não cobre as despesas essenciais do mês",
+  "angulo": "Entender o mercado financeiro pode ajudar a lidar com os altos custos de vida e gerar novas fontes de renda.",
+  "gancho": "*Aumento salarial* não garante *poder de compra*",
+  "ideias": [
+   "A armadilha do salário em alta",
+   "Salário maior, mas cadê o dinheiro?",
+   "Como escapar do custo de vida elevado?"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels"
+  ],
+  "cena": "funil",
+  "potencial": 3,
+  "status": "nova",
+  "coletadoEm": "2026-12-31T18:40:23-03:00",
+  "url": "https://gazetadoparana.com.br/publico/brasileiro-ganhou-r-104-a-mais-por-mes-acima-da-inflacao-mas-poder-de-compra-esbarra-no-custo-de",
+  "publicadoEm": "2026-12-31T18:30:00-03:00",
+  "data": "2026-12-31",
+  "id": "2026-12-31-trader-11"
+ },
+ {
+  "segmento": "trader",
+  "titulo": "Combustíveis: Desoneração e impactos financeiros",
+  "resumo": "A prorrogação da desoneração da gasolina terá um desconto menor, afetando o bolso do consumidor. A medida visa aliviar o custo de vida em meio à volatilidade dos preços internacionais.",
+  "fatos": [
+   "O governo prorrogou a desoneração dos tributos sobre a gasolina até 31 de janeiro de 2027.",
+   "O desconto na gasolina cai de R$ 0,89 para R$ 0,79 por litro a partir de 1º de janeiro.",
+   "Impacto financeiro da desoneração da gasolina é estimado em R$ 1,78 bilhão.",
+   "A Cide-Combustíveis permanece zerada, mantendo a competitividade do etanol.",
+   "A desoneração do diesel, já prorrogada, é de R$ 2,12 por litro.",
+   "A expectativa é que os preços, especialmente do diesel, permaneçam altos em 2027.",
+   "Políticas de contenção de preços de combustíveis têm gerado um impacto de aproximadamente R$ 75 bilhões nas contas."
+  ],
+  "explicacao": [
+   "A prorrogação da desoneração foi motivada pela necessidade de reduzir impactos nos preços em um cenário de instabilidade internacional.",
+   "Com a redução do desconto, os custos de abastecimento podem aumentar, gerando pressão inflacionária.",
+   "Para consumidores e empresários, isso representa um novo desafio em um contexto já complicado de aumento do custo de vida."
+  ],
+  "materia": "Gostaria de receber as principais notÃ­cias do Brasil e do mundo? Gostaria de receber as principais notÃ­cias do Brasil e do mundo? Acesse seus artigos salvos em Minha Folha , sua Ã¡rea personalizada Acesse os artigos do assunto seguido na Minha Folha , sua Ã¡rea personalizada Gostaria de receber as principais notÃ­cias do Brasil e do mundo? VocÃª tem 7 acessos por dia para dar de presente. Qualquer pessoa que nÃ£o Ã© assinante poderÃ¡ ler. Assinantes podem liberar 7 acessos por dia para conteÃºdos da Folha. O governo federal prorrogou atÃ© 31 de janeiro de 2027 a desoneraÃ§Ã£o dos tributos federais sobre a gasolina , mas reduziu o benefÃ­cio. O desconto cai de R$ 0,89 para R$ 0,79 por litro a partir desta sexta-feira (1Âº). A informaÃ§Ã£o foi divulgada nesta quinta-feira (31) pelo MinistÃ©rio da Fazenda. A diferenÃ§a se deve Ã volta parcial do PIS/Cofins, zerado atÃ© 31 de dezembro. A Cide-CombustÃ­veis continua zerada. Segundo a pasta, a extensÃ£o por mais um mÃªs terÃ¡ impacto de R$ 1,78 bilhÃ£o, ante R$ 2 bilhÃµes anteriormente. O etanol hidratado tambÃ©m teve a desoneraÃ§Ã£o prorrogada, sem mudanÃ§a: o PIS/Cofins continua zerado. A gasolina e o etanol sÃ£o tratados juntos para manter a vantagem competitiva do etanol, de acordo com a Fazenda. A subvenÃ§Ã£o ao Ã³leo diesel, de R$ 2,12 por litro , jÃ¡ tinha sido renovada por mais 30 dias a partir de 27 de dezembro, conforme destacou a nota oficial da Fazenda. O valor vale para o Ã³leo diesel A de uso rodoviÃ¡rio e Ã© pago a produtores e importadores. A portaria do diesel foi assinada pelo secretÃ¡rio-executivo da Fazenda, RogÃ©rio Ceron. A Fazenda nÃ£o divulgou o custo da prorrogaÃ§Ã£o do diesel em janeiro, preferindo informar apenas o impacto fiscal da desoneraÃ§Ã£o da gasolina e etanol. Procurada, a assessoria do ministro da Fazenda, Dario Durigan, sugeriu Ã reportagem da Folha procurar o MinistÃ©rio do Planejamento e OrÃ§amento para obter as informaÃ§Ãµes. A pasta ainda nÃ£o respondeu. O governo justificou a prorrogaÃ§Ã£o do diesel pela volatilidade dos preÃ§os internacionais de petrÃ³leo e combustÃ­veis. A intenÃ§Ã£o Ã© reduzir os impactos das oscilaÃ§Ãµes do mercado externo sobre os custos de abastecimento no paÃ­s. O desmame dos subsÃ­dios federais aos combustÃ­veis concedidos em 2026, que tÃªm elevado custo financeiro para o OrÃ§amento, Ã© uma das principais preocupaÃ§Ãµes da nova equipe econÃ´mica a ser comandada pelo futuro ministro da Fazenda, Luiz Carlos Trabuco, de acordo com relatos obtidos pela Folha. O tema figura na lista de riscos fiscais para o inÃ­cio do governo Lula 4 que foi discutida com a equipe de transiÃ§Ã£o na Fazenda. O mercado espera que os preÃ§os, principalmente do diesel, permaneÃ§am altos ao longo de 2027. Abrir mÃ£o dos benefÃ­cios pode resultar em aumento de preÃ§os nas bombas, com impacto na inflaÃ§Ã£o. Dentro do governo, o objetivo Ã© reduzir os benefÃ­cios, mas isso tambÃ©m depende da evoluÃ§Ã£o dos preÃ§os de petrÃ³leo, para tentar evitar impactos bruscos sobre os preÃ§os na bomba e o repasse desse custo (sobretudo do diesel) para os demais produtos. No final de novembro, o ministro do Planejamento e OrÃ§amento, Bruno Moretti, defendeu a concessÃ£o do subsÃ­dio. \"Se nÃ£o tivÃ©ssemos feito essa polÃ­tica, a gente teria superÃ¡vit primÃ¡rio nesse exercÃ­cio, mas terÃ­amos superÃ¡vit Ã s custas de um processo de instabilidade de preÃ§os que eventualmente pioraria nosso resultado nominal [por causa do aumento da taxa de juros] e sacrificando o bem-estar da populaÃ§Ã£o\", afirmou Moretti. \"Consideramos importante converter essas receitas extraordinÃ¡rias nessa polÃ­tica bem-sucedida.\" Na ocasiÃ£o, ele calculou o custo da renovaÃ§Ã£o do benefÃ­cio do diesel entre R$ 8,5 bilhÃµes e R$ 10, 5 bilhÃµes para o mÃªs de dezembro. \"O custo era estimado em R$ 10,5 bilhÃµes [por mÃªs], mas a gente tem verificado na execuÃ§Ã£o que esses valores giram um pouco abaixo. Na prÃ¡tica, temos visto algo na faixa entre R$ 8 bilhÃµes e R$ 10,5 bilhÃµes\", afirmou. ",
+  "numeros": [
+   {
+    "valor": "R$ 1,78 bi",
+    "rotulo": "custo fiscal da desoneração da gasolina"
+   },
+   {
+    "valor": "R$ 75 bi",
+    "rotulo": "impacto total das políticas de contenção de preços"
+   },
+   {
+    "valor": "R$ 0,79",
+    "rotulo": "desconto por litro da gasolina"
+   }
+  ],
+  "fonte": "Folha Mercado",
+  "categoria": "Custo de vida",
+  "publico": [
+   "CLT",
+   "Profissionais liberais",
+   "Autônomos",
+   "Aposentados"
+  ],
+  "dor": "aumentos nos custos de vida e transporte",
+  "angulo": "Conhecer o mercado financeiro é fundamental para diversificar a renda diante de aumentos de custos como os dos combustíveis.",
+  "gancho": "*Combustíveis mais caros?* Conheça como se proteger",
+  "ideias": [
+   "Como a desoneração dos combustíveis impacta seu bolso",
+   "Os riscos financeiros da alta nos preços dos combustíveis",
+   "Estratégias para lidar com o aumento do custo de vida"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "funil",
+  "potencial": 4,
+  "status": "nova",
+  "coletadoEm": "2026-12-31T18:40:23-03:00",
+  "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/governo-prorroga-desoneracao-da-gasolina-ate-31-de-janeiro-com-custo-de-r-18-bi.shtml",
+  "publicadoEm": "2026-12-31T09:03:00-03:00",
+  "data": "2026-12-31",
+  "id": "2026-12-31-trader-10"
+ },
+ {
+  "segmento": "trader",
+  "titulo": "ICMS-ST em SP: o que muda a partir de 2027?",
+  "resumo": "São Paulo reduzirá a lista de produtos do ICMS-ST a partir de abril de 2027, impactando diretamente a rotina fiscal das empresas. Entenda como isso pode afetar seus negócios.",
+  "fatos": [
+   "A nova redução vai ocorrer em abril de 2027.",
+   "O governo de São Paulo anunciou a mudança recentemente.",
+   "Contadores precisam estar atentos para o fechamento deste ano.",
+   "A medida pode impactar a apuração e controle de estoques.",
+   "Empresas paulistas precisarão se adaptar à nova rotina fiscal."
+  ],
+  "explicacao": [
+   "A decisão do governo paulista visa simplificar o regime do ICMS-ST, reduzindo a quantidade de produtos incluídos.",
+   "Com isso, as empresas precisarão reavaliar seus processos de controle e apuração fiscal.",
+   "Essa mudança exigirá adaptações e planejamento, especialmente para os contadores e empresários do estado."
+  ],
+  "materia": "Foto: andreypopov / Magnific (Freepik) O governo de São Paulo anunciou uma nova e expressiva redução na lista do ICMS - ST para abril de 2027, exigindo atenção imediata dos contadores no fechamento deste ano. Neste episódio do Analisando Tributos, Jô Nascimento explica os impactos dessa medida na apuração, no controle de estoques e na rotina fiscal das empresas paulistas. Dê o play para descobrir o que muda e como preparar seus clientes antes da virada do calendário! O governo de São Paulo anunciou uma nova e expressiva redução na lista do ICMS - ST para abril de 2027, exigindo atenção imediata dos contadores no fechamento deste ano. Neste episódio do Analisando Tributos, Jô Nascimento explica os impactos dessa medida na apuração, no controle de estoques e na rotina fiscal das empresas paulistas. Dê o play para descobrir o que muda e como preparar seus clientes antes da virada do calendário! Siga o Contábeis no WhatsApp e não perca nenhuma notícia Trabalhou por quase 20 anos em escritório contábil Fundadora do blog Siga o Fisco Consultora tributária, Palestrante, Influenciadora Digital, instrutora de cursos de ICMS, ICMS-ST, ISS, IPI, PIS/Cofins e Simples Nacional (tributos indiretos) www.sigaofisco.com.br https://www.instagram.com/siga_o_fisco/ [/url][url=https://www.facebook.com/SigaoFisco]https://www.facebook.com/SigaoFisco O Portal Contábeis se isenta de quaisquer responsabilidades civis sobre eventuais discussões dos usuários ou visitantes deste site, nos termos da lei no 5.250/67 e artigos 927 e 931 ambos do novo código civil brasileiro. 1999 - 2026 Contábeis ® - Todos os direitos reservados. Política de privacidade · Preferências de cookies O Portal Contábeis utiliza cookies essenciais e analíticos com base no legítimo interesse (LGPD Art. 7º, IX) para medir audiência, recomendar conteúdo e personalizar sua experiência. Publicidade personalizada depende do seu aceite. Detalhes em nossa Política de Privacidade . Ajuste suas preferências de cookies quando quiser. Usamos cookies essenciais e analíticos com base no legítimo interesse . Publicidade personalizada só com seu aceite. Saiba mais ou ajuste suas preferências . Usamos cookies para melhorar sua experiência, medir audiência e personalizar publicidade. Você pode aceitar todos, recusar opcionais ou personalizar . Política de Privacidade · Política de Cookies . Escolha como podemos usar cookies opcionais para audiência e publicidade. Consulte a Política de Privacidade . Controle como o Portal Contabeis usa cookies. Voce pode mudar essa escolha a qualquer momento pelo link \"Preferencias de cookies\" no rodape.",
+  "numeros": [
+   {
+    "valor": "2027",
+    "rotulo": "ano da mudança"
+   }
+  ],
+  "fonte": "Contábeis",
+  "categoria": "Impostos",
+  "publico": [
+   "Empresários",
+   "CLT",
+   "Autônomos"
+  ],
+  "dor": "Aumento da complexidade fiscal e riscos de não conformidade.",
+  "angulo": "Entender o ICMS-ST é crucial para evitar surpresas financeiras e garantir uma boa gestão tributária em seu negócio.",
+  "gancho": "Mudanças no *ICMS-ST*: prepare seu calendário!",
+  "ideias": [
+   "O que muda com o ICMS-ST em SP?",
+   "Como se adaptar ao novo ICMS-ST?",
+   "Prepare-se para as mudanças tributárias em 2027!"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels"
+  ],
+  "cena": "calendario",
+  "potencial": 4,
+  "status": "nova",
+  "coletadoEm": "2026-12-31T18:40:23-03:00",
+  "url": "https://www.contabeis.com.br/noticias/81319/icms-st-sp-retira-produtos-do-regime-a-partir-de-abril-de-2027/",
+  "publicadoEm": "2026-12-31T10:30:13-03:00",
+  "data": "2026-12-31",
+  "id": "2026-12-31-trader-09"
+ },
+ {
+  "segmento": "trader",
+  "titulo": "Fim da escala 6x1 e ajuste fiscal impactam empregos",
+  "resumo": "Em 2026, o término da escala 6x1 e o ajuste fiscal foram temas relevantes. Essas mudanças afetam diretamente as condições de trabalho e a economia do país.",
+  "fatos": [
+   "O fim da escala 6x1 trouxe mudanças significativas para os trabalhadores.",
+   "O ajuste fiscal implementado teve implicações diretas no mercado de trabalho.",
+   "Essas questões se tornaram destaque nas discussões sobre emprego e renda ao longo do ano."
+  ],
+  "explicacao": [
+   "O término da escala 6x1 indica uma transformação nas jornadas de trabalho, impactando a rotina de muitos profissionais.",
+   "As mudanças no ajuste fiscal visam equilibrar as finanças do governo e influenciam diretamente os setores econômico e de empregos.",
+   "Essas alterações podem tornar o mercado de trabalho mais volátil, criando a necessidade de diversificação de renda."
+  ],
+  "materia": "",
+  "numeros": [],
+  "fonte": "GYN Noticias",
+  "categoria": "Emprego e renda",
+  "publico": [
+   "CLT",
+   "Autônomos",
+   "Profissionais liberais"
+  ],
+  "dor": "aumento da insegurança e instabilidade no emprego",
+  "angulo": "Com as mudanças, depender apenas de um salário fixo se torna arriscado; aprender sobre investimentos pode trazer uma nova fonte de renda.",
+  "gancho": "O *fim da escala 6x1* e suas consequências",
+  "ideias": [
+   "A nova era do trabalho sem escala",
+   "Mudanças que afetam sua renda",
+   "Como se adaptar ao mercado em transformação"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "calendario",
+  "potencial": 5,
+  "status": "nova",
+  "coletadoEm": "2026-12-31T18:40:23-03:00",
+  "url": "https://www.gynnoticias.com.br/video/235",
+  "publicadoEm": "2026-12-31T16:24:49-03:00",
+  "data": "2026-12-31",
+  "id": "2026-12-31-trader-08"
+ },
+ {
+  "segmento": "trader",
+  "titulo": "O que o fim da escala 6x1 significa para você",
+  "resumo": "O fim da escala 6x1 avança no Congresso, impactando diretamente a rotina de trabalho. Essa mudança pode trazer novas perspectivas sobre dependência do salário fixo.",
+  "fatos": [
+   "A resistência à mudança e a pressão popular foram fatores importantes no avanço da proposta.",
+   "O fim da escala pode oferecer mais flexibilidade para os trabalhadores.",
+   "Mudanças no modelo atual desafiam a forma como profissionais se relacionam com seus empregos."
+  ],
+  "explicacao": [
+   "A proposta de fim da escala 6x1 avança após pressão popular no Congresso, visando proporcionar mais liberdade aos trabalhadores.",
+   "Com isso, profissionais podem ter oportunidades de diversificação de renda, não ficando presos a um único salário.",
+   "Essa mudança reflete uma tendência de busca por maior autonomia no mercado de trabalho."
+  ],
+  "materia": "",
+  "numeros": [],
+  "fonte": "GYN Noticias",
+  "categoria": "Emprego e renda",
+  "publico": [
+   "CLT",
+   "Profissionais liberais",
+   "Autônomos"
+  ],
+  "dor": "perder a segurança de um salário fixo",
+  "angulo": "O fim da escala 6x1 abre espaço para que você busque outras fontes de renda, sem ficar preso a um único emprego.",
+  "gancho": "Como o *fim da 6x1* pode mudar sua vida",
+  "ideias": [
+   "Fim da 6x1: O que isso significa?",
+   "Como a nova mudança pode afetar seu trabalho?",
+   "Explore novas oportunidades com o fim da 6x1"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "calendario",
+  "potencial": 5,
+  "status": "nova",
+  "coletadoEm": "2026-12-31T18:40:23-03:00",
+  "url": "https://www.gynnoticias.com.br/politica/pressao-popular-resistencia-e-reviravoltas-como-o-fim-da-6x1-avancou-no-congresso/6902",
+  "publicadoEm": "2026-12-31T18:14:00-03:00",
+  "data": "2026-12-31",
+  "id": "2026-12-31-trader-07"
  },
  {
   "segmento": "trader",
