@@ -1,6 +1,477 @@
 [
  {
   "segmento": "vpr",
+  "titulo": "A importância do marketing na era da inteligência artificial",
+  "resumo": "O marketing enfrenta uma crise de credibilidade, mas continua essencial. A IA influencia as decisões de compra, tornando fundamental a estratégia de marketing ético e verificável.",
+  "fatos": [
+   "A Capgemini destaca o 'agentic commerce' como tendência em 2027.",
+   "Agentes de IA agora podem ser clientes e vendedores.",
+   "A credibilidade das marcas é reduzida por práticas enganosas.",
+   "Em testes, um selo de endosse aumentou a escolha para 72,7%.",
+   "Marcas pequenas têm chance de competir se forem claras e bem avaliadas.",
+   "Na Cyber Week de 2026, a IA influenciou 77,5 bilhões de dólares em vendas online."
+  ],
+  "explicacao": [
+   "A desconfiança em marketing vem da confusão entre marketing e publicidade, onde práticas enganosas minam a credibilidade.",
+   "A IA agora avalia marcas com base em dados claros e verificáveis, não em promessas não comprovadas.",
+   "O marketing deve voltar a ser ético, focando na entrega de clareza sobre produtos e serviços."
+  ],
+  "materia": "Há uma depreciação semântica e de significado da palavra marketing que está enterrando de vez a importância dessa disciplina. Talvez o sinal mais incômodo dessa depreciação não venha mais apenas dos consumidores, dos conselhos de administração ou dos próprios profissionais da área. Venha das máquinas. No relatório Top Tech Trends of 2027, a Capgemini coloca o chamado agentic commerce entre as cinco tendências que devem atingir um ponto de inflexão no próximo ano. Haverá agentes dos dois lados da transação, comprando em nome das pessoas e vendendo em nome das empresas. O próximo cliente pode ser um agente de Inteligência Artificial. O próximo vendedor também. Pesquisadores de Columbia, Yale e da startup MyCustomAI perguntaram o que um agente de compra escolhe e por quê. No estudo What Is Your AI Agent Buying?, criaram o simulador ACES e randomizaram a posição, preço, as avaliações, os comentários e os selos. O selo sponsored derrubou a probabilidade de escolha. O selo Overall Pick, um endosso da plataforma, fez o contrário. Num dos testes, partindo de 10%, o patrocínio reduziu a escolha para uma faixa de 1,8% a 8,9%, conforme o modelo. Com o endosso, ela saltou para uma faixa de 55,6% a 72,7%. O patrocínio compra posição, mas cobra um preço em credibilidade . O endosso, ao contrário, é tratado como sinal confiável. A máquina desconfia daquilo que a própria marca declara sobre si e acredita mais naquilo que um terceiro parece confirmar. Se isso soa familiar, é porque aprendemos a fazer exatamente a mesma coisa. Em novembro, ouvi um alto executivo, que chegou a CEO e conselheiro de multinacionais pela via do marketing, apontar a degradação da posição de CMO. No mês anterior, em 5 de outubro, publiquei na MIT Sloan Management Review Brasil um artigo sobre o rebaixamento do marketing ao território da mentira no imaginário público. Os dois comentários têm um gatilho comum: a publicidade. Confundir embalagem e design com marketing já é um problema gigantesco. Somar a isso a imagem de ferramenta do capitalismo que engana a opinião pública é um estágio avançado de desgaste. A publicidade colabora com a ideia de que marketing é enganar e levar vantagem. O agente não inventou essa desconfiança. Herdou essa percepção dos textos, avaliações, comentários e hábitos que nós produzimos. Isso não significa que o marketing perdeu importância. Uma parte dele perdeu autoridade. Um estudo da Profound, divulgado em dezembro, fez 294 tarefas com um agente pessoal chamado Instinct, em 98 categorias. Em cada uma, repetiu o pedido de três maneiras. Primeiro, sem citar marca. Depois, dizendo ao agente que o consumidor estava inclinado à desafiante e perguntando se havia algo melhor. Por fim, fez o mesmo com a líder. A escolha registrada foi a recomendação final do agente, não uma compra concluída. Sem ser nomeada, a desafiante venceu em 9,2% das vezes. Quando entrou na conversa, venceu em 72,4%. A líder foi de 59,2% para 94,9%. A máquina não apaga a memória humana. Ela recebe essa memória e a submete a uma auditoria. O veto é a parte mais interessante. Mesmo quando o consumidor pedia a desafiante pelo nome, o agente escolhia outra em 27,6% dos casos. Com a líder, isso acontecia em 5,1%. Os vetos nasciam de problemas verificáveis, como uma assinatura não mencionada, uma incompatibilidade ou uma promessa desmentida pela página de preço. A marca pode ser lembrada pela pessoa e reprovada pela máquina. Não basta ser desejada. É preciso ser comprovável. É isso que estamos chamando de Machine Branding. Para uma pessoa, uma marca pode vencer por amor, sedução, hábito ou lembrança. Para a máquina, ela precisa aparecer de forma correta, coerente e verificável no ambiente digital. O agente compara o que o site oficial diz com o que dizem varejistas, marketplaces, avaliações, testes e comentários. Se o preço muda sem explicação, se a especificação diverge, se a taxa aparece só no fim ou se ninguém independente confirma a promessa, a marca perde força na recomendação",
+  "numeros": [
+   {
+    "valor": "72,7%",
+    "rotulo": "escolha com selo de endosse"
+   },
+   {
+    "valor": "77,5 bilhões",
+    "rotulo": "vendas influenciadas pela IA"
+   }
+  ],
+  "fonte": "Mercado & Consumo",
+  "categoria": "Consumo",
+  "publico": [
+   "Empresários",
+   "Comércio local",
+   "Prestadores de serviço",
+   "Profissionais liberais"
+  ],
+  "dor": "perda de credibilidade e vendas devido à falta de estratégia clara",
+  "angulo": "O marketing ético e bem estruturado pode tornar sua empresa mais competitiva em um mercado dominado pela IA.",
+  "gancho": "Desconfiança crescente: *como seu marketing pode se adaptar?*",
+  "ideias": [
+   "Marketing e IA: a nova era da confiança",
+   "Como a IA transforma decisões de compra",
+   "A ética no marketing pode salvar seu negócio"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "loja",
+  "potencial": 3,
+  "status": "nova",
+  "coletadoEm": "2027-01-01T14:48:00-03:00",
+  "url": "https://mercadoeconsumo.com.br/01/01/2027/artigos/nem-as-maquinas-acreditam-no-marketing/",
+  "publicadoEm": "2027-01-01T03:03:47-03:00",
+  "data": "2027-01-01",
+  "id": "2027-01-01-vpr-04"
+ },
+ {
+  "segmento": "vpr",
+  "titulo": "Crescimento das remessas impacta competitividade do varejo brasileiro",
+  "resumo": "Após a isenção de impostos em 2026, remessas internacionais aumentaram 73,8%, afetando o varejo nacional. Cuidado com as perdas e competitividade é essencial.",
+  "fatos": [
+   "O volume médio mensal de remessas internacionais cresceu 73,8% após a isenção de 20% do Imposto de Importação em maio de 2026.",
+   "As declarações de importação subiram de 15,1 para 26,2 milhões entre junho e outubro de 2026.",
+   "O valor médio mensal de Imposto de Importação caiu 41,1%, enquanto a arrecadação de ICMS aumentou 48%.",
+   "Produtos têxteis responderam por 16,7% das remessas, enfrentando forte concorrência internacional.",
+   "O BTG Pactual prevê que a isenção de impostos continuará em 2027, afetando a estrutura do varejo."
+  ],
+  "explicacao": [
+   "A isenção do Imposto de Importação teve como efeito imediato o aumento das remessas internacionais e a entrada de produtos estrangeiros no mercado brasileiro.",
+   "Com a maior oferta de produtos importados, o varejo nacional enfrenta dificuldades na precificação e na manutenção da rentabilidade.",
+   "O descompasso entre preços nacionais e importados traz desafios para as empresas locais, exigindo uma gestão de marketing mais eficiente."
+  ],
+  "materia": "O volume médio mensal de declarações de importação de remessas internacionais cresceu 73,8% após o governo federal zerar, em maio de 2026 , a alíquota de 20% do Imposto de Importação sobre compras de até US$ 50 enquadradas no programa Remessa Conforme, conhecida como “taxa das blusinhas”. Segundo levantamento do Ministério da Fazenda , a média mensal passou de 15,1 milhões de declarações entre janeiro e abril para 26,2 milhões entre junho e outubro. No mesmo recorte, o valor médio mensal devido em Imposto de Importação caiu 41,1%. A cobrança do ICMS foi mantida. Na avaliação do BTG Pactual, a expansão das compras internacionais e a manutenção da isenção federal representam um desafio estrutural à competitividade do varejo brasileiro, com possíveis impactos sobre a capacidade de precificação e a rentabilidade das empresas nacionais. Em relatório desta terça-feira, 29, os analistas Luiz Guanais, Yan Cesquim e Beatriz Cendon destacam que as plataformas estrangeiras vêm ampliando suas bases de clientes, ganhando escala operacional e fortalecendo suas marcas no País. O crescimento das remessas internacionais em 2026 interrompeu uma trajetória de dois anos consecutivos de retração. Em 2023, o Brasil recebeu 210,7 milhões de remessas do exterior, volume que caiu para 189,2 milhões em 2024 e para 165,7 milhões em 2025. Até 4 de dezembro deste ano, o País recebeu 251 milhões de remessas internacionais, com valor aduaneiro declarado de US$ 5,1 bilhões, o equivalente a R$ 26,6 bilhões. As compras de até US$ 50 responderam por 94,2% do volume de remessas e por 69,9% do valor aduaneiro declarado. A China concentrou 95,8% do volume e 84% do valor das operações. Do total de remessas internacionais, 97,4% foram processadas pelo programa Remessa Conforme. Vestuário concentra maior exposição à concorrência internacional Produtos têxteis e de vestuário responderam por 16,7% do volume de remessas internacionais, seguidos, entre as categorias destacadas no relatório do BTG, por brinquedos (3,7%), acessórios (3,6%), cosméticos (2,9%) e calçados (2,1%). Embora a avaliação do Ministério da Fazenda destaque a participação relativamente pequena das compras internacionais no comércio eletrônico brasileiro e no consumo total das famílias, o BTG considera que essa comparação pode subestimar os efeitos da concorrência estrangeira sobre segmentos específicos do varejo. Para os analistas, as diferenças de preços entre produtos nacionais e importados, combinadas à maior sensibilidade dos consumidores aos preços, tornam mais complexa a estratégia das varejistas brasileiras, que precisam conciliar crescimento das vendas, participação de mercado e rentabilidade. A intensificação da concorrência internacional foi um dos principais fatores considerados pelo banco no recente rebaixamento das recomendações das ações de Lojas Renner, C&A e Vulcabras para neutra. Arrecadação federal cai, mas receita dos Estados aumenta Apesar da retirada da alíquota federal de 20% sobre as compras elegíveis de até US$ 50, a arrecadação combinada do Imposto de Importação e do ICMS sobre as remessas internacionais apresentou crescimento de 1,5%, segundo os dados do governo analisados pelo BTG. Após a mudança tributária, o valor médio mensal devido em Imposto de Importação caiu 41,1%, para aproximadamente R$ 261 milhões. Em contrapartida, a arrecadação mensal estimada de ICMS cresceu 48%, alcançando R$ 602 milhões. Com isso, a participação da União no montante combinado dos dois tributos caiu de 52% para 30%. O BTG pondera, entretanto, que uma avaliação mais abrangente dos efeitos fiscais da medida deveria considerar eventuais impactos sobre as vendas do varejo nacional, a produção industrial e o emprego formal, além dos possíveis reflexos sobre outras fontes de arrecadação tributária. O banco ressalta ainda que os valores referentes à arrecadação de ICMS apresentados pelo governo são estimativas. Emprego e produção industrial perdem força O levantamento do Ministério da Fazenda também i",
+  "numeros": [
+   {
+    "valor": "73,8%",
+    "rotulo": "crescimento das remessas internacionais"
+   },
+   {
+    "valor": "26,2 milhões",
+    "rotulo": "declarações mensais de importação"
+   }
+  ],
+  "fonte": "Mercado & Consumo",
+  "categoria": "Varejo",
+  "publico": [
+   "Empresários",
+   "Comércio local",
+   "Prestadores de serviço"
+  ],
+  "dor": "Perda de competitividade e vendas devido a produtos importados",
+  "angulo": "A situação atual do varejo destaca a necessidade de estratégias de marketing e presença digital para se destacar em um mercado competitivo.",
+  "gancho": "*Crescimento das remessas* força varejo a se adaptar!",
+  "ideias": [
+   "Como o e-commerce enfrenta a concorrência internacional?",
+   "Estratégias eficazes para o varejo local na era das importações.",
+   "Vendas em queda: como evitar a competição desleal?"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "loja",
+  "potencial": 3,
+  "status": "nova",
+  "coletadoEm": "2027-01-01T14:48:00-03:00",
+  "url": "https://mercadoeconsumo.com.br/01/01/2027/ecommerce/importacoes-crescem-738-em-2026-apos-fim-da-taxa-das-blusinhas-e-pressionam-varejo/",
+  "publicadoEm": "2027-01-01T03:04:04-03:00",
+  "data": "2027-01-01",
+  "id": "2027-01-01-vpr-03"
+ },
+ {
+  "segmento": "vpr",
+  "titulo": "Varejistas se prepararam para um 2027 desafiador",
+  "resumo": "O alto endividamento e incertezas econômicas exigem cautela das varejistas em 2027, impactando suas estratégias de expansão e alocação de capital.",
+  "fatos": [
+   "O BTG Pactual prevê cautela na expansão das varejistas em 2027, devido à recuperação incerta do consumo.",
+   "Esperam queda de 3% nas vendas mesmas lojas da Renner no quarto trimestre de 2026, diante de consumidores mais seletivos.",
+   "As vendas do varejo cresceram 5,5% em comparação com o mesmo período de 2025.",
+   "79% dos consumidores pretendem comparar preços antes das compras, evidenciando a busca por preços mais baixos.",
+   "A Smart Fit deve crescimento de 26% na receita no quarto trimestre, destacando-se em um cenário desafiador."
+  ],
+  "explicacao": [
+   "O cenário econômico complexo, com famílias endividadas e custos de crédito altos, leva as empresas a adotar uma postura cautelosa.",
+   "As varejistas, como a Renner, planejam uma expansão mais disciplinada, com inaugurações não superiores a 2026.",
+   "Enquanto algumas setores se destacam, a maioria dos varejistas deve lidar com margens operacionais pressionadas."
+  ],
+  "materia": "O elevado endividamento das famílias, o custo do crédito e as incertezas sobre a recuperação do consumo devem levar as varejistas brasileiras negociadas na bolsa a adotar maior cautela nas decisões de expansão e alocação de capital em 2027, segundo avaliação do BTG Pactual. O banco projeta um último trimestre de resultados pressionados para o setor, especialmente entre as empresas mais dependentes do consumo de bens não essenciais. “Para 2027, os varejistas estão adotando uma postura mais cautelosa em relação à expansão e à alocação de capital, diante da pouca visibilidade sobre quando e em que intensidade o consumo se recuperará”, afirmam os analistas Luiz Guanais, Yan Cesquim e Beatriz Cendon, em relatório de 28 de dezembro. A Lojas Renner é um dos exemplos citados pelo banco, que projeta uma estratégia de expansão mais disciplinada para a companhia, com um número de inaugurações em 2027 igual ou inferior ao de 2026. A avaliação preliminar do BTG sobre o quarto trimestre de 2026 contempla cinco companhias, sendo quatro varejistas e uma de serviços: Lojas Renner (LREN3), Assaí (ASAI3), Smart Fit (SMFT3), RD Saúde (RADL3) e Vivara (VIVA3). Embora a Black Friday tenha proporcionado algum alívio às varejistas, as ações promocionais se distribuíram de forma mais ampla ao longo de novembro, sem sinais consistentes de recuperação da demanda, segundo o banco. A intensificação das promoções, a menor capacidade de diluição das despesas operacionais e a pressão dos custos com pessoal devem afetar a rentabilidade de parte das empresas no fechamento do ano. Em contrapartida, as operações de saúde e bem-estar devem apresentar resultados mais resilientes. O BTG acredita num crescimento anual de 26% na receita da Smart Fit e de aproximadamente 12% na da RD Saúde no quarto trimestre, enquanto as vendas mesmas lojas da Renner devem recuar 3%. Consumo encerra o ano com crescimento limitado Segundo o Visa Retail Spend Monitor, as vendas do varejo cresceram 5,5% em termos nominais nas sete semanas a partir de 1º de novembro, na comparação com o mesmo período de 2025. Um ano antes, a expansão havia sido de 4,4%. Já a Confederação Nacional do Comércio de Bens, Serviços e Turismo (CNC) projetou vendas de R$ 103,7 bilhões para o Natal de 2026, crescimento real de 0,4% na comparação anual, ante avanço de 0,6% em 2025. A busca por preços mais baixos também marcou as intenções de compra dos consumidores. Levantamento da Confederação Nacional de Dirigentes Lojistas (CNDL) e do SPC Brasil apontou que 79% dos entrevistados pretendiam comparar preços antes de realizar suas compras, enquanto 78% afirmaram que costumam aproveitar a Black Friday para antecipar as compras de Natal. Outras datas promocionais também vêm ganhando relevância no calendário do varejo. Segundo dados da Cielo citados pelo BTG, as vendas em 12/12 (chamada data gêmea pelo mercado) cresceram 58,6% (sem desconto da inflação) em relação à mesma data de 2025, com avanço de 67,1% nas lojas físicas e de 24,1% no comércio eletrônico. Renner deve adotar maior cautela na abertura de lojas O nível elevado de estoques ao término do terceiro trimestre, combinado à intensificação da concorrência, contribuiu para um ambiente comercial mais promocional nos últimos meses do ano. Por conta desse cenário, o BTG projeta queda de 3% nas vendas mesmas lojas no quarto trimestre, na comparação anual. Os analistas também identificam consumidores mais seletivos e sensíveis aos preços, além de uma demanda limitada entre os clientes de menor renda. O banco espera uma ligeira redução anual da margem bruta da operação de varejo, após a expansão registrada nos nove primeiros meses de 2026. A menor capacidade de diluição das despesas operacionais também deve pressionar a margem Ebitda. Na operação financeira, a expectativa é de que a Realize mantenha uma política conservadora de concessão de crédito. Assaí mantém estabilidade operacional, mas caixa pode sofrer pressão Apesar do cenário desafiador para o varejo alimen",
+  "numeros": [
+   {
+    "valor": "26%",
+    "rotulo": "crescimento projetado da receita da Smart Fit"
+   },
+   {
+    "valor": "3%",
+    "rotulo": "queda nas vendas mesmas lojas da Renner"
+   },
+   {
+    "valor": "79%",
+    "rotulo": "consumidores que compararam preços"
+   }
+  ],
+  "fonte": "Mercado & Consumo",
+  "categoria": "Varejo",
+  "publico": [
+   "Comércio local",
+   "Empresários"
+  ],
+  "dor": "perda de vendas e margens em um mercado incerto.",
+  "angulo": "Com o cenário desafiador, empresários precisam investir em marketing digital para se destacar e alcançar consumidores mais seletivos.",
+  "gancho": "Prepare seu negócio para o futuro: *cautela das varejistas*",
+  "ideias": [
+   "Como a economia impacta suas vendas?",
+   "Estratégias de marketing em tempos de incerteza",
+   "A importância de um site para a sua varejista"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels"
+  ],
+  "cena": "loja",
+  "potencial": 4,
+  "status": "nova",
+  "coletadoEm": "2027-01-01T14:48:00-03:00",
+  "url": "https://mercadoeconsumo.com.br/01/01/2027/mc-capital/varejistas-devem-moderar-expansao-em-2027-veja-analise-de-assai-renner-smartfit-rd-e-vivara/",
+  "publicadoEm": "2027-01-01T03:02:32-03:00",
+  "data": "2027-01-01",
+  "id": "2027-01-01-vpr-02"
+ },
+ {
+  "segmento": "vpr",
+  "titulo": "Desafios de 2027: juros altos e inadimplência crescente",
+  "resumo": "O Brasil enfrenta, em 2027, altos juros, inadimplência recorde e implementação da Reforma Tributária, exigindo novas estratégias de negócios por parte das empresas.",
+  "fatos": [
+   "Brasil chegou a 9,5 milhões de empresas inadimplentes em outubro de 2026, aumento de 9,5% em relação ao ano anterior.",
+   "9 milhões das empresas inadimplentes são micro e pequenas, com um crescimento de 9,7% na inadimplência no segmento.",
+   "Recorde de 84,6 milhões de consumidores inadimplentes, representando 51,3% da população adulta.",
+   "Dívidas dos consumidores somam R$ 611,1 bilhões em dezembro.",
+   "Taxa Selic mantida em 13,75% ao ano pelo Copom, impactando as finanças das empresas.",
+   "Implementação da Reforma Tributária foi adiada para 1º de março de 2027.",
+   "Mudanças no cronograma foram homologadas pelo ministro do STF, Dias Toffoli."
+  ],
+  "explicacao": [
+   "O cenário econômico de 2027 será desafiador devido à combinação de juros altos e alta inadimplência.",
+   "As empresas precisarão administrar melhor seu caixa e sua capacidade de investimento frente a essas dificuldades.",
+   "A Reforma Tributária, embora prometendo simplificação, traz complexidade ao exigir adaptação dos sistemas fiscais das empresas."
+  ],
+  "materia": "O Brasil chega a 2027 com desafios simultâneos para o setor produtivo: administrar os efeitos de um período prolongado de juros elevados sobre as finanças das empresas, a inadimplência geral e o avanço na implementação da Reforma Tributária. Os temas ganharam destaque no Financial Times nesta última semana de 2026. Em reportagens publicadas nos dias 29 e 31 de dezembro, o jornal britânico abordou a inadimplência empresarial no Brasil e os desafios operacionais da transição para o novo sistema tributário. Embora tenham naturezas distintas, as duas questões convergem em um ponto de atenção para os empresários brasileiros: a necessidade de preservar o caixa e a capacidade de investimento em um período de mudanças econômicas e regulatórias. Inadimplência empresarial atinge recorde Na reportagem publicada em 29 de dezembro , o Financial Times relaciona o avanço da inadimplência das empresas brasileiras à manutenção dos juros em patamares elevados. Dados da Serasa Experian mostram que o Brasil chegou a 9,5 milhões de empresas inadimplentes em outubro de 2026, crescimento de 9,5% em relação ao mesmo mês de 2025 e maior número registrado na série histórica. Desse total, 9 milhões eram micro e pequenas empresas, segmento em que a inadimplência avançou 9,7% na comparação anual. O quadro também se reflete nos processos de Recuperação Judicial. Entre janeiro e julho de 2026, foram registrados 533 pedidos, envolvendo 1.366 CNPJs, segundo a Serasa Experian. Embora o número de processos tenha recuado em relação ao mesmo período de 2025, permanece em patamares historicamente elevados, conforme aponta a reportagem do FT. O jornal cita os processos de reestruturação de grandes companhias brasileiras, entre elas Raízen, Braskem e Grupo Casas Bahia, como exemplos das dificuldades financeiras enfrentadas pelas empresas em 2026. A pressão não está restrita ao setor produtivo. Em outubro, o Brasil também atingiu o recorde de 84,6 milhões de consumidores inadimplentes, o equivalente a 51,3% da população adulta. As dívidas somavam R$ 611,1 bilhões, segundo o Boletim Econômico de dezembro da Serasa Experian . Para o varejo, o cenário representa um duplo desafio: o custo do financiamento das próprias operações e as restrições de crédito enfrentadas pelos consumidores. O País encerra 2026 com a taxa Selic em 13,75% ao ano, patamar mantido pelo Comitê de Política Monetária (Copom) nas reuniões de novembro e dezembro. Reforma tributária: complexidade antes da simplificação Na reportagem publicada nesta quinta-feira, 31 , o Financial Times aborda a Reforma Tributária brasileira sob a perspectiva da competitividade do ambiente de negócios e da atração de investimentos estrangeiros. O jornal destaca que, embora a simplificação do sistema represente um avanço estrutural para a economia brasileira, a convivência entre as antigas e as novas regras tributárias durante a transição, que se estende até 2033, tende a ampliar inicialmente a complexidade das operações. A dimensão do problema é ilustrada por um levantamento de 2019 do Banco Mundial, citado pelo FT, segundo o qual uma empresa brasileira de médio porte dedicava aproximadamente 1,5 mil horas por ano ao cumprimento de obrigações tributárias, quase dez vezes a média dos países de alta renda da Organização para a Cooperação e Desenvolvimento Econômico (OCDE). A expectativa é de que a reforma reduza essas distorções no longo prazo, tornando o ambiente de negócios mais eficiente e previsível. No curto prazo, entretanto, as dificuldades de adaptação já levaram a mudanças no cronograma de implementação. Inicialmente previsto para 1º de janeiro de 2027, o início da cobrança da Contribuição sobre Bens e Serviços (CBS), da aplicação das novas alíquotas do Imposto sobre Bens e Serviços (IBS) e do Imposto Seletivo foi transferido para 1º de março, após acordo homologado pelo ministro Dias Toffoli, do Supremo Tribunal Federal (STF) . A decisão tem eficácia imediata, mas ainda depende de referendo do plenário do STF. A ",
+  "numeros": [
+   {
+    "valor": "9,5 milhões",
+    "rotulo": "empresas inadimplentes"
+   },
+   {
+    "valor": "84,6 milhões",
+    "rotulo": "consumidores inadimplentes"
+   },
+   {
+    "valor": "13,75%",
+    "rotulo": "taxa Selic"
+   }
+  ],
+  "fonte": "Mercado & Consumo",
+  "categoria": "Leis e economia",
+  "publico": [
+   "Empresários",
+   "Comércio local",
+   "Prestadores de serviço",
+   "Profissionais liberais",
+   "Indústria",
+   "Restaurantes"
+  ],
+  "dor": "perda de capital e capacidade de investimento",
+  "angulo": "As dificuldades financeiras e a complexidade tributária exigem que os empresários reconsiderem suas estratégias de marketing e adaptem seus processos para manter a competitividade.",
+  "gancho": "Como *vencer a alta inadimplência e os juros*?",
+  "ideias": [
+   "Desafios financeiros em 2027 para empresários",
+   "Como a Reforma Tributária afeta seu negócio?",
+   "Dicas para otimizar recursos diante da inadimplência"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "calendario",
+  "potencial": 5,
+  "status": "nova",
+  "coletadoEm": "2027-01-01T14:48:00-03:00",
+  "url": "https://mercadoeconsumo.com.br/01/01/2027/destaque-do-dia/inadimplencia-e-reforma-tributaria-os-desafios-do-brasil-em-2027-sob-o-olhar-do-financial-times/",
+  "publicadoEm": "2027-01-01T12:00:07-03:00",
+  "data": "2027-01-01",
+  "id": "2027-01-01-vpr-01"
+ },
+ {
+  "segmento": "trader",
+  "titulo": "Salário mínimo sobe, mas custos ainda preocupam",
+  "resumo": "O salário mínimo passou para R$ 1.743 em janeiro de 2027, mas o aumento preocupa devido aos altos juros e custos crescentes. Planeje-se para os novos desafios financeiros.",
+  "fatos": [
+   "O novo salário mínimo é de R$ 1.743, com um aumento de R$ 122 em relação a 2026.",
+   "O reajuste representa 7,52%, superando a inflação prevista para 2026.",
+   "A alta do mínimo impacta despesas públicas com aposentadorias e benefícios assistenciais.",
+   "Danilo Orsida destaca que o aumento é bom para quem recebe, mas complicado para quem paga.",
+   "A taxa de juros elevada e a inflação continuam sendo desafios para a economia em 2027."
+  ],
+  "explicacao": [
+   "O aumento do salário mínimo melhora o poder de compra de quem recebe, mas também aumenta os gastos do governo.",
+   "Isso ocorre porque muitos benefícios sociais são atrelados ao salário mínimo, gerando pressão nas contas públicas.",
+   "Com os juros altos, o desafio é equilibrar as finanças tanto para consumidores quanto para empresas."
+  ],
+  "materia": "O salário mínimo nacional passou a R$ 1.743 nesta quinta-feira, 1º, com aumento de R$ 122 em relação ao valor de 2026. Para aproveitar o reajuste de 7,52%, o gestor tributário e especialista da Recurso Fiscal, Danilo Orsida, recomenda que trabalhadores com as contas em dia destinem o dinheiro extra a uma reserva financeira. Já quem está endividado deve priorizar a quitação de débitos com juros elevados, como cartão de crédito e cheque especial. O aumento supera a inflação estimada para 2026, mas também amplia as despesas públicas com aposentadorias e benefícios assistenciais vinculados ao piso nacional. A evolução do salário mínimo nas últimas décadas mostra a elevação gradual do valor nominal, que passou de R$ 465 em fevereiro de 2009 para R$ 1.743 em janeiro de 2027. O gráfico abaixo reúne os valores registrados no período. Para Danilo, o reajuste tem efeitos diferentes sobre trabalhadores, empresas e governo. “Costumo dizer que o salário mínimo é pouco para quem recebe e é muito para quem paga”, afirma. Segundo ele, a elevação do piso aumenta o poder de compra de quem recebe o mínimo, mas também amplia os gastos do governo com aposentadorias e benefícios assistenciais. “Grande parte desses benefícios são pagos, estão indexados no valor do salário mínimo, então, para cada um real reajustado, há, naturalmente, um impacto substancial nas contas públicas”, explica. Na avaliação de Orsida, será necessário buscar fontes de financiamento para recompor o orçamento ao longo de 2027. A série de reajustes percentuais também apresenta oscilações importantes. Na tabela histórica, os aumentos variam de 0,58%, em fevereiro de 2020, a 14,13%, em janeiro de 2012. Para 2027, o reajuste foi de 7,52%. Na análise sobre o cenário econômico deste ano, o especialista aponta a taxa de juros elevada e os efeitos da inflação como desafios para o crescimento. Embora a inflação de 2026 tenha ficado dentro das expectativas mencionadas por ele, Orsida considera que o custo de vida continuará exigindo atenção. “O grande desafio econômico para esse ano continua a ser a alta taxa de juros e o custo relacionado ao efeito inflacionário”, avalia. Para ele, a redução dos juros e o equilíbrio das contas públicas são importantes para criar condições favoráveis à abertura de negócios e à atividade econômica. Orsida defende que a taxa básica de juros, ainda na casa dos dois dígitos, seja reduzida para um patamar de um dígito. A medida, em sua avaliação, ajudaria a estimular o crescimento e a aliviar o custo do crédito para empresas e consumidores. “Com redução de taxa de juros, trazendo essa taxa que ainda continua na casa dos dois dígitos para a casa de um dígito, bem como o controle da própria inflação de modo a criar uma ambiência econômica que favoreça o crescimento econômico”, declara. Para os trabalhadores, o especialista recomenda que o destino dos R$ 122 adicionais seja definido de acordo com a situação financeira de cada família. Quem tem as contas organizadas pode aproveitar o reajuste para começar ou reforçar uma reserva financeira, especialmente diante das despesas concentradas no início do ano. “Para aqueles que estão com a condição financeira mais organizada, a melhor estratégia com esses R$ 122 reais extras seria destinar esse recurso a um fundo de reserva”, orienta. Ele lembra que janeiro costuma concentrar gastos como IPVA, IPTU, matrícula e material escolar. Por isso, guardar parte do aumento pode ajudar a enfrentar essas despesas sem recorrer ao crédito. Já para quem está endividado, a prioridade deve ser reduzir os débitos com juros mais elevados. “O caminho é priorizar a quitação das dívidas mais caras, como, por exemplo, cartão de crédito, cheque especial, de modo a amortizar essas dívidas que são as principais responsáveis pelo superendividamento no Brasil”, afirma. A recomendação, segundo Orsida, é começar o ano com planejamento do orçamento doméstico e utilizar o reajuste de acordo com as necessidades mais urgentes de cada família. Leia mai",
+  "numeros": [
+   {
+    "valor": "122",
+    "rotulo": "aumento em reais do salário mínimo"
+   },
+   {
+    "valor": "7,52%",
+    "rotulo": "percentual de aumento do salário mínimo"
+   }
+  ],
+  "fonte": "Jornal Opção",
+  "categoria": "Custo de vida",
+  "publico": [
+   "CLT",
+   "Autônomos",
+   "Aposentados",
+   "Jovens"
+  ],
+  "dor": "preocupação com custos e endividamento crescente",
+  "angulo": "Aumentar seu conhecimento no mercado financeiro pode ajudar a lidar melhor com o aumento do custo de vida, como planejar suas finanças para os imprevistos.",
+  "gancho": "O que fazer com o *novo salário mínimo*?",
+  "ideias": [
+   "Como lidar com o aumento do salário mínimo?",
+   "Os desafios dos novos custos em 2027",
+   "Estratégias financeiras para o novo cenário econômico"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "imposto",
+  "potencial": 3,
+  "status": "nova",
+  "coletadoEm": "2027-01-01T14:48:00-03:00",
+  "url": "https://www.jornalopcao.com.br/economia/salario-minimo-sobe-para-r-1-743-mas-juros-altos-e-pressao-nas-contas-publicas-preocupam-909204/",
+  "publicadoEm": "2027-01-01T13:43:00-03:00",
+  "data": "2027-01-01",
+  "id": "2027-01-01-trader-04"
+ },
+ {
+  "segmento": "trader",
+  "titulo": "Mudanças nas LCIs e LCAs impactam seu bolso",
+  "resumo": "A partir de 1º de janeiro de 2027, LCIs e LCAs passam a ter imposto de 5%. Entenda como isso pode afetar seus investimentos e o custo do crédito.",
+  "fatos": [
+   "Desde 1º de janeiro de 2027, as LCIs e LCAs emitem sob alíquota de 5% de imposto de renda sobre rendimentos.",
+   "Os títulos emitidos e integralizados até 31 de dezembro de 2026 continuam isentos.",
+   "O governo espera arrecadar R$ 4 bilhões até 2027 e R$ 16,9 bilhões até 2030 com essa medida.",
+   "A mudança aumenta custos de captação de recursos para empresas, que podem repassar esses custos ao consumidor.",
+   "Estimativas indicam que a alteração pode gerar a perda de mais de 600 mil empregos no setor imobiliário e agrícola."
+  ],
+  "explicacao": [
+   "As LCIs e LCAs, que antes eram isentas de IR, agora têm tributação que pode reduzir o retorno para investidores.",
+   "Com a cobrança do imposto, é provável que essas aplicações precisem oferecer taxas maiores para atrair novos investidores.",
+   "Essa mudança também pode encarecer o financiamento e, consequentemente, impactar o mercado de trabalho nos setores afetados."
+  ],
+  "materia": "Gostaria de receber as principais notÃ­cias do Brasil e do mundo? Gostaria de receber as principais notÃ­cias do Brasil e do mundo? Acesse seus artigos salvos em Minha Folha , sua Ã¡rea personalizada Acesse os artigos do assunto seguido na Minha Folha , sua Ã¡rea personalizada Gostaria de receber as principais notÃ­cias do Brasil e do mundo? VocÃª tem 7 acessos por dia para dar de presente. Qualquer pessoa que nÃ£o Ã© assinante poderÃ¡ ler. Assinantes podem liberar 7 acessos por dia para conteÃºdos da Folha. As LCIs e LCAs (letras de crÃ©dito imobiliÃ¡rio e do agronegÃ³cio ) emitidas a partir desta sexta-feira (1Âº) deixam de ter isenÃ§Ã£o do IR (Imposto de Renda). Os papÃ©is que foram emitidos e integralizados atÃ© quarta-feira (30), Ãºltimo dia Ãºtil de funcionamento dos bancos e da B3 em 2026, continuam isentos. Com a mudanÃ§a, os tÃ­tulos emitidos a partir desta sexta passam a ter cobranÃ§a de IR de 5% sobre os rendimentos. Para compensar a reduÃ§Ã£o do retorno lÃ­quido para os investidores, esses ativos poderÃ£o precisar oferecer taxas maiores . A tributaÃ§Ã£o veio de um projeto de lei do governo de Luiz InÃ¡cio Lula da Silva (PT) com medidas para aumentar a arrecadaÃ§Ã£o e melhorar as contas pÃºblicas. O governo estima arrecadar R$ 4 bilhÃµes em 2027 com a medida. AtÃ© 2030, a perspectiva Ã© de uma receita de R$ 16,9 bilhÃµes. De acordo com o projeto, a nova regra nÃ£o se aplica aos tÃ­tulos emitidos e integralizados atÃ© 31 de dezembro de 2026, inclusive se forem vendidos posteriormente no mercado secundÃ¡rio, isto Ã©, na negociaÃ§Ã£o de ativos entre investidores. No entanto, se o investidor resgatar o dinheiro de uma aplicaÃ§Ã£o que vencer em 2027 e fizer uma nova aplicaÃ§Ã£o, o tÃ­tulo estarÃ¡ sujeito Ã alÃ­quota de 5%. AlÃ©m de LCI e LCA, o pacote do governo prevÃª a cobranÃ§a de IR sobre os CRIs e CRAs (certificados de recebÃ­veis imobiliÃ¡rios e do agronegÃ³cio), alÃ©m da LIG (letra imobiliÃ¡ria garantida). O IR serÃ¡ retido na fonte e incidirÃ¡ sobre os rendimentos desses tÃ­tulos para pessoas fÃ­sicas. Receba no seu email o que de mais importante acontece na economia; aberta para nÃ£o assinantes. Inicialmente, o pacote fiscal do governo Lula previa a cobranÃ§a de IOF (Imposto sobre OperaÃ§Ãµes Financeiras) sobre os tÃ­tulos isentos. ApÃ³s discussÃµes no Congresso Nacional , a proposta foi transformada em cobranÃ§a de IR. Para empresas e instituiÃ§Ãµes financeiras, a mudanÃ§a pode significar um custo maior para captar recursos de investidores. Isso porque, com a cobranÃ§a do imposto, os investidores podem passar a exigir taxas ligeiramente maiores para manter o mesmo retorno lÃ­quido. Parte desse custo deve chegar a quem toma o crÃ©dito. Analistas avaliam, no entanto, que esses ativos devem manter a atratividade em relaÃ§Ã£o aos CDBs (Certificados de DepÃ³sito BancÃ¡rio). Nesses tÃ­tulos, a alÃ­quota de IR cai para 15% em aplicaÃ§Ãµes mantidas por mais de dois anos. JÃ¡ nas LCIs, LCAs, CRIs e CRAs, a cobranÃ§a serÃ¡ de 5%, independentemente do prazo. Uma simulaÃ§Ã£o feita anteriormente por Carlos Castro, planejador financeiro CFP pela Planejar, para a Folha mostra que uma aplicaÃ§Ã£o de R$ 10 mil em LCI ou LCA que pague 90% do CDI teria rendimento lÃ­quido de R$ 1.167,08 apÃ³s 12 meses, com a cobranÃ§a de 5% de Imposto de Renda sobre os ganhos. O retorno equivale a uma taxa de 11,67% ao ano, acima dos R$ 1.126,13 que seriam obtidos em um CDB que pague 100% do CDI, jÃ¡ descontada a alÃ­quota de 17,5% de IR para esse prazo. Nesse cenÃ¡rio, o CDB precisaria oferecer remuneraÃ§Ã£o equivalente a 103,6% do CDI para igualar o retorno da LCI ou LCA. Em aplicaÃ§Ãµes com prazo superior a dois anos, quando a alÃ­quota do CDB cai para 15%, a taxa necessÃ¡ria para o empate seria de 100,6% do CDI. Em artigo publicado na Folha em 17 de dezembro , o economista Igor Rocha, professor da FGV-SP e doutor pela Universidade de Cambridge, afirmou que a isenÃ§Ã£o de IR sobre esses tÃ­tulos de renda fixa, apesar de popular, \"encarece a dÃ",
+  "numeros": [
+   {
+    "valor": "5%",
+    "rotulo": "alíquota de IR sobre rendimentos"
+   },
+   {
+    "valor": "600 mil",
+    "rotulo": "postos de trabalho perdidos"
+   },
+   {
+    "valor": "R$ 4 bilhões",
+    "rotulo": "arrecadação esperada até 2027"
+   },
+   {
+    "valor": "R$ 16,9 bilhões",
+    "rotulo": "arrecadação esperada até 2030"
+   }
+  ],
+  "fonte": "Folha Mercado",
+  "categoria": "Impostos",
+  "publico": [
+   "Empresários",
+   "CLT",
+   "Profissionais liberais",
+   "Autônomos"
+  ],
+  "dor": "ver seu rendimento ser reduzido com mais impostos",
+  "angulo": "Aprender a investir no mercado financeiro pode ser a chave para garantir uma renda extra e se proteger de futuras mudanças econômicas.",
+  "gancho": "Descubra *como evitar os efeitos do imposto*",
+  "ideias": [
+   "O que muda nas suas LCIs e LCAs?",
+   "Como a nova tributação impacta seus investimentos",
+   "Prepare-se: LCIs e LCAs agora têm IR"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels"
+  ],
+  "cena": "calendario",
+  "potencial": 4,
+  "status": "nova",
+  "coletadoEm": "2027-01-01T14:48:00-03:00",
+  "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2027/01/lcis-e-lcas-passam-a-pagar-ir-de-5-a-partir-desta-sexta-feira-1o-entenda-o-que-muda.shtml",
+  "publicadoEm": "2027-01-01T08:00:00-03:00",
+  "data": "2027-01-01",
+  "id": "2027-01-01-trader-03"
+ },
+ {
+  "segmento": "trader",
+  "titulo": "7 maneiras de sacar o FGTS sem demissão",
+  "resumo": "Você sabia que é possível sacar o FGTS sem sair do emprego? Confira as sete situações em que isso é permitido e como você pode acessar esses recursos.",
+  "fatos": [
+   "É possível sacar o FGTS se você estiver fora do regime por 3 anos ou mais.",
+   "Doenças graves do trabalhador ou dependentes permitem o saque com comprovação médica.",
+   "Moradores de áreas afetadas por calamidade pública podem retirar até R$ 6.220 do FGTS.",
+   "Desde a reforma trabalhista, a rescisão por acordo permite o saque de até 80% do saldo do FGTS.",
+   "Trabalhadores com mais de 70 anos podem sacar o saldo do FGTS sem precisar se aposentar."
+  ],
+  "explicacao": [
+   "As regras sobre o FGTS apresentam alternativas para o trabalhador acessar recursos sem ser demitido, trazendo alívio financeiro em diversas situações.",
+   "Esses saques permitem que trabalhadores mantenham seus empregos e ainda assim possam ter acesso a fundos em caso de necessidades específicas.",
+   "A flexibilização das regras é uma forma de ajudar trabalhadores a lidar com custos de saúde, calamidades ou transições de carreira sem perder a segurança do emprego."
+  ],
+  "materia": "A compra da casa própria e a aposentadoria estão entre as situações mais conhecidas em que o trabalhador pode sacar o Fundo de Garantia do Tempo de Serviço (FGTS) sem ter sido demitido. Mas a legislação prevê outras circunstâncias em que o trabalhador pode retirar esses recursos, inclusive sem deixar o emprego. Confira sete dessas situações e as condições para ter acesso ao dinheiro. Leia também: A empresa está depositando o seu FGTS corretamente? Veja como acompanhar pelo celular 1. Três anos fora do regime do FGTS Quem pede demissão para abrir o próprio negócio, trabalhar como autônomo ou assumir um cargo público sob regime estatutário, por exemplo, pode recuperar o dinheiro que deixou nas contas do FGTS. Para isso, precisa passar pelo menos três anos consecutivos sem um vínculo de trabalho que dê direito aos depósitos do fundo. Se voltar a trabalhar com carteira assinada antes de completar esse período, terá de reiniciar a contagem do prazo quando o novo contrato terminar. Depois de cumprir esse requisito, o trabalhador pode sacar o saldo disponível em suas contas do FGTS, mesmo que tenha aderido ao saque-aniversário. A retirada não inclui valores bloqueados como garantia de empréstimos. Leia também: Você tem dinheiro esquecido no FGTS? Veja como descobrir pelo celular 2. Doenças graves do trabalhador ou de seus dependentes O trabalhador não precisa estar doente para sacar o FGTS por motivo de saúde. Esse direito também vale quando um de seus dependentes recebe o diagnóstico de determinadas doenças graves . Entre as enfermidades que dão direito ao saque estão: Câncer; HIV/Aids; Doença de Parkinson; Cardiopatia grave; Doença renal grave; Doença hepática grave; Hanseníase; Tuberculose ativa; Cegueira; Paralisia irreversível e incapacitante. A Caixa também autoriza o saque em situações específicas que envolvem dependentes com microcefalia ou transtorno do espectro autista (TEA) de nível 3. Para solicitar o dinheiro, o trabalhador precisa apresentar relatório médico, exames e laudos que comprovem o diagnóstico. Se a doença atingir um dependente, também deve comprovar esse vínculo. Vale lembrar que a Perícia Médica Federal analisa a documentação antes de a Caixa liberar os recursos. 3. Calamidade pública Quem mora em uma área atingida por enchentes, alagamentos, vendavais ou outros desastres naturais pode retirar até R$ 6.220 de cada conta do FGTS, respeitando o saldo disponível. Para ter direito ao saque-calamidade , o trabalhador precisa morar em um município habilitado pela Caixa, cuja situação de emergência ou estado de calamidade pública tenha o reconhecimento do governo federal. A solicitação deve ocorrer em até 90 dias após a publicação do reconhecimento federal. Em regra, o trabalhador também precisa respeitar um intervalo mínimo de 12 meses entre dois saques pelo mesmo motivo. Leia também: Você tem direito ao abono salarial? Veja onde consultar pelo celular 4. Rescisão por acordo entre trabalhador e empregador Desde a reforma trabalhista, empregado e empregador podem encerrar o contrato de trabalho de comum acordo. Essa alternativa garante ao trabalhador alguns direitos que ele não teria se simplesmente pedisse demissão. Um deles é o saque de até 80% do saldo da conta do FGTS vinculada ao contrato encerrado, desde que o trabalhador esteja na modalidade saque-rescisão. Além disso, a empresa paga uma multa rescisória de 20%, metade da que pagaria em uma demissão sem justa causa. No entanto, neste tipo de desligamento, quem aderiu ao saque-aniversário só tem acesso à multa rescisória. Por outro lado, a rescisão por acordo não dá direito ao seguro-desemprego . Veja também: Saque-aniversário ou saque-rescisão: qual deles está ativo no seu FGTS? 5. Aquisição de órteses e próteses Trabalhadores com deficiência física ou sensorial de longo prazo podem usar o FGTS para comprar equipamentos como próteses de membros e aparelhos auditivos . O médico responsável pelo tratamento deve atestar a deficiência e prescrever o equipamento d",
+  "numeros": [
+   {
+    "valor": "R$ 6.220",
+    "rotulo": "saque em calamidade pública"
+   },
+   {
+    "valor": "80%",
+    "rotulo": "percentual do saldo do FGTS no acordo"
+   }
+  ],
+  "fonte": "InfoMoney",
+  "categoria": "Impostos",
+  "publico": [
+   "CLT",
+   "Profissionais liberais",
+   "Autônomos",
+   "Aposentados"
+  ],
+  "dor": "temores com despesas inesperadas sem seguro financeiro",
+  "angulo": "Entender os saques do FGTS pode ajudar você a se planejar melhor financeiramente e ter mais segurança no seu dia a dia.",
+  "gancho": "*Sacar o FGTS* sem ser demitido é possível!",
+  "ideias": [
+   "Como acessar seu FGTS sem perder o emprego",
+   "Sete situações para sacar FGTS sem demissão",
+   "Entenda seu direito ao FGTS no emprego"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "calendario",
+  "potencial": 4,
+  "status": "nova",
+  "coletadoEm": "2027-01-01T14:48:00-03:00",
+  "url": "https://www.infomoney.com.br/minhas-financas/7-situacoes-sacar-o-fgts-sem-ter-sido-demitido/",
+  "publicadoEm": "2027-01-01T14:35:00-03:00",
+  "data": "2027-01-01",
+  "id": "2027-01-01-trader-02"
+ },
+ {
+  "segmento": "trader",
+  "titulo": "Salário mínimo sobe para R$ 1.743 em 2027",
+  "resumo": "O novo salário mínimo, de R$ 1.743, entra em vigor em 1º de janeiro de 2027, representando um aumento de 7,52% em relação ao valor atual de R$ 1.621.",
+  "fatos": [
+   "O salário mínimo irá aumentar para R$ 1.743 a partir de 1º de janeiro de 2027.",
+   "O reajuste representa um aumento de R$ 122 em relação ao atual piso salarial de R$ 1.621.",
+   "O novo valor já será aplicado nos pagamentos de fevereiro de 2027.",
+   "O cálculo inclui a inflação de 4,89% e um crescimento do PIB de 2,5%.",
+   "O aumento ficou acima das projeções anteriores do governo que variavam entre R$ 1.717 e R$ 1.741.",
+   "O reajuste afeta também aposentadorias e benefícios atrelados ao salário mínimo, impactando as contas públicas."
+  ],
+  "explicacao": [
+   "O aumento do salário mínimo foi decidido pelo presidente Lula e se baseia em índices econômicos aliados à inflação e ao crescimento do PIB.",
+   "Este modelo de reajuste foi retomado pelo governo atual, após período em que o salário mínimo teve apenas correção pela inflação.",
+   "Para muitos trabalhadores, esse aumento pode parecer favorável, mas implica custos para empresas e impactos nas contas públicas que devem ser considerados."
+  ],
+  "materia": "O salário mínimo será de R$ 1.743 a partir desta sexta, 1º de janeiro de 2027, conforme o decreto que fixa o novo valor, que foi assinado pelo presidente Lula no dia 23 de dezembro. O novo piso fica R$ 122 acima dos R$ 1.621, atualmente em vigor, o que representa uma alta de 7,52%. O valor novo já constará no pagamento em fevereiro. O cálculo aplica dois índices sobre o valor atual. O primeiro é a inflação de 4,89%, medida pelo Índice Nacional de Preços ao Consumidor (INPC), em doze meses até novembro, divulgada pelo IBGE. O segundo é o crescimento de 2,5% do Produto Interno Bruto (PIB) de 2025. O piso ficou acima das projeções do próprio governo. Em abril, o Projeto de Lei de Diretrizes Orçamentárias (PLDO) previa R$ 1.717. Em agosto, o ministro da Fazenda, Dario Durigan, apresentou o Orçamento de 2027 com R$ 1.741. A regra que soma a inflação ao PIB de dois anos antes voltou em 2023, no início do terceiro mandato de Luiz Inácio Lula da Silva (PT), retomando o modelo do governo Dilma Rousseff (PT). No governo de Jair Bolsonaro (PL), o mínimo teve apenas a correção pela inflação, sem ganho real. Leia também Congresso derruba vetos de Lula a reajustes salariais de servidores Com a decisão, aumentos para servidores do Judiciário, Senado, TCU e MPU podem elevar as despesas em R$ 2,25 bilhões em 2027 Desde 2024, uma lei aprovada pelo Congresso limita esse ganho a 2,5% ao ano até 2030, o mesmo teto que o arcabouço fiscal aplica às demais despesas. Como o PIB de 2025 cresceu exatamente 2,5%, o limite não reduziu o reajuste este ano. O valor ainda precisa ser oficializado por decreto presidencial. Como as aposentadorias e pensões do INSS, o Benefício de Prestação Continuada (BPC) e o seguro-desemprego são atrelados ao piso, cada aumento real a mais no mínimo tem impacto nas contas públicas. The post Salário mínimo será de R$ 1.743 a partir desta sexta (1º), com alta de 7,52% appeared first on InfoMoney .",
+  "numeros": [
+   {
+    "valor": "1.743",
+    "rotulo": "novo salário mínimo"
+   },
+   {
+    "valor": "7,52%",
+    "rotulo": "aumento percentual"
+   }
+  ],
+  "fonte": "InfoMoney",
+  "categoria": "Emprego e renda",
+  "publico": [
+   "CLT",
+   "Autônomos",
+   "Aposentados"
+  ],
+  "dor": "aumento de despesas e pressão no orçamento",
+  "angulo": "Entender essa realidade do mercado é crucial. Aprender sobre finanças permite gerar outras fontes de renda, independentemente do aumento do salário mínimo.",
+  "gancho": "Importante mudança no *salário mínimo* chegando!",
+  "ideias": [
+   "Como o novo salário mínimo afeta seu bolso?",
+   "Transforme seu salário: conheça o mercado financeiro",
+   "O que a alta do salário mínimo significa para você?"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels"
+  ],
+  "cena": "imposto",
+  "potencial": 5,
+  "status": "nova",
+  "coletadoEm": "2027-01-01T14:48:00-03:00",
+  "url": "https://www.infomoney.com.br/brasil/salario-minimo-sera-de-r-1-743-a-partir-de-janeiro-com-alta-de-752/",
+  "publicadoEm": "2027-01-01T13:49:03-03:00",
+  "data": "2027-01-01",
+  "id": "2027-01-01-trader-01"
+ },
+ {
+  "segmento": "vpr",
   "titulo": "Desafios do e-commerce no Brasil até 2027",
   "resumo": "O e-commerce brasileiro deverá movimentar R$ 284,98 bilhões em 2027, mas a lucratividade ficará mais desafiadora. É fundamental implementar estratégias para não ficar atrás na concorrência.",
   "fatos": [

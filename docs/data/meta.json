@@ -1,36 +1,14 @@
 {
  "trader": {
-  "ultimaColeta": "2026-12-31T23:17:06-03:00",
-  "novas": 7,
-  "atualizadas": 0,
-  "status": "ok",
-  "mensagem": "7 pauta(s) nova(s): Novo salário mínimo impacta previdência e benefícios sociais; Salário mínimo sobe, mas e o impacto no bolso?; Reajuste no piso nacional: impactos diretos no bolso.",
-  "falhas": [],
-  "manual": false,
-  "historico": [
-   "2026-12-31T23:17:06-03:00",
-   "2026-12-31T18:40:23-03:00",
-   "2026-12-31T14:34:23-03:00",
-   "2026-12-30T23:00:12-03:00",
-   "2026-12-30T18:45:32-03:00",
-   "2026-12-30T14:21:20-03:00",
-   "2026-12-29T23:18:24-03:00",
-   "2026-12-29T18:58:52-03:00",
-   "2026-12-29T14:36:37-03:00",
-   "2026-12-29T01:03:06-03:00",
-   "2026-12-28T21:23:45-03:00",
-   "2026-12-28T17:25:13-03:00"
-  ]
- },
- "vpr": {
-  "ultimaColeta": "2026-12-31T23:17:06-03:00",
+  "ultimaColeta": "2027-01-01T14:48:00-03:00",
   "novas": 4,
   "atualizadas": 0,
   "status": "ok",
-  "mensagem": "4 pauta(s) nova(s): Expansão da Havan: um sinal para o varejo brasileiro; Como tarifas impactam vendas e negócios no Brasil; Vendas de Natal crescem 14,6% e impactam empresários.",
+  "mensagem": "4 pauta(s) nova(s): Salário mínimo sobe para R$ 1.743 em 2027; 7 maneiras de sacar o FGTS sem demissão; Mudanças nas LCIs e LCAs impactam seu bolso.",
   "falhas": [],
   "manual": false,
   "historico": [
+   "2027-01-01T14:48:00-03:00",
    "2026-12-31T23:17:06-03:00",
    "2026-12-31T18:40:23-03:00",
    "2026-12-31T14:34:23-03:00",
@@ -41,8 +19,30 @@
    "2026-12-29T18:58:52-03:00",
    "2026-12-29T14:36:37-03:00",
    "2026-12-29T01:03:06-03:00",
-   "2026-12-28T21:23:45-03:00",
-   "2026-12-28T17:25:13-03:00"
+   "2026-12-28T21:23:45-03:00"
+  ]
+ },
+ "vpr": {
+  "ultimaColeta": "2027-01-01T14:48:00-03:00",
+  "novas": 4,
+  "atualizadas": 0,
+  "status": "ok",
+  "mensagem": "4 pauta(s) nova(s): Desafios de 2027: juros altos e inadimplência crescente; Varejistas se prepararam para um 2027 desafiador; Crescimento das remessas impacta competitividade do varejo brasileiro.",
+  "falhas": [],
+  "manual": false,
+  "historico": [
+   "2027-01-01T14:48:00-03:00",
+   "2026-12-31T23:17:06-03:00",
+   "2026-12-31T18:40:23-03:00",
+   "2026-12-31T14:34:23-03:00",
+   "2026-12-30T23:00:12-03:00",
+   "2026-12-30T18:45:32-03:00",
+   "2026-12-30T14:21:20-03:00",
+   "2026-12-29T23:18:24-03:00",
+   "2026-12-29T18:58:52-03:00",
+   "2026-12-29T14:36:37-03:00",
+   "2026-12-29T01:03:06-03:00",
+   "2026-12-28T21:23:45-03:00"
   ]
  }
 }
