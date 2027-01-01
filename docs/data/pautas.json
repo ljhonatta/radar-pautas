@@ -1,6 +1,247 @@
 [
  {
   "segmento": "vpr",
+  "titulo": "Desafios do e-commerce no Brasil até 2027",
+  "resumo": "O e-commerce brasileiro deverá movimentar R$ 284,98 bilhões em 2027, mas a lucratividade ficará mais desafiadora. É fundamental implementar estratégias para não ficar atrás na concorrência.",
+  "fatos": [
+   "O comércio eletrônico no Brasil deve movimentar R$ 284,98 bilhões em 2027.",
+   "Estima-se que o número de consumidores virtuais chegue a 100 milhões até 2027.",
+   "Concorrência mais acirrada exigirá maior foco em rentabilidade e não apenas em vendas.",
+   "Custo de aquisição e comissões em marketplaces estão em alta, pressionando margens operacionais.",
+   "Métricas de desempenho precisam ser priorizadas para tomada de decisão eficaz."
+  ],
+  "explicacao": [
+   "As projeções indicam uma mudança estrutural no consumo, com mais marcas e produtos entrando nos marketplaces.",
+   "A ampliação de canais de venda não garante lucratividade; a gestão minuciosa e análise de custos são essenciais.",
+   "Ferramentas de inteligência artificial e melhorias na logística são necessárias para evitar perdas financeiras e otimizar o controle de estoque."
+  ],
+  "materia": "O comércio eletrônico no Brasil caminha para movimentar R$ 284,98 bilhões em 2027 e reunir aproximadamente 100 milhões de consumidores virtuais, segundo projeções da Associação Brasileira de Comércio Eletrônico anunciadas para o ciclo de planejamento encerrado em dezembro de 2026. A partir desse panorama de expansão em escala nacional, a consultoria Evolu-e avalia que marcas e indústrias que operam em marketplaces enfrentarão um ambiente de concorrência mais acirrada, no qual o crescimento do faturamento bruto deixará de ser suficiente para garantir sustentabilidade financeira. A projeção da Associação Brasileira de Comércio Eletrônico reflete uma mudança estrutural na dinâmica do consumo em território nacional. O avanço em direção a 100 milhões de usuários conectados redefine a distribuição de produtos de bens de consumo, atraindo novos fabricantes e distribuidores diretamente para os ecossistemas de grandes plataformas digitais. Contudo, a análise da Evolu-e sustenta que a mera ampliação da presença em múltiplos canais de venda não se traduz automaticamente em lucratividade para os participantes. Historicamente, a expansão do varejo digital brasileiro concentrou investimentos na atração de tráfego e no aumento contínuo do faturamento. Para o ciclo de 2027, o setor passa a conviver com custos de aquisição mais elevados e comissões crescentes cobradas pelos operadores de marketplace. A consultoria alega que essa combinação de variáveis pressiona as margens operacionais de fornecedores que não mantêm uma segregação minuciosa de custos fixos, logística reversa e despesas de anúncios em ambiente de varejo. A gestão de informações estruturadas desponta como o principal pilar de sustentação operacional no comércio digital, conforme diagnóstico apresentado pela Evolu-e. A consultoria afirma que métricas como taxa de conversão, índice de devoluções, custo de aquisição e disponibilidade efetiva de estoque precisam orientar as decisões em substituição a abordagens exclusivamente comerciais. O uso de inteligência artificial aplicada à previsão de reposição e à precificação dinâmica surge como mecanismo para evitar estoques parados ou vendas sem cobertura operacional. A sincronização logística entre armazéns, centros de distribuição e interfaces de venda também é apontada pela entidade como um ponto crítico de atrito. Em redes de vendas multicanais, falhas sistêmicas na troca de informações provocam atrasos de expedição, cancelamentos involuntários e penalidades impostas pelas próprias plataformas aos vendedores, comprometendo a reputação das marcas diante dos clientes finais. A pressão sobre o capital de giro intensifica-se na medida em que as ferramentas de publicidade nas plataformas, conhecidas no setor como retail media, tornam-se mandatórias para garantir visibilidade aos catálogos industriais. De acordo com a análise de Octavio Hozawa, sócio da Evolu-e, investimentos contínuos em espaços patrocinados sem mensuração rigorosa do retorno sobre o gasto publicitário tendem a consumir expressiva parcela do lucro unitário das mercadorias vendidas. Além da gestão de publicidade, a consultoria destaca o desafio das indústrias em coordenar suas políticas comerciais com distribuidores e revendedores credenciados. A coexistência de diferentes atores comercializando os mesmos itens dentro de um mesmo catálogo digital frequentemente gera disputas tarifárias predatórias, que desgastam a percepção de valor da marca e reduzem os ganhos dos canais tradicionais de suprimento. O horizonte operacional para os próximos trimestres sinaliza uma triagem severa de sustentabilidade nas operações de marketplace em todo o país. Organizações industriais e varejistas de bens de consumo deverão priorizar a rentabilidade líquida em detrimento do volume bruto de pedidos, adotando sistemas integrados de controle fiscal, cálculo automatizado de margens por unidade e gestão centralizada de estoques. A seletividade na escolha das plataformas de comércio eletrônico con",
+  "numeros": [
+   {
+    "valor": "284,98 bilhões",
+    "rotulo": "movimentação do e-commerce em 2027"
+   },
+   {
+    "valor": "100 milhões",
+    "rotulo": "consumidores virtuais até 2027"
+   }
+  ],
+  "fonte": "Brasil Inovador",
+  "categoria": "Varejo",
+  "publico": [
+   "Empresários",
+   "Comércio local",
+   "Prestadores de serviço",
+   "Profissionais liberais",
+   "Indústria"
+  ],
+  "dor": "desafios na rentabilidade e aumento de custos",
+  "angulo": "A matéria revela a importância de um site eficaz e estratégias de marketing digital para enfrentar a concorrência e garantir lucros.",
+  "gancho": "Como se preparar para os *desafios do e-commerce*?",
+  "ideias": [
+   "Os custos do e-commerce vão aumentar?",
+   "Prepare sua loja para 2027!",
+   "Inteligência artificial: o futuro das vendas online"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "loja",
+  "potencial": 3,
+  "status": "nova",
+  "coletadoEm": "2026-12-31T23:17:06-03:00",
+  "url": "https://brasilinovador.com.br/evolu-e-projeta-desafios-de-rentabilidade-e-logistica-no-e-commerce-brasileiro-para-2027/",
+  "publicadoEm": "2026-12-31T21:10:07-03:00",
+  "data": "2026-12-31",
+  "id": "2026-12-31-vpr-19"
+ },
+ {
+  "segmento": "vpr",
+  "titulo": "Vendas de Natal crescem 14,6% e impactam empresários",
+  "resumo": "As vendas de Natal nos shoppings alcançaram R$ 6,83 bilhões, crescimento que sinaliza oportunidades e desafios para os empresários. O ticket médio atinge R$ 222,02, reforçando a concorrência no varejo.",
+  "fatos": [
+   "Entre 18 e 24 de dezembro de 2026, o total de vendas foi de R$ 6,83 bilhões.",
+   "O crescimento de 14,6% é o maior já registrado por shoppings brasileiros.",
+   "O Sudeste teve o melhor desempenho, com 18,8% de crescimento nas vendas.",
+   "Vestuário e Artigos Esportivos foram os que mais cresceram, com alta de 19%.",
+   "O ticket médio foi de R$ 222,02, com variações regionais significativas."
+  ],
+  "explicacao": [
+   "O crescimento expressivo nas vendas reflete a capacidade dos shoppings de combinar compras, alimentação e entretenimento durante o Natal.",
+   "O ticket médio elevado mostra o potencial de faturamento no varejo, que se torna mais competitivo.",
+   "Empresários precisam se adaptar a essas mudanças para capturar uma fatia maior desse mercado crescente."
+  ],
+  "materia": "As vendas de Natal nos shopping centers brasileiros movimentaram R$ 6,83 bilhões entre 18 e 24 de dezembro de 2026, crescimento de 14,6% em relação ao mesmo período de 2025. O desempenho representa a maior taxa de expansão da série histórica, superando o recorde anterior, registrado em 2021, quando as vendas avançaram 10,7%. Os dados são da Cielo para a Associação Brasileira de Shopping Centers (Abrasce). O Sudeste liderou o crescimento das vendas, com alta de 18,8%, seguido pelo Sul (11,2%), Centro-Oeste (9,6%), Nordeste (7,5%) e Norte (3,3%). O ticket médio nacional alcançou R$ 222,02, também o maior valor da série histórica, embora o crescimento em relação ao ano anterior tenha sido de apenas 0,5%. Na análise regional, o Sul apresentou o maior ticket médio, de R$ 246,47, seguido pelo Centro-Oeste, com R$ 246,37. Desempenho das vendas por região Região Crescimento das vendas Ticket médio Sudeste 18,8% R$ 218,72 Sul 11,2% R$ 246,47 Centro-Oeste 9,6% R$ 246,37 Nordeste 7,5% R$ 211,53 Norte 3,3% R$ 205,43 Brasil 14,6% R$ 222,02 Fonte: Cielo/Abrasce. Dados de 18 a 24 de dezembro de 2026, na comparação com igual período de 2025. Vestuário e alimentação lideram crescimento Entre os segmentos analisados, Vestuário e Artigos Esportivos registrou a maior expansão das vendas no período, com alta de 19%, seguido por Varejo Alimentício Especializado (18,9%) e Recreação e Lazer (17,6%). Na avaliação da Abrasce, o desempenho reflete a capacidade dos shopping centers de combinar compras, alimentação, serviços e entretenimento, ampliando as ocasiões de consumo durante as celebrações de fim de ano. “O recorde no ticket médio demonstra também a importância dos shopping centers na jornada de compras dos brasileiros”, afirmou Glauco Humai, presidente da Abrasce. Imagem: Divulgação O post Vendas de Natal nos shopping centers crescem 14,6%, diz Abrasce; Sudeste lidera seguido do Sul apareceu primeiro em Mercado&Consumo .",
+  "numeros": [
+   {
+    "valor": "6,83 bilhões",
+    "rotulo": "vendas totais em R$"
+   },
+   {
+    "valor": "14,6%",
+    "rotulo": "crescimento em relação ao ano anterior"
+   },
+   {
+    "valor": "222,02",
+    "rotulo": "ticket médio em R$"
+   }
+  ],
+  "fonte": "Mercado & Consumo",
+  "categoria": "Varejo",
+  "publico": [
+   "Empresários",
+   "Comércio local",
+   "Prestadores de serviço",
+   "Profissionais liberais",
+   "Indústria"
+  ],
+  "dor": "perder vendas para a concorrência em crescimento",
+  "angulo": "Com o aumento das vendas, empresários necessitam de estratégias sólidas de marketing para não perder oportunidades em um mercado tão competitivo.",
+  "gancho": "crescimento das *vendas de Natal* exige ação",
+  "ideias": [
+   "Como se destacar no varejo competitivo?",
+   "O que o crescimento das vendas significa para você?",
+   "Estratégias de marketing para o Natal"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "loja",
+  "potencial": 4,
+  "status": "nova",
+  "coletadoEm": "2026-12-31T23:17:06-03:00",
+  "url": "https://mercadoeconsumo.com.br/31/12/2026/shopping-centers-artigos/vendas-de-natal-nos-shopping-centers-crescem-146-diz-abrasce-sudeste-lidera/",
+  "publicadoEm": "2026-12-31T15:00:43-03:00",
+  "data": "2026-12-31",
+  "id": "2026-12-31-vpr-18"
+ },
+ {
+  "segmento": "vpr",
+  "titulo": "Como tarifas impactam vendas e negócios no Brasil",
+  "resumo": "O governo brasileiro se opõe à tarifa de 10% sobre aeronaves, com impactos entre Brasil e EUA. Empresários devem se preocupar com os efeitos no comércio internacional.",
+  "fatos": [
+   "O Brasil contestou a proposta de tarifa de 10% sobre aeronaves prontas fabricadas no país.",
+   "A proposta está sendo analisada pelo Escritório do Representante Comercial dos EUA.",
+   "O prazo para manifestações escritas termina em 30 de janeiro e uma audiência pública ocorrerá em 14 de janeiro nos EUA.",
+   "Entre janeiro de 2022 e setembro de 2026, o Brasil importou US$ 42,7 bilhões em produtos do setor aeroespacial dos EUA.",
+   "A Embraer, empresa brasileira, contribui para 12,7 mil empregos nos EUA e prevê superávit no setor de US$ 8 bilhões até 2031.",
+   "Os EUA tiveram uma diminuição na participação nas exportações totais do Brasil, de 12% em 2024 para cerca de 10% em 2026."
+  ],
+  "explicacao": [
+   "O governo brasileiro tenta evitar a tarifa de 10% sobre aeronaves, alegando que prejudicaria tanto o Brasil quanto os EUA.",
+   "As tarifas elevadas poderiam desencadear uma onda de aumento de custos para companhias aéreas e consumidores nos EUA.",
+   "O impacto no comércio bilateral pode levar empresários a reavaliar suas estratégias e parcerias para contornar barreiras comerciais."
+  ],
+  "materia": "O governo brasileiro enviou manifestação oficial ao Escritório do Representante Comercial dos Estados Unidos (USTR, na sigla em inglês) para contestar a proposta de tarifa de 10% sobre aeronaves prontas fabricadas no Brasil. No documento, o País argumenta que a medida também prejudicaria os Estados Unidos e rebate as justificativas do governo de Donald Trump para a adoção de novas taxas. “Os custos das tarifas propostas recairiam principalmente sobre as companhias aéreas, refinarias, fabricantes e consumidores dos EUA. Os jatos regionais em questão não competem com nenhuma aeronave fabricada nos EUA”, diz o documento enviado nessa terça-feira, 29. A manifestação ocorreu no âmbito do processo aberto pelo USTR Jamieson Greer que propõe tarifas adicionais de 10% sobre as importações de açúcar e taxas de 10% para aeronaves prontas do Brasil importadas pelos EUA. “E o açúcar é uma matéria-prima necessária para a indústria americana, visto que a produção dos EUA não atende à demanda interna”, lembrou o governo brasileiro. O prazo para manifestações escritas no processo contra o Brasil termina nesta quarta-feira, 30. Haverá uma audiência pública para discutir o tema no dia 14 de janeiro, nos EUA. Em seguida, o governo de Donald Trump deve decidir se acolhe a sugestão das taxas sugeridas pelo USTR. No documento, o governo brasileiro destacou que o comércio bilateral aeroespacial é favorável aos Estados Unidos. Entre janeiro de 2022 e setembro de 2026, o Brasil importou US$ 42,7 bilhões em produtos do setor e exportou US$ 10 bilhões. “Tarifas americanas mais altas poderiam perturbar as relações de fornecimento refletidas nesses números”, ponderou o governo brasileiro. Na tentativa de sensibilizar as autoridades do governo Trump, o Brasil destacou ainda que a empresa brasileira Embraer contribui para sustentar 12,7 mil empregos nos EUA devido as compras que realiza no mercado norte-americano. Além disso, a Embraer prevê um superávit a favor dos EUA no setor de US$ 8 bilhões até 2031 caso a tarifa de 10% não seja aplicada. “A Embraer informa que mais de 2 mil das suas aeronaves comerciais operam nos EUA, transportando aproximadamente 100 milhões de passageiros por ano, ou cerca de 10% do tráfego aéreo de passageiros americano. Uma taxa de 10% aumentaria os custos para os EUA, transportadoras e seus passageiros ou atrasar a renovação da frota”, diz o documento oficial. Segundo o Brasil, as medidas tarifárias dos EUA adotadas até o momento contribuíram para reduzir a importância dos norte-americanos no comércio brasileiro em benefício de outros mercados. “A participação dos EUA nas exportações totais do Brasil caiu de 12,0% em 2024 para 10,8% em 2025 e para aproximadamente 10% no período de janeiro a novembro de 2026, enquanto as exportações brasileiras para outros mercados continuaram a crescer”, diz a manifestação do Brasil. O governo brasileiro ainda refutou o argumento usado pelo USTR para propor novas tarifas ao Brasil de que as negociações não teriam avançado. “O histórico de engajamento bilateral não corrobora nenhuma das premissas. Em meados de julho de 2026, autoridades brasileiras e americanas já haviam realizado mais de trinta reuniões desde a abertura da investigação”, diz o texto. O Brasil acrescentou que está preparado para analisar as propostas do governo Trump e se engajar em negociações para um acordo que evite novas tarifas e suspensa as taxas adicionais já adotadas. Com informações de Agência Brasil. Imagem: Shutterstock Leia diariamente as notícias mais impactantes sobre varejo, consumo, franquias, shopping center e foodservice, entre outros temas, no Brasil e no mundo.",
+  "numeros": [
+   {
+    "valor": "10%",
+    "rotulo": "tarifa proposta sobre aeronaves"
+   },
+   {
+    "valor": "12,7 mil",
+    "rotulo": "empregos mantidos nos EUA pela Embraer"
+   },
+   {
+    "valor": "US$ 42,7 bilhões",
+    "rotulo": "importações brasileiras de produtos do setor aeroespacial"
+   }
+  ],
+  "fonte": "Mercado & Consumo",
+  "categoria": "Leis e economia",
+  "publico": [
+   "Empresários",
+   "Comércio local",
+   "Prestadores de serviço",
+   "Indústria"
+  ],
+  "dor": "aumento de tarifas impacta custos e margens de lucro",
+  "angulo": "A tarifa proposta mostra como o empresariado deve estar preparado para mudanças no comércio internacional e considerar ações estratégicas como assessoria em marketing e planejamento.",
+  "gancho": "Tarifas podem *ferir o seu negócio*",
+  "ideias": [
+   "Tarifas que afetam importações e suas consequências",
+   "Como se preparar para mudanças tarifárias?",
+   "Impactos das taxas sobre o comércio bilaterial"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "calendario",
+  "potencial": 5,
+  "status": "nova",
+  "coletadoEm": "2026-12-31T23:17:06-03:00",
+  "url": "https://mercadoeconsumo.com.br/31/12/2026/economia/brasil-alerta-que-tarifa-de-10-sobre-aeronaves-prejudica-eua/",
+  "publicadoEm": "2026-12-31T10:23:37-03:00",
+  "data": "2026-12-31",
+  "id": "2026-12-31-vpr-17"
+ },
+ {
+  "segmento": "vpr",
+  "titulo": "Expansão da Havan: um sinal para o varejo brasileiro",
+  "resumo": "A Havan planeja crescer internacionalmente e aumentar suas lojas, o que pode impactar o mercado. Empresários devem se atentar a essas mudanças e às oportunidades que elas trazem.",
+  "fatos": [
+   "A Havan fechou 2022 com R$ 22 bilhões em faturamento.",
+   "A varejista planeja abrir 7 novas megalojas e chegar a 210 lojas até 2027.",
+   "A empresa espera aumentar seu quadro de colaboradores para mais de 30 mil.",
+   "A Havan completou 40 anos de operação no mercado.",
+   "A maior loja da rede será construída em Serra, Espírito Santo, com 57,9 mil metros quadrados."
+  ],
+  "explicacao": [
+   "A Havan, após quatro décadas de crescimento, está ampliando suas operações para o exterior, especificamente no Paraguai.",
+   "Esse tipo de expansão demonstra a busca constante da empresa por novas oportunidades, o que pode estimular a concorrência local.",
+   "Para os empresários, isso reforça a importância de se destacarem no mercado com estratégias eficazes de marketing e atendimento."
+  ],
+  "materia": "Após fechar o ano com R$ 22 bilhões em faturamento, a Havan prepara a sua estreia internacional para 2027, no Paraguai. A expansão prevista inclui levar a rede das atuais 203 para 210 megalojas e passar de 30 mil colaboradores. Os planos vêm depois de a varejista, que completou quatro décadas, encerrar 2026 com 203 megalojas e mais de 28 mil funcionários. “Nunca trabalhamos tanto, mas também tivemos muitas conquistas”, afirma Luciano Hang, dono da Havan. Segundo o empresário, a empresa cresceu ao longo desses 40 anos com investimento e busca por novas oportunidades. Espírito Santo deve receber maior loja da rede Entre os planos da Havan está construção da maior megaloja da rede em Serra, no Espírito Santo. Com 57,9 mil metros quadrados, a área está localizada na entrada do bairro Laranjeiras. A unidade seria a terceira megaloja da Havan no Espírito Santo. A empresa já está presente em Linhares e inaugurou recentemente uma megaloja em Vila Velha. Imagem: Divulgação O post Havan prepara estreia internacional no Paraguai e planeja chegar a 210 lojas em 2027 apareceu primeiro em Mercado&Consumo .",
+  "numeros": [
+   {
+    "valor": "22 bilhões",
+    "rotulo": "faturamento em 2022"
+   },
+   {
+    "valor": "210",
+    "rotulo": "novas lojas até 2027"
+   },
+   {
+    "valor": "30 mil",
+    "rotulo": "colaboradores esperados"
+   }
+  ],
+  "fonte": "Mercado & Consumo",
+  "categoria": "Varejo",
+  "publico": [
+   "Empresários",
+   "Comércio local",
+   "Prestadores de serviço"
+  ],
+  "dor": "temor de perder espaço para concorrentes maiores",
+  "angulo": "A expansão da Havan evidencia a necessidade de um marketing bem estruturado para os empresários que querem se destacar e se adaptar a um mercado em constante mudança.",
+  "gancho": "Havan cresce e *o mercado muda*!",
+  "ideias": [
+   "Como a expansão da Havan pode afetar seu negócio",
+   "5 lições do crescimento da Havan para seu varejo",
+   "Prepare sua loja para a concorrência crescente"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels"
+  ],
+  "cena": "loja",
+  "potencial": 5,
+  "status": "nova",
+  "coletadoEm": "2026-12-31T23:17:06-03:00",
+  "url": "https://mercadoeconsumo.com.br/31/12/2026/noticias/havan-prepara-estreia-internacional-no-paraguai-e-planeja-chegar-a-210-lojas-em-2027/",
+  "publicadoEm": "2026-12-31T15:15:40-03:00",
+  "data": "2026-12-31",
+  "id": "2026-12-31-vpr-16"
+ },
+ {
+  "segmento": "vpr",
   "titulo": "Mega da Virada: R$ 1 bilhão e sua importância",
   "resumo": "O sorteio da Mega-Sena da Virada acontece no dia 1º de janeiro, prometendo o maior prêmio da história. Entenda como essa quantia pode impactar financeiramente um vencedor e o mercado.",
   "fatos": [
@@ -864,6 +1105,393 @@
   "publicadoEm": "2026-12-31T12:55:02-03:00",
   "data": "2026-12-31",
   "id": "2026-12-31-vpr-01"
+ },
+ {
+  "segmento": "trader",
+  "titulo": "Perdão de dívidas do MEI em 2027",
+  "resumo": "O perdão de dívidas do MEI promete impactar o faturamento e a rotina dos pequenos empresários. Entenda como essa mudança pode afetar seus negócios futuramente.",
+  "fatos": [
+   "Em 2027, haverá um perdão de dívidas para Microempreendedores Individuais (MEI).",
+   "Essa medida visa facilitar a recuperação financeira dos pequenos negócios.",
+   "A proposta promete mudar o cenário econômico dos MEIs e promover mais estabilidade."
+  ],
+  "explicacao": [
+   "O perdão de dívidas foi decidido como uma forma de apoiar os pequenos empresários que enfrentam dificuldades. ",
+   "Na prática, isso deve aliviar a carga financeira e permitir que mais MEIs se regularizem.",
+   "Como consequência, os empreendedores terão mais oportunidades de gerar receita e melhorar seu faturamento."
+  ],
+  "materia": "",
+  "numeros": [],
+  "fonte": "Seguinte",
+  "categoria": "Negócios",
+  "publico": [
+   "Empresários",
+   "Autônomos"
+  ],
+  "dor": "medo de endividamento e insegurança nos negócios",
+  "angulo": "A mudança no MEI é uma oportunidade para aprender sobre gestão financeira e diversificação de renda, sem depender apenas do faturamento tradicional.",
+  "gancho": "O *perdão de dívidas* pode transformar sua gestão",
+  "ideias": [
+   "Como o perdão de dívidas pode te ajudar?",
+   "Conheça as mudanças do MEI para 2027",
+   "Preparado para o perdão de dívidas do MEI?"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels"
+  ],
+  "cena": "imposto",
+  "potencial": 4,
+  "status": "nova",
+  "coletadoEm": "2026-12-31T23:17:06-03:00",
+  "url": "https://seguinte.inf.br/mei-veja-como-funciona-o-perdao-de-dividas-e-o-que-muda-no-faturamento-em-2027/",
+  "publicadoEm": "2026-12-31T17:48:13-03:00",
+  "data": "2026-12-31",
+  "id": "2026-12-31-trader-20"
+ },
+ {
+  "segmento": "trader",
+  "titulo": "Salário mínimo sobe para R$ 1.743 a partir de janeiro",
+  "resumo": "O novo salário mínimo entra em vigor nesta sexta-feira, aumentando para R$ 1.743, o que impacta milhões de brasileiros, incluindo aposentados e trabalhadores com piso nacional.",
+  "fatos": [
+   "O salário mínimo passa de R$ 1.621 para R$ 1.743, a partir de 1º de janeiro.",
+   "Esse aumento representa um reajuste nominal de 7,53%.",
+   "O acréscimo mensal será de R$ 122, totalizando R$ 1.464 em 12 meses.",
+   "Os pagamentos do INSS a quem recebe até um salário mínimo começam em 25 de janeiro.",
+   "O calendário de pagamento do INSS varia de acordo com o dígito final do benefício."
+  ],
+  "explicacao": [
+   "O aumento do salário mínimo reflete uma decisão governamental, visando ajustar o poder de compra da população.",
+   "Trabalhadores, aposentados e beneficiários do INSS ligados ao piso nacional serão impactados.",
+   "Na prática, esse aumento pode aliviar um pouco o orçamento, mas os gastos continuam altos devido à inflação."
+  ],
+  "materia": "O salário mínimo nacional passa de R$ 1.621 para R$ 1.743 nesta sexta-feira (1º), conforme o Decreto nº 13.219, publicado no Diário Oficial da União em 23 de dezembro. O novo valor representa um acréscimo mensal de R$ 122, equivalente a um reajuste nominal de 7,53% em relação ao piso vigente em 2026. Ao longo de 12 meses, a diferença corresponde a R$ 1.464, sem considerar o décimo terceiro salário ou outros pagamentos. Além dos trabalhadores que recebem o piso nacional, a atualização alcança aposentadorias, pensões e benefícios assistenciais vinculados ao salário mínimo. Quando os aposentados recebem o novo valor? Os pagamentos do Instituto Nacional do Seguro Social (INSS) referentes à competência de janeiro começam no dia 25 de janeiro para segurados que recebem até um salário mínimo. As datas dependem do número final do benefício, sem considerar o dígito verificador. Confira o calendário: Final 1: 25 de janeiro; Final 2: 26 de janeiro; Final 3: 27 de janeiro; Final 4: 28 de janeiro; Final 5: 29 de janeiro; Final 6: 1º de fevereiro; Final 7: 2 de fevereiro; Final 8: 3 de fevereiro; Final 9: 4 de fevereiro; Final 0: 5 de fevereiro. Os beneficiários que recebem acima do piso nacional terão os pagamentos de janeiro realizados entre 1º e 5 de fevereiro. O reajuste desses benefícios segue critérios próprios. Pagamentos de dezembro continuam em janeiro Parte dos aposentados e pensionistas ainda receberá, entre 4 e 8 de janeiro, os valores referentes à competência de dezembro de 2026. Esses depósitos não correspondem ao primeiro pagamento com o novo piso. As informações individuais podem ser consultadas pelo Meu INSS ou pelo telefone 135.",
+  "numeros": [
+   {
+    "valor": "1.743",
+    "rotulo": "novo salário mínimo"
+   },
+   {
+    "valor": "7,53%",
+    "rotulo": "percentual de aumento"
+   },
+   {
+    "valor": "1.464",
+    "rotulo": "diferença anual em R$"
+   }
+  ],
+  "fonte": "Diario de Aparecida",
+  "categoria": "Emprego e renda",
+  "publico": [
+   "CLT",
+   "Aposentados",
+   "Autônomos"
+  ],
+  "dor": "aumento das despesas e salários que não acompanham",
+  "angulo": "Aprender sobre o mercado financeiro pode ajudar a diversificar suas fontes de renda e enfrentar melhor esses aumentos constantes.",
+  "gancho": "Descubra como *fugir das amarras* financeiras",
+  "ideias": [
+   "Impacto dos reajustes no bolso do trabalhador",
+   "Como o novo salário mínimo divide opiniões?",
+   "Dicas financeiras para lidar com o aumento do custo de vida"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "calendario",
+  "potencial": 4,
+  "status": "nova",
+  "coletadoEm": "2026-12-31T23:17:06-03:00",
+  "url": "https://www.diariodeaparecida.com.br/2026/12/31/novo-salario-minimo-de-r-1-743-entra-em-vigor-nesta-sexta-feira-1o/",
+  "publicadoEm": "2026-12-31T19:00:58-03:00",
+  "data": "2026-12-31",
+  "id": "2026-12-31-trader-19"
+ },
+ {
+  "segmento": "trader",
+  "titulo": "Mudanças na aposentadoria pelo INSS em 2027",
+  "resumo": "A nova regra de idade e pontuação para aposentadoria pelo INSS deverá impactar diretamente o bolso dos brasileiros a partir de 2027. É importante se preparar para essas mudanças.",
+  "fatos": [
+   "A nova regra de aposentadoria pelo INSS entrará em vigor em 2027.",
+   "Mudanças na idade mínima e pontuação podem afetar o valor recebido pelos aposentados.",
+   "Os cidadãos devem se informar e se preparar para as alterações que impactarão diretamente suas finanças."
+  ],
+  "explicacao": [
+   "As mudanças se dão em resposta à necessidade de reformas na previdência social.",
+   "Com as novas regras, muitos poderão ter que trabalhar mais anos para conseguir o mesmo benefício.",
+   "É essencial que os trabalhadores se planejem desde já para garantir uma aposentadoria confortável."
+  ],
+  "materia": "",
+  "numeros": [],
+  "fonte": "Crusoé",
+  "categoria": "Previdência",
+  "publico": [
+   "Aposentados",
+   "CLT",
+   "Profissionais liberais",
+   "Autônomos"
+  ],
+  "dor": "medo de não conseguir se aposentar com dignidade",
+  "angulo": "Com as novas regras de aposentadoria se aproximando, a necessidade de diversificar a renda se torna ainda mais urgente, e aprender sobre o mercado financeiro pode ser um caminho viável.",
+  "gancho": "Aposentadoria em *2027: Mudanças impactantes*",
+  "ideias": [
+   "Prepare-se para a nova aposentadoria!",
+   "2027: O que muda para sua aposentadoria?",
+   "Ajuste seu planejamento para a aposentadoria!"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "calendario",
+  "potencial": 4,
+  "status": "nova",
+  "coletadoEm": "2026-12-31T23:17:06-03:00",
+  "url": "https://crusoe.com.br/economia/aposentadoria-inss-2027-idade-pontuacao/",
+  "publicadoEm": "2026-12-31T22:35:00-03:00",
+  "data": "2026-12-31",
+  "id": "2026-12-31-trader-18"
+ },
+ {
+  "segmento": "trader",
+  "titulo": "Mudanças nos impostos em 2027: empresas devem se preparar",
+  "resumo": "A Receita Federal anunciou alterações graduais nos impostos que impactarão empresas a partir de 2027, incluindo o fim do regime de caixa e novas regras no Simples Nacional.",
+  "fatos": [
+   "A nova cobrança da CBS e do IBS começa em 1º de março de 2027.",
+   "Até fevereiro de 2027, permanecem valendo as regras atuais de cobrança.",
+   "Mudanças para micro e pequenas empresas começam em 1º de janeiro de 2027.",
+   "O regime de caixa do Simples Nacional será substituído pela apuração da receita auferida.",
+   "O pagamento do lote residual de restituição do Imposto de Renda está programado para 30 de dezembro de 2026, totalizando R$ 498,5 milhões."
+  ],
+  "explicacao": [
+   "As mudanças foram adiadas após acordo homologado pelo STF, buscando uma transição mais suave para as empresas.",
+   "No Simples Nacional, a mudança de regime representa um desafio para a contabilidade e fluxo de caixa das empresas.",
+   "Os contribuintes precisam se atentar para novas obrigações e adaptações no sistema contábil a partir de 1º de janeiro."
+  ],
+  "materia": "Reforma tributária prevê mudanças graduais na cobrança de impostos e nas regras para empresas a partir de 2027 (Foto: Ilustração) Brasil – A chegada de 2027 traz mudanças na rotina de contribuintes e empresas em todo o país. A Receita Federal e o Comitê Gestor do Imposto sobre Bens e Serviços (CGIBS) divulgaram novas orientações sobre a transição da reforma tributária, o funcionamento do Simples Nacional e o pagamento de restituições do Imposto de Renda. Uma das principais definições é o adiamento da cobrança da Contribuição sobre Bens e Serviços (CBS) e do Imposto sobre Bens e Serviços (IBS) para 1º de março de 2027. Até o fim de fevereiro, continuam valendo as regras atuais de cobrança dos tributos que serão substituídos gradualmente. A CBS, de competência federal, e o IBS, compartilhado entre estados e municípios, fazem parte da reforma tributária e foram criados para substituir gradualmente tributos sobre o consumo. Inicialmente, a cobrança estava prevista para começar em janeiro. No entanto, após acordo homologado pelo Supremo Tribunal Federal (STF), o início da incidência e do recolhimento foi transferido para 1º de março de 2027. Durante janeiro e fevereiro, as empresas deverão continuar cumprindo as obrigações tributárias do sistema atual. Os campos de CBS e IBS nos documentos fiscais seguem o cronograma de adaptação, mas o destaque desses tributos permanece em fase de teste, sem recolhimento até o fim de fevereiro. O Programa Nacional de Conformidade Tributária também foi prorrogado até 28 de fevereiro. Durante esse período, os contribuintes que cumprirem os requisitos do programa terão proteção contra responsabilização por eventuais erros relacionados à adaptação dos documentos fiscais. Apesar do adiamento da cobrança dos novos tributos, algumas mudanças para micro e pequenas empresas começam em 1º de janeiro. Uma delas é o fim do regime de caixa para a apuração mensal do Simples Nacional. Com a alteração, a tributação passa a considerar a receita auferida, ou seja, o faturamento da operação, independentemente de o pagamento já ter sido recebido pela empresa. Também permanece o sublimite único de R$ 3,6 milhões de faturamento anual para o recolhimento do ICMS e do ISS dentro do Simples Nacional. Já outras alterações relacionadas à reforma tributária foram adiadas para março. Em janeiro e fevereiro, as empresas optantes pelo regime continuam utilizando as tabelas de tributação e as regras de cálculo aplicadas em 2026, com exceção das mudanças que já entram em vigor. Outra movimentação envolve os contribuintes que aguardavam valores retidos na malha fina do Imposto de Renda. A Receita Federal programou para 30 de dezembro de 2026 o pagamento do lote residual de restituição do IRPF. O lote reúne 141.594 restituições, que somam aproximadamente R$ 498,5 milhões. O pagamento contempla contribuintes que tiveram declarações com pendências regularizadas e também restituições residuais de exercícios anteriores. As mudanças exigem atenção de consumidores, trabalhadores e empresários. Para quem realiza compras, não haverá cobrança efetiva de CBS e IBS em janeiro e fevereiro, embora os novos tributos possam aparecer de forma informativa nos documentos fiscais. Já comerciantes e prestadores de serviços devem acompanhar as orientações da Receita Federal sobre a emissão de notas e a adaptação dos sistemas. Para as empresas do Simples Nacional, o principal cuidado desde janeiro é a mudança na forma de reconhecimento das receitas, que deve ser acompanhada com apoio da contabilidade. Não deixe de curtir nossa página no Facebook , siga no Instagram e também no X .",
+  "numeros": [
+   {
+    "valor": "141.594",
+    "rotulo": "restituições do Imposto de Renda"
+   },
+   {
+    "valor": "R$ 498,5 milhões",
+    "rotulo": "total de restituições"
+   }
+  ],
+  "fonte": "Amazonas1",
+  "categoria": "Impostos",
+  "publico": [
+   "Empresários",
+   "CLT",
+   "Profissionais liberais",
+   "Autônomos"
+  ],
+  "dor": "aumento da carga tributária pode impactar o negócio",
+  "angulo": "Entender essas novas regras pode evitar surpresas e permitir que empresários aprendam a gerar renda através do mercado sem se prender a impostos altos.",
+  "gancho": "Mudanças nos *impostos podem afetar sua empresa*",
+  "ideias": [
+   "Prepare-se para as mudanças tributárias!",
+   "Entenda a nova apuração do Simples Nacional.",
+   "Evite erros nas novas obrigações fiscais."
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "calendario",
+  "potencial": 4,
+  "status": "nova",
+  "coletadoEm": "2026-12-31T23:17:06-03:00",
+  "url": "https://amazonas1.com.br/receita-federal-confirma-mudancas-nos-impostos-e-regras-para-empresas-em-2027/",
+  "publicadoEm": "2026-12-31T18:47:00-03:00",
+  "data": "2026-12-31",
+  "id": "2026-12-31-trader-17"
+ },
+ {
+  "segmento": "trader",
+  "titulo": "Reajuste no piso nacional: impactos diretos no bolso",
+  "resumo": "O piso nacional passa a R$ 1.743 em janeiro de 2027, impactando aposentadorias e benefícios. Com mais renda, previsão de aumento no consumo essencial em um cenário econômico desafiador.",
+  "fatos": [
+   "O piso nacional vai a R$ 1.743 em 1º de janeiro de 2027.",
+   "Isso representa um aumento nominal de 7,5%, equivalente a R$ 122 a mais que 2026.",
+   "O trabalhador deve ter um ganho real de 2,19% no poder de compra em 2027.",
+   "O novo valor do piso aumenta benefícios do INSS e do BPC para R$ 1.743.",
+   "O microempreendedor individual (MEI) terá sua contribuição mensal elevada de R$ 81,05 para R$ 87,15.",
+   "Cerca de 31% dos brasileiros têm rendimento de até um salário mínimo.",
+   "As despesas da União aumentam com o reajuste do piso, impactando o governo."
+  ],
+  "explicacao": [
+   "O reajuste do piso é parte de uma política de valorização que considera a inflação e promove um aumento real de poder de compra.",
+   "Isso impacta positivamente aqueles que dependem de renda mínima, mas também aumenta as despesas governamentais.",
+   "Com mais renda disponível, espera-se um aumento nas compras de itens essenciais, o que pode ter um efeito positivo para o varejo.",
+   "Porém, o cenário é desafiador, com taxas de juros altas e um aumento no comprometimento da renda das famílias com dívidas.",
+   "Esse contexto reforça a importância de buscar alternativas de renda, como o mercado financeiro, para não depender apenas do salário fixo."
+  ],
+  "materia": "Aposentadorias, pensões, o Benefício de Prestação Continuada (BPC) e a contribuição do MEI sobem junto com o piso nacional, que passa a R$ 1.743 amanhã, 1º de janeiro de 2027. São R$ 122 a mais que os R$ 1.621 de 2026, um aumento nominal de 7,5%. Na conta do Departamento Intersindical de Estatística e Estudos Socioeconômicos (Dieese), o trabalhador deve ter ganho real de 2,19% no poder de compra, levando em conta a inflação projetada para o fim de 2026. O Decreto nº 13.219, que fixou o valor , saiu em edição extra do Diário Oficial da União na última quarta-feira 23. Por dia, o mínimo passa a valer R$ 58,10. A hora fica em R$ 8,30 para quem cumpre 42 horas semanais e subirá a R$ 8,72 em 16 de dezembro de 2027, quando a jornada máxima cair para 40 horas, conforme publicou O Correio de Hoje . O cálculo obedece à política de valorização do salário mínimo, regra que repõe a inflação apurada pelo Índice Nacional de Preços ao Consumidor (INPC) e acrescenta uma parcela de aumento real, respeitado o que as regras fiscais permitem. Quem recebe o piso é o beneficiado direto, mas o efeito se espalha por outros pagamentos que têm o mínimo como referência. Quem hoje recebe R$ 1.621 do Instituto Nacional do Seguro Social (INSS), em aposentadoria, pensão ou outro benefício previdenciário, terá R$ 1.743. Já os segurados que ganham acima do mínimo terão correção pelo INPC acumulado em 2026, índice cujo número definitivo sai em janeiro. O Benefício de Prestação Continuada, voltado a idosos e a pessoas com deficiência socialmente vulneráveis que se enquadrem nos critérios legais, também passa a pagar R$ 1.743 por mês. Mudam ainda o menor valor do seguro-desemprego e o teto do abono salarial do PIS/Pasep, que é calculado conforme os meses de trabalho no ano-base. Benefícios assistenciais e contribuições previdenciárias atreladas ao piso acompanham o reajuste, além dos salários de quem ganha o mínimo. Para o microempreendedor individual (MEI) convencional, que recolhe à Previdência 5% do salário mínimo, a parcela mensal vai de R$ 81,05 para R$ 87,15. A esse valor se somam os tributos de cada atividade econômica, cobrados no Documento de Arrecadação do Simples Nacional (DAS). O peso do piso no consumo é maior nas regiões onde muita gente vive de renda próxima a ele ou de benefícios da Previdência. Levantamento do Dieese sobre o terceiro trimestre de 2026 mostra que cerca de 31% dos brasileiros com ocupação tinham rendimento de no máximo um salário mínimo, enquanto outros 38% ficavam na faixa de mais de um até dois. Com mais renda no bolso, a tendência é de reforço nas compras de itens essenciais, como comida, remédios, roupas e produtos de higiene, sobretudo no varejo. A conta chega também ao governo federal: como boa parte dos pagamentos da Previdência e da assistência segue o piso, as despesas obrigatórias da União aumentam junto com o reajuste. O novo valor entra em cena num período em que a criação de vagas formais perde ritmo, os juros estão altos e as famílias têm fatia maior da renda comprometida com dívidas. Escolha quais cookies o Agora RN pode usar. Você pode mudar esta decisão a qualquer momento. Toque em Compartilhar e depois em Adicionar à Tela de Início . Abra o novo ícone e toque em Ativar alertas .",
+  "numeros": [
+   {
+    "valor": "31",
+    "rotulo": "percentual de brasileiros com renda até um piso"
+   }
+  ],
+  "fonte": "Agora RN",
+  "categoria": "Custo de vida",
+  "publico": [
+   "Aposentados",
+   "CLT",
+   "Autônomos",
+   "Profissionais liberais"
+  ],
+  "dor": "Medo de não conseguir suprir as necessidades básicas",
+  "angulo": "Com os desafios econômicos, investir no mercado financeiro pode ser a saída para gerar renda independente do salário.",
+  "gancho": "O novo *piso nacional* e seus impactos",
+  "ideias": [
+   "Entenda os impactos do novo piso nacional!",
+   "Renda melhor, consuma mais: descubra como!",
+   "Como o reajuste do piso afeta seu dia a dia?"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "calendario",
+  "potencial": 5,
+  "status": "nova",
+  "coletadoEm": "2026-12-31T23:17:06-03:00",
+  "url": "https://agorarn.com.br/economia/piso-nacional-1743-inss-bpc-mei/",
+  "publicadoEm": "2026-12-31T16:51:00-03:00",
+  "data": "2026-12-31",
+  "id": "2026-12-31-trader-16"
+ },
+ {
+  "segmento": "trader",
+  "titulo": "Salário mínimo sobe, mas e o impacto no bolso?",
+  "resumo": "Com o aumento do salário mínimo para R$ 1.743, trabalhadores esperam alívio nas contas, mas o custo de vida pode ainda preocupar. Entenda como essa mudança impacta seu dia a dia.",
+  "fatos": [
+   "A partir de 1º de janeiro de 2027, o novo salário mínimo será de R$ 1.743.",
+   "Esse aumento representa um acréscimo de R$ 122, ou 7,53%, em relação ao salário anterior de R$ 1.621.",
+   "O reajuste é baseado na política de valorização do salário mínimo e inflação acumulada do INPC, que foi de 4,89%.",
+   "Aposentados e pensionistas do INSS que recebem o salário mínimo também terão este reajuste.",
+   "Um trabalhador no mínimo receberá um aumento bruto de R$ 1.586 ao longo de 2027, considerando 12 salários mensais e o 13º.",
+   "O reajuste deve impulsionar a economia local, ajudando setores como comércio e serviços nos municípios afetados."
+  ],
+  "explicacao": [
+   "O aumento do salário mínimo é uma tentativa do governo de reposição das perdas inflacionárias e proporcionar ganho real aos trabalhadores.",
+   "Essa medida deve ter um efeito multiplicador na economia, aumentando a renda disponível das famílias que vivem com o salário mínimo.",
+   "No entanto, a preocupação com o aumento no custo de vida é um tema recorrente, pois os preços dos produtos e serviços podem acompanhar o aumento do salário."
+  ],
+  "materia": "Os brasileiros começam 2027 com um novo salário mínimo. A partir desta sexta-feira, 1º de janeiro, o piso salarial nacional passa de R$ 1.621 para R$ 1.743, representando um acréscimo mensal de R$ 122, equivalente a aproximadamente 7,53%. O novo valor foi oficializado pelo Presidente da República, Luiz Inácio Lula da Silva, por meio do Decreto nº 13.219, de 23 de dezembro de 2026, publicado em edição extra do Diário Oficial da União (DOU). Aumento acima da inflação O reajuste segue a política de valorização do salário mínimo retomada pelo Governo Federal em 2023, que estabelece a reposição das perdas inflacionárias acrescida de ganho real. Para a definição do novo valor, foram considerados o Índice Nacional de Preços ao Consumidor (INPC), que acumulou alta de 4,89% nos 12 meses encerrados em novembro de 2026, e o crescimento da economia brasileira, respeitando os limites estabelecidos pela legislação fiscal. Salário mínimo em 2026 R$ 1.621,00 Salário mínimo em 2027 R$ 1.743,00 Aumento mensal R$ 122,00 Reajuste percentual 7,53% Valor diário R$ 58,10 Valor da hora a partir de janeiro R$ 8,30 Valor da hora a partir de 16/12/2027 R$ 8,72 Os valores por hora consideram as alterações na jornada de trabalho previstas na legislação e os respectivos divisores de 210 e 200 horas mensais. Imprensa Nacional Quando o trabalhador receberá o aumento? Embora o novo salário mínimo entre em vigor em 1º de janeiro, os trabalhadores que recebem mensalmente terão o reajuste referente ao trabalho realizado em janeiro no pagamento efetuado, normalmente, até o quinto dia útil de fevereiro. Aposentados e pensionistas também serão beneficiados O reajuste também alcança aposentados e pensionistas do Instituto Nacional do Seguro Social (INSS) que recebem o piso nacional, além dos beneficiários do Benefício de Prestação Continuada (BPC). De acordo com o calendário oficial divulgado pelo INSS, os pagamentos referentes a janeiro de 2027, para quem recebe até um salário mínimo, começarão no dia 25 de janeiro e seguirão até 5 de fevereiro, conforme o número final do benefício. Quanto representa o aumento durante o ano? Considerando os 12 salários mensais e o 13º salário integral, um trabalhador que recebe o piso nacional terá um acréscimo bruto de R$ 1.586 ao longo de 2027, em comparação com os valores de 2026, sem considerar o adicional de férias. O reajuste também deverá repercutir na economia de municípios como Ouro Preto, Mariana e Itabirito, especialmente no comércio e no setor de serviços, com o aumento da renda disponível de trabalhadores e famílias que têm o salário mínimo como referência. Tino Ansaloni é jornalista formado em Comunicação Social pela Universidade Presidente Antônio Carlos, fundador do Jornal Voz Ativa, reconhecido por sua dedicação em levar informação de qualidade e pela forte conexão com a cultura e o cotidiano da região dos Inconfidentes",
+  "numeros": [
+   {
+    "valor": "7,53%",
+    "rotulo": "percentual de aumento do salário mínimo"
+   },
+   {
+    "valor": "R$ 122",
+    "rotulo": "aumento mensal do salário mínimo"
+   },
+   {
+    "valor": "R$ 1.586",
+    "rotulo": "acréscimo anual para trabalhador do mínimo"
+   }
+  ],
+  "fonte": "Jornal Voz Ativa",
+  "categoria": "Emprego e renda",
+  "publico": [
+   "CLT",
+   "Autônomos",
+   "Aposentados"
+  ],
+  "dor": "preocupação com aumento do custo de vida",
+  "angulo": "O aumento do salário mínimo pode parecer positivo à primeira vista, mas é crucial entender como as mudanças no mercado financeiro podem garantir independência e proteção contra a inflação.",
+  "gancho": "*Aumento do salário mínimo*, mas e o custo de",
+  "ideias": [
+   "Salário mínimo: um reflexo ou um risco?",
+   "Como o aumento do salário mínima afeta suas finanças?",
+   "Estratégias para ganhar mais além do salário!"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels"
+  ],
+  "cena": "calendario",
+  "potencial": 5,
+  "status": "nova",
+  "coletadoEm": "2026-12-31T23:17:06-03:00",
+  "url": "https://jornalvozativa.com/noticias/salario-minimo-sobe-para-r-1-743-a-partir-desta-sexta-feira-1o-de-janeiro/",
+  "publicadoEm": "2026-12-31T22:25:30-03:00",
+  "data": "2026-12-31",
+  "id": "2026-12-31-trader-15"
+ },
+ {
+  "segmento": "trader",
+  "titulo": "Novo salário mínimo impacta previdência e benefícios sociais",
+  "resumo": "O novo salário mínimo de R$ 1.743 começa a valer em janeiro de 2027 e resulta em mudanças significativas para aposentadorias e benefícios vinculados ao valor mínimo.",
+  "fatos": [
+   "O novo salário mínimo de R$ 1.743 vale a partir de 1º de janeiro de 2027.",
+   "O reajuste é de R$ 122, equivalente a 7,53% em relação ao ano anterior.",
+   "O Decreto nº 13.219/2026 oficializou o novo valor em 23 de dezembro de 2026.",
+   "A maioria dos trabalhadores receberá o novo valor apenas em fevereiro.",
+   "A mudança impacta aposentadorias e pensões vinculadas ao salário mínimo."
+  ],
+  "explicacao": [
+   "O reajuste do salário mínimo ocorre anualmente e reflete os aumentos de custo de vida.",
+   "Embora válido em janeiro, o pagamento com o novo valor para muitos só ocorrerá em fevereiro.",
+   "Isso influencia não apenas salários, mas também benefícios do INSS e outros programas sociais."
+  ],
+  "materia": "O novo salário mínimo de R$ 1.743,00 começa a valer a partir desta sexta-feira (1º), primeiro dia de 2027. O valor representa um reajuste de R$ 122, equivalente a 7,53%, em relação ao piso nacional de 2026, que era de R$ 1.621,00. O reajuste foi oficializado pelo governo federal no dia 23 de dezembro de 2026, por meio do Decreto nº 13.219/2026. Apesar de entrar em vigor em janeiro, a maioria dos trabalhadores com carteira assinada só receberão o novo valor em fevereiro, quando será pago o salário referente ao mês de janeiro. A mudança não afeta apenas os trabalhadores que recebem o piso nacional. O aumento também impacta aposentadorias, pensões e benefícios sociais vinculados ao salário mínimo. No caso dos aposentados e pensionistas do Instituto Nacional do Seguro Social (INSS) que recebem o valor mínimo, os pagamentos com o novo reajuste serão realizados entre 25 de janeiro e 5 de fevereiro, conforme o calendário oficial da Previdência Social. Já os depósitos realizados entre 4 e 8 de janeiro ainda correspondem à folha de pagamento de dezembro de 2026. Por isso, os beneficiários receberão o valor antigo, de R$ 1.621,00. O reajuste do piso nacional também altera os valores de benefícios e contribuições que utilizam o salário mínimo como referência. Entre eles estão: © 2027 bahia.ba — Todos os direitos reservados. Este site armazena cookies para coletar informações e melhorar sua experiência de navegação. Settings ou consulte nossa política .",
+  "numeros": [
+   {
+    "valor": "1.743",
+    "rotulo": "novo salário mínimo"
+   },
+   {
+    "valor": "1.621",
+    "rotulo": "salário mínimo anterior"
+   },
+   {
+    "valor": "122",
+    "rotulo": "reajuste em R$"
+   },
+   {
+    "valor": "7,53",
+    "rotulo": "percentual de reajuste"
+   }
+  ],
+  "fonte": "bahia.ba",
+  "categoria": "Custo de vida",
+  "publico": [
+   "CLT",
+   "Aposentados",
+   "Autônomos"
+  ],
+  "dor": "perda de poder de compra com aumento de custos",
+  "angulo": "Aprender sobre o mercado financeiro pode oferecer alternativas para melhorar sua renda diante de um custo de vida crescente.",
+  "gancho": "Salário *maior, mas custos também*",
+  "ideias": [
+   "Como o novo salário mínimo impacta seu bolso?",
+   "A importância de se atualizar sobre o mercado financeiro",
+   "Alternativas para não depender só do salário"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "calendario",
+  "potencial": 5,
+  "status": "nova",
+  "coletadoEm": "2026-12-31T23:17:06-03:00",
+  "url": "https://bahia.ba/brasil/novo-salario-minimo-de-r-1-743-comeca-a-valer-nesta-sexta-feira/",
+  "publicadoEm": "2026-12-31T22:55:11-03:00",
+  "data": "2026-12-31",
+  "id": "2026-12-31-trader-14"
  },
  {
   "segmento": "trader",
