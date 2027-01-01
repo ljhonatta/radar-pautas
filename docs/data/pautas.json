@@ -1,6 +1,237 @@
 [
  {
   "segmento": "vpr",
+  "titulo": "Reforma tributária exige atenção do empresário para mudanças no consumo",
+  "resumo": "A reforma tributária em 2026 trouxe mudanças importantes para empresas e consumidores. É necessário adaptar sistemas e estratégias para não perder oportunidades.",
+  "fatos": [
+   "Em 2026, começaram os testes do novo modelo tributário no Brasil.",
+   "Foram aplicadas alíquotas de teste de 0,9% da CBS e 0,1% do IBS.",
+   "A troca dos impostos será gradual, respeitando o cronograma da legislação.",
+   "Empresas precisam revisar cadastro de produtos, contratos e notas fiscais.",
+   "Empresas do Simples Nacional e MEI têm tratamento específico na reforma."
+  ],
+  "explicacao": [
+   "A reforma tributária é uma tentativa de modernizar a forma como os impostos são cobrados no Brasil.",
+   "Ao concentrar a tributação no IBS e CBS, busca maior transparência e eficácia na cobrança.",
+   "A implementação gradual provoca uma série de revisões e adaptações nas rotinas empresariais.",
+   "Com a nova estrutura, o impacto nos preços dos produtos pode variar consideravelmente."
+  ],
+  "materia": "A reforma tributária do consumo começou a ser implantada em 2026, ano de testes do novo modelo. Para o consumidor, essa primeira etapa não significou a troca imediata de todos os impostos cobrados nas compras. Para as empresas, foi o período de adaptação de sistemas, documentos fiscais e rotinas de apuração. Segundo a Receita Federal, em 2026 foram cobradas alíquotas de teste de 0,9% da Contribuição sobre Bens e Serviços (CBS) e de 0,1% do Imposto sobre Bens e Serviços (IBS). Esses valores podiam ser compensados com o PIS e a Cofins devidos no mesmo período, conforme as regras da transição. Na prática, a fase serviu para testar a emissão de documentos, o cálculo dos novos tributos e o funcionamento dos sistemas antes das etapas seguintes. Os impostos atuais não desapareceram de uma vez: a substituição é gradual e segue o cronograma previsto na legislação. O objetivo do novo modelo é concentrar a tributação sobre o consumo no IBS e na CBS, com cobrança no destino, isto é, no local onde o bem ou serviço é consumido. A proposta também prevê maior transparência sobre o imposto incluído no preço e regras de devolução de tributos para famílias de baixa renda, o chamado cashback. Isso não quer dizer que todos os produtos ficarão mais baratos ou mais caros na mesma proporção. O efeito no bolso depende da alíquota aplicável, de regimes diferenciados, de isenções e da forma como cada setor repassa custos. O Portal Canaã detalhou o que o brasileiro vai pagar no preço das compras com os novos tributos e quais produtos passam a pagar imposto cheio e seletivo e quais ficam isentos . Para empresas e prestadores de serviços, a mudança exige revisar cadastro de produtos, classificação fiscal, contratos, preços e sistemas de emissão de notas. O modelo de não cumulatividade plena busca permitir o aproveitamento de créditos ao longo da cadeia, reduzindo o imposto cobrado sobre imposto, mas esse aproveitamento depende do cumprimento das regras de cada operação. Empresas do Simples Nacional e do Microempreendedor Individual (MEI) têm tratamento próprio previsto nas regras da reforma. Por isso, contadores e gestores precisam acompanhar a regulamentação aplicável ao seu regime, em vez de aplicar automaticamente as alíquotas gerais. As informações oficiais sobre o cronograma e o funcionamento do novo modelo estão no guia Entenda a Reforma Tributária do Consumo , da Receita Federal. A editoria de Economia do Portal Canaã acompanha a implantação da reforma tributária e os efeitos das novas regras no bolso do consumidor e na rotina das empresas do Pará e do Brasil. 📲 Money Carajás: acompanhe as notícias de economia, empregos e oportunidades no canal do WhatsApp e no Instagram @carajas.money .",
+  "numeros": [
+   {
+    "valor": "0,9%",
+    "rotulo": "alíquota da CBS durante os testes"
+   },
+   {
+    "valor": "0,1%",
+    "rotulo": "alíquota do IBS durante os testes"
+   }
+  ],
+  "fonte": "Portal Canaã",
+  "categoria": "Leis e economia",
+  "publico": [
+   "Empresários",
+   "Prestadores de serviço",
+   "Indústria"
+  ],
+  "dor": "perda de competitividade e aumento de custos operacionais",
+  "angulo": "A reforma tributária exige adaptações rápidas para continuar competitivo no mercado, levando a necessidade de gestão eficaz e suporte em marketing.",
+  "gancho": "Mudanças tributárias que *afetam seu bolso*",
+  "ideias": [
+   "Como a reforma tributária altera suas vendas?",
+   "Transformações fiscais: prepare-se!",
+   "Nova tributação: o que muda para seu negócio?"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels"
+  ],
+  "cena": "calendario",
+  "potencial": 3,
+  "status": "nova",
+  "coletadoEm": "2027-01-01T18:55:01-03:00",
+  "url": "https://portalcanaa.com.br/economia/reforma-tributaria-comecou-em-2026-o-que-muda-para-o-consumidor-e-para-as-empresas/",
+  "publicadoEm": "2027-01-01T16:09:00-03:00",
+  "data": "2027-01-01",
+  "id": "2027-01-01-vpr-08"
+ },
+ {
+  "segmento": "vpr",
+  "titulo": "Mudanças no Imposto de Renda afetam novos investimentos",
+  "resumo": "A partir de 2027, novos investimentos em LCI e LCA contam com imposto sobre rendimentos. Empresários devem estar atentos às mudanças no cenário econômico.",
+  "fatos": [
+   "A partir de 1 de janeiro de 2027, investimentos em LCI, LCA, CRI e CRA pagarão 5% de Imposto de Renda sobre rendimentos.",
+   "A nova regra foi determinada pela Lei 15.588/2026, publicada em 16 de dezembro.",
+   "A isenção permanece para títulos emitidos e integralizados até 31 de dezembro de 2026.",
+   "A mudança pode reduzir a rentabilidade líquida e afetar a concorrência com CDBs que já pagam IR.",
+   "A cobrança será feita na fonte, incidindo apenas sobre o ganho e não sobre o valor total investido."
+  ],
+  "explicacao": [
+   "As alterações no Imposto de Renda para LCI e LCA visam o ajuste fiscal do governo, impactando a atratividade desses investimentos.",
+   "Os investidores que já possuem títulos isentos até a data limite não serão afetados, mas novos títulos sofrerão a taxação.",
+   "Empresários devem reconsiderar suas estratégias de investimento e análise de rentabilidade líquida para não ficarem com prejuízos."
+  ],
+  "materia": "A partir desta sexta-feira, 1, quem investir em novas Letras de Crédito Imobiliário (LCI), Letras de Crédito do Agronegócio (LCA) e outros títulos de renda fixa terá de pagar 5% de Imposto de Renda (IR) sobre os rendimentos. A alíquota também alcançará Certificados de Recebíveis Imobiliários (CRI), Certificados de Recebíveis do Agronegócio (CRA) e Letras Imobiliárias Garantidas (LIG). A mudança está prevista na Lei 15.588/2026 , publicada no Diário Oficial da União em 16 de dezembro e que instituiu o pacote de ajuste fiscal do governo. A cobrança será feita diretamente na fonte e incidirá apenas sobre os ganhos. A nova regra não atinge todos os investimentos dessas modalidades. Os títulos emitidos e integralizados (efetivamente pagos pelo investidor) até 31 de dezembro de 2026 continuarão isentos, mesmo que sejam negociados posteriormente no mercado secundário, quando os papéis trocam de donos. O fim da isenção reduz a rentabilidade líquida das novas aplicações e pode alterar a concorrência entre esses papéis com investimentos de renda fixa que já pagam IR, como Certificados de Depósito Bancário (CDB). Especialistas recomendam que os investidores comparem os ganhos depois dos impostos e considerem também os riscos, os prazos e a possibilidade de resgate antes de escolher onde aplicar o dinheiro. Quais títulos serão taxados? A nova tributação alcança cinco modalidades de investimento que eram isentas de Imposto de Renda para pessoas físicas, desde que atendidos os requisitos legais: letra de Crédito Imobiliário (LCI): título emitido por instituições financeiras para captar recursos destinados ao financiamento do setor imobiliário; letra de Crédito do Agronegócio (LCA): funciona de maneira semelhante à LCI, mas os recursos são direcionados ao financiamento de atividades do agronegócio; certificado de Recebíveis Imobiliários(CRI): título vinculado a pagamentos futuros de operações do setor imobiliário, como parcelas de imóveis e aluguéis; certificado de Recebíveis do Agronegócio (CRA): investimento lastreado em recebíveis de operações do agronegócio; letra Imobiliária Garantida (LIG): título emitido por instituições financeiras para financiar o setor imobiliário, com uma carteira de ativos adicionais destinada a garantir o pagamento aos investidores. Esses papéis fazem parte da renda fixa. Ao investir, a pessoa disponibiliza recursos para financiar atividades econômicas e recebe, em troca, uma remuneração conforme as condições contratadas. Quem já investiu será afetado? Não. A regra de transição preserva a isenção dos títulos que tenham sido emitidos e integralizados até 31 de dezembro de 2026. Isso significa que quem já possui uma LCI, LCA, CRI, CRA ou LIG dentro dessas condições continuará recebendo os rendimentos sem pagar o novo imposto, mesmo que o vencimento aconteça em 2027 ou depois. A proteção também vale se o título for vendido posteriormente no mercado secundário, ambiente em que investidores negociam papéis que já foram emitidos. É importante observar que os dois requisitos precisam ser cumpridos: emissão e integralização até o fim de 2026. Um título emitido em dezembro, mas pago somente em janeiro de 2027, por exemplo, não se enquadra na regra de transição. Como será a cobrança? O imposto terá alíquota fixa de 5%, independentemente do prazo da aplicação. A retenção será feita diretamente na fonte, no momento previsto para o pagamento dos rendimentos. A cobrança incidirá exclusivamente sobre o ganho obtido, e não sobre o valor total investido. Veja um exemplo: valor aplicado: R$ 50 mil; rendimento bruto: R$ 6 mil; imposto de Renda (5%): R$ 300; rendimento líquido: R$ 5,7 mil; valor final da aplicação: R$ 55,7 mil. Nesse caso, o investidor pagará R$ 300 de imposto e ficará com R$ 5,7 mil de rendimento. Quanto vai render? A nova tributação reduz o retorno líquido das aplicações, mas não significa que LCI e LCA deixarão de ser vantajosas. Para entender o impacto, é preciso comparar os títulos com outros investimentos, es",
+  "numeros": [
+   {
+    "valor": "5",
+    "rotulo": "percentual do Imposto de Renda sobre novos investimentos"
+   },
+   {
+    "valor": "2027",
+    "rotulo": "ano de início da nova taxação"
+   }
+  ],
+  "fonte": "Mercado & Consumo",
+  "categoria": "Leis e economia",
+  "publico": [
+   "Empresários",
+   "Comércio local",
+   "Prestadores de serviço",
+   "Profissionais liberais"
+  ],
+  "dor": "Prejuízos financeiros e perda de rentabilidade nos investimentos.",
+  "angulo": "As novas regras tornam essencial o entendimento do impacto sobre as finanças, levando empresários a buscarem assessoria para planejamento e adaptações estratégicas.",
+  "gancho": "Nova taxação pode *reduzir seu lucro*!",
+  "ideias": [
+   "Você está preparado para a nova alíquota do IR?",
+   "Entenda como a mudança impacta seus investimentos!",
+   "LCI e LCA: o que você precisa saber antes de investir!"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "calendario",
+  "potencial": 4,
+  "status": "nova",
+  "coletadoEm": "2027-01-01T18:55:01-03:00",
+  "url": "https://mercadoeconsumo.com.br/01/01/2027/economia/lci-e-lca-passam-a-pagar-ir-de-5-em-2027-veja-o-que-muda/",
+  "publicadoEm": "2027-01-01T11:22:15-03:00",
+  "data": "2027-01-01",
+  "id": "2027-01-01-vpr-07"
+ },
+ {
+  "segmento": "vpr",
+  "titulo": "Inovações e IA: futuro do varejo na NRF 2027",
+  "resumo": "A NRF Retail's Big Show começará em 10 de janeiro, abordando inteligência artificial e tendências no varejo. Serão mais de 40 mil profissionais presentes, discutindo inovações no setor.",
+  "fatos": [
+   "A NRF 2027 ocorre de 10 a 12 de janeiro em Nova York.",
+   "O evento reunirá mais de 40 mil profissionais do varejo.",
+   "Bob Eddy e Doug Herrington debaterão inovações e comportamento do consumidor.",
+   "A NRF promove esse evento desde 1911, abordando a digitalização e e-commerce.",
+   "O Supply Chain Sunday em 10 de janeiro discute inovações na cadeia de suprimentos."
+  ],
+  "explicacao": [
+   "O NRF Retail's Big Show é um dos principais eventos do setor varejista, focando em inovações como a Inteligência Artificial. A discussão sobre mudanças no comportamento do consumidor é vital, especialmente nas festas de fim de ano, impactando diretamente as vendas. Por meio de painéis e discussões, os participantes poderão entender melhor as tendências emergentes e como elas afetam o mercado e seus negócios."
+  ],
+  "materia": "Com início no dia 10 de janeiro, a NRF Retail’s Big Show terá abertura oficial dedicada à inovação, ao comportamento do consumidor e ao impacto da Inteligência Artificial no varejo, incluindo o agente de compras Alexa. O painel vai reunir Bob Eddy, presidente e CEO do BJ’s Wholesale Club, e Doug Herrington, CEO mundial da Amazon Stores. A conversa abordará as iniciativas de inovação da Amazon , as mudanças no comportamento dos consumidores durante as festas de fim de ano e as tendências que devem influenciar o futuro do varejo, na avaliação de Herrington. Com programação até 12 de janeiro, a edição de 2027 da NRF deve reunir mais de 40 mil profissionais em Nova York. Considerado um dos principais eventos globais do setor, o encontro terá debates sobre tendências, apresentações de inovações e discussões sobre os rumos do comércio. Organizada pela National Retail Federation, entidade representativa do varejo nos Estados Unidos, a feira teve sua primeira edição em 1911. Ao longo dos anos, a programação passou a incorporar temas como digitalização das lojas, crescimento do e-commerce e uso da Inteligência Artificial. Atualmente, além do evento em Nova York, a entidade também promove edições regionais, como a NRF Ásia-Pacífico e a NRF Europa . Com a delegação da Gouvêa Experience , a Mercado&Consumo acompanha presencialmente a programação e publica uma cobertura especial no portal, nas redes sociais e no YouTube, com os principais destaques, tendências e novidades do evento. Parceria com a Rethink Retail A programação também inclui o Supply Chain Sunday, encontro voltado a executivos dos setores de varejo, marcas, logística e tecnologia. Em parceria com a Rethink Retail, o evento discutirá inovações e estratégias para a cadeia de suprimentos. A iniciativa será realizada em 10 de janeiro de 2027, no espaço Lavan Midtown, fora do Javits Center, onde ocorre a feira. Entre os nomes confirmados na programação estão Sally Gilligan (CSO da Gap Inc.), Gopal Pillai (VP de Devoluções Globais da Amazon) e Martina Samson (head de Sustentabilidade Comercial da Ikea). Imagem: M&C O post NRF 2027 abre programação com CEO mundial da Amazon Stores para debater IA no varejo apareceu primeiro em Mercado&Consumo .",
+  "numeros": [
+   {
+    "valor": "40.000",
+    "rotulo": "profissionais no evento"
+   },
+   {
+    "valor": "1911",
+    "rotulo": "ano da primeira edição da NRF"
+   }
+  ],
+  "fonte": "Mercado & Consumo",
+  "categoria": "Varejo",
+  "publico": [
+   "Empresários",
+   "Comércio local",
+   "Prestadores de serviço",
+   "Profissionais liberais"
+  ],
+  "dor": "Ficar para trás nas tendências de mercado e vendas",
+  "angulo": "As inovações em IA e comportamento do consumidor são fundamentais; entender essas mudanças pode levar você a buscar estratégias de marketing eficientes e automação.",
+  "gancho": "A *inteligência artificial* transforma o varejo!",
+  "ideias": [
+   "NRF 2027: O que esperar do futuro do varejo",
+   "Como a IA impacta as vendas no varejo",
+   "Desvendando o comportamento do consumidor em 2027"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "congresso",
+  "potencial": 4,
+  "status": "nova",
+  "coletadoEm": "2027-01-01T18:55:01-03:00",
+  "url": "https://mercadoeconsumo.com.br/01/01/2027/nrf-retails-big-show/nrf-2027-abre-programacao-com-ceo-mundial-da-amazon-stores-para-debater-ia-no-varejo/",
+  "publicadoEm": "2027-01-01T15:35:05-03:00",
+  "data": "2027-01-01",
+  "id": "2027-01-01-vpr-06"
+ },
+ {
+  "segmento": "vpr",
+  "titulo": "E-commerce deve faturar R$ 39,8 bilhões em dezembro",
+  "resumo": "O comércio eletrônico brasileiro pode ter um crescimento de 14,5% em dezembro, alcançando R$ 39,8 bilhões. Os dados indicam uma evolução significativa nas vendas online.",
+  "fatos": [
+   "O e-commerce deve faturar R$ 39,8 bilhões em dezembro, 14,5% a mais que em 2025.",
+   "Até 16 de dezembro, o setor teve R$ 24,7 bilhões em vendas, 14,8% de crescimento anual.",
+   "Foram vendidos 174,6 milhões de produtos, um aumento de 21,8%.",
+   "O valor médio por produto caiu para R$ 141,39, 5,8% a menos que em 2025.",
+   "A estimativa é de 288,2 milhões de itens vendidos em dezembro, 22% a mais que no ano passado.",
+   "Entre 18 e 24 de dezembro, as vendas devem gerar R$ 7,5 bilhões, 18,8% do total mensal."
+  ],
+  "explicacao": [
+   "O crescimento nas vendas do e-commerce ocorre devido à antecipação das compras de Natal.",
+   "Esse comportamento é influenciado pelos prazos de entrega e promoções como o dia 12/12, que movimentou R$ 1,84 bilhão.",
+   "Os consumidores estão comprando mais itens, mas a um custo médio menor, o que indica mudanças no padrão de consumo."
+  ],
+  "materia": "O comércio eletrônico brasileiro deve encerrar dezembro com faturamento de R$ 39,8 bilhões, crescimento de 14,5% em relação ao mesmo mês de 2025. Caso a projeção se confirme, dezembro terá o segundo maior faturamento mensal do varejo digital em 2026, atrás apenas de novembro, quando as vendas somaram R$ 54,5 bilhões, impulsionadas pela Black Friday . Os dados são de um levantamento da Confi, elaborado a partir da plataforma de inteligência de mercado Neotrust, em parceria com o E-Commerce Brasil. Entre 1º e 16 de dezembro, o setor faturou R$ 24,7 bilhões, alta de 14,8% na comparação anual. No período, foram comercializados 174,6 milhões de produtos (+21,8%) e registrados 95,7 milhões de pedidos (+34,2%). O crescimento do volume de vendas acima do faturamento reflete a redução do valor médio por produto, que ficou em R$ 141,39, queda de 5,8% em relação ao mesmo período de 2025. Para o fechamento de dezembro, a projeção é de 288,2 milhões de itens vendidos, expansão de 22% na comparação anual. Somente na semana do Natal, entre 18 e 24 de dezembro, a estimativa era de um faturamento de R$ 7,5 bilhões, equivalente a 18,8% das vendas previstas para o mês. “O padrão da Black Friday se repete: o brasileiro coloca mais itens no carrinho e paga menos por cada um”, afirmou Pedro Chiamulera, CEO da Confi. Segundo o levantamento, a antecipação das compras de Natal continua sendo uma característica do comércio eletrônico, influenciada pelos prazos de entrega dos produtos. A semana de 6 a 12 de dezembro foi a de maior faturamento até o encerramento do período analisado, repetindo o comportamento observado em 2024 e 2025. 12/12 movimenta R$ 1,84 bilhão A campanha promocional de 12 de dezembro movimentou R$ 1,84 bilhão, crescimento de 15,1% em relação à mesma data de 2025 e desempenho 20,9% superior à média dos demais dias entre 1º e 16 de dezembro. O resultado foi impulsionado principalmente pelo aumento do valor médio dos pedidos, que chegou a R$ 289, ficando 13,2% acima da média dos demais dias do período. Entre as categorias que se destacaram na data estão brinquedos (+43,7%), telefonia (+40,9%), eletrodomésticos (+40,4%) e games (+36,5%), na comparação com a média dos demais dias analisados. Entre as principais datas duplas do calendário promocional do e-commerce em 2026, o 11/11 registrou o maior faturamento: Data Faturamento 11/11 R$ 3,80 bilhões 9/9 R$ 2,28 bilhões 12/12 R$ 1,84 bilhão 10/10 R$ 1,60 bilhão Fonte: Confi/Neotrust. Consoles de videogame movimentam R$ 658 milhões O segmento de games esteve entre os destaques das vendas online de dezembro. Entre os dias 1º e 16, os consoles de videogame movimentaram R$ 658 milhões, crescimento de 74% em relação ao mesmo período de 2025. As vendas de jogos registraram alta de 333%. As compras relacionadas ao Réveillon e às férias escolares também impulsionaram determinadas categorias. As vendas de adereços para festas avançaram 803%, enquanto as de barracas cresceram 256% e as de patinetes infantis, 124%. A decoração natalina registrou crescimento de 28,2%, enquanto os produtos relacionados ao verão apresentaram expansão de 20,1% no faturamento, acima da média do comércio eletrônico no período. Já o faturamento das bebidas relacionadas às celebrações de fim de ano recuou 7%, pressionado pela queda nas vendas de espumantes. Em contrapartida, os kits de bebidas sem álcool registraram crescimento de 783%, e os energéticos, de 173%. Metodologia A Neotrust acompanha transações realizadas em mais de 7 mil lojas parceiras, com informações sobre o comportamento de compra de mais de 85 milhões de consumidores digitais. A plataforma monitora, em média, 4 milhões de pedidos por dia. A projeção para o faturamento de dezembro foi elaborada em 17 de dezembro, com base nas vendas efetivamente registradas até o dia 16. A metodologia de projeção considera margem de erro de 1% a 5%, para cima ou para baixo. Imagem: Envato O post E-commerce deve faturar R$ 39,8 bilhões em dezembro, alta de 14,5%, projeta Neot",
+  "numeros": [
+   {
+    "valor": "14,5%",
+    "rotulo": "crescimento no faturamento do e-commerce"
+   },
+   {
+    "valor": "24,7 bilhões",
+    "rotulo": "faturamento até 16 de dezembro"
+   },
+   {
+    "valor": "288,2 milhões",
+    "rotulo": "itens vendidos em dezembro"
+   }
+  ],
+  "fonte": "Mercado & Consumo",
+  "categoria": "Varejo",
+  "publico": [
+   "Empresários",
+   "Comércio local",
+   "Prestadores de serviço",
+   "Profissionais liberais",
+   "Indústria"
+  ],
+  "dor": "perder vendas para concorrentes mais preparados",
+  "angulo": "Identificar a importância de um site otimizado e gestão de redes sociais pode ser a chave para se destacar neste cenário competitivo de e-commerce.",
+  "gancho": "*E-commerce cresce*; você está preparado?",
+  "ideias": [
+   "Como o e-commerce pode impulsionar suas vendas?",
+   "As ofertas do e-commerce estão mudando!",
+   "Descubra como o site certo faz a diferença"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "calendario",
+  "potencial": 5,
+  "status": "nova",
+  "coletadoEm": "2027-01-01T18:55:01-03:00",
+  "url": "https://mercadoeconsumo.com.br/01/01/2027/ecommerce/e-commerce-deve-faturar-r-398-bilhoes-em-dezembro-alta-de-145-projeta-neotrust/",
+  "publicadoEm": "2027-01-01T16:00:52-03:00",
+  "data": "2027-01-01",
+  "id": "2027-01-01-vpr-05"
+ },
+ {
+  "segmento": "vpr",
   "titulo": "A importância do marketing na era da inteligência artificial",
   "resumo": "O marketing enfrenta uma crise de credibilidade, mas continua essencial. A IA influencia as decisões de compra, tornando fundamental a estratégia de marketing ético e verificável.",
   "fatos": [
@@ -235,6 +466,329 @@
   "publicadoEm": "2027-01-01T12:00:07-03:00",
   "data": "2027-01-01",
   "id": "2027-01-01-vpr-01"
+ },
+ {
+  "segmento": "trader",
+  "titulo": "Aposentadoria será mais difícil em 2027",
+  "resumo": "As novas regras da aposentadoria do INSS em 2027 aumentam a idade mínima e o número de pontos necessários, impactando vários profissionais. É preciso atenção redobrada ao solicitar o benefício.",
+  "fatos": [
+   "Novas regras para aposentadoria do INSS entram em vigor em 1º de janeiro de 2027.",
+   "As mudanças aumentam a idade mínima e os pontos exigidos para aposentadoria.",
+   "A atualização afeta CLT, MEIs, autônomos, trabalhadores rurais, donas de casa e professores.",
+   "As exigências são ajustadas anualmente desde a Emenda Constitucional 103, de novembro de 2019.",
+   "A reforma previdenciária já economizou R$ 156,1 bilhões até 2022.",
+   "É crucial verificar o Cadastro Nacional de Informações Sociais (CNIS) a fim de evitar prejuízos na aposentadoria."
+  ],
+  "explicacao": [
+   "As mudanças na aposentadoria têm o objetivo de conter o déficit da Previdência e foram implementadas após a reforma de 2019.",
+   "Muitos trabalhadores que já estavam no mercado precisam pagar atenção ao solicitar, já que as novas exigências podem exigir mais tempo de contribuição.",
+   "A falta de registros corretos no CNIS pode prejudicar ainda mais quem busca a aposentadoria, gerando incertezas financeiras."
+  ],
+  "materia": "As regras de transição da aposentadoria do INSS mudam a partir desta sexta-feira (1º), exigindo idade mínima maior e mais pontos de homens e mulheres em 2027. Foto: Reprodução As regras para solicitar a aposentadoria pelo INSS (Instituto Nacional do Seguro Social) mudam oficialmente a partir desta sexta-feira, 1º de janeiro de 2027 . A atualização anual atinge diretamente os trabalhadores que já estavam no mercado de trabalho quando a reforma da Previdência foi publicada, em novembro de 2019 . As n ovas normas valem para profissionais contratados pelo regime da CLT (Consolidação das Leis do Trabalho) , MEIs (microempreendedores individuais) , autônomos, trabalhadores rurais, donas de casa e professores, categoria que tem direito a se aposentar com menos tempo de contribuição e idade inferior à dos demais contribuintes. Na prática, a virada do ano endurece o acesso ao benefício por tempo de contribuição em duas das principais regras de transição vigentes no país: Além dessas duas modalidades, seguem no radar dos segurados em 2027 o pedágio de 100%, as regras específicas dos professores, as formas de cálculo do benefício e a análise sobre se vale mais a pena pedir a aposentadoria imediatamente ou adiar a solicitação . Segundo especialistas, os trabalhadores precisam redobrar a atenção antes de dar entrada no pedido para não saírem no prejuízo financeiro. O primeiro passo é confirmar se todas as condições mínimas exigidas em 2027 foram, de fato, atingidas. Outro ponto fundamental destacado pelo especialista é checar se todos os períodos trabalhados e recolhidos estão corretamente registrados no Cnis (Cadastro Nacional de Informações Sociais) , que serve como base de dados oficial para o cálculo do benefício . As exigências da aposentadoria na transição são ajustadas anualmente desde que a Emenda Constitucional 103 entrou em vigor, em novembro de 2019. O objetivo central da reforma foi adiar o pedido de parte dos brasileiros para conter o déficit da Previdência, estratégia que gerou uma economia de R$ 156,1 bilhões até 2022 , superando as projeções iniciais para o período. Mesmo com o resultado acima do esperado, o envelhecimento acelerado da população brasileira mantém a Previdência no centro dos debates econômicos . Especialistas já discutem propostas para uma nova reforma no futuro, que poderiam incluir idade mínima de 67 anos para homens e mulheres, elevação da alíquota do MEI, aumento do tempo de contribuição feminina e a criação de uma camada de capitalização . O trabalhador pode consultar quanto tempo falta para se aposentar pelo site ou aplicativo Meu INSS. A plataforma disponibiliza uma ferramenta gratuita que utiliza as informações registradas no sistema previdenciário para apresentar uma estimativa de enquadramento nas diferentes regras. Também é importante verificar o Cadastro Nacional de Informações Sociais (CNIS), que reúne os vínculos empregatícios e os recolhimentos previdenciários do trabalhador. Períodos de trabalho que não aparecem no cadastro, contribuições não registradas ou informações incorretas podem interferir no cálculo do tempo necessário para conseguir o benefício. O resultado da simulação, porém, é apenas uma estimativa e não garante a concessão da aposentadoria. O reconhecimento do direito depende da análise oficial do INSS. Este site usa cookies para fornecer serviços e analisar o tráfego. Política de privacidade",
+  "numeros": [
+   {
+    "valor": "156,1 bilhões",
+    "rotulo": "economia gerada pela reforma até 2022"
+   }
+  ],
+  "fonte": "Gazeta de São Paulo",
+  "categoria": "Previdência",
+  "publico": [
+   "CLT",
+   "Autônomos",
+   "Profissionais liberais",
+   "Aposentados"
+  ],
+  "dor": "preocupação com mudanças e acesso à aposentadoria.",
+  "angulo": "As novas regras de aposentadoria acendem um alerta sobre a importância de se diversificar as formas de renda, buscando segurança no mercado financeiro.",
+  "gancho": "*Aposentadoria mais difícil* em 2027: mudanças impactam sua renda!",
+  "ideias": [
+   "O que muda na aposentadoria em 2027?",
+   "Aumente suas chances de uma aposentadoria tranquila!",
+   "Como se preparar para as novas regras do INSS?"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "calendario",
+  "potencial": 4,
+  "status": "nova",
+  "coletadoEm": "2027-01-01T18:55:01-03:00",
+  "url": "https://www.gazetasp.com.br/economia/novas-regras-da-aposentadoria-do-inss-entram-em-vigor-a-partir-desta-sexta-1o-e-alteram-idade-minima-e-pontos-para-se-aposentar/",
+  "publicadoEm": "2027-01-01T16:00:00-03:00",
+  "data": "2027-01-01",
+  "id": "2027-01-01-trader-10"
+ },
+ {
+  "segmento": "trader",
+  "titulo": "Impacto do novo salário mínimo no bolso do trabalhador",
+  "resumo": "O novo salário mínimo de R$ 1.743, em vigor, traz impacto nas contas de trabalhadores e aposentados, mas pagamento será feito apenas em fevereiro. Isso altera valores de benefícios e encargos.",
+  "fatos": [
+   "O novo salário mínimo é de R$ 1.743,00, com um aumento de 7,53% ou R$ 122,00 em relação ao valor anterior.",
+   "O pagamento referente ao salário de janeiro ainda será de R$ 1.621,00, antigo valor.",
+   "O dia trabalhado a partir de 1º de janeiro equivalerá a R$ 58,10.",
+   "Para uma jornada de 40 horas semanais, o valor por hora será de R$ 8,72.",
+   "O aumento afetará não só o salário, mas também benefícios como INSS e seguro-desemprego."
+  ],
+  "explicacao": [
+   "O salário mínimo foi reajustado em 7,53% para refletir o aumento do custo de vida e assegurar melhor renda aos trabalhadores.",
+   "Embora o novo valor esteja em vigor desde 1º de janeiro, o pagamento que muitos receberão em janeiro ainda será baseado no valor anterior.",
+   "Essa mudança impacta diretamente nas folhas de pagamento de empresas e nos benefícios sociais, que também serão ajustados, tirando um peso maior do bolso dos trabalhadores."
+  ],
+  "materia": "Usamos cookies para medir a audiência, exibir anúncios e melhorar sua experiência. Ao continuar navegando, você concorda com a nossa Política sobre Cookies . O novo valor do salário mínimo, R$ 1.743,00, entra em vigor nesta sexta-feira (1º). O reajuste em relação ao salário de 2026 é de 7,53%, ou R$ 122,00 a mais. O pagamento de janeiro, referente a dezembro, ainda vem com o valor de 2026, de R$ 1.621,00. Com o reajuste, o valor do dia trabalhado equivale a R$ 58,10. Para uma carga semanal de 40 horas, limite máximo de trabalho ordinário a partir de 16 de dezembro, será de R$ 8,72/hora. Além da folha salarial, benefícios e programas sociais atrelados ao salário mínimo também terão os valores reajustados: benefícios do Instituto Nacional do Seguro Social (INSS), Benefício de Prestação Continuada (BPC), abono salarial PIS/Pasep, seguro-desemprego, seguro-defeso e remuneração do trabalho intermitente. Salário mínimo será de R$ 1.743; o que muda para trabalhadores e aposentados? Enquanto milhares de famílias comemoram, profissionais da energia elétrica, da saúde e da portaria deixam a própria confraternização em segundo plano para garantir conforto, segurança e cuidado Decreto estabelece equivalente a 7,5%; valor também altera INSS, BPC, seguro-desemprego e contribuição do MEI O valor representa um aumento de 7,4% em relação ao piso atual Datas levam em conta número final do cartão de benefício Ministério do Trabalho estabelece regras para compensação de horários e repousos semanais Idade mínima e pontuação exigidas para se aposentar aumentam a partir de janeiro",
+  "numeros": [
+   {
+    "valor": "7,53%",
+    "rotulo": "aumento do salário mínimo"
+   },
+   {
+    "valor": "R$ 1.743",
+    "rotulo": "novo salário mínimo"
+   },
+   {
+    "valor": "R$ 1.621",
+    "rotulo": "salário mínimo anterior"
+   },
+   {
+    "valor": "R$ 8,72",
+    "rotulo": "valor por hora"
+   }
+  ],
+  "fonte": "Jornal da Orla",
+  "categoria": "Custo de vida",
+  "publico": [
+   "CLT",
+   "Autônomos",
+   "Aposentados"
+  ],
+  "dor": "O medo de não conseguir suprir as necessidades básicas.",
+  "angulo": "Com o salário mínimo aumentando, entender como o mercado financeiro pode complementar sua renda se torna essencial para não depender só do salário.",
+  "gancho": "*Novo salário* mínimo: o que muda?",
+  "ideias": [
+   "Salário mínimo: o que vem por aí?",
+   "Como a mudança de salário afeta sua vida?",
+   "Entenda o impacto do salário mínimo na sua renda"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "calendario",
+  "potencial": 4,
+  "status": "nova",
+  "coletadoEm": "2027-01-01T18:55:01-03:00",
+  "url": "https://jornaldaorla.com.br/noticias/salario-minimo-de-r-1-743-esta-em-vigor-mas-valor-so-sera-pago-em-fevereiro/",
+  "publicadoEm": "2027-01-01T17:00:00-03:00",
+  "data": "2027-01-01",
+  "id": "2027-01-01-trader-09"
+ },
+ {
+  "segmento": "trader",
+  "titulo": "Novo salário mínimo já impacta aposentadorias e pensões",
+  "resumo": "O novo salário mínimo de R$ 1.743 altera benefícios do INSS. Essa mudança pode afetar a renda de aposentados e pensionistas.",
+  "fatos": [
+   "O salário mínimo agora é de R$ 1.743.",
+   "Essa alteração já está em vigor.",
+   "Benefícios como aposentadorias e pensões do INSS serão afetados."
+  ],
+  "explicacao": [
+   "A atualização do salário mínimo reflete a necessidade de ajuste em relação ao poder de compra.",
+   "Com o novo valor, os aposentados podem ver suas rendas alteradas.",
+   "Essa mudança é um reflexo das condições econômicas e do custo de vida atual."
+  ],
+  "materia": "",
+  "numeros": [],
+  "fonte": "GZH",
+  "categoria": "Previdência",
+  "publico": [
+   "Aposentados",
+   "CLT",
+   "Profissionais liberais",
+   "Autônomos"
+  ],
+  "dor": "Receber menos ou ter dificuldade em cobrir despesas.",
+  "angulo": "Aprender sobre o mercado financeiro pode ser uma forma de aumentar a renda e compensar as perdas com essas mudanças.",
+  "gancho": "*Salário mínimo* impacta aposentadorias e pensões!",
+  "ideias": [
+   "Salário mínimo: o que muda para você?",
+   "Como o novo salário mínimo afeta seus benefícios?",
+   "Entenda o impacto do novo salário mínimo!"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "calendario",
+  "potencial": 4,
+  "status": "nova",
+  "coletadoEm": "2027-01-01T18:55:01-03:00",
+  "url": "https://gauchazh.clicrbs.com.br/economia/noticia/2027/01/novo-salario-minimo-de-r-1-743-ja-esta-valendo-mudanca-afeta-beneficios-como-aposentadorias-e-pensoes-do-inss-cmyd1qtdz01e8015rqfflewq2.html",
+  "publicadoEm": "2027-01-01T15:15:35-03:00",
+  "data": "2027-01-01",
+  "id": "2027-01-01-trader-08"
+ },
+ {
+  "segmento": "trader",
+  "titulo": "Perdão de dívidas do MEI: aprenda a se beneficiar",
+  "resumo": "Microempreendedores Individuais podem ter suas dívidas de Previdência perdoadas automaticamente, a partir de 1º de janeiro de 2027, sem qualquer burocracia. Essa medida busca estimular a formalização dos negócios.",
+  "fatos": [
+   "A partir de 1º de janeiro de 2027, MEIs com dívidas previdenciárias poderão ter seus débitos perdoados automaticamente.",
+   "Essa medida foi sancionada em outubro do ano passado e faz parte do Prospera MEI.",
+   "Cerca de 4 milhões de contribuintes poderão se beneficiar, segundo a PGFN.",
+   "O perdão inclui dívidas vencidas até 13 de outubro de 2026.",
+   "Até 2028, o teto de faturamento do MEI aumentará de R$ 81 mil para R$ 140 mil.",
+   "Empreendedores devem consultar extratos no Portal Regularize e verificar códigos de receita para confirmar o perdão.",
+   "Entre as condições para manter o benefício, está a manutenção do pagamento das guias mensais de 2027."
+  ],
+  "explicacao": [
+   "Com a automação do perdão de dívidas, os microempreendedores têm a oportunidade de ficar em dia sem a necessidade de pagar taxas ou contratar serviços. Isso facilita a recuperação financeira e o acesso ao crédito.",
+   "Além do perdão não exigir burocracia, o aumento do teto de faturamento permitira que os MEIs ampliem seus negócios e contratem mais funcionários, se desejarem.",
+   "A implementação ocorrerá em janeiro de 2027, mas é importante monitorar as condições exigidas para manter o benefício."
+  ],
+  "materia": "Microempreendedores Individuais (MEIs) com dívidas de Previdência com a União poderão ter os débitos perdoados automaticamente a partir desta sexta-feira (1). Prevista em lei complementar sancionada em outubro do ano passado, a medida dispensa qualquer pedido, pagamento de taxas ou contratação de profissionais para garantir o benefício. Nesta sexta, também entra em vigor a elevação, de R$ 81 mil para R$ 110 mil , do teto de enquadramento no MEI. Em 2028, o limite sobe para R$ 140 mil de faturamento anual. A ampliação do teto também consta da lei complementar do pacote de ajuda à categoria. A remissão contempla débitos vencidos até 13 de outubro de 2026, incluindo valores originais, multas, juros e encargos. Segundo estimativa da Procuradoria-Geral da Fazenda Nacional (PGFN), cerca de 4 milhões de contribuintes poderão ser beneficiados. Embora o cancelamento comece em janeiro, a orientação é que os empreendedores aguardem até o dia 10 do mês para consultar a situação atualizada no Portal Regularize , da PGFN. Como funciona o perdão A medida alcança dívidas previdenciárias de MEIs inscritas, ou não, na Dívida Ativa da União. Os débitos inscritos são administrados pela PGFN e podem ser consultados no Portal Regularize. Já aqueles que ainda não foram inscritos ficam sob responsabilidade da Receita Federal . Para identificar se uma dívida está incluída na remissão, o empreendedor deve consultar o extrato detalhado no Regularize e verificar se consta o código de receita 1573, referente à contribuição previdenciária. A presença desse código indica que o débito será extinto automaticamente. Regras para manter o benefício Apesar de a baixa ser automática, existem condições que precisam ser observadas pelos microempreendedores. Entre os principais pontos estão: Dívidas na Justiça : quem estiver discutindo os débitos judicialmente deverá desistir da ação para obter a extinção definitiva. Não haverá cobrança de honorários advocatícios decorrentes dessa desistência; Valores já pagos : pagamentos realizados anteriormente não serão devolvidos; DAS-MEI : quem continuar com o registro ativo deverá manter em dia as guias mensais referentes ao período de janeiro a junho de 2027; Perda do benefício : o não pagamento das contribuições exigidas poderá provocar o cancelamento do perdão e a retomada da cobrança das dívidas. As guias do DAS referentes aos seis primeiros meses de 2027 terão vencimentos de 20 de fevereiro a 20 de julho. Consulta começa em janeiro A PGFN e a Receita Federal iniciam a implementação da remissão nos sistemas em 1º de janeiro de 2027. Entretanto, a atualização dos extratos poderá levar alguns dias. Por isso, a recomendação é aguardar até 10 de janeiro para verificar se os débitos foram efetivamente baixados. O procedimento será inteiramente gratuito. Não será necessário contratar advogado, contador ou intermediários para conseguir o benefício. Atenção aos golpes A concessão automática do perdão exige atenção dos empreendedores, especialmente diante de possíveis tentativas de fraude envolvendo o nome da PGFN. Para evitar golpes, as orientações são: Acessar diretamente o endereço oficial: www.regularize.pgfn.gov.br; Não clicar em links suspeitos enviados por mensagens; Não fornecer dados pessoais ou bancários em plataformas não oficiais; Procurar os canais oficiais de atendimento da PGFN em caso de dúvidas. A Procuradoria alerta que nenhum pagamento será exigido para liberar a remissão. Medida integra Prospera MEI O perdão das dívidas faz parte do Prospera MEI, conjunto de iniciativas voltadas aos trabalhadores por conta própria e aos pequenos empreendedores. A iniciativa foi instituída pela Lei Complementar 238, de 21 de outubro de 2026, que alterou a legislação do Simples Nacional , e regulamentada por portaria conjunta da PGFN e da Receita Federal. De acordo com a PGFN, o estoque de dívidas dos microempreendedores individuais chega a R$ 12,57 bilhões. Desse total, aproximadamente 86%, o equivalente a R$ 11 bilhões, são clas",
+  "numeros": [
+   {
+    "valor": "R$ 12,57 bilhões",
+    "rotulo": "estoque de dívidas dos MEIs"
+   }
+  ],
+  "fonte": "Money Times",
+  "categoria": "Negócios",
+  "publico": [
+   "Autônomos",
+   "Profissionais liberais",
+   "Empresários"
+  ],
+  "dor": "Medo de ficar endividado e perder o negócio",
+  "angulo": "Com o perdão de dívidas do MEI, autônomos e empresários podem se recuperar financeiramente e aprender sobre o mercado financeiro para evitar amarras futuras.",
+  "gancho": "Aproveite o *perdão das dívidas do MEI*",
+  "ideias": [
+   "Como o MEI pode se beneficiar do perdão?",
+   "Conheça as novas regras para MEIs",
+   "O que muda para o MEI em 2027?"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels"
+  ],
+  "cena": "loja",
+  "potencial": 4,
+  "status": "nova",
+  "coletadoEm": "2027-01-01T18:55:01-03:00",
+  "url": "https://www.moneytimes.com.br/dividas-do-mei-serao-perdoadas-automaticamente-a-partir-desta-sexta-mazv/",
+  "publicadoEm": "2027-01-01T11:00:00-03:00",
+  "data": "2027-01-01",
+  "id": "2027-01-01-trader-07"
+ },
+ {
+  "segmento": "trader",
+  "titulo": "Governo cobra Imposto de Renda sobre investimentos em 2027",
+  "resumo": "A partir de 2027, o governo federal vai implementar a cobrança de Imposto de Renda sobre LCIs, LCAs, CRIs e CRAs. Essa mudança afetará diretamente investidores e sua rentabilidade.",
+  "fatos": [
+   "O governo federal decidiu implementar a cobrança de Imposto de Renda.",
+   "A nova lei afetará LCIs, LCAs, CRIs e CRAs.",
+   "A medida começa a vigorar em 2027."
+  ],
+  "explicacao": [
+   "A decisão do governo tem o objetivo de aumentar a arrecadação tributária.",
+   "Com a cobrança do Imposto de Renda sobre esses investimentos, a rentabilidade para os investidores será reduzida.",
+   "Isso faz com que seja ainda mais importante diversificar fontes de renda, como o aprendizado no mercado financeiro."
+  ],
+  "materia": "",
+  "numeros": [],
+  "fonte": "Portal VV8",
+  "categoria": "Impostos",
+  "publico": [
+   "Empresários",
+   "Profissionais liberais",
+   "Autônomos",
+   "Aposentados"
+  ],
+  "dor": "redução na rentabilidade de investimentos",
+  "angulo": "Aprender sobre o mercado financeiro se torna essencial para compensar essa nova tributação.",
+  "gancho": "*Mudança no Imposto de Renda* afetará seus investimentos!",
+  "ideias": [
+   "O que muda com o novo Imposto?",
+   "Investimento: o desafio da tributação",
+   "Aprenda a proteger seus investimentos!"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels"
+  ],
+  "cena": "imposto",
+  "potencial": 5,
+  "status": "nova",
+  "coletadoEm": "2027-01-01T18:55:01-03:00",
+  "url": "https://portalvv8.com.br/noticia/94924/governo-federal-passara-a-cobrar-imposto-de-renda-sobre-lci-lca-cri-e-cra-em-2027",
+  "publicadoEm": "2027-01-01T14:54:11-03:00",
+  "data": "2027-01-01",
+  "id": "2027-01-01-trader-06"
+ },
+ {
+  "segmento": "trader",
+  "titulo": "Salário mínimo novo: impacto no custo de vida",
+  "resumo": "O novo salário mínimo de R$ 1.743 já está em vigor, mas trabalhadores só o receberão em fevereiro. O reajuste traz impactos diretos no custo de vida.",
+  "fatos": [
+   "O novo salário mínimo de R$ 1.743 vale a partir de 1º de janeiro de 2027.",
+   "O reajuste é de 7,53%, ou R$ 122, em relação ao salário de 2026.",
+   "Os trabalhadores receberão o novo valor somente em fevereiro de 2027.",
+   "Em janeiro, o pagamento ainda será de R$ 1.621, referente a dezembro de 2026.",
+   "O valor do dia trabalhado passa a ser R$ 58,10.",
+   "Para carga horária semanal de 40 horas, o valor por hora será de R$ 8,72."
+  ],
+  "explicacao": [
+   "O aumento do salário mínimo impacta a folha salarial e benefícios sociais.",
+   "Embora o novo valor já tenha sido estabelecido, os pagamentos efetivos demoram a acontecer, afetando a liquidez dos trabalhadores.",
+   "Isso pode aumentar a pressão sobre o custo de vida, refletindo em preços e serviços, levando as pessoas a buscarem alternativas de renda."
+  ],
+  "materia": "Economia Salário mínimo de R$ 1.743 passa a valer nesta sexta No entanto, trabalhadores só vão receber o novo valor em fevereiro Iara Balduino - Repórter da Agência Brasil Publicado em 01/01/2027 - 11:17 Brasília © Rafa Neddermeyer/Agência Brasil Versão em áudio A partir desta sexta-feira (1º) está valendo o novo valor do salário mínimo de R$ 1.743. O reajuste em relação ao salário de 2026 é de 7,53% ou R$ 122. Apesar de começar a valer hoje, os trabalhadores só vão receber o novo valor em fevereiro. O pagamento de janeiro, referente a dezembro, ainda vem com o valor de 2026, de R$ 1.621. Com o reajuste, o valor do dia trabalhado corresponderá a R$ 58,10. Para uma carga horária semanal de 42 horas, o valor por hora será de R$ 8,30. Para uma carga semanal de 40 horas, limite máximo de trabalho ordinário a partir de 16 de dezembro de 2027, será de R$ 8,72. Além da folha salarial, benefícios e programas sociais atrelados ao salário mínimo também terão os valores reajustados. São eles: benefícios do Instituto Nacional do Seguro Social (INSS) Benefício de Prestação Continuada (BPC) abono salarial PIS/Pasep seguro-desemprego seguro-defeso remuneração do trabalho intermitente *texto alterado às 14h56 Relacionadas Salário-paternidade pode ser pedido a partir desta sexta; entenda Pacote fiscal: veja mudanças que começam a valer nesta sexta-feira Mega-Sena da Virada sorteia hoje prêmio de R$ 1 bilhão Edição: Amanda Cieglinski Salário Mínimo Compartilhe essa notícia Continuar lendo Destaques EBC Radioagência Reino Unido proíbe venda de tabaco a nascidos a partir de 2009 Rádios TV Brasil Salário-paternidade começa a valer a partir desta sexta-feira Mais notícias Geral Com 10 minutos de fogos, 1 milhão acompanham virada em Fortaleza sex, 01/01/2027 - 17:37 Geral Mulher morre em festa de Ano Novo em Salvador após desabamento em bar sex, 01/01/2027 - 17:28 Geral Bombeiros buscam 3 desaparecidos após naufrágio na Região dos Lagos sex, 01/01/2027 - 17:20 Esportes Campeã da Libertadores, Byanca Brasil se consagra Rainha da América sex, 01/01/2027 - 17:13 Meio Ambiente Inmet emite aviso de perigo para tempestade neste sábado em 21 estados sex, 01/01/2027 - 16:59 Geral Paulista reúne milhares com queima de fogos de 16 minutos sex, 01/01/2027 - 16:22 Ver mais",
+  "numeros": [
+   {
+    "valor": "1.743",
+    "rotulo": "novo salário mínimo"
+   },
+   {
+    "valor": "7,53%",
+    "rotulo": "percentual de reajuste"
+   },
+   {
+    "valor": "1.621",
+    "rotulo": "salário mínimo anterior"
+   }
+  ],
+  "fonte": "Agência Brasil Economia",
+  "categoria": "Custo de vida",
+  "publico": [
+   "CLT",
+   "Profissionais liberais",
+   "Autônomos",
+   "Aposentados"
+  ],
+  "dor": "crescimento do custo de vida e baixa renda",
+  "angulo": "Com a incerteza sobre o salário recebido, ter habilidades no mercado financeiro pode oferecer uma alternativa flexível para aumentar a renda.",
+  "gancho": "Novo salário mínimo *impacta seu bolso*",
+  "ideias": [
+   "Como o novo salário mínimo acelera o custo de vida",
+   "Estratégias financeiras frente ao salário mínimo ajustado",
+   "Salário mínimo novo: o que muda para você?"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Stories"
+  ],
+  "cena": "calendario",
+  "potencial": 5,
+  "status": "nova",
+  "coletadoEm": "2027-01-01T18:55:01-03:00",
+  "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2027-01/salario-minimo-de-r-1743-passa-valer-nesta-sexta",
+  "publicadoEm": "2027-01-01T11:17:00-03:00",
+  "data": "2027-01-01",
+  "id": "2027-01-01-trader-05"
  },
  {
   "segmento": "trader",

@@ -1,13 +1,14 @@
 {
  "trader": {
-  "ultimaColeta": "2027-01-01T14:48:00-03:00",
-  "novas": 4,
+  "ultimaColeta": "2027-01-01T18:55:01-03:00",
+  "novas": 6,
   "atualizadas": 0,
   "status": "ok",
-  "mensagem": "4 pauta(s) nova(s): Salário mínimo sobe para R$ 1.743 em 2027; 7 maneiras de sacar o FGTS sem demissão; Mudanças nas LCIs e LCAs impactam seu bolso.",
+  "mensagem": "6 pauta(s) nova(s): Salário mínimo novo: impacto no custo de vida; Governo cobra Imposto de Renda sobre investimentos em 2027; Perdão de dívidas do MEI: aprenda a se beneficiar.",
   "falhas": [],
   "manual": false,
   "historico": [
+   "2027-01-01T18:55:01-03:00",
    "2027-01-01T14:48:00-03:00",
    "2026-12-31T23:17:06-03:00",
    "2026-12-31T18:40:23-03:00",
@@ -18,19 +19,19 @@
    "2026-12-29T23:18:24-03:00",
    "2026-12-29T18:58:52-03:00",
    "2026-12-29T14:36:37-03:00",
-   "2026-12-29T01:03:06-03:00",
-   "2026-12-28T21:23:45-03:00"
+   "2026-12-29T01:03:06-03:00"
   ]
  },
  "vpr": {
-  "ultimaColeta": "2027-01-01T14:48:00-03:00",
+  "ultimaColeta": "2027-01-01T18:55:01-03:00",
   "novas": 4,
   "atualizadas": 0,
   "status": "ok",
-  "mensagem": "4 pauta(s) nova(s): Desafios de 2027: juros altos e inadimplência crescente; Varejistas se prepararam para um 2027 desafiador; Crescimento das remessas impacta competitividade do varejo brasileiro.",
+  "mensagem": "4 pauta(s) nova(s): E-commerce deve faturar R$ 39,8 bilhões em dezembro; Inovações e IA: futuro do varejo na NRF 2027; Mudanças no Imposto de Renda afetam novos investimentos.",
   "falhas": [],
   "manual": false,
   "historico": [
+   "2027-01-01T18:55:01-03:00",
    "2027-01-01T14:48:00-03:00",
    "2026-12-31T23:17:06-03:00",
    "2026-12-31T18:40:23-03:00",
@@ -41,8 +42,7 @@
    "2026-12-29T23:18:24-03:00",
    "2026-12-29T18:58:52-03:00",
    "2026-12-29T14:36:37-03:00",
-   "2026-12-29T01:03:06-03:00",
-   "2026-12-28T21:23:45-03:00"
+   "2026-12-29T01:03:06-03:00"
   ]
  }
 }
