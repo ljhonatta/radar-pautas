@@ -1,6 +1,214 @@
 [
  {
   "segmento": "vpr",
+  "titulo": "Como a nova lei de IA na China pode afetar negócios",
+  "resumo": "A proposta chinesa de controle sobre IA pode impactar tanto empresas locais quanto internacionais. A necessidade de conformidade com novas regras deve ser considerada por empresários em diversos setores.",
+  "fatos": [
+   "A China apresentou uma proposta de legislação com 81 artigos sobre IA em dezembro de 2026.",
+   "O projeto prevê poderes para o governo interromper ferramentas consideradas perigosas e aplicar multas às empresas.",
+   "As empresas devem realizar suas próprias avaliações de segurança antes do lançamento de novos modelos de IA.",
+   "Mudanças nas regras podem afetar diretamente o mercado de tecnologia e a relação entre China e EUA.",
+   "A proposta ainda precisa passar por novas leituras e revisões até a aprovação final, prevista para 2027."
+  ],
+  "explicacao": [
+   "A proposta indica um aumento na supervisão sobre o desenvolvimento de IA na China, visando garantir que tecnologias permaneçam sob controle humano.",
+   "Isso exige que empresas estejam atentas às novas regulamentações e implementem medidas de conformidade.",
+   "Empresas de diversos setores, especialmente em tecnologia, devem se preparar para possíveis mudanças em suas operações devido a essas legislações."
+  ],
+  "materia": "A China apresentou uma proposta de legislação para ampliar o controle sobre sistemas de inteligência artificial (IA) e impedir que modelos avançados escapem à supervisão humana. O projeto prevê poderes para o governo interromper o funcionamento de ferramentas consideradas perigosas, aplicar multas e até determinar a destruição de sistemas em situações extremas. A iniciativa também reacendeu discussões sobre um possível acordo internacional de segurança em IA entre Pequim e Washington. Com 81 artigos, a proposta estabelece regras para sistemas de IA desenvolvidos ou utilizados no território chinês. O texto busca impedir situações consideradas de risco extremo, como modelos que escapem ao controle humano, manipulem pessoas, facilitem a disseminação de armas biológicas ou nucleares e executem ataques cibernéticos de forma autônoma. A legislação foi apresentada no fim de dezembro de 2026 e divulgada no primeiro dia de 2027. Seu objetivo declarado é garantir que a IA permaneça centrada nas pessoas, seja utilizada em benefício da humanidade e tenha seu desenvolvimento orientado por princípios de segurança e controle. A proposta também prevê fiscalização direta das empresas responsáveis pelos sistemas. As autoridades poderão realizar inspeções presenciais, testes técnicos, solicitar relatórios e exigir explicações públicas sobre o funcionamento das tecnologias. Em caso de incidentes graves, o governo poderá interromper sistemas de IA e impedir que usuários continuem acessando os serviços. Empresas e funcionários também poderão receber multas quando não cumprirem as exigências de segurança. Projeto pode aproximar China e Estados Unidos A iniciativa chinesa chama atenção porque surge em meio à disputa tecnológica com os Estados Unidos. O presidente Donald Trump já utilizou a competição entre os dois países como argumento para resistir à adoção de restrições mais rigorosas ao desenvolvimento da IA em território estadunidense; Durante a cúpula do G20, em dezembro de 2026, Trump afirmou que os Estados Unidos adotariam medidas de segurança caso a China também implementasse mecanismos semelhantes. Na ocasião, o presidente argumentou que Washington não poderia impor restrições enquanto seu principal concorrente continuasse desenvolvendo a tecnologia sem as mesmas limitações; A nova proposta de Pequim pode mudar parte desse cenário. Dean Ball, ex-conselheiro de IA do governo Trump e atualmente responsável por futuros estratégicos na OpenAI, afirmou que a iniciativa abre uma oportunidade para coordenar medidas de segurança entre diferentes países; Na avaliação dele, a decisão chinesa demonstra que o país também está preocupado com os riscos associados aos modelos mais avançados de IA, contrariando a ideia de que Pequim adotaria uma postura de desenvolvimento sem restrições para superar os Estados Unidos; Outros especialistas também defenderam a possibilidade de um acordo internacional. Leia mais: Chefe de IA da Meta diz que tecnologia vai tornar humanos obsoletos Elon Musk teria usado IA da Anthropic para treinar o Grok sem autorização Chefe de IA da Microsoft prevê incidente grave envolvendo IA fora de controle em 2027 Iniciativa também reacendeu discussões sobre um possível acordo internacional de segurança em IA entre Pequim e Washington – Imagem: Tomas Ragina/Shutterstock China não exige testes independentes antes do lançamento Apesar de ampliar os poderes de fiscalização do Estado, a proposta tem uma limitação importante: não exige que especialistas independentes avaliem a segurança dos modelos antes de sua disponibilização ao público. O projeto estabelece que as próprias empresas devem realizar avaliações para verificar se suas medidas de proteção são eficazes. O governo poderá solicitar testes e documentos, mas não há uma obrigação geral de submeter novos modelos a auditorias independentes antes do lançamento. Esse é um dos pontos defendidos por uma iniciativa internacional liderada por Finlândia e Noruega em setembro de 2026. A carta, ",
+  "numeros": [
+   {
+    "valor": "81",
+    "rotulo": "artigos na proposta de legislação"
+   }
+  ],
+  "fonte": "Olhar Digital",
+  "categoria": "Inteligência artificial",
+  "publico": [
+   "Empresários",
+   "Indústria",
+   "Comércio local"
+  ],
+  "dor": "risco de multas e interrupções em serviços por falta de conformidade",
+  "angulo": "A nova legislação ressalta a importância de antecipar mudanças regulatórias e desenvolver estratégias para mitigar riscos e garantir conformidade.",
+  "gancho": "Entenda o impacto da *nova lei de IA na",
+  "ideias": [
+   "Desafios da nova lei de IA para negócios",
+   "Como se preparar para mudanças na IA",
+   "A importância da conformidade em tecnologia"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "calendario",
+  "potencial": 4,
+  "status": "nova",
+  "coletadoEm": "2027-01-01T23:18:01-03:00",
+  "url": "https://olhardigital.com.br/2027/01/01/inteligencia-artificial/china-propoe-lei-para-controlar-riscos-extremos-da-ia/",
+  "publicadoEm": "2027-01-01T13:23:41-03:00",
+  "data": "2027-01-01",
+  "id": "2027-01-01-vpr-12"
+ },
+ {
+  "segmento": "vpr",
+  "titulo": "Reforma tributária e o impacto nas pequenas empresas",
+  "resumo": "A pesquisa revela que 77% das micro e pequenas empresas optaram por permanecer no Simples Nacional, apesar das mudanças. Isso pode afetar seu planejamento tributário e financeiro.",
+  "fatos": [
+   "77% das micro e pequenas empresas vão continuar no Simples Nacional em 2027.",
+   "A pesquisa foi realizada entre 16 de novembro e 2 de dezembro com 1.947 negócios.",
+   "53% dos participantes eram microempreendedores individuais (MEIs).",
+   "O prazo para escolher o modelo híbrido era até 30 de outubro de 2023.",
+   "Nova opção para mudança de regime tributário será disponibilizada em março de 2027.",
+   "A cobrança do IBS e da CBS no Simples Nacional foi adiada para 1º de março de 2027.",
+   "O Sebrae recomenda adequações tecnológicas antes da implementação da reforma."
+  ],
+  "explicacao": [
+   "A reforma tributária pode mudar como os pequenos negócios gerenciam seus impostos.",
+   "O Simples Nacional oferece simplicidade, mas a nova estrutura requer atenção para evitar perdas.",
+   "A decisão pela permanência no regime simplificado é estratégica para a maioria dos pequenos empresários, mas carrega impactos futuros.",
+   "Empreendedores devem avaliar as consequências de sua escolha para otimizar tributos e créditos.",
+   "Preparações tecnológicas são essenciais para a transição que começará em 2027."
+  ],
+  "materia": "A maioria das micro e pequenas empresas brasileiras decidiu permanecer no Simples Nacional em 2027, mesmo com as mudanças previstas pela reforma tributária. Pesquisa do Sebrae mostra que 77% dos pequenos negócios mantiveram a opção pelo regime simplificado, enquanto apenas 6% escolheram o modelo regular, com recolhimento separado do Imposto sobre Bens e Serviços (IBS) e da Contribuição sobre Bens e Serviços (CBS). O levantamento foi realizado entre 16 de novembro e 2 de dezembro, com a participação de 1.947 pequenos negócios de todas as regiões do país. Do total de entrevistados, 53% eram microempreendedores individuais (MEIs), 40% microempresas e 7% empresas de pequeno porte. A orientação de contadores ou do próprio Sebrae foi o principal fator para a escolha do regime tributário, apontado por 52% dos participantes. As empresas tiveram até 30 de outubro para aderir ao modelo híbrido, que mantém os demais tributos no Simples Nacional, mas prevê o recolhimento do IBS e da CBS fora da guia única. Uma nova oportunidade para alterar a opção está prevista para março de 2027, com validade para o segundo semestre. A cobrança dos novos tributos dentro do Simples Nacional foi adiada para 1º de março de 2027. Durante janeiro e fevereiro, as empresas continuarão calculando e recolhendo os impostos conforme as regras e tabelas aplicadas em 2026. O Sebrae recomenda que os empreendedores aproveitem o prazo adicional para realizar adequações tecnológicas, fiscais e operacionais exigidas pela reforma tributária. A entidade também orienta os empresários a comparar os impactos do Simples Nacional tradicional e do modelo híbrido. A avaliação é especialmente relevante para empresas que vendem para outras pessoas jurídicas, já que a escolha do regime pode influenciar a geração de créditos tributários para os clientes.",
+  "numeros": [
+   {
+    "valor": "77",
+    "rotulo": "percentual de empresas no Simples Nacional"
+   }
+  ],
+  "fonte": "Portal 98 FM Natal",
+  "categoria": "Leis e economia",
+  "publico": [
+   "Empresários",
+   "Comércio local",
+   "Prestadores de serviço"
+  ],
+  "dor": "empresas podem perder oportunidades financeiras e competitivas",
+  "angulo": "Entender a reforma tributária é crucial para evitar perdas e planejar melhor. O investimento em gestão e tecnologia faz a diferença.",
+  "gancho": "Impacto da *reforma tributária* nas empresas",
+  "ideias": [
+   "Como a reforma tributária afeta seu negócio?",
+   "Simples Nacional: vale a pena permanecer?",
+   "Preparações para a reforma tributária: não deixe para depois!"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "calendario",
+  "potencial": 4,
+  "status": "nova",
+  "coletadoEm": "2027-01-01T23:18:01-03:00",
+  "url": "https://98fmnatal.com.br/destaque_mais/reforma-tributaria-77-por-cento-pequenas-empresas-simples-nacional/432527/",
+  "publicadoEm": "2027-01-01T19:29:55-03:00",
+  "data": "2027-01-01",
+  "id": "2027-01-01-vpr-11"
+ },
+ {
+  "segmento": "vpr",
+  "titulo": "Prepare-se: 2027 exige diversificação financeira",
+  "resumo": "Dependência de um único salário pode ser perigosa em 2027. O empreendedorismo preventivo é essencial para manter o padrão de vida.",
+  "fatos": [
+   "A Reforma Tributária em 2027 exigirá revisão de processos e custos das empresas.",
+   "Muitas famílias concentram sua renda em um único emprego, aumentando o risco financeiro.",
+   "Historicamente, brasileiros iniciam negócios por necessidade após perda de emprego.",
+   "A manutenção do MEI e do Simples Nacional favorecerá a formalização de pequenos empreendedores.",
+   "Tecnologia permite conciliar um negócio próprio com outras ocupações de forma mais eficiente."
+  ],
+  "explicacao": [
+   "A necessidade de diversificação de renda surge diante das mudanças econômicas e tributárias.",
+   "Empreender enquanto se tem segurança financeira ajuda na avaliação de decisões importantes.",
+   "O MEI e o Simples Nacional são opções viáveis para quem deseja iniciar um negócio.",
+   "Modelos de negócios digitais e automatizados ajudam na gestão e operação sem presença constante.",
+   "Adotar uma mentalidade empreendedora pode proporcionar mais autonomia e segurança financeira."
+  ],
+  "materia": "Se a sua principal fonte de renda desaparecesse amanhã, por quanto tempo você conseguiria manter o seu padrão de vida? Essa é uma pergunta desconfortável, mas que deveria fazer parte do planejamento financeiro de todo brasileiro para 2027. Estamos entrando em uma nova etapa da Reforma Tributária , que exigirá das empresas uma revisão de processos, custos e estratégias. Embora os impactos sejam diferentes para cada setor, períodos de transformação econômica costumam exigir capacidade de adaptação tanto dos empresários quanto dos profissionais. Precisamos incorporar à vida financeira das famílias um princípio que já é amplamente utilizado no mundo dos investimentos: a diversificação. Um investidor dificilmente concentraria todo o seu patrimônio em um único ativo sem considerar os riscos dessa decisão. Entretanto, muitas famílias concentram toda a sua capacidade de geração de renda em um único emprego. Quando essa fonte de receita é interrompida, despesas como alimentação, moradia, educação e saúde continuam existindo. Por isso, precisamos desenvolver uma cultura de empreendedorismo preventivo. Construir uma segunda fonte de renda enquanto ainda temos estabilidade profissional, capacidade de investimento e tempo para aprender pode ampliar nossas possibilidades diante de eventuais mudanças. Historicamente, muitos brasileiros começam a empreender por necessidade, depois de perder o emprego ou enfrentar dificuldades financeiras. Nessas circunstâncias, a urgência de gerar receita pode comprometer decisões importantes, como a escolha do modelo de negócio, o dimensionamento do investimento e a formação de capital de giro. Empreender enquanto se tem uma fonte de renda permite avaliar essas questões com mais tranquilidade. O cenário tributário de 2027 também merece atenção. A manutenção do MEI e do Simples Nacional representa uma importante possibilidade de formalização para pequenos empreendedores, embora seja necessário compreender as particularidades de cada atividade e os efeitos das novas regras sobre a operação. A tecnologia , por sua vez, tem ampliado as possibilidades de conciliar um negócio próprio com outras ocupações profissionais. Modelos de varejo automatizado, licenciamento e negócios digitais permitem acompanhar indicadores, organizar processos e administrar determinadas atividades sem a necessidade de presença física durante todo o horário de funcionamento. Isso não significa que empreender seja fácil ou que exista renda garantida. Todo negócio exige dedicação, conhecimento, planejamento e capacidade de assumir riscos. A tecnologia reduz determinadas barreiras operacionais, mas a responsabilidade pela gestão continua sendo do empreendedor. O que defendo é uma mudança de mentalidade. Precisamos deixar de enxergar o empreendedorismo exclusivamente como uma alternativa ao desemprego e passar a considerá-lo também como parte de uma estratégia de construção de patrimônio e autonomia financeira. Talvez a decisão mais importante de 2027 seja começar a construir novas possibilidades de renda antes que elas se tornem uma necessidade. Leonardo de Ana é co-CEO e cofundador da InHouse Market . *Este texto reproduz a opinião do autor e não reflete necessariamente o posicionamento da Mercado&Consumo. Imagem: O post Em 2027, depender de um único salário pode ser um risco que você não deveria correr apareceu primeiro em Mercado&Consumo .",
+  "numeros": [],
+  "fonte": "Mercado & Consumo",
+  "categoria": "Consumo",
+  "publico": [
+   "Empresários",
+   "Comércio local",
+   "Prestadores de serviço",
+   "Profissionais liberais"
+  ],
+  "dor": "Medo de perder a fonte de renda principal",
+  "angulo": "Entender a necessidade de diversificar fontes de renda pode levar a buscar estratégias de marketing e gestão adequadas.",
+  "gancho": "Não arrisque sua renda: *diversifique-se agora!*",
+  "ideias": [
+   "A importância da diversificação financeira",
+   "Como o empreendedorismo pode salvar seu padrão de vida",
+   "Empreender enquanto é tempo: vantagens e dicas"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels"
+  ],
+  "cena": "calendario",
+  "potencial": 5,
+  "status": "nova",
+  "coletadoEm": "2027-01-01T23:18:01-03:00",
+  "url": "https://mercadoeconsumo.com.br/01/01/2027/artigos/em-2027-depender-de-um-unico-salario-pode-ser-um-risco-que-voce-nao-deveria-correr/",
+  "publicadoEm": "2027-01-01T14:00:54-03:00",
+  "data": "2027-01-01",
+  "id": "2027-01-01-vpr-10"
+ },
+ {
+  "segmento": "vpr",
+  "titulo": "Impactos das novas leis de tecnologia nos negócios locais",
+  "resumo": "Novas restrições dos EUA a chips para a China podem afetar o comércio global. Empresários precisam estar atentos às mudanças no cenário econômico e tecnológico.",
+  "fatos": [
+   "Uma nova legislação dos EUA restringe o acesso da China a semicondutores avançados.",
+   "A medida foi aprovada por unanimidade pelo Congresso em dezembro de 2026.",
+   "Entrará em vigor em 1º de janeiro de 2027, sem a assinatura do presidente.",
+   "A legislação torna mais rigoroso o controle da exportação de componentes utilizados em IA.",
+   "A Nvidia e outras empresas do setor de semicondutores poderão ser severamente afetadas."
+  ],
+  "explicacao": [
+   "As novas regras visam limitar o acesso da China a tecnologias avançadas, especialmente em IA.",
+   "Isso pode prejudicar a cadeia de suprimentos global, afetando empresas em diversos países.",
+   "Os empresários devem monitorar como essas restrições podem impactar seus relacionamentos comerciais e operações."
+  ],
+  "materia": "Uma nova legislação dos Estados Unidos deve ampliar as restrições ao acesso da China a semicondutores avançados e equipamentos utilizados na fabricação de chips. A medida, aprovada por unanimidade pelo Congresso estadunidense em dezembro de 2026, entrou na etapa final para se tornar lei em 1º de janeiro de 2027, sem a assinatura do presidente Donald Trump. A decisão pode provocar novas tensões comerciais entre Washington e Pequim, que já ameaçou adotar medidas de retaliação. O texto estabelece mecanismos mais rigorosos para controlar a exportação de componentes utilizados no desenvolvimento de inteligência artificial (IA) . Entre as principais medidas estão a obrigação de rastrear chips avançados para evitar contrabando e o endurecimento das restrições à exportação de equipamentos de fabricação de semicondutores por empresas de países aliados dos Estados Unidos. A legislação também amplia a participação do Congresso estadunidense nas decisões relacionadas à flexibilização das regras de exportação. Com isso, futuras administrações terão menos liberdade para aliviar unilateralmente determinadas restrições comerciais. Trump havia manifestado resistência ao projeto, argumentando que a iniciativa poderia prejudicar as relações com a China e reduzir a dependência chinesa da tecnologia estadunidense. Em dezembro, o presidente chegou a afirmar que assinaria a proposta, mas mudou de posição e declarou que permitiria sua transformação em lei sem aprovação presidencial. Pela legislação estadunidense, um projeto aprovado pelo Congresso pode entrar em vigor sem a assinatura do presidente caso ele não o sancione nem o vete dentro do prazo constitucional, desde que as condições para a devolução do texto ao Legislativo sejam atendidas. Nvidia e outras empresas podem ser afetadas As novas regras podem atingir diferentes participantes da indústria de semicondutores, incluindo Nvidia, AMD, Broadcom e ASML; Uma das principais mudanças envolve o rastreamento de chips avançados de IA. Fabricantes terão de acompanhar a localização de determinados processadores e comunicar às autoridades quando houver suspeita de que componentes tenham chegado a compradores proibidos; A exigência busca combater uma prática que preocupa Washington: a compra legal de chips por intermediários em outros países, seguida pelo desvio dos equipamentos para a China; A medida também pressiona aliados estadunidenses a endurecer controles sobre a exportação de máquinas utilizadas na fabricação de semicondutores. Países, como Holanda e Japão, abrigam empresas importantes desse mercado, incluindo a ASML e a Tokyo Electron; Esses equipamentos são fundamentais para produzir chips avançados. Por isso, as restrições não se limitam à venda de processadores: também podem dificultar a manutenção de máquinas já instaladas em fábricas chinesas e o acesso a suporte técnico estrangeiro; Segundo análise da Reuters sobre registros corporativos, fabricantes chinesas ainda dependem significativamente de equipamentos e conhecimentos técnicos desenvolvidos no exterior. A interrupção desses serviços poderia prejudicar a produção, interromper operações industriais e atrasar planos de expansão. Nvidia é uma das empresas afetadas – Imagem: Jack Hong/Shutterstock Leia mais: China propõe lei para controlar riscos extremos da IA Papa Leão XIV pede limites para IA e proibição de armas autônomas IA deixou engenharia de software em grande parte inútil, diz desenvolvedor da Microsoft China ameaça retaliar contra os Estados Unidos Pequim condenou a legislação e afirmou que ela prejudicará as relações comerciais entre os dois países. O governo chinês também sinalizou a possibilidade de adotar medidas de retaliação. Uma das alternativas consideradas seria ampliar as restrições à exportação de terras raras, materiais fundamentais para a fabricação de equipamentos eletrônicos, veículos elétricos e tecnologias de defesa. A possibilidade preocupa Washington porque os Estados Unidos ainda dependem de fornecedores ch",
+  "numeros": [
+   {
+    "valor": "2027",
+    "rotulo": "ano de entrada em vigor das novas leis"
+   }
+  ],
+  "fonte": "Olhar Digital",
+  "categoria": "Concorrência",
+  "publico": [
+   "Empresários",
+   "Comércio local"
+  ],
+  "dor": "Aumento da incerteza econômica e riscos no comércio internacional",
+  "angulo": "Diante das mudanças no mercado, é vital investir em marketing digital para se destacar e se adaptar aos novos desafios comerciais.",
+  "gancho": "Mudanças de *leis que afetam seu negócio*",
+  "ideias": [
+   "Como as novas leis impactam o seu negócio?",
+   "Está preparado para as mudanças no comércio global?",
+   "Entenda a relação entre tecnologia e vendas."
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "calendario",
+  "potencial": 5,
+  "status": "nova",
+  "coletadoEm": "2027-01-01T23:18:01-03:00",
+  "url": "https://olhardigital.com.br/2027/01/01/pro/eua-aprovam-novas-restricoes-a-chips-para-china-e-arriscam-tensao-comercial/",
+  "publicadoEm": "2027-01-01T16:33:55-03:00",
+  "data": "2027-01-01",
+  "id": "2027-01-01-vpr-09"
+ },
+ {
+  "segmento": "vpr",
   "titulo": "Reforma tributária exige atenção do empresário para mudanças no consumo",
   "resumo": "A reforma tributária em 2026 trouxe mudanças importantes para empresas e consumidores. É necessário adaptar sistemas e estratégias para não perder oportunidades.",
   "fatos": [
@@ -466,6 +674,301 @@
   "publicadoEm": "2027-01-01T12:00:07-03:00",
   "data": "2027-01-01",
   "id": "2027-01-01-vpr-01"
+ },
+ {
+  "segmento": "trader",
+  "titulo": "Aposte no mercado financeiro, não só no salário!",
+  "resumo": "Com as oscilações econômicas, depender apenas do salário é arriscado. Aprender a investir pode ser a chave para um futuro mais seguro financeiramente.",
+  "fatos": [
+   "O Bitcoin caiu 5% e está abaixo de US$ 47 mil após ataques ao Irã.",
+   "Cerca de US$ 170 milhões em contratos futuros de criptomoedas foram encerrados em uma hora.",
+   "Mais de US$ 159 milhões eram de posições compradas, segundo a CoinGlass.",
+   "O mercado de câmbio brasileiro reabre na segunda-feira (4).",
+   "Em 2026, o Bitcoin caiu mais de 40% devido à alta de juros nos EUA."
+  ],
+  "explicacao": [
+   "A queda no Bitcoin reflete o impacto de tensões geopolíticas, que podem causar incertezas financeiras e volatilidade.",
+   "Dependendo apenas de um salário fixo, pessoas ficam vulneráveis a essas mudanças.",
+   "Aprender sobre investimentos e diversificação pode oferecer maior segurança financeira, quebrando amarras de uma renda única."
+  ],
+  "materia": "01/01/2027 21h28 • Atualizado 2 horas atrás O Bitcoin ( BTC ) cai cerca de 5% na noite desta sexta-feira (1º) e é negociado abaixo de US$ 47 mil, após os Estados Unidos e Israel retomarem os ataques ao Irã. Com os mercados tradicionais fechados pelo feriado de Ano-Novo, a primeira reação dos preços aparece nas plataformas de criptomoedas, que funcionam sem interrupção. Por volta das 21h20 (horário de Brasília), o Bitcoin valia US$ 46,9 mil, menor cotação em 24 horas, segundo a plataforma CoinGecko. A maior parte da queda do Bitcoin veio antes das primeiras explosões. Às 17h20, a moeda ainda valia cerca de US$ 49 mil. Uma hora depois, estava abaixo de US$ 48 mil, em meio a relatos de que os Estados Unidos poderiam atacar o Irã ainda naquela noite. A cotação chegou a se estabilizar perto de US$ 47,8 mil, mas voltou a cair depois que os bombardeios começaram . O recuo atingiu em cheio quem apostava na alta na virada do ano. Cerca de US$ 170 milhões em contratos futuros de criptomoedas foram encerrados à força em uma hora, dos quais mais de US$ 159 milhões eram de posições compradas, de acordo com a CoinGlass. Entre as outras criptomoedas , o Ethereum (ETH) recua 4% em 24 horas, para US$ 1.538. A BNB (BNB) perde 4%, a Solana (SOL), 3,5%, e a XRP (XRP), 2,3%. Plataformas de criptomoedas também mostram os primeiros movimentos do petróleo e do dólar, mas em um mercado pouco líquido, no qual poucas operações podem mexer bastante com os preços. Por isso, as cotações devem ser lidas com cautela e podem ser diferentes das que aparecerão na reabertura dos mercados tradicionais. Na Hyperliquid, que negocia petróleo e outros ativos 24 horas por dia , o contrato que acompanha o Brent subia 4,6% em 24 horas, a US$ 94,39. O ligado ao WTI, referência nos Estados Unidos, avançava 6,7%, a US$ 86,08. No último pregão oficial, na quinta-feira (31), o Brent havia fechado a US$ 90,33 e o WTI, a US$ 80,87. Os contratos da plataforma não têm vencimento e, com o mercado oficial fechado, seus preços são formados só pelas ordens de quem negocia nela. A negociação oficial dos contratos futuros de petróleo só volta no domingo (3), por volta das 20h. Já a stablecoin USDT, criptomoeda que busca acompanhar o valor do dólar, era negociada a R$ 5,74 na Binance, perto do último fechamento do dólar à vista , de R$ 5,727, na quarta-feira (30). O mercado de câmbio brasileiro reabre na segunda-feira (4). O Bitcoin já vinha enfraquecido. A moeda caiu mais de 40% em 2026 , afetada pela alta de juros nos Estados Unidos e pelo temor de que a computação quântica ameace a segurança do setor. Na segunda-feira (28), havia recuado até 4% no dia, após o ataque americano a Cuba . Jornalista há mais de 15 anos, editor de Investimentos no InfoMoney. Escreve sobre renda fixa e variável, alocação e o universo dos criptoativos",
+  "numeros": [
+   {
+    "valor": "5",
+    "rotulo": "porcentagem de queda do Bitcoin"
+   },
+   {
+    "valor": "170 milhões",
+    "rotulo": "valor em contratos futuros encerrados"
+   },
+   {
+    "valor": "40",
+    "rotulo": "porcentagem de queda do Bitcoin em 2026"
+   }
+  ],
+  "fonte": "InfoMoney",
+  "categoria": "Negócios",
+  "publico": [
+   "Empresários",
+   "CLT",
+   "Profissionais liberais",
+   "Autônomos",
+   "Aposentados"
+  ],
+  "dor": "medo de depender apenas do salário diante da incerteza econômica",
+  "angulo": "A valorização de habilidades financeiras pode proteger seu bolso nas instabilidades do mercado e gerar novas fontes de renda sem depender de um emprego tradicional.",
+  "gancho": "*Investimentos* como liberdade financeira!",
+  "ideias": [
+   "Aprenda a diversificar sua renda!",
+   "A volatilidade alerta para a importância de investir!",
+   "Liberdade financeira: não dependa somente do salário."
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "calendario",
+  "potencial": 3,
+  "status": "nova",
+  "coletadoEm": "2027-01-01T23:18:01-03:00",
+  "url": "https://www.infomoney.com.br/onde-investir/com-mercados-fechados-bitcoin-cai-5-apos-novos-ataques-ao-ira/",
+  "publicadoEm": "2027-01-01T21:28:21-03:00",
+  "data": "2027-01-01",
+  "id": "2027-01-01-trader-15"
+ },
+ {
+  "segmento": "trader",
+  "titulo": "Municípios mineiros atraem R$ 56 bilhões em investimentos",
+  "resumo": "Minas Gerais registra um novo ambiente de negócios, atraindo bilhões em investimentos e gerando empregos. Prefeituras apostam em gestão moderna para expandir oportunidades no setor privado.",
+  "fatos": [
+   "Minas Gerais atraiu R$ 56,3 bilhões em investimento em 2026.",
+   "Os investimentos estão distribuídos em 181 projetos em 85 municípios.",
+   "Esses empreendimentos podem gerar mais de 46 mil empregos diretos e indiretos.",
+   "O programa Minas Livre Para Crescer foi adotado por 616 municípios até dezembro de 2026.",
+   "Mais de 114 mil empresas foram abertas em Minas entre janeiro e novembro de 2026."
+  ],
+  "explicacao": [
+   "A modernização na gestão pública dos municípios mineiros tem atraído investimentos significativos.",
+   "Cidades estão se tornando mais eficientes, oferecendo previsibilidade e reduzindo a burocracia para empreendedores.",
+   "Essa mudança pode resultar em aumento de empregos e crescimento econômico em diversas regiões."
+  ],
+  "materia": "Divinópolis, em Minas Gerais: cidades do interior ganham protagonismo na disputa por novos investimentos. (PMD/Divulgação) Publicado em 1 de janeiro de 2027 às 13h45 . Municípios mineiros estão atraindo grandes investimentos privados ao modernizar sua gestão pública. Além de oferecer infraestrutura e mão de obra, as cidades estão focando em previsibilidade administrativa, desburocratização e cooperação institucional para criar um ambiente mais atraente para negócios. Isso está gerando empregos e desenvolvimento econômico em diversas regiões do estado. Quando o empresário Gustavo Gatti, responsável por uma empresa especializada no desenvolvimento de galpões logísticos e industriais, decidiu instalar seu negócio em Divinópolis, no Centro-Oeste de Minas Gerais , recebeu da administração municipal o compromisso de que seus projetos seriam aprovados em 15 dias. A autorização aconteceu ainda antes. A experiência ajuda a ilustrar uma mudança na estratégia de desenvolvimento econômico de municípios mineiros. Além de oferecer localização privilegiada, infraestrutura e mão de obra, as cidades passaram a investir em um ativo cada vez mais valorizado pelo setor privado: a previsibilidade da administração pública. A transformação ganha dimensão diante dos números da economia estadual. Em 2026, Minas Gerais atraiu R$ 56,3 bilhões em investimentos , distribuídos em 181 projetos que abrangem 85 municípios, segundo balanço da Secretaria de Estado de Desenvolvimento Econômico (Sede-MG) e da agência de promoção de investimentos Invest Minas . Os empreendimentos têm potencial de gerar mais de 46 mil empregos diretos e indiretos. Embora os valores representem investimentos atraídos, e não necessariamente recursos já integralmente aplicados, os projetos evidenciam a importância das cidades na estratégia de expansão do setor produtivo. É no território municipal que decisões empresariais se materializam em fábricas, centros de distribuição, estabelecimentos comerciais, serviços e oportunidades de trabalho. Em um estado com 853 municípios e realidades socioeconômicas distintas, a capacidade de transformar vocações regionais em oportunidades de negócios passa, cada vez mais, pela qualidade da gestão pública local. Durante décadas, a disputa pela instalação de grandes empresas esteve fortemente associada à concessão de incentivos fiscais, à oferta de terrenos e à disponibilidade de infraestrutura. Esses fatores continuam relevantes, mas passaram a dividir espaço com aspectos relacionados à segurança jurídica, à digitalização dos serviços públicos e à redução dos custos burocráticos. Para um investidor, o tempo necessário para obter uma autorização pode influenciar o cronograma de uma obra, o início da produção, a contratação de trabalhadores e o retorno financeiro de um empreendimento. Para uma pequena empresa, a mesma burocracia pode representar a diferença entre iniciar uma atividade formalizada ou adiar a abertura do negócio. Em Minas Gerais, uma das iniciativas voltadas a enfrentar esse desafio é o programa Minas Livre Para Crescer, criado em 2019 e desenvolvido pelo governo estadual em parceria com as administrações municipais. Até dezembro de 2026, 616 municípios haviam adotado a legislação de liberdade econômica por meio do programa, alcançando um território com aproximadamente 16 milhões de habitantes. Entre as medidas estão a revisão de exigências administrativas, a simplificação de procedimentos e a adoção de critérios de risco para o licenciamento empresarial. Em parceria com a Junta Comercial do Estado de Minas Gerais (Jucemg), 212 municípios também implementaram o sistema Redesim+Livre , que automatiza etapas municipais necessárias à abertura de empresas classificadas como de baixo e médio risco. Divinópolis tornou-se o primeiro município a alcançar o nível de maturidade plena na matriz estadual de avaliação da liberdade econômica em 2026. Segundo Igor Cardoso , secretário municipal de Desenvolvimento Econômico e Turismo, a cidade reduziu e",
+  "numeros": [
+   {
+    "valor": "614 municípios",
+    "rotulo": "participantes do programa Minas Livre Para Crescer"
+   },
+   {
+    "valor": "46 mil",
+    "rotulo": "empregos criados"
+   }
+  ],
+  "fonte": "Exame",
+  "categoria": "Negócios",
+  "publico": [
+   "Empresários",
+   "Autônomos",
+   "CLT"
+  ],
+  "dor": "medo de burocracia e falta de oportunidades de negócios",
+  "angulo": "Entender a importância de um ambiente de negócios eficiente pode motivar profissionais a buscar conhecimento no mercado financeiro, dando autonomia para gerar renda.",
+  "gancho": "*Oportunidades em Minas!* R$ 56 bilhões em investimentos!",
+  "ideias": [
+   "Como a burocracia afeta seu negócio?",
+   "O futuro do empreendedorismo em Minas Gerais",
+   "A importância da gestão pública para novos negócios"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Stories",
+   "Reels"
+  ],
+  "cena": "calendario",
+  "potencial": 3,
+  "status": "nova",
+  "coletadoEm": "2027-01-01T23:18:01-03:00",
+  "url": "https://exame.com/brasil/como-municipios-mineiros-atrairam-r-56-bilhoes-em-investimentos-privados-em-2026/",
+  "publicadoEm": "2027-01-01T10:45:41-03:00",
+  "data": "2027-01-01",
+  "id": "2027-01-01-trader-14"
+ },
+ {
+  "segmento": "trader",
+  "titulo": "Preocupações financeiras dos brasileiros até 2027",
+  "resumo": "Alta de preços e custo de vida são as principais preocupações dos brasileiros nos próximos anos.",
+  "fatos": [
+   "Estudo aponta que 70% dos brasileiros estão preocupados com os preços e o custo de vida em 2027.",
+   "As razões incluem inflação alta e aumento dos preços de serviços essenciais.",
+   "Economistas alertam que a situação pode piorar se ações não forem tomadas.",
+   "As classes mais afetadas serão as de menor renda.",
+   "A situação atual leva a uma busca maior por alternativas de geração de renda."
+  ],
+  "explicacao": [
+   "A inflação e o aumento do custo de vida são reflexos de uma economia instável.",
+   "Com a redução do poder de compra, muitas pessoas se veem ameaçadas em sua qualidade de vida.",
+   "Nesse cenário, aprender sobre o mercado financeiro se torna uma alternativa viável para aumentar a renda."
+  ],
+  "materia": "TecMundo Jornal do Carro E-Investidor Pulsa Paladar Descubra Assine Entrar",
+  "numeros": [
+   {
+    "valor": "70%",
+    "rotulo": "brasileiros preocupados com custo de vida"
+   }
+  ],
+  "fonte": "Estadão",
+  "categoria": "Custo de vida",
+  "publico": [
+   "Empresários",
+   "CLT",
+   "Profissionais liberais",
+   "Autônomos",
+   "Aposentados",
+   "Jovens"
+  ],
+  "dor": "perda de poder de compra e qualidade de vida",
+  "angulo": "Buscar conhecimento no mercado financeiro pode abrir novas possibilidades de renda e segurança financeira em tempos incertos.",
+  "gancho": "*Preços altos* preocupam brasileiros em 2027",
+  "ideias": [
+   "Como a alta de preços pode impactar seus planos?",
+   "O que fazer para não depender só do salário?",
+   "Aumente sua renda aprendendo sobre o mercado financeiro"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "loja",
+  "potencial": 4,
+  "status": "nova",
+  "coletadoEm": "2027-01-01T23:18:01-03:00",
+  "url": "https://www.estadao.com.br/em-alta/economia/alta-de-precos-e-custo-de-vida-sao-as-principais-preocupacoes-dos-brasileiros-para-2027/",
+  "publicadoEm": "2027-01-01T18:48:34-03:00",
+  "data": "2027-01-01",
+  "id": "2027-01-01-trader-13"
+ },
+ {
+  "segmento": "trader",
+  "titulo": "Novas regras de aposentadoria impactam bolsa familiar",
+  "resumo": "As novas regras de transição para aposentadoria do INSS em 2027 exigem maior tempo de contribuição e idades mínimas. Isso pode afetar a renda de muitos brasileiros que se preparam para a aposentadoria.",
+  "fatos": [
+   "As regras de transição para aposentadoria mudaram a partir de hoje.",
+   "A pontuação mínima subiu para 94 pontos para mulheres e 104 para homens.",
+   "A idade mínima progressiva agora é de 60 anos para mulheres e 65 anos para homens.",
+   "O salário mínimo foi reajustado para R$ 1.743, afetando aposentadorias e auxílios.",
+   "É recomendável conferir o tempo de contribuição e simular o benefício antes de solicitar."
+  ],
+  "explicacao": [
+   "As novas regras visam tornar a aposentadoria mais rigorosa, exigindo mais tempo de contribuição e uma idade mínima mais elevada.",
+   "Isso pode provocar atrasos para muitos que planejam se aposentar em 2027 e que não se atentaram às mudanças.",
+   "É essencial que as pessoas se informem e simulem suas aposentadorias para evitar surpresas indesejadas."
+  ],
+  "materia": "Quem pretende se aposentar pelo INSS em 2027 precisa observar as novas exigências das regras de transição da reforma da Previdência de 2019, que aumentam progressivamente para quem já contribuía antes da reforma e ainda não completou os requisitos do benefício, segundo a CNN Brasil. Na regra dos pontos, que soma idade e tempo de contribuição, a pontuação mínima sobe para 94 pontos para mulheres e 104 pontos para homens. Na regra da idade mínima progressiva, a exigência passa a ser de 60 anos para mulheres e 65 anos para homens, respeitado o tempo mínimo de contribuição de cada regra. O reajuste do salário mínimo para R$ 1.743 também alcança aposentadorias, pensões e auxílios do INSS pagos no valor do piso nacional, além do Benefício de Prestação Continuada (BPC), que passa ao mesmo valor. A orientação é conferir o tempo de contribuição e simular o benefício pelos canais oficiais do INSS antes de fazer o pedido. Jornalista político, foi colunista do Diário de Pernambuco e da Folha de Pernambuco, palestrante, comentarista de mais de cinquenta emissoras de rádio do Estado de Pernambuco e CEO do instituto DataTrends Pesquisas. DRT 4571-PE. Jornalista político, foi colunista do Diário de Pernambuco e da Folha de Pernambuco, palestrante, comentarista de mais de cinquenta emissoras de rádio do Estado de Pernambuco e CEO do instituto DataTrends Pesquisas. DRT 4571-PE.",
+  "numeros": [
+   {
+    "valor": "94 para mulheres",
+    "rotulo": "pontos mínimos para aposentadoria"
+   },
+   {
+    "valor": "104 para homens",
+    "rotulo": "pontos mínimos para aposentadoria"
+   },
+   {
+    "valor": "60 anos",
+    "rotulo": "idade mínima para mulheres"
+   },
+   {
+    "valor": "65 anos",
+    "rotulo": "idade mínima para homens"
+   },
+   {
+    "valor": "R$ 1.743",
+    "rotulo": "novo salário mínimo"
+   }
+  ],
+  "fonte": "Blog Edmar Lyra",
+  "categoria": "Previdência",
+  "publico": [
+   "Aposentados",
+   "Profissionais liberais",
+   "CLT"
+  ],
+  "dor": "aumento das exigências pode atrasar aposentadorias",
+  "angulo": "Com a aposentadoria cada vez mais complexa, aprender sobre o mercado financeiro se torna crucial para garantir uma renda que não dependa somente do INSS.",
+  "gancho": "Atenção: *regras de aposentadoria mudaram*!",
+  "ideias": [
+   "Mudanças na aposentadoria: saiba como se preparar",
+   "Novas exigências para aposentadoria: o que fazer?",
+   "Como o INSS pode impactar sua renda futura"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "funil",
+  "potencial": 4,
+  "status": "nova",
+  "coletadoEm": "2027-01-01T23:18:01-03:00",
+  "url": "https://www.edmarlyra.com/aposentadoria-em-2027-regras-de-transicao-do-inss-ficam-mais-exigentes-a-partir-de-hoje/",
+  "publicadoEm": "2027-01-01T23:03:51-03:00",
+  "data": "2027-01-01",
+  "id": "2027-01-01-trader-12"
+ },
+ {
+  "segmento": "trader",
+  "titulo": "Desafios de 2027: *preparação é crucial*",
+  "resumo": "Com economia fraca e reformas, 2027 trará desafios para empreendedores e autônomos. Preparar-se agora é vital para enfrentar as novas realidades de trabalho e tributos.",
+  "fatos": [
+   "A economia brasileira deve continuar fraca em 2027, com PIB em desaceleração.",
+   "O novo cenário inclui a introdução da reforma tributária e a adaptação à escala 5x2.",
+   "Empresas e profissionais precisam lidar com juros altos e endividamento crescente.",
+   "A produtividade e a qualidade no atendimento ao cliente se tornam essenciais.",
+   "Mudanças nas leis trabalhistas e tributárias afetarão a precificação e o planejamento empresarial."
+  ],
+  "explicacao": [
+   "A preparação para 2027 é necessária devido a fatores como a economia fraca e a entrada de novas legislações tributárias.",
+   "Empresários devem focar em áreas que podem controlar, como eficiência e atendimento ao cliente.",
+   "A habilidade de adaptação se torna crucial, especialmente com os avanços da inteligência artificial.",
+   "Preparar-se para a mudança agora permitirá que empreendedores e autônomos fiquem mais fortes em um ambiente imprevisível."
+  ],
+  "materia": "SÃ£o Paulo Economia mais fraca , juros altos, a entrada em vigor da reforma tributÃ¡ria , a adaptaÃ§Ã£o Ã escala 5x2 e o avanÃ§o da inteligÃªncia artificial formam o cenÃ¡rio que empreendedores e profissionais irÃ£o enfrentar em 2027. A Folha reuniu conselhos dos colunistas do C-Level, espaÃ§o do jornal dedicado a negÃ³cios e finanÃ§as, sobre como se planejar para o prÃ³ximo ano. Sergio Vale O Brasil pode entrar, nos prÃ³ximos anos, no velho ciclo de baixa do voo de galinha. Alguns anos de crescimento maior, seguidos de uma desaceleraÃ§Ã£o por nÃ£o termos conseguido lidar com os ajustes de produtividade necessÃ¡rios. Para as empresas, o cuidado Ã© ainda mais redobrado em 2027, por ser um ano em que o PIB se enfraquece, em meio a famÃ­lias e empresas jÃ¡ muito endividadas e inadimplentes. O desafio serÃ¡ cuidar do caixa, em meio Ã desaceleraÃ§Ã£o, e do financiamento, com juros que permanecerÃ£o elevados. Sergio Zimerman Meu conselho para 2027 Ã© separar as variÃ¡veis controlÃ¡veis das nÃ£o controlÃ¡veis. VocÃª nÃ£o controla os efeitos da reforma tributÃ¡ria, da escala 5x2, do dÃ³lar ou da economia . Mas controla como atende o cliente, a produtividade e a qualidade dos processos da empresa. Gaste mais energia com o que pode controlar e relaxe com o que nÃ£o pode. Como diz a OraÃ§Ã£o da Serenidade: coragem para mudar o que posso, resignaÃ§Ã£o para aceitar o que nÃ£o posso e sabedoria para distinguir uma coisa da outra. Eduardo Cucolo As empresas brasileiras terÃ£o de lidar com mudanÃ§as constitucionais nas legislaÃ§Ãµes tributÃ¡ria e trabalhista, combinadas com um cenÃ¡rio econÃ´mico adverso e que dificulta a precificaÃ§Ã£o das vendas ao longo de 2027. Erros de planejamento podem custar caro em termos de impacto no caixa. O momento tem sido comparado Ã introduÃ§Ã£o da URV hÃ¡ mais de 30 anos, um dos primeiros passos para a implementaÃ§Ã£o do Plano Real. AtÃ© mesmo o setor pÃºblico enfrenta dificuldades para avaliar como ficarÃ£o os custos da mÃ¡quina pÃºblica, apesar da alÃ­quota reduzida para compras governamentais. Marcelo Barbosa Empreender em 2027 exigirÃ¡ ainda mais organizaÃ§Ã£o e planejamento. Estamos diante da entrada em vigor de pontos da reforma tributÃ¡ria que afetarÃ£o bastante os negÃ³cios. O inÃ­cio da cobranÃ§a da CBS e do Imposto Seletivo e da transiÃ§Ã£o para o IBS repercutirÃ¡ fortemente sobre a dinÃ¢mica da atividade empresarial. Portanto, Ã© recomendÃ¡vel que contratos de longo prazo longo sejam negociados com atenÃ§Ã£o â especialmente as clÃ¡usulas de reajuste de preÃ§o e repasse de tributos. Flavio Augusto Se o petrÃ³leo continuar pressionando os custos globais e a China perder fÃ´lego, o Brasil poderÃ¡ enfrentar um ambiente econÃ´mico mais desafiador em 2027. O crÃ©dito pode ficar mais restrito, os investimentos mais cautelosos e as contrataÃ§Ãµes perder ritmo. Diante desse cenÃ¡rio, eu seria prudente: evitaria dÃ­vidas desnecessÃ¡rias, cortaria desperdÃ­cios, reforÃ§aria as vendas e investiria em inteligÃªncia artificial para ganhar produtividade e competitividade. Mas mantenho minha confianÃ§a no Brasil. ConheÃ§o de perto quem empreende neste paÃ­s e sei da sua capacidade de adaptaÃ§Ã£o. Bruno Funchal 2027 serÃ¡ um ano de cautela. Com a economia desacelerando e juros altos por mais tempo, crescer serÃ¡ mais difÃ­cil. Ã hora de olhar para dentro: buscar eficiÃªncia, rever processos e investir em produtividade. A inteligÃªncia artificial pode ser uma grande aliada, mas nÃ£o basta ensinar a usar a ferramenta. O ganho vem de redesenhar o trabalho, identificando o que a IA pode ampliar e o que segue dependendo do julgamento humano. Quem se preparar agora estarÃ¡ mais forte quando a retomada chegar. Ronaldo Lemos 2027 serÃ¡ um ano marcado pela imprevisibilidade, especialmente por conta do avanÃ§o da inteligÃªncia artificial. Como sociedade, nÃ£o estamos preparados para lidar com fenÃ´menos exponenciais e suas externalidades. E Ã© isso que temos pela frente. Minha orientaÃ§Ã£o para empreendedores e profission",
+  "numeros": [
+   {
+    "valor": "12.285",
+    "rotulo": "autorizações de residência laboral para chineses em 2026"
+   }
+  ],
+  "fonte": "Folha Mercado",
+  "categoria": "Negócios",
+  "publico": [
+   "Empresários",
+   "CLT",
+   "Profissionais liberais",
+   "Autônomos"
+  ],
+  "dor": "preocupação com a instabilidade do emprego e do mercado",
+  "angulo": "Aprender sobre o mercado financeiro é uma alternativa para quem busca maior segurança financeira em tempos desafiadores.",
+  "gancho": "*2027 promete mudanças* que exigem *preparação e adaptação*",
+  "ideias": [
+   "Prepare-se para os desafios de 2027",
+   "O que a reforma tributária significa para você?",
+   "Como a inteligência artificial pode ajudar seu negócio?"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "calendario",
+  "potencial": 5,
+  "status": "nova",
+  "coletadoEm": "2027-01-01T23:18:01-03:00",
+  "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2027/01/colunistas-do-c-level-recomendam-cautela-e-adaptacao-na-preparacao-para-2027.shtml",
+  "publicadoEm": "2027-01-01T23:00:00-03:00",
+  "data": "2027-01-01",
+  "id": "2027-01-01-trader-11"
  },
  {
   "segmento": "trader",

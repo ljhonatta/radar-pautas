@@ -1,13 +1,14 @@
 {
  "trader": {
-  "ultimaColeta": "2027-01-01T18:55:01-03:00",
-  "novas": 6,
+  "ultimaColeta": "2027-01-01T23:18:01-03:00",
+  "novas": 5,
   "atualizadas": 0,
   "status": "ok",
-  "mensagem": "6 pauta(s) nova(s): Salário mínimo novo: impacto no custo de vida; Governo cobra Imposto de Renda sobre investimentos em 2027; Perdão de dívidas do MEI: aprenda a se beneficiar.",
+  "mensagem": "5 pauta(s) nova(s): Desafios de 2027: *preparação é crucial*; Novas regras de aposentadoria impactam bolsa familiar; Preocupações financeiras dos brasileiros até 2027.",
   "falhas": [],
   "manual": false,
   "historico": [
+   "2027-01-01T23:18:01-03:00",
    "2027-01-01T18:55:01-03:00",
    "2027-01-01T14:48:00-03:00",
    "2026-12-31T23:17:06-03:00",
@@ -18,19 +19,19 @@
    "2026-12-30T14:21:20-03:00",
    "2026-12-29T23:18:24-03:00",
    "2026-12-29T18:58:52-03:00",
-   "2026-12-29T14:36:37-03:00",
-   "2026-12-29T01:03:06-03:00"
+   "2026-12-29T14:36:37-03:00"
   ]
  },
  "vpr": {
-  "ultimaColeta": "2027-01-01T18:55:01-03:00",
+  "ultimaColeta": "2027-01-01T23:18:01-03:00",
   "novas": 4,
   "atualizadas": 0,
   "status": "ok",
-  "mensagem": "4 pauta(s) nova(s): E-commerce deve faturar R$ 39,8 bilhões em dezembro; Inovações e IA: futuro do varejo na NRF 2027; Mudanças no Imposto de Renda afetam novos investimentos.",
+  "mensagem": "4 pauta(s) nova(s): Impactos das novas leis de tecnologia nos negócios locais; Prepare-se: 2027 exige diversificação financeira; Reforma tributária e o impacto nas pequenas empresas.",
   "falhas": [],
   "manual": false,
   "historico": [
+   "2027-01-01T23:18:01-03:00",
    "2027-01-01T18:55:01-03:00",
    "2027-01-01T14:48:00-03:00",
    "2026-12-31T23:17:06-03:00",
@@ -41,8 +42,7 @@
    "2026-12-30T14:21:20-03:00",
    "2026-12-29T23:18:24-03:00",
    "2026-12-29T18:58:52-03:00",
-   "2026-12-29T14:36:37-03:00",
-   "2026-12-29T01:03:06-03:00"
+   "2026-12-29T14:36:37-03:00"
   ]
  }
 }
