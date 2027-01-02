@@ -1,6 +1,296 @@
 [
  {
   "segmento": "vpr",
+  "titulo": "Desafios econômicos para PMEs em 2027",
+  "resumo": "Com juros elevados e mudanças tributárias, pequenas e médias empresas enfrentam um 2027 desafiador. Adotar controle financeiro e tecnologia é crucial para sobreviver e crescer neste cenário.",
+  "fatos": [
+   "A taxa Selic está em 13,75% ao ano, dificultando investimentos e encarecendo financiamentos.",
+   "81,8% das famílias brasileiras estavam endividadas em novembro de 2026, limitando o consumo.",
+   "A nova Reforma Tributária começa a ser implementada em 1º de março de 2027.",
+   "A jornada 5x2 passou a valer em 16 de dezembro de 2026, exigindo reorganizações nas escalas de trabalho.",
+   "Especialistas recomendam controle de caixa e uso de tecnologia para enfrentar o cenário desafiador."
+  ],
+  "explicacao": [
+   "O contexto de juros altos e dívidas elevadas tornará 2027 um ano de cautela para as PMEs.",
+   "Mudanças na legislação tributária e trabalhista exigirão adequações significativas das empresas.",
+   "A adoção de tecnologia e inteligência artificial é essencial para aumentar a eficiência nos negócios."
+  ],
+  "materia": "02/01/2027 10h31 Atualizado 02/01/2027 10h31 Juros elevados, crédito caro, consumo pressionado e mudanças tributárias e trabalhistas devem desafiar as pequenas e médias empresas (PMEs) em 2027. Para enfrentar esse cenário, especialistas ouvidos por PEGN recomendam reforçar o controle financeiro, reduzir o endividamento e investir em eficiência. Apesar das dificuldades, empresas com as contas organizadas podem encontrar oportunidades de crescimento. O Brasil inicia o ano com a taxa básica de juros (Selic) em 13,75% ao ano , após decisão do Comitê de Política Monetária (Copom) em dezembro de 2026. O patamar elevado encarece o financiamento e dificulta investimentos, especialmente entre negócios que dependem de crédito para manter suas operações. Juros altos e incerteza fiscal devem marcar 2027 Para o economista e superintendente de Pesquisa Econômica do Itaú, Pedro Renault, 2027 será um \"ano de cautela\", com juros elevados por mais tempo e condições restritivas de financiamento. A situação das contas públicas também deve influenciar o desempenho da economia . Segundo Roberto Gil Uchôa, professor de finanças da Escola de Negócios da PUC-Rio, \"a trajetória da dívida pública e a credibilidade da política fiscal serão determinantes para o ambiente econômico\". Ele avalia que os juros elevados aumentam o custo da dívida e dificultam o acesso das empresas ao crédito. Bolivar Godinho, economista e professor na Universidade Federal de São Paulo (Unifesp), considera que \"uma eventual retomada da redução dos juros dependerá de medidas para estabilizar o crescimento da dívida pública e da melhora das expectativas de inflação\". Na avaliação dele, esse movimento poderia ocorrer no segundo semestre de 2027. No cenário internacional, os conflitos no Oriente Médio , com reflexos sobre o preço do petróleo, e as tarifas comerciais impostas pelos Estados Unidos acrescentam incertezas à economia brasileira. Crédito caro e consumo pressionado desafiam os negócios Os juros elevados afetam as empresas em duas frentes: aumentam o custo do financiamento e limitam o poder de compra dos consumidores. Para os empreendedores, isso significa mais dificuldade para obter capital de giro, financiar estoques e investir na expansão. O elevado endividamento das famílias também pode limitar o consumo em 2027. De acordo com a Confederação Nacional do Comércio de Bens, Serviços e Turismo (CNC), 81,8% das famílias brasileiras tinham dívidas em novembro de 2026, enquanto 29,2% estavam com contas em atraso. O cenário, combinado aos juros elevados, pode pressionar as vendas dos pequenos negócios. Os efeitos variam entre os setores. Segundo Godinho, o varejo de produtos não essenciais, os segmentos de bens duráveis, o mercado imobiliário e os restaurantes estão entre os mais expostos. Já algumas atividades de serviços, como saúde, transporte, transformação digital e reparação de veículos, podem apresentar maior resiliência, dependendo da estrutura de custos e da demanda. Reforma Tributária e jornada 5x2 exigem adaptações Além do cenário econômico, as PMEs precisarão se adaptar a mudanças tributárias e trabalhistas. A Reforma Tributária sobre o consumo exigirá ajustes nos sistemas de faturamento, na emissão de documentos fiscais e nos controles financeiros. A nova estrutura é formada pela Contribuição sobre Bens e Serviços (CBS), federal, e pelo Imposto sobre Bens e Serviços (IBS), estadual e municipal. A cobrança dos novos tributos está prevista para começar em 1º de março de 2027, conforme o calendário divulgado pela Receita Federal e pelo Comitê Gestor do IBS. Outra novidade é o split payment , mecanismo que permite separar e recolher os tributos no momento do pagamento. Segundo a Receita Federal, a implementação será gradual a partir de 2027, inicialmente de forma opcional e restrita às operações entre empresas. Na área trabalhista, a transição para a jornada 5x2 , com dois dias de descanso semanal e redução gradual da carga horária para 40 horas, exigirá reorganização ",
+  "numeros": [
+   {
+    "valor": "13,75%",
+    "rotulo": "taxa Selic"
+   },
+   {
+    "valor": "81,8%",
+    "rotulo": "famílias endividadas"
+   }
+  ],
+  "fonte": "Pequenas Empresas & Grandes Negócios",
+  "categoria": "Leis e economia",
+  "publico": [
+   "Empresários",
+   "Comércio local",
+   "Indústria",
+   "Restaurantes"
+  ],
+  "dor": "Dificuldades financeiras e redução das vendas.",
+  "angulo": "Com a economia em crise, um bom planejamento e ferramentas digitais podem ser a chave para a sobrevivência das PMEs.",
+  "gancho": "2027 será um ano *desafiador para as empresas*",
+  "ideias": [
+   "Prepare-se para a economia de 2027!",
+   "Como a tecnologia pode salvar sua PME?",
+   "Desafios tributários: você está pronto?"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels"
+  ],
+  "cena": "calendario",
+  "potencial": 3,
+  "status": "nova",
+  "coletadoEm": "2027-01-02T13:41:01-03:00",
+  "url": "https://revistapegn.globo.com/gestao/noticia/2027/01/economia-em-2027-o-que-esperar-para-os-pequenos-e-medios-negocios.ghtml",
+  "publicadoEm": "2027-01-02T10:31:06-03:00",
+  "data": "2027-01-02",
+  "id": "2027-01-02-vpr-05"
+ },
+ {
+  "segmento": "vpr",
+  "titulo": "IA transforma compras e redefine o varejo brasileiro",
+  "resumo": "Inteligência Artificial já finaliza compras em nome dos consumidores. Isso demanda mudanças importantes do varejo brasileiro para se manter competitivo no mercado.",
+  "fatos": [
+   "18% dos consumidores americanos delegaram a IA a finalização de compras no período de Natal de 2026.",
+   "16% dos consumidores nos EUA planejavam utilizar a IA para compras durante a mesma temporada.",
+   "20% dos consumidores pretendiam usar plataformas de IA como ChatGPT para compras.",
+   "32% dos millennials nos EUA devem usar IA para compras de presentes.",
+   "49% dos consumidores já utilizaram ou pretendem utilizar IA para comparação de preços."
+  ],
+  "explicacao": [
+   "A adoção da IA pelo consumidor muda drasticamente a maneira como os varejistas competem. Isso gera a necessidade de manter informações de preços e produtos sempre atualizadas.",
+   "No Brasil, 17% dos consumidores já usam ferramentas de IA para pesquisa de preços.",
+   "As empresas devem focar na segurança e governança dos dados para ganhar a confiança dos consumidores.",
+   "A competitividade agora se estende para fora das lojas e sites tradicionais, exigindo um repensar na estratégia de venda."
+  ],
+  "materia": "Notícias Negócios A inteligência artificial já faz compras pelo consumidor. O varejo brasileiro está preparado? Clique e conheça quais ações e fundos imobiliários os analistas da Suno recomendam, e a que preço comprar cada um. Primeiro, ela ajudava a encontrar produtos. Depois, passou a comparar preços e identificar as melhores ofertas. Agora, a inteligência artificial (IA) está assumindo uma nova função na jornada de consumo: finalizar compras em nome dos próprios consumidores. O movimento coloca o varejo diante de uma transformação que pode mudar a maneira como as empresas disputam clientes. Segundo pesquisa da Qlik, 18% dos consumidores entrevistados nos Estados Unidos afirmaram já ter delegado à IA a conclusão de uma compra nesta temporada de fim de ano, enquanto outros 16% planejavam fazer isso. O levantamento, realizado pela Censuswide entre 18 e 24 de novembro de 2026, ouviu 2 mil consumidores americanos com 18 anos ou mais. A tecnologia também começa a disputar espaço com os canais tradicionais do comércio eletrônico. Segundo a pesquisa, 20% dos entrevistados que pretendiam comprar presentes planejavam utilizar o ChatGPT ou outras plataformas de IA para realizar suas compras. Entre os millennials, esse percentual chegou a 32%. A busca por economia ajuda a explicar esse movimento. Entre os consumidores ouvidos, 49% já haviam utilizado ou pretendiam utilizar a IA para comparar preços, 46% para encontrar alternativas mais baratas e 43% para acompanhar quedas nos valores dos produtos. A transformação traz uma nova variável para a competição entre varejistas. Além de conquistar a atenção do consumidor, as empresas terão de lidar com sistemas capazes de analisar ofertas, comparar concorrentes e intermediar decisões de compra. Embora a pesquisa da Qlik tenha sido realizada nos Estados Unidos, a tendência já encontra sinais no Brasil. Um levantamento da Confederação Nacional de Dirigentes Lojistas (CNDL) e do SPC Brasil mostrou que 17% dos consumidores brasileiros já recorriam a ferramentas como ChatGPT, Gemini e Claude para pesquisar produtos e preços nas compras de Natal. “Quando o consumidor passa a utilizar agentes de Inteligência Artificial para pesquisar produtos, comparar ofertas e até realizar compras em seu nome, parte da decisão de consumo começa a acontecer fora dos canais tradicionais das marcas”, afirma Cesar Ripari, diretor sênior de Pré-Vendas da Qlik para a América Latina. Segundo o executivo, o cenário exigirá que os varejistas mantenham informações sobre preços, estoques, produtos e condições comerciais atualizadas e integradas, além de reforçarem a governança de dados. A segurança também ganha espaço nessa discussão. A pesquisa americana revelou que 63% dos consumidores desejam ter controle sobre o compartilhamento de suas mensagens privadas com ferramentas de IA. “É preciso assegurar a confiabilidade das informações, a segurança das transações e a clareza sobre permissões e responsabilidades. As empresas que entenderem essa mudança estarão mais preparadas para conquistar a preferência dos consumidores”, conclui Ripari. Com o avanço da inteligência artificial , a disputa por uma venda poderá começar muito antes de o consumidor acessar o site ou entrar na loja de um varejista. Jornalista especializada em mercado financeiro, economia, negócios e agronegócio, com experiência em redação, comunicação estratégica e produção de conteúdo para múltiplas plataformas. Com atuação também em marketing digital e gestão de crise, une análise, apuração e linguagem acessível para traduzir temas complexos em informação relevante para investidores e leitores interessados no funcionamento da economia.",
+  "numeros": [
+   {
+    "valor": "18%",
+    "rotulo": "consumidores americanos que usaram IA para finalizar compras"
+   },
+   {
+    "valor": "17%",
+    "rotulo": "consumidores brasileiros que utilizam ferramentas de IA"
+   }
+  ],
+  "fonte": "Suno - Investimentos Inteligentes",
+  "categoria": "Varejo",
+  "publico": [
+   "Empresários",
+   "Comércio local",
+   "Prestadores de serviço"
+  ],
+  "dor": "perder relevância no mercado e vendas",
+  "angulo": "Entender como a IA muda a experiência de compra pode levar empresários a repensar suas estratégias de marketing digital.",
+  "gancho": "a *IA já compra por você*",
+  "ideias": [
+   "Como a IA muda o varejo?",
+   "Seu negócio está preparado para a IA?",
+   "O futuro das compras é digital com IA!"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "funil",
+  "potencial": 4,
+  "status": "nova",
+  "coletadoEm": "2027-01-02T13:41:01-03:00",
+  "url": "https://www.suno.com.br/noticias/inteligencia-artificial-compras-varejo-brasileiro/",
+  "publicadoEm": "2027-01-02T11:00:11-03:00",
+  "data": "2027-01-02",
+  "id": "2027-01-02-vpr-04"
+ },
+ {
+  "segmento": "vpr",
+  "titulo": "Como a guerra no Oriente Médio pode afetar seu bolso",
+  "resumo": "A retomada da guerra no Oriente Médio pode pressionar o preço do petróleo e impactar sua empresa. Prepare-se para as mudanças no mercado e na economia global.",
+  "fatos": [
+   "O preço do barril de petróleo Brent variou significativamente em 2026, encerrando a US$ 90,33, quase 25% acima do nível pré-conflito.",
+   "Com a retomada das hostilidades entre EUA, Israel e Irã, a expectativa é que o petróleo supere os US$ 100 em 2027.",
+   "Em novembro de 2026, 11,8 milhões de barris por dia passaram pelo Estreito de Ormuz, crucial para o fluxo de petróleo global.",
+   "A nova ofensiva militar pode encarecer seguros e fretes, dificultando exportações e forçando cortes na produção.",
+   "A Ásia, dependendo fortemente do petróleo de Ormuz, será a mais afetada, aumentando os preços globais."
+  ],
+  "explicacao": [
+   "A guerra no Oriente Médio novamente compromete a estabilidade do fornecimento de petróleo e gás da região.",
+   "Apesar de a indústria ter encontrado alternativas logísticas, a escalada militar poderá desestabilizar essas soluções.",
+   "Isso pode gerar uma pressão adicional sobre os preços e a disponibilidade de petróleo, o que reflete diretamente no custo de operação das empresas."
+  ],
+  "materia": "A retomada da guerra de EUA e Israel contra o Irã ameaça as soluções encontradas para manter o fluxo de petróleo e gás pelo Oriente Médio em 2026, quando o mundo enfrentou a maior crise de oferta de petróleo da história Em novembro, 11,8 milhões de barris por dia passaram pelo Estreito de Ormuz e outros 6 milhões foram exportados por vias alternativas Em 2026, o preço do barril de petróleo Brent variou significativamente devido à guerra no Oriente Médio, encerrando o ano a US$ 90,33, quase 25% acima do nível pré-conflito. Com a retomada das hostilidades entre EUA, Israel e Irã, o petróleo deve ser pressionado a ultrapassar os US$ 100 em 2027. A nova ofensiva militar ameaça a reorganização da cadeia de energia global, já fragilizada, com estoques ainda não recuperados e infraestrutura comprometida. Os EUA suspenderam apoio de segurança no Estreito de Ormuz, crucial para o transporte de 20% do consumo mundial de petróleo. Embora a indústria tenha encontrado alternativas, a escalada militar pode encarecer seguros e fretes, dificultando exportações e forçando cortes na produção. A Ásia, que depende fortemente do petróleo de Ormuz, será a mais afetada, impactando também os preços globais. Uma pesquisa previa um preço médio de US$ 82,33 para 2027, mas a guerra coloca essa expectativa em risco. * Resumo gerado por inteligência artificial e revisado pelos jornalistas do NeoFeed Em dez meses de guerra no Oriente Médio , o preço do barril do petróleo Brent saiu de US$ 72,48, em 27 de fevereiro de 2026, chegou a bater US$ 126,41, em abril, e voltou à casa dos US$ 70, em julho, durante uma trégua no conflito. Mas encerrou o ano cotado a US$ 90,33, quase 25% acima do patamar anterior ao início do conflito - e acumulando alta de 48% em 12 meses. Antes mesmo da reabertura dos mercados na segunda-feira, 4 de janeiro, o petróleo começa o ano pressionado a superar, novamente, a casa dos US$ 100 com o reinício da guerra. Estados Unidos e Israel retomaram a ofensiva militar contra o Irã no dia 1º de janeiro, após meses de impasse nas negociações sobre o programa nuclear iraniano e a livre navegação pelo Estreito de Ormuz . O presidente americano Donald Trump afirmou que o líder supremo iraniano, o aiatolá Mojtaba Khamenei, poderia ter sido morto — informação negada por Teerã . O Irã respondeu com ataques na região e ameaçou interromper os embarques de petróleo. Segundo a Reuters , o governo israelense sinalizou que a nova ofensiva pode ser prolongada. A retomada da ofensiva militar contra o Irã coloca em risco uma complexa reorganização da cadeia mundial de energia, construída ao longo dos últimos dez meses para manter o petróleo e o gás do Oriente Médio chegando aos seus consumidores. Desta vez, porém, o mundo dispõe de uma margem de manobra menor. Os estoques de petróleo ainda não se recuperaram plenamente da crise anterior, parte da infraestrutura energética da região permanece comprometida e o sistema de transporte marítimo depende de arranjos que a nova escalada militar ameaça desmontar. No sábado, 2 de janeiro, os Estados Unidos suspenderam o apoio de segurança aos navios comerciais que atravessam o Estreito de Ormuz, segundo informações da Bloomberg . A estatal QatarEnergy anunciou a suspensão das operações em dois de seus portos após ameaças iranianas à infraestrutura portuária da região. Entre janeiro e junho de 2025, antes do início da guerra, 20,9 milhões de barris de petróleo e derivados passavam diariamente por Ormuz, a estreita passagem marítima entre o Irã e Omã que conecta o Golfo Pérsico ao mar aberto. O volume equivalia a cerca de 20% do consumo mundial de petróleo e outros combustíveis líquidos e a um quarto do comércio marítimo de petróleo, segundo a Administração de Informação de Energia dos Estados Unidos (EIA). O estreito concentrava ainda mais de 20% das transações globais de gás natural liquefeito (GNL), sobretudo do Catar. Ao longo de 2026, a indústria encontrou formas de contornar parcialmente o problema. Arábia Saudita",
+  "numeros": [
+   {
+    "valor": "11,8 milhões",
+    "rotulo": "barris de petróleo por dia pelo Estreito de Ormuz"
+   },
+   {
+    "valor": "20%",
+    "rotulo": "consumo mundial de petróleo transitando por Ormuz"
+   }
+  ],
+  "fonte": "NeoFeed",
+  "categoria": "Leis e economia",
+  "publico": [
+   "Empresários",
+   "Comércio local",
+   "Prestadores de serviço",
+   "Profissionais liberais"
+  ],
+  "dor": "Perda de controle sobre os custos operacionais e produção",
+  "angulo": "A instabilidade na cadeia de suprimentos exige que empresas invistam em planejamento e gestão para se adequarem a um mercado volátil.",
+  "gancho": "*Entenda como a guerra afeta seus negócios*",
+  "ideias": [
+   "Por que a guerra impacta seu preço de compra?",
+   "Como se adaptar à volatilidade do petróleo?",
+   "5 dicas para gerenciar custos em tempos de incerteza"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "calendario",
+  "potencial": 4,
+  "status": "nova",
+  "coletadoEm": "2027-01-02T13:41:01-03:00",
+  "url": "https://neofeed.com.br/economia/o-mundo-comeca-2027-sob-o-risco-de-um-novo-choque-do-petroleo/",
+  "publicadoEm": "2027-01-02T11:09:37-03:00",
+  "data": "2027-01-02",
+  "id": "2027-01-02-vpr-03"
+ },
+ {
+  "segmento": "vpr",
+  "titulo": "Reajuste do salário mínimo e seu impacto nos negócios",
+  "resumo": "O novo salário mínimo de R$ 1.743, com aumento de 7,53%, impacta custos e gastos das empresas. Os pagamentos começam em fevereiro, mas os efeitos são imediatos.",
+  "fatos": [
+   "O novo salário mínimo é R$ 1.743, com aumento de 7,53% ou R$ 122.",
+   "O pagamento em janeiro será ainda com o valor anterior de R$ 1.621.",
+   "O valor diário de trabalho será R$ 58,10, e R$ 8,30 por hora em 42 horas semanais.",
+   "Para a carga semanal de 40 horas, o valor por hora será de R$ 8,72.",
+   "Benefícios atrelados ao salário mínimo também têm valores reajustados."
+  ],
+  "explicacao": [
+   "O reajuste do salário mínimo reflete a necessidade de adequação para aumentar o poder de compra do trabalhador.",
+   "Esse aumento impacta diretamente a folha salarial das empresas, elevando os custos operacionais.",
+   "Com a elevação dos salários, todos os benefícios sociais também precisam ser ajustados, aumentando ainda mais a pressão sobre o orçamento das empresas."
+  ],
+  "materia": "A partir desta sexta-feira (1º) está valendo o novo valor do salário mínimo de R$ 1.743. O reajuste em relação ao salário de 2026 é de 7,53% ou R$ 122. Apesar de começar a valer agora, os trabalhadores só vão receber o novo valor em fevereiro. O pagamento de janeiro, referente a dezembro, ainda vem com o valor de 2026, de R$ 1.621. Com o reajuste, o valor do dia trabalhado corresponderá a R$ 58,10. Para uma carga horária semanal de 42 horas, o valor por hora será de R$ 8,30. Para uma carga semanal de 40 horas, limite máximo de trabalho ordinário a partir de 16 de dezembro de 2027, será de R$ 8,72. Além da folha salarial, benefícios e programas sociais atrelados ao salário mínimo também terão os valores reajustados. São eles: benefícios do Instituto Nacional do Seguro Social (INSS) Benefício de Prestação Continuada (BPC) abono salarial PIS/Pasep seguro-desemprego seguro-defeso remuneração do trabalho intermitente Agência Brasil Imagem: Divulgação O post Salário mínimo de R$ 1.743 passa a valer; reajuste eleva valor em 7,53% apareceu primeiro em Mercado&Consumo .",
+  "numeros": [
+   {
+    "valor": "1.743",
+    "rotulo": "novo salário mínimo"
+   },
+   {
+    "valor": "7,53%",
+    "rotulo": "aumento percentual"
+   }
+  ],
+  "fonte": "Mercado & Consumo",
+  "categoria": "Leis e economia",
+  "publico": [
+   "Comércio local",
+   "Prestadores de serviço",
+   "Indústria"
+  ],
+  "dor": "Aumento de custos e pressão sobre margens de lucro.",
+  "angulo": "Entender como o reajuste do salário mínimo pode pressionar os custos da empresa é fundamental para se preparar e ajustar estratégias de marketing e vendas.",
+  "gancho": "Impacto do *salário mínimo* no seu negócio",
+  "ideias": [
+   "Como o salário mínimo afeta seu orçamento?",
+   "O que muda no comércio com o novo salário mínimo?",
+   "Prepare sua empresa para as novas regras salariais!"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "calendario",
+  "potencial": 4,
+  "status": "nova",
+  "coletadoEm": "2027-01-02T13:41:01-03:00",
+  "url": "https://mercadoeconsumo.com.br/02/01/2027/noticias/salario-minimo-de-r-1-743-passa-a-valer-reajuste-eleva-valor-em-753/",
+  "publicadoEm": "2027-01-02T11:20:50-03:00",
+  "data": "2027-01-02",
+  "id": "2027-01-02-vpr-02"
+ },
+ {
+  "segmento": "vpr",
+  "titulo": "Exportações brasileiras de alimentos crescem 112,5% até 2025",
+  "resumo": "O crescimento das exportações brasileiras de alimentos ressalta a importância do planejamento estratégico, especialmente com a diversificação de mercados. O Brasil é o segundo maior exportador mundial.",
+  "fatos": [
+   "As exportações de alimentos do Brasil cresceram 112,5% entre 2016 e 2025.",
+   "Em 2025, o valor das exportações alcançou US$ 130,7 bilhões.",
+   "O Brasil ocupa a segunda posição em valor de exportações, atrás dos Estados Unidos.",
+   "O setor é concentrado em quatro categorias: oleaginosas, carnes, café e açúcares.",
+   "A China responde por 36,88% das exportações brasileiras de alimentos.",
+   "O acordo Mercosul-União Europeia pode ajudar na diversificação de mercados.",
+   "A feira TUTTOFOOD em 2028 focará no Brasil, atraindo compradores internacionais."
+  ],
+  "explicacao": [
+   "O crescimento expressivo nas exportações reflete uma tendência de aumento da demanda global por alimentos, em especial da China.",
+   "A concentração das vendas em poucos países destaca a necessidade de diversificação para mitigar riscos econômicos.",
+   "O acordo entre Mercosul e UE pode criar novas oportunidades para empresas brasileiras, ampliando sua atuação no exterior.",
+   "Com a crescente concorrência internacional, investir em estratégias de marketing se torna essencial para os empresários.",
+   "Caso não se adaptem, empresas podem perder participação no mercado devido à falta de visibilidade e planejamento."
+  ],
+  "materia": "As exportações brasileiras de alimentos cresceram 112,5% em termos nominais entre 2016 e 2025, alcançando US$ 130,7 bilhões no último ano. O desempenho supera a expansão registrada pela América Latina (89%) e representa quase o dobro da taxa de crescimento mundial (59%) no período. Os dados são do Country Report Brazil 2026, elaborado pelo International Food Trade Observatory, iniciativa da Fiere di Parma, do CIBUS e da TUTTOFOOD, com apoio científico do CERSI, centro de pesquisa da Università Cattolica del Sacro Cuore, na Itália. Entre os 15 países analisados, o Brasil ocupa a segunda posição em valor de exportações de alimentos, atrás dos Estados Unidos (US$ 155,2 bilhões), e apresenta o segundo maior crescimento percentual no período, superado apenas pela Polônia (146,3%). Importantes mercados exportadores, como Itália (90,5%), Espanha (73,7%), Países Baixos (70,7%), Alemanha (57,2%) e França (45,1%), registraram expansão inferior à brasileira. Estados Unidos e China apresentaram crescimento de 22,4% e 32,7%, respectivamente. Em 2025, os alimentos responderam por 37,47% do valor total das exportações brasileiras de mercadorias. Na comparação com 2024, as vendas externas do setor cresceram 5,76%. Quatro categorias concentram 80% das exportações As exportações brasileiras de alimentos estão concentradas em quatro categorias: oleaginosas e grãos diversos (34,19%), carnes (22,95%), café, chá, mate e especiarias (11,97%) e açúcares e confeitaria (10,97%). Entre 2016 e 2025, café, chá, mate e especiarias apresentaram o maior crescimento em valor exportado entre essas quatro categorias, com alta de 199,22%. “As exportações de carnes avançaram 136,90%, e as de oleaginosas e grãos, 128,41%”, afirma Fábio Antoldi, professor de Estratégia Empresarial e diretor do CERSI. China responde por mais de um terço das vendas A China é o principal destino das exportações brasileiras de alimentos, respondendo por 36,88% das vendas externas do setor, seguida pelos Estados Unidos (5,73%) e pelos Países Baixos (2,89%). A concentração é ainda maior no segmento de oleaginosas e grãos diversos, do qual o mercado chinês absorve 77,8% das exportações brasileiras. Juntos, os dez principais destinos representam 60,2% das vendas externas de alimentos do País. Confira a participação de cada mercado nas exportações brasileiras de alimentos em 2025: País Participação China 36,88% Estados Unidos 5,73% Países Baixos 2,89% Espanha 2,28% Japão 2,21% Egito 2,12% Irã 2,10% Arábia Saudita 2,05% Alemanha 2,01% Índia 1,94% Fonte: International Food Trade Observatory. Acordo Mercosul–União Europeia pode favorecer diversificação A elevada concentração das exportações no mercado chinês evidencia a importância da diversificação dos parceiros comerciais brasileiros. Nesse contexto, o acordo entre Mercosul e União Europeia pode abrir novas oportunidades para a indústria nacional de alimentos. Três países do bloco europeu já figuram entre os dez principais compradores do Brasil: Países Baixos, Espanha e Alemanha, que movimentaram aproximadamente US$ 9,4 bilhões em 2025. “O estudo mostra como as exportações de alimentos evoluem de forma diferente entre países, categorias de produtos e mercados de destino. Para as empresas que planejam sua expansão internacional, essas diferenças ajudam a decidir onde concentrar seus esforços comerciais”, afirma Antonio Cellie, CEO da Fiere di Parma. O Brasil será o tema da próxima edição da TUTTOFOOD, feira internacional de negócios do setor de alimentos e bebidas, programada para ocorrer entre 8 e 11 de maio de 2028, em Milão, na Itália. Na edição de 2026, o evento reuniu 123 mil participantes, dos quais 27 mil internacionais, e cerca de 4,5 mil marcas. Mais de 100 compradores brasileiros participaram da feira, entre representantes de redes varejistas, importadores e distribuidores. Metodologia O Country Report Brazil 2026 utiliza dados do International Trade Centre (ITC) e analisa o desempenho das exportações de 18 categorias de alimentos e",
+  "numeros": [
+   {
+    "valor": "112,5%",
+    "rotulo": "crescimento das exportações de alimentos"
+   },
+   {
+    "valor": "36,88%",
+    "rotulo": "exportações para a China"
+   },
+   {
+    "valor": "130,7 bilhões",
+    "rotulo": "valor das exportações em 2025"
+   }
+  ],
+  "fonte": "Mercado & Consumo",
+  "categoria": "Varejo",
+  "publico": [
+   "Empresários",
+   "Comércio local",
+   "Prestadores de serviço"
+  ],
+  "dor": "Perda de mercado e visibilidade frente à concorrência.",
+  "angulo": "Entender as nuances do mercado global pode levar ao ajuste de estratégias de marketing e venda, trazendo benefícios a negócios locais, que precisam se destacar.",
+  "gancho": "Crescimento das *exportações brasileiras* e o impacto nos negócios.",
+  "ideias": [
+   "Como diversificar suas vendas no exterior",
+   "Oportunidades do acordo Mercosul-UE",
+   "Estratégias para crescer no mercado de alimentos"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "cena": "calendario",
+  "potencial": 5,
+  "status": "nova",
+  "coletadoEm": "2027-01-02T13:41:01-03:00",
+  "url": "https://mercadoeconsumo.com.br/02/01/2027/economia/exportacoes-brasileiras-de-alimentos-mais-que-dobram-em-uma-decada/",
+  "publicadoEm": "2027-01-02T12:00:42-03:00",
+  "data": "2027-01-02",
+  "id": "2027-01-02-vpr-01"
+ },
+ {
+  "segmento": "vpr",
   "titulo": "Como a nova lei de IA na China pode afetar negócios",
   "resumo": "A proposta chinesa de controle sobre IA pode impactar tanto empresas locais quanto internacionais. A necessidade de conformidade com novas regras deve ser considerada por empresários em diversos setores.",
   "fatos": [
